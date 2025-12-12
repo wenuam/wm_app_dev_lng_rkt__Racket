@@ -1,0 +1,1 @@
+("8.3" ta6nt ("183995173259581b814f28a7242b7f59886acd95" "cdad9249d9145bc59d981016a2524267130e2e3d" . "c41d1970ca34282d7efabfc22119054fcd315554") (collects #"mzlib" #"unit.rkt") (collects #"scheme" #"base.rkt") (collects #"scheme" #"runtime-config.rkt") (collects #"syntax" #"kerncase.rkt") (collects #"syntax" #"stx.rkt"))

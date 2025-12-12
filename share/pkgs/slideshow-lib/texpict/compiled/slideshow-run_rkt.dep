@@ -1,0 +1,1 @@
+("8.3" ta6nt ("513a1f6f5b78a3f5d2a7f3ca2a16a28f5007669c" "10f5790b28558a045116aab632511bda6f97b47d" . "ba6c12406eb0190e8e6a2798a512429336d1bd80") (collects #"mzscheme" #"main.rkt") (collects #"slideshow" #"run.rkt") (collects #"texpict" #"slideshow.rkt"))

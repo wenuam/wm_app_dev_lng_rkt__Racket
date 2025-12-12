@@ -1,0 +1,1 @@
+("8.3" ta6nt ("042d0304023090a159ce0ee9f808e08103290daf" "dd261ff465bb57d5b13afde2fd1e4e4654cdacac" . "577d0f97af65e024c48da4aff067e566f93948bd") (collects #"racket" #"runtime-config.rkt") (collects #"s-exp" #"lang" #"reader.rkt") (collects #"syntax" #"module-reader.rkt") (collects #"typed-racket" #"typed-reader.rkt"))

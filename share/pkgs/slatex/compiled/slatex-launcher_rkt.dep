@@ -1,0 +1,1 @@
+("8.3" ta6nt ("0046ec69e737cf9673e9013f45cfffb12deabc10" "8f152e0f7e33a71103708f33ba5924dd914b4398" . "574a66eed1699a92823e66c3fefb4e6205dd7516") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"scheme" #"base.rkt") (collects #"scheme" #"cmdline.rkt") (collects #"scheme" #"runtime-config.rkt") (collects #"slatex" #"slatex-wrapper.rkt"))

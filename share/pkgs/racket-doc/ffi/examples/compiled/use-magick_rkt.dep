@@ -1,0 +1,1 @@
+("8.3" ta6nt ("f826aa20bcd6fed8812f0157e4a3cd6e6fa590b4" "a4337a3ff1f291ced04d376ac07175e54884a4df" . "b10046a96666acfb544354a6576d9881325efdf0") (collects #"ffi" #"examples" #"magick.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt"))

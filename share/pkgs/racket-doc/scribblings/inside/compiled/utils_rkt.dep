@@ -1,0 +1,1 @@
+("8.3" ta6nt ("1c1b11bcd6131547e6285e9fc8031ee14b69de2a" "4e98cc8ea6c06144ef33656cb572aad52be40549" . "476ff891652144a6372f1b396e988444eb5b705f") (collects #"scheme" #"base.rkt") (collects #"scheme" #"runtime-config.rkt") (collects #"scribble" #"decode.rkt") (collects #"scribble" #"manual.rkt") (collects #"scribble" #"scheme.rkt") (collects #"scribble" #"struct.rkt"))

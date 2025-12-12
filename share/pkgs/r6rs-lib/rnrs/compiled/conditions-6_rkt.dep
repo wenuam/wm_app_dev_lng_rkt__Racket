@@ -1,0 +1,1 @@
+("8.3" ta6nt ("00ed2979ef55f5bdeb64780e98fb36ef35373291" "99545d1155c8998ee3125e647d79d9bc9eec2b47" . "a155b55c1e48fcd1bc98904e1ebbc1a5145cd986") (collects #"r6rs" #"private" #"conds.rkt") (collects #"scheme" #"base.rkt") (collects #"scheme" #"runtime-config.rkt"))

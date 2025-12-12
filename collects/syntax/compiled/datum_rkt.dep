@@ -1,0 +1,1 @@
+("8.3" ta6nt ("5a07f2c22e1286f47bef544a9b2910ccff58e479" "7001c64ad12abe3981f74e220634039717529faa" . "ccd2fb059d302b359f88093fc2fdcc90927949fd") (collects #"racket" #"base.rkt") (collects #"racket" #"private" #"qqstx.rkt") (collects #"racket" #"private" #"sc.rkt") (collects #"racket" #"private" #"stxcase-scheme.rkt") (collects #"racket" #"runtime-config.rkt"))

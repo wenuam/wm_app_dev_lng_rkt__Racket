@@ -1,0 +1,1 @@
+("8.3" ta6nt ("fa440e298cdae59d877cb399b6a933c792796c9b" "7e36063dc88da4c3e64fbb5e8f79d86e54fb0bb8" . "2d2966f89b3812f62917836c919adb82230f889b") (collects #"eopl" #"lang" #"reader.rkt") (collects #"eopl" #"main.rkt") (collects #"eopl" #"tests" #"chapter7" #"inferred" #"data-structures.rkt"))

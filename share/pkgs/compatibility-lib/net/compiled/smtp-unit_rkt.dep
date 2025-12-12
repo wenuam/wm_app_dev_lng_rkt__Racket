@@ -1,0 +1,1 @@
+("8.3" ta6nt ("829b06edb36de2f6aa2e538a4fc6a6ce51094457" "7e50cec05bf732e49029e82b7b1e420166215519" . "07fe4ae6a2b138c789350722f77faebc4af2b796") (collects #"net" #"smtp-sig.rkt") (collects #"net" #"smtp.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"racket" #"unit.rkt"))

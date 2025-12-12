@@ -1,0 +1,1 @@
+("8.3" ta6nt ("be96d4d1bece44875fde952d51af5f9ef1c746e8" "8fa68814a71d766384235de9a8ef58ea3bf3abdd" . "c478e075dc1a6674529add71962dfeba8d25e071") (collects #"mzscheme" #"main.rkt") (collects #"srfi" #"42" #"mzscheme2.rkt") (collects #"srfi" #"42" #"simplifier.scm"))

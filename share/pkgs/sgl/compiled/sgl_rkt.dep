@@ -1,0 +1,1 @@
+("8.3" ta6nt ("afbe0df90c54c688adaa51c8bdc4d94f53b4ef58" "dbf5bad96cfb2852cbd623e76d34fbade61c5483" . "1701b83ede2cb5b5c3d80a5e339a0c5b74c9145c") (collects #"mzlib" #"etc.rkt") (collects #"mzscheme" #"lang" #"reader.rkt") (collects #"mzscheme" #"main.rkt") (collects #"sgl" #"gl-vectors.rkt") (collects #"sgl" #"gl.rkt"))

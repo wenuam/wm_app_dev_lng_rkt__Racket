@@ -1,0 +1,1 @@
+("8.3" ta6nt ("f8226b011596956e898aa2bbfd686e234785c741" "bf3cddbc15516e97cdaface36d9b333e07de3e50" . "51a5e6250899104e275fa2eb2232e10381fc658c") (collects #"racket" #"main.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"redex" #"main.rkt") (collects #"redex" #"scribblings" #"long-tut" #"code" #"common.rkt"))

@@ -1,0 +1,1 @@
+("8.3" ta6nt ("b5f8607eda178cd8df9b6195c01d9ea8793bfd30" "9576aa788268711829e3fa7435ef9cfdb315ef31" . "36832cb297a36cc855706c0562c4eee776dbebce") (collects #"htdp" #"big-draw.rkt") (collects #"htdp" #"hangman.rkt") (collects #"lang" #"posn.rkt") (collects #"lang" #"prim.rkt") (collects #"scheme" #"main.rkt") (collects #"scheme" #"runtime-config.rkt"))

@@ -1,0 +1,1 @@
+("8.3" ta6nt ("41512d89c95d3266b33603628420169d740a4a24" "2ea4a426a37e15916312bc9012fc075f53654925" . "5e93577d16199f47f3bf2107eee265219cdcd19d") (collects #"net" #"url.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"web-server" #"insta" #"insta.rkt") (collects #"web-server" #"insta" #"lang" #"reader.rkt"))

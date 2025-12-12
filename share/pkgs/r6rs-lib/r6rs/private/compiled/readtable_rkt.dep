@@ -1,0 +1,1 @@
+("8.3" ta6nt ("6e881960cf77d4baffa10fb0f9422e72d75ad4b3" "a9eacf3dde195d5394d3d2d561014f9b22134a6f" . "ddf8d946e95eb73b60c862e01e3861de8320a72a") (collects #"scheme" #"base.rkt") (collects #"scheme" #"promise.rkt") (collects #"scheme" #"runtime-config.rkt") (collects #"syntax" #"readerr.rkt"))

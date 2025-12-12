@@ -1,0 +1,1 @@
+("8.3" ta6nt ("f8448481938c0f6bac4dc2d4a3fec8571329f72e" "f06f15ba0831b7dcdd6f449b72143ba91529d24b" . "d47170c8fe30cda2ddf41672bbd6734bb2c9232f") (collects #"drracket" #"private" #"palaka.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"class.rkt") (collects #"racket" #"gui" #"base.rkt") (collects #"racket" #"runtime-config.rkt"))

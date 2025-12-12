@@ -1,0 +1,1 @@
+("8.3" ta6nt ("4f63021f1ca25f0bfbce57f3d28ce1f8df726f2b" "6dabc52a6fd1454e92a4e0872958361e1db6f779" . "6cbdbc94776f713270634c4ef9b2df5d3e3d6582") (collects #"mzlib" #"include.rkt") (collects #"mzscheme" #"main.rkt") (collects #"srfi" #"9.rkt") (ext collects #"srfi" #"25" #"arlib.scm") (ext collects #"srfi" #"25" #"ix-ctor.scm") (ext collects #"srfi" #"25" #"op-ctor.scm"))

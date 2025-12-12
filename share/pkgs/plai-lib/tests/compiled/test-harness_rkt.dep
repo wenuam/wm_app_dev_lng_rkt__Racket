@@ -1,0 +1,1 @@
+("8.3" ta6nt ("e96a4f588ec77ee5bc2812ea9424b11521b9758e" "397dc0079af3cd106bcd291ad907a7ce2d100afe" . "ef9196502d32143af9ef24415162aed570f9fe5a") (collects #"plai" #"lang" #"reader.rkt") (collects #"plai" #"main.rkt") (collects #"plai" #"tests" #"util.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"tests" #"eli-tester.rkt"))

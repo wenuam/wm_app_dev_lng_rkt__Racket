@@ -1,0 +1,1 @@
+("8.3" ta6nt ("d0509b028e51115b1004fa6e9a1e8a609c00e534" "29a152b429b97ebfea5e45819ca24b50c13df00e" . "99770341f892d4348afe0275025c793d7bdb10da") (collects #"planet" #"syntax.rkt") (collects #"planet" #"version.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"scribble" #"manual.rkt") (collects #"syntax" #"parse.rkt"))

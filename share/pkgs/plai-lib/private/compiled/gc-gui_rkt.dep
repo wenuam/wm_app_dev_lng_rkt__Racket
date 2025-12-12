@@ -1,0 +1,1 @@
+("8.3" ta6nt ("0eb3470f93b2a8e589d8086b8c7a4272ac948a6c" "293218d1eff1f8338fd8d1a85ccc13f136af26c6" . "4da28ac8b5a44c972a727c85a33d128e78471073") (collects #"plai" #"private" #"gc-core.rkt") (collects #"scheme" #"gui" #"lang" #"reader.rkt") (collects #"scheme" #"gui.rkt") (collects #"scheme" #"runtime-config.rkt"))

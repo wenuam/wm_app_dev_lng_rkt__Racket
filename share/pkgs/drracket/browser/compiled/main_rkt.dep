@@ -1,0 +1,1 @@
+("8.3" ta6nt ("333ef990e68251abc15ca9748727a0fdf773180d" "e5fe61fc858047aab8a899739e535334a45c71c4" . "6c04dea429b8c6f0a413c07226dac7ba6bdd7780") (collects #"browser" #"browser.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt"))

@@ -1,0 +1,1 @@
+("8.3" ta6nt ("201541e8e80558a69e1f665f84c819c1f0df5545" "c50f956cf8b145aa527727cdf0dc17996208f9d2" . "3544be768fdab26ff854174a01d3bdbfd31f0c83") (collects #"htdp" #"error.rkt") (collects #"lang" #"prim.rkt") (collects #"mzlib" #"class.rkt") (collects #"scheme" #"gui" #"lang" #"reader.rkt") (collects #"scheme" #"gui.rkt") (collects #"scheme" #"runtime-config.rkt"))

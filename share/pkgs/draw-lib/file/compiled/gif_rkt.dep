@@ -1,0 +1,1 @@
+("8.3" ta6nt ("332b421947d82a12a1727bd2040aa5420c1a6e4a" "ced67f9211f1da2f17225058bfea8ba2861f8aa4" . "4b888a3d612ec5fdb154819d4ab968b22d0f33ff") (collects #"file" #"private" #"octree-quantize.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"contract.rkt") (collects #"racket" #"runtime-config.rkt"))

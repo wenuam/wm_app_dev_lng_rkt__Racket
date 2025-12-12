@@ -1,0 +1,1 @@
+("8.3" ta6nt ("38bc8677bca1d1e476279b6ab6e1800c558590b4" "c0fe8e8691d23eeb5b99dc8e59801624f739968c" . "7e07034652108ebf1617921ce9501cf8be75ff98") (collects #"racket" #"base.rkt") (collects #"racket" #"class.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"sgl" #"gl-vectors.rkt") (collects #"sgl" #"gl.rkt"))

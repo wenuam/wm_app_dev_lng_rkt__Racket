@@ -1,0 +1,1 @@
+("8.3" ta6nt ("9b2bc9f79cd7c005be126363f313f7d3a1640e47" "a7370604d909b36a8481a7b9770a6ac317ab186c" . "b4b19dee0b8058b0433a4db402f3f8b7182407fc") (collects #"mzlib" #"contract.rkt") (collects #"mzlib" #"etc.rkt") (collects #"mzscheme" #"main.rkt") (collects #"srfi" #"8" #"receive.rkt"))

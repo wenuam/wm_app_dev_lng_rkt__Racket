@@ -1,0 +1,1 @@
+("8.3" ta6nt ("78c30b082ed184468581d1baa9ab71615d6b6c69" "bb207186b1b61cefdc38325181a8bc99f21c0337" . "47a9c772b5f23f5032856dc2e79d38c86492e243") (collects #"compiler" #"private" #"winutf16.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"port.rkt") (collects #"racket" #"promise.rkt") (collects #"racket" #"runtime-config.rkt"))

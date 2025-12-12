@@ -1,0 +1,1 @@
+("8.3" ta6nt ("0b1d49c376347b2a3596bfd0f889f75fae940d7f" "12e8ddfbfcd9833f63e092f7fa1097bafa4dfc18" . "26ebea132f6f9f29784733b95e25f23f00989d04") (collects #"plai" #"gc2" #"mutator" #"lang" #"reader.rkt") (collects #"plai" #"gc2" #"mutator.rkt") (collects #"plai" #"tests" #"gc2" #"good-collectors" #"good-collector.rkt") (collects #"scheme" #"runtime-config.rkt"))

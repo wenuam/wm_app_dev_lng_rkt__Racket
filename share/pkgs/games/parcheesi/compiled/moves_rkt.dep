@@ -1,0 +1,1 @@
+("8.3" ta6nt ("537f6b4f5031220c6326457e467b6cc38587f299" "387de9346944b0e02c3a702ed1d3fe791cad34db" . "1b88a493f13acc903e488630a1d768129695e90a") (collects #"games" #"parcheesi" #"board.rkt") (collects #"racket" #"main.rkt") (collects #"racket" #"runtime-config.rkt"))

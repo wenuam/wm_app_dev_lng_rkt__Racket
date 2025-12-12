@@ -1,0 +1,1 @@
+("8.3" ta6nt ("bba96120b30f606761793ce45f7bacaa7beab7e0" "6835873e8b7caae70461c6c8cdaadde1035695d4" . "b66443cee982376e4db40f7c287bc4021f18fbef") (collects #"graphics" #"value-turtles.rkt") (collects #"racket" #"main.rkt") (collects #"racket" #"math.rkt") (collects #"racket" #"runtime-config.rkt"))

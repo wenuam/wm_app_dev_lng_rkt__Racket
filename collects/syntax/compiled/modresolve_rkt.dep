@@ -1,0 +1,1 @@
+("8.3" ta6nt ("0e2a55244ff56eb0c9d979d201d3b916da6cbe5e" "5e79e28d74ab9e0dcb6bb82ee95fb1fe6dfbf1a5" . "c8d322ac8e6ef1592a5e0a9f1f3ab95e6be74b66") (collects #"racket" #"base.rkt") (collects #"racket" #"contract" #"base.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"syntax" #"private" #"modresolve-noctc.rkt"))

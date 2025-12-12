@@ -1,0 +1,1 @@
+("8.3" ta6nt ("e574c63e9605a21560262ad89fbd26a2b6e77a0c" "52398ac0cc576194241a0d6d2fc0db32c4c6dfeb" . "36fcd8c33f15720d5a22dfba39d634f99f651b0e") (collects #"frtime" #"frtime-big.rkt") (collects #"frtime" #"gui" #"fred.rkt") (collects #"frtime" #"lang" #"reader.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt"))

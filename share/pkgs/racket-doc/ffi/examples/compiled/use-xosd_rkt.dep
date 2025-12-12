@@ -1,0 +1,1 @@
+("8.3" ta6nt ("cc50c4ffbe31fdad95a896cfac119d427933b603" "c6ed3cb2d3b68ffc3f44ab204dd7d71471403d28" . "89db78277178beb2194e6e720360cb1cc603971c") (collects #"ffi" #"examples" #"xosd.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt"))

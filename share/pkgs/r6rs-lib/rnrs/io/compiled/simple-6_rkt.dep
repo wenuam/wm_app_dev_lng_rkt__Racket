@@ -1,0 +1,1 @@
+("8.3" ta6nt ("fec64d8addae5ae5077f2c7a8c865baa821d804d" "21a31c715d0daa4f2a9457a6795161cd75303409" . "5e471c60d390e2913f942a19a3b8475b915d92b6") (collects #"rnrs" #"io" #"ports-6.rkt") (collects #"scheme" #"base.rkt") (collects #"scheme" #"runtime-config.rkt"))

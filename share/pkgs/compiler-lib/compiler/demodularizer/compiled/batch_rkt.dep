@@ -1,0 +1,1 @@
+("8.3" ta6nt ("83acdeffa74144b94b2817ec7c46bb4f62540f05" "41589bfc301b9d58e00027c742da45070bca4b0c" . "fdd7b4a691d840f8e56d7deea3b877a50cbd6154") (collects #"compiler" #"demodularizer" #"main.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"cmdline.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"racket" #"set.rkt") (collects #"raco" #"command-name.rkt"))

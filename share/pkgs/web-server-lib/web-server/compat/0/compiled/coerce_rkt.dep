@@ -1,0 +1,1 @@
+("8.3" ta6nt ("d76398d11e399b57e51500c6ce86253e626fabaf" "ac4f02e617833cb07ce44b779fd827400221ad31" . "43745c11312df5ee19f2ff59cf9b8aa7b041cf16") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"web-server" #"compat" #"0" #"http" #"response-structs.rkt") (collects #"web-server" #"servlet" #"servlet-structs.rkt"))

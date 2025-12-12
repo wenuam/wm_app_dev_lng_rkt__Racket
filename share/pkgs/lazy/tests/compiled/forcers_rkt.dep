@@ -1,0 +1,1 @@
+("8.3" ta6nt ("2c7d1f99c90115dcc37038b869e0310c61d17d0b" "1767fad63b3ce2fad88abb2815d55b344d5d40de" . "0620d055c119927db06835014d4910fc6aae5b27") (collects #"lazy" #"force.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"tests" #"eli-tester.rkt"))

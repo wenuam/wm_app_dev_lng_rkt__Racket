@@ -1,0 +1,1 @@
+("8.3" ta6nt ("2fade2e9ed40db764c66bbddf65f2024475f6d8e" "9228a569af5e6a71494284f991434fcab88357f5" . "95d648cd12b3064f539320a0b987964df18830cf") (collects #"mrlib" #"snip-canvas.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"class.rkt") (collects #"racket" #"gui" #"base.rkt") (collects #"racket" #"runtime-config.rkt"))

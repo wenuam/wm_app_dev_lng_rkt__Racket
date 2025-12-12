@@ -1,0 +1,1 @@
+("8.3" ta6nt ("d5a0827d8065d06d220121dc6c58680cf612853e" "d3edb1a9ab9be31ba025797bc2b26531729a364f" . "44bf88c395edf605bade2f6e13c1ddc45b00de38") (collects #"pkg" #"path.rkt") (collects #"planet" #"config.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"setup" #"dirs.rkt") (collects #"setup" #"path-relativize.rkt"))

@@ -1,0 +1,1 @@
+("8.3" ta6nt ("8e78811adf046bb58a5adf572e8326a04124860f" "8e4a8c9ad5f5ec36ccede09630da91fabb9f9309" . "2a0bb23b894fe9d593155130b8658c9c86b8ee3c") (collects #"racket" #"runtime-config.rkt") (collects #"s-exp" #"lang" #"reader.rkt") (collects #"srfi" #"63.rkt") (collects #"srfi" #"provider.rkt"))

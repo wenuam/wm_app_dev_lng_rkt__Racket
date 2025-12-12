@@ -1,0 +1,1 @@
+("8.3" ta6nt ("5d917b7590e59a9e16bcd28b5b8fa32d5f3e8327" "28be17462fadf1f488b161b98c21f118cfe30bd4" . "e8acfbcbdd462e59ddcb355003b8a7abff54363b") (collects #"racket" #"private" #"cond.rkt") (collects #"racket" #"private" #"define-et-al.rkt") (collects #"racket" #"private" #"ellipses.rkt") (collects #"racket" #"private" #"qq-and-or.rkt") (collects #"racket" #"private" #"stx.rkt"))

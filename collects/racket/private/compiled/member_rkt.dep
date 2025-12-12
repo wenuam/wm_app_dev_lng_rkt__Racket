@@ -1,0 +1,1 @@
+("8.3" ta6nt ("55603182f6fe6a44300858df9d4f86c9d6519ec8" "36ab52a8f6d492d38c01fbe51355d6bafa2a2b6a" . "ee02dca15312279c9ecf48ab58f531d4cf113a93") (collects #"racket" #"private" #"cond.rkt") (collects #"racket" #"private" #"qq-and-or.rkt"))

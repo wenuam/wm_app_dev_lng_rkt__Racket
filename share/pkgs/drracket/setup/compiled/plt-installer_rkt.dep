@@ -1,0 +1,1 @@
+("8.3" ta6nt ("bac74d5b8a753481f5b5cee11fc77a18aa42734b" "07a5a515c8511aab64ff73d55d77aa12f5c23b30" . "43505a20cb420349faaae186579ce860ee1a9293") (collects #"mred" #"mred-sig.rkt") (collects #"mred" #"mred-unit.rkt") (collects #"mzlib" #"unit.rkt") (collects #"mzscheme" #"main.rkt") (collects #"setup" #"plt-installer-sig.rkt") (collects #"setup" #"plt-installer-unit.rkt"))

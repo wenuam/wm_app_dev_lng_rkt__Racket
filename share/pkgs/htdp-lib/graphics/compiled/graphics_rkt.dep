@@ -1,0 +1,1 @@
+("8.3" ta6nt ("a7afb996f38dd40a0f70ced574ee1b57cbe31654" "e7f5b790d612e3599ad5c79b7470bfa9583e26b3" . "f53cde3df0a71b3e99dc5ccd7eecf1272b226928") (collects #"graphics" #"graphics-sig.rkt") (collects #"graphics" #"graphics-unit.rkt") (collects #"mred" #"mred-sig.rkt") (collects #"mred" #"mred-unit.rkt") (collects #"mzlib" #"unit.rkt") (collects #"mzscheme" #"main.rkt"))

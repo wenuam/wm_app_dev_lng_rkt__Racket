@@ -1,0 +1,1 @@
+("8.3" ta6nt ("77c33393ed8d24ab506d50f3b3c8febcd8a307c5" "66795611575f0d0df7e14979edd716b5cf03fea6" . "87ca06f7b392d4f9654eb72ee0d2307a6eba4258") (collects #"r6rs" #"lang" #"reader.rkt") (collects #"r6rs" #"main.rkt") (collects #"r6rs" #"private" #"prelims.rkt") (collects #"rnrs" #"main.rkt") (collects #"scheme" #"base.rkt"))

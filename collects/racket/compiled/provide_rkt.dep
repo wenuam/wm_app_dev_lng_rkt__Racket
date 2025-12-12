@@ -1,0 +1,1 @@
+("8.3" ta6nt ("c9f700879fcd638721625cdf562a8dd60a45c49c" "103f01786852375591edc336754392d2a48583ab" . "f5ff7ac3b37ef088627cda4ee549fa0ea6ca4564") (collects #"racket" #"base.rkt") (collects #"racket" #"list.rkt") (collects #"racket" #"provide-transform.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"racket" #"syntax.rkt"))

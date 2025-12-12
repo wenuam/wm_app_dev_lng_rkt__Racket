@@ -1,0 +1,1 @@
+("8.3" ta6nt ("b496d3a387988854d893126bbc95a4b591cfb475" "a0e4d9651ce1d7298729a0c618988b9e70f26ea7" . "fd59e4aa1be83e36bdcef8f9aeabe688ed5d64a9") (collects #"racket" #"main.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"racklog" #"main.rkt") (collects #"racklog" #"tests" #"puzzle.rkt") (collects #"rackunit" #"main.rkt"))

@@ -1,0 +1,1 @@
+("8.3" ta6nt ("361c7435e225c374e80693d63a4e71b0067d6500" "76b4ea9e29589077a18ff2b081a6e35c700bf118" . "931e838c9be7747dea5dc543dd1cdbb8fb63e7a2") (collects #"net" #"pop3-sig.rkt") (collects #"net" #"pop3.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"racket" #"unit.rkt"))

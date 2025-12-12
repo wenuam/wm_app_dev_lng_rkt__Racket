@@ -1,0 +1,1 @@
+("8.3" ta6nt ("b5b37f447fbdb7ff19896bddeb5580850eb573b4" "c6ad832a362377e8874e2c7fb6fa8b9e60da590a" . "2971397b703273ec4879714c5ed88eb8f896b60a") (collects #"algol60" #"lang" #"algol60.rkt") (collects #"algol60" #"lang" #"reader.rkt") (collects #"racket" #"runtime-config.rkt"))

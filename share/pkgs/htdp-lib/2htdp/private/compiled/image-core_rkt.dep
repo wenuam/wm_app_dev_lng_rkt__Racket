@@ -1,0 +1,1 @@
+("8.3" ta6nt ("f3cdb3d50480290ade17f61806539570c1b475cd" "af34fc11935f690a87c0b7cee8b68eaaa0d757c6" . "b3d3d78d2fa27ada27df47587a9b68b4a22c193f") (collects #"mrlib" #"image-core.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt"))

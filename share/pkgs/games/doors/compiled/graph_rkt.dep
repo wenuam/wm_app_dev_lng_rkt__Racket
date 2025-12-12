@@ -1,0 +1,1 @@
+("8.3" ta6nt ("13ab6d61c9523a7b2255345a4ab5ec9922797486" "c42191d6184295bc929944ae7a15e10c146f6fd1" . "797fb6078a50d43f969e1c02b9e423b05e460c09") (collects #"games" #"doors" #"private" #"utils.rkt") (collects #"racket" #"class.rkt") (collects #"racket" #"main.rkt") (collects #"racket" #"runtime-config.rkt"))

@@ -1,0 +1,1 @@
+("8.3" ta6nt ("67ab30752452b0a9ef2051e4e7256241824580b1" "024206073311e9db2bd85dd72b1acfb768474a88" . "8e0b0d502347be589c8f5870ffd454fa554e8d86") (collects #"mzscheme" #"main.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"private" #"serialize.rkt") (collects #"syntax" #"struct.rkt"))

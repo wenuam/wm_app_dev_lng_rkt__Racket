@@ -1,0 +1,1 @@
+("8.3" ta6nt ("83885fb9fee964db27553e0eb5e79780962909a4" "5f8f6d69da63e42239d4f7a3ea16badbea684e38" . "0689203bd87b322f0beee28cec49ca6a77279a44") (collects #"net" #"git-checkout.rkt") (collects #"net" #"scribblings" #"common.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"scribble" #"doc" #"lang" #"reader.rkt") (collects #"scribble" #"doclang.rkt"))

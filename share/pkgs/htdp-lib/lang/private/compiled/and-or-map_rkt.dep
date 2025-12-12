@@ -1,0 +1,1 @@
+("8.3" ta6nt ("de334a9a6cecb2c06ac361c5f308105c08143ff0" "d90f068ee0b93a7ca7310029b7a11fc81bfa736a" . "b1470b36046f0b1777603c3ff975c74b00305d89") (collects #"lang" #"private" #"teach.rkt") (collects #"lang" #"private" #"teachprims.rkt") (collects #"scheme" #"main.rkt") (collects #"scheme" #"runtime-config.rkt"))

@@ -1,0 +1,1 @@
+("8.3" ta6nt ("23be83c4ed18555afae09722575221dc6ab45052" "f1c5ec8d1d8070a6b9151e87251b6badf1b9cde2" . "eeddc9776e1dfa16d567f7ca45431151a58d0184") (collects #"ffi" #"unsafe.rkt") (collects #"ffi" #"winapi.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt"))

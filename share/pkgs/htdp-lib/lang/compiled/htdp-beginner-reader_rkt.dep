@@ -1,0 +1,1 @@
+("8.3" ta6nt ("0f8f026acc58c909727a8f5a9fa69b0cd1acc62c" "73ee592b5e25a545bade45e83deafa6a6f88c79d" . "f90d9d480c8379bf532a946ac1a74f43743058d9") (collects #"lang" #"htdp-reader.rkt") (collects #"mzscheme" #"main.rkt"))

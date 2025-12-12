@@ -1,0 +1,1 @@
+("8.3" ta6nt ("f6da8157d959619904dac4dfbc15472eca56ca99" "cf78ab83ffcbfffaaf4740579df1564a5b0bb3f8" . "62b0fb7c549507c6846abbb6829984637401b3c3") (collects #"games" #"tally-maze" #"game.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt"))

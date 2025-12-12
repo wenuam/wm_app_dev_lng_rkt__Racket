@@ -1,0 +1,1 @@
+("8.3" ta6nt ("421f5bfb5c50e3d57247edd9d7ddc6e041e7d404" "208c051897330905a61df750f94f901decc4532b" . "5b13a9cbaa1783aa70f7d423bdc122df677b107f") (collects #"future-visualizer" #"private" #"constants.rkt") (collects #"future-visualizer" #"private" #"display.rkt") (collects #"pict" #"main.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt"))

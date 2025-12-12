@@ -1,0 +1,1 @@
+("8.3" ta6nt ("ebf201513145dcf8381d349822067f9a773dff96" "e5e79b5e73369578af7a31e8a80e94aada7a29b6" . "99d03dc21c4f1f3f053de91bb518dcc86ad49a5e") (collects #"ffi" #"unsafe.rkt") (collects #"mred" #"private" #"wx" #"win32" #"types.rkt") (collects #"mred" #"private" #"wx" #"win32" #"utils.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt"))

@@ -1,0 +1,1 @@
+("8.3" ta6nt ("ba80bd48c2de918c2c3df1fc94001518aa54a1f8" "7db69b9b2ce03b1e1404053307ff3d017b1a953a" . "617adb1f3c28efb6f24f65324122fa11d5637e15") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"racket" #"serialize.rkt") (collects #"srfi" #"13" #"string.rkt") (collects #"srfi" #"14" #"char-set.rkt"))

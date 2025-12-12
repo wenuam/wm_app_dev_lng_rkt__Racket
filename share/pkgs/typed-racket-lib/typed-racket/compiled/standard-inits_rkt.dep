@@ -1,0 +1,1 @@
+("8.3" ta6nt ("17a1ca7efbd850baf8885dcb5f98639bb7337457" "1c1a38ac3b527931f2bc9b5bcac9b6a2ba132be9" . "11059fcb3e073a1978317c496554597c4429ed8a") (collects #"racket" #"base.rkt") (collects #"racket" #"lazy-require.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"typed-racket" #"env" #"env-req.rkt") (collects #"typed-racket" #"utils" #"timing.rkt"))

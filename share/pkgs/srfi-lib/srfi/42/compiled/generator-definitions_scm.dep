@@ -1,0 +1,1 @@
+("8.3" ta6nt ("3fc84f9321c59655ab27503e968c98b915697a4e" "5a4e56ecfb5d07cde211abffae412095705a3272" . "03c231a75cf40cf516871431535836d4b96929e7") (collects #"mzscheme" #"main.rkt") (collects #"srfi" #"42" #"generator-struct.scm") (collects #"srfi" #"42" #"mzscheme2.rkt"))

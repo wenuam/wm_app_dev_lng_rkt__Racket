@@ -1,0 +1,1 @@
+("8.3" ta6nt ("efbefd02f64aceb8420ce4bf70f7c62f09032731" "0a93d064095732f2a4c69a456fdcfaf334ddb8ad" . "e7daea387443b3e4d2b7eda84a9a9aa20973b385") (collects #"mzlib" #"contract.rkt") (collects #"mzlib" #"etc.rkt") (collects #"mzlib" #"list.rkt") (collects #"mzlib" #"match.rkt") (collects #"mzscheme" #"main.rkt") (indirect collects #"racket" #"match" #"gen-match.rkt"))

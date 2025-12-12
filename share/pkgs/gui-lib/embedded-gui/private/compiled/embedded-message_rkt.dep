@@ -1,0 +1,1 @@
+("8.3" ta6nt ("5987170172c84c0da47aa5fdbf37f326c4943cd7" "c50f6d4db9d95f96e22e5f98d01ff81bc976239e" . "ad8ef39fe1fe0aaf0d10e7b3e38a5ea5fb585c80") (collects #"embedded-gui" #"private" #"snip-wrapper.rkt") (collects #"mred" #"main.rkt") (collects #"mzlib" #"class.rkt") (collects #"mzscheme" #"main.rkt"))

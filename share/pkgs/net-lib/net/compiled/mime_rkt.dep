@@ -1,0 +1,1 @@
+("8.3" ta6nt ("c65a1058798d56394109788cb33aa31584034c1f" "90ad5b842a7fc3cec7915cdceab93993dc60bf48" . "a629c810fdad9856d85702fa24b97803e975dfb0") (collects #"net" #"base64.rkt") (collects #"net" #"head.rkt") (collects #"net" #"mime-util.rkt") (collects #"net" #"qp.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"port.rkt") (collects #"racket" #"runtime-config.rkt"))

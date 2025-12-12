@@ -1,0 +1,1 @@
+("8.3" ta6nt ("23d8e59c4058d240b90cefb4d6caa49afd6453cd" "4ec766ea71900c5277381592ac2a7bc934485749" . "91f290249ae851610c9a4bc5b362d53af704f41a") (collects #"scheme" #"base.rkt") (collects #"scheme" #"runtime-config.rkt") (collects #"scribble" #"manual.rkt") (collects #"scribblings" #"reference" #"ellipses-defn.rkt"))

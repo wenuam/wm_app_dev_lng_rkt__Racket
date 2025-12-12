@@ -1,0 +1,1 @@
+("8.3" ta6nt ("8a4f505ac9eebcfc57f88564b1d3e466de892dbf" "bb79379f0f1312068a9a629db76563e9fa0b5094" . "fb08d7cada0ec8355e61fa33a633c4e834b57cfc") (collects #"games" #"paint-by-numbers" #"raw-problems" #"raw-hattori.rkt") (collects #"racket" #"main.rkt") (collects #"racket" #"runtime-config.rkt"))

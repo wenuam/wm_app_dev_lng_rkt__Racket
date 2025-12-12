@@ -1,0 +1,1 @@
+("8.3" ta6nt ("3058ea13c1c65df3917cfc1cd7ec565d04c9cac2" "9b23fccfab4cd97a5c4c252484f9a062cb6be4d9" . "0e49598e93dadd3db1656a6561b3a1372c8483dc") (collects #"eopl" #"lang" #"reader.rkt") (collects #"eopl" #"main.rkt") (collects #"eopl" #"tests" #"chapter3" #"lexaddr-lang" #"data-structures.rkt"))

@@ -1,0 +1,1 @@
+("8.3" ta6nt ("6548c329ea42088ad301f1c3f082efdc291593ba" "fcd9ca2ea8251919633336e6b5e10b98acea62e2" . "01109e06983e10fb4652c4c6f9c70f3b0ed5caef") (collects #"pkg" #"name.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"cmdline.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"raco" #"command-name.rkt") (collects #"setup" #"private" #"command-name.rkt"))

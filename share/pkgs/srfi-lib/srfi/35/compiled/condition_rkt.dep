@@ -1,0 +1,1 @@
+("8.3" ta6nt ("52ab70616fe59490a4ae45a41c855dc3e471013e" "a00caf4179005944c8ebed69813f8e6a3adc25f8" . "eddb85d359ae49edbf7ead4da5cb30b550ec4795") (collects #"mzscheme" #"main.rkt") (collects #"srfi" #"1" #"list.rkt") (collects #"srfi" #"9.rkt"))

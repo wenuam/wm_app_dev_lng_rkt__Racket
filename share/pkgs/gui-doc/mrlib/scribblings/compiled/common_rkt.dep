@@ -1,0 +1,1 @@
+("8.3" ta6nt ("dd2f5a0a413355e1bc78c8de2c2956d3435106f7" "25a8624a99171b19632c4bd29b0bd179f101beec" . "7fc37d7ccccb62f853c64769942a820eec7226b9") (collects #"scheme" #"base.rkt") (collects #"scheme" #"class.rkt") (collects #"scheme" #"contract.rkt") (collects #"scheme" #"gui" #"base.rkt") (collects #"scheme" #"runtime-config.rkt") (collects #"scribble" #"manual.rkt"))

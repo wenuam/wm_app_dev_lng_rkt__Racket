@@ -1,0 +1,1 @@
+("8.3" ta6nt ("a5b06b47d4c8e8a25fff66b2c0a8e4dfa7b692ea" "01821fbca4a00a87ca4b648865a02d5a7010ca73" . "cf13dc1ac159b956fc9f5bb0a7e4d96f783bb38b") (collects #"lang" #"plt-pretty-big-text.rkt") (collects #"lang" #"private" #"imageeq.rkt") (collects #"mred" #"main.rkt") (collects #"mzscheme" #"main.rkt"))

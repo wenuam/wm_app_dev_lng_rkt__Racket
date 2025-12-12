@@ -1,0 +1,1 @@
+("8.3" ta6nt ("7825c1f1c6c2e7eca09e9ae7a3d27d09c481910e" "5e9f9937d7a5c55c1c406e9500783619afac71d8" . "2d1ff0b4c69da73ef1179f3c6d0a88d7b95ff0ae") (collects #"scheme" #"base.rkt") (collects #"scheme" #"runtime-config.rkt") (collects #"syntax" #"module-reader.rkt"))

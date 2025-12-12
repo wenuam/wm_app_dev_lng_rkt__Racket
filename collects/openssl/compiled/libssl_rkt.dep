@@ -1,0 +1,1 @@
+("8.3" ta6nt ("82ae1d6f5252fe24cb8a4932ddb11bd53736e1e7" "8a8c884470d85ae8fb0f8e30ae89f25205e4e282" . "1869f72214a19228336c981448a33799b37a7d20") (collects #"ffi" #"unsafe.rkt") (collects #"openssl" #"libcrypto.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"racket" #"runtime-path.rkt") (collects #"setup" #"cross-system.rkt"))

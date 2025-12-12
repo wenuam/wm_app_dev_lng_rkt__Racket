@@ -1,0 +1,1 @@
+("8.3" ta6nt ("a7ce4f0cc081affcfa6609b56bebe3f8a4ae9bfe" "4c5844755f9df0c974e209c8852bfcdf0831ec7c" . "26c734e532b92f0fc0a7ee806d8dc85b292f32d1") (collects #"framework" #"private" #"collapsed-snipclass-helpers.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"class.rkt") (collects #"racket" #"gui" #"base.rkt") (collects #"racket" #"runtime-config.rkt"))

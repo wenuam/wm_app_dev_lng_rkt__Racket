@@ -1,0 +1,1 @@
+("8.3" ta6nt ("2a746c974fab3d1247635fe47dabd8c4b5dacd15" "df9d19ee4ed590972329e671590ff710dda98e7d" . "56a933f0f100d36885f1063a966f73ccf0637ec4") (collects #"mred" #"main.rkt") (collects #"mzlib" #"class.rkt") (collects #"mzlib" #"etc.rkt") (collects #"mzscheme" #"main.rkt"))

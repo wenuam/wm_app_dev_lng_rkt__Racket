@@ -1,0 +1,1 @@
+("8.3" ta6nt ("9a19f24bf9a33d4d53a621f3877b944f83640777" "93abc28c609a6e662adebcaa40afa09855c37312" . "8ad2acbc83326f58eacbb7a74d6cd101c9d855aa") (collects #"2htdp" #"image.rkt") (collects #"2htdp" #"universe.rkt") (collects #"racket" #"main.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"rackunit" #"main.rkt") (collects #"rackunit" #"text-ui.rkt"))

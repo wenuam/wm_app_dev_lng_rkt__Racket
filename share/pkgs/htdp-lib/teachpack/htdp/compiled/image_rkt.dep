@@ -1,0 +1,1 @@
+("8.3" ta6nt ("2db8634dc7d77aa47ca8762a2517a2692230786e" "d3e4ae2c5152c781565ef1cd60bc132a86fc6873" . "6fd0188cb70a1910539331d5e4782ab661ba0ff2") (collects #"htdp" #"image.rkt") (collects #"lang" #"prim.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt"))

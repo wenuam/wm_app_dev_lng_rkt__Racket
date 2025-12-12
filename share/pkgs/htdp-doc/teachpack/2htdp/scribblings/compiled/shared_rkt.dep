@@ -1,0 +1,1 @@
+("8.3" ta6nt ("abc29936f4e1df161661feefb7871ac84f97bdac" "d5c9180f226817e7bf386fad326a29e693bfe5db" . "f259bc3fc4091e29d24972c1913a42cdddad6b27") (collects #"scheme" #"base.rkt") (collects #"scheme" #"runtime-config.rkt") (collects #"teachpack" #"htdp" #"scribblings" #"shared.rkt"))

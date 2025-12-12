@@ -1,0 +1,1 @@
+("8.3" ta6nt ("c8b0cad5768ff1afc251c3add2dd4d5e7910c5e2" "24e3c7f96cfb23593c30db1e854cf0a9204adc12" . "f87587c2b324f6616416f10cdbada35085590edf") (collects #"htdp" #"guess.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt"))

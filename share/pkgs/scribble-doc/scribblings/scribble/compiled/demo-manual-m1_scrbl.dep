@@ -1,0 +1,1 @@
+("8.3" ta6nt ("dd2b2face8a70fc461dc6ab20d50fcce29ee7aa7" "c6b6b25bc066ca83d6ad5b8f7a99b22167ca8ff7" . "1c15a4e08dd7476f9bebdd0f8366a020b9265023") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"scribble" #"core.rkt") (collects #"scribblings" #"scribble" #"demo-manual.scrbl"))

@@ -1,0 +1,1 @@
+("8.3" ta6nt ("d0aa29644b2e7351fbbb01f5e7592418eb772c11" "188ce959c7cabe5b8b6ec52fcbbaf5c776370d40" . "86f6555ba6c6a17e571910bcf94f2adcfe0e2fea") (collects #"framework" #"private" #"editor-sig.rkt") (collects #"framework" #"private" #"text-sig.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"racket" #"unit.rkt"))

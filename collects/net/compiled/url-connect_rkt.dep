@@ -1,0 +1,1 @@
+("8.3" ta6nt ("0c88fac3fe94ea5b12c58483ccf7b7a20ed9a4ca" "77dcd559183d4579ea099f8c4e04bdc3ca66bae8" . "ce9fa373accf28361ec5118fe791b62c7dc5929f") (collects #"net" #"osx-ssl.rkt") (collects #"net" #"win32-ssl.rkt") (collects #"openssl" #"main.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"racket" #"tcp.rkt"))

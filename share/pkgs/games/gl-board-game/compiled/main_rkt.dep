@@ -1,0 +1,1 @@
+("8.3" ta6nt ("bde662bc40c21a4aac945e86ab92c605cd653319" "ff029c74ebf70df73afac4677b08ae94ca01d9a8" . "fb5e1a8e23e1a14dd87dc81d6e03a66422c6ff40") (collects #"games" #"gl-board-game" #"gl-board.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt"))

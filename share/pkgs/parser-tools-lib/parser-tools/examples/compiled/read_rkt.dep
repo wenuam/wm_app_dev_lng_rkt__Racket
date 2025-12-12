@@ -1,0 +1,1 @@
+("8.3" ta6nt ("29c2dcb45ef40af19a19cb3c5665f7fe36a5b776" "fe2b9a69e48ce9518b124ce5043c73c075c6f4e6" . "fc0a23fbf036f59ca1b5fb60de14218b902b5893") (collects #"mzscheme" #"main.rkt") (collects #"parser-tools" #"lex-sre.rkt") (collects #"parser-tools" #"lex.rkt") (collects #"parser-tools" #"yacc.rkt") (collects #"syntax" #"readerr.rkt"))
