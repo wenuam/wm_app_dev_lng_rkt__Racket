@@ -1,20 +1,21 @@
-(module lex mzscheme
+#lang racket/base
 
   ;; Provides the syntax used to create lexers and the functions needed to
   ;; create and use the buffer that the lexer reads from.  See docs.
 
-  (require-for-syntax mzlib/list
+ (require (for-syntax racket/base
+                      racket/list
+                      racket/promise
                       syntax/stx
                       syntax/define
                       syntax/boundmap
                       syntax/parse
-                      (only racket/base log-error)
                       "private-lex/util.rkt"
                       "private-lex/actions.rkt"
                       "private-lex/front.rkt"
-                      "private-lex/unicode-chars.rkt")
+                      "private-lex/unicode-chars.rkt"))
 
-  (require mzlib/stxparam
+  (require racket/stxparam
            syntax/readerr
            "private-lex/token.rkt")
 
@@ -22,8 +23,8 @@
            
            ;; Dealing with tokens and related structures 
            define-tokens define-empty-tokens token-name token-value token?
-           (struct position (offset line col))
-           (struct position-token (token start-pos end-pos))
+           (struct-out position)
+           (struct-out position-token)
            
            ;; File path for highlighting errors while lexing
            file-path
@@ -55,13 +56,15 @@
         
   (define-for-syntax (make-lexer-trans src-pos?)
     (lambda (stx)
-      (define-splicing-syntax-class maybe-suppress-warnings
+      (define-splicing-syntax-class maybe-empty-match-mode
+        (pattern (~seq #:disallow-empty)
+                 #:attr mode 'disallow)
         (pattern (~seq #:suppress-warnings)
-                 #:attr suppress? #t)
+                 #:attr mode 'allow)
         (pattern (~seq)
-                 #:attr suppress? #f))
+                 #:attr mode 'warn))
       (syntax-parse stx
-        ((_ suppress:maybe-suppress-warnings re-act ...)
+        ((_ empty-match:maybe-empty-match-mode re-act ...)
          (begin
            (for-each
             (lambda (x)
@@ -93,7 +96,7 @@
                                  ids)))
                         (_ #t)))
                     spec/re-act-lst))
-		  (name-lst (map (lambda (x) (datum->syntax-object #f (gensym))) re-act-lst))
+		  (name-lst (map (lambda (x) (datum->syntax #f (gensym))) re-act-lst))
 		  (act-lst (map (lambda (x) (stx-car (stx-cdr x))) re-act-lst))
 		  (re-actname-lst (map (lambda (re-act name)
 					 (list (stx-car re-act)
@@ -104,15 +107,17 @@
                (raise-syntax-error (if src-pos? 'lexer/src-pos 'lexer) "expected at least one action" stx))
              (let-values (((trans start action-names no-look disappeared-uses)
                            (build-lexer re-actname-lst)))
-               (when (and (not (attribute suppress.suppress?))
+               (when (and (not (eq? (attribute empty-match.mode) 'allow))
                           (vector-ref action-names start)) ;; Start state is final
+                 (define xs (let ([vec (vector-ref trans start)])
+                              (if vec (vector->list (vector-ref trans start)) null)))
                  (unless (and
                           ;; All the successor states are final
                           (andmap (lambda (x) (vector-ref action-names (vector-ref x 2)))
-                                      (vector->list (vector-ref trans start)))
+                                  xs)
                           ;; Each character has a successor state
                           (let loop ((check 0)
-                                     (nexts (vector->list (vector-ref trans start))))
+                                     (nexts xs))
                             (cond
                               ((null? nexts) #f)
                               (else
@@ -121,7 +126,9 @@
                                       (let ((next-check (vector-ref next 1)))
                                         (or (>= next-check max-char-num)
                                             (loop (add1 next-check) (cdr nexts))))))))))
-                   (log-error "Warning: lexer at ~a can accept the empty string.\n" stx)))
+                   (if (eq? (attribute empty-match.mode) 'disallow)
+                       (raise-syntax-error #f "lexer can accept the empty string" stx)
+                       (log-error "Warning: lexer at ~a can accept the empty string.\n" stx))))
                (with-syntax ((start-state-stx start)
                              (trans-table-stx trans)
                              (no-lookahead-stx no-look)
@@ -355,7 +362,7 @@
                                               (force blank-ranges)
                                               (force iso-control-ranges))))
                      ((names ...) (map (lambda (sym)
-                                         (datum->syntax-object (syntax ctxt) sym #f))
+                                         (datum->syntax (syntax ctxt) sym #f))
                                        '(alphabetic
                                          lower-case
                                          upper-case
@@ -397,5 +404,3 @@
 	 (provide id ...))]))
   
   (provide-lex-keyword start-pos end-pos lexeme input-port return-without-pos)
-
-)

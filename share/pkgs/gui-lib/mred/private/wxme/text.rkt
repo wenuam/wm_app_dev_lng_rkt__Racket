@@ -24,7 +24,8 @@
          "wordbreak.rkt"
          "stream.rkt"
          "wx.rkt"
-         racket/draw/private/region)
+         racket/draw/private/region
+         racket/snip/private/grapheme)
 
 (provide text%
          add-text-keymap-functions
@@ -86,9 +87,8 @@
        'solid)]))
 
 (define outline-pen (send the-pen-list find-or-create-pen "BLACK" 0 'transparent))
-(define outline-inactive-pen (send the-pen-list find-or-create-pen (get-highlight-background-color) 1 'solid))
-(define outline-brush (send the-brush-list find-or-create-brush (get-highlight-background-color) 'solid))
-(define outline-nonowner-brush outline-brush)
+(define (outline-inactive-pen) (send the-pen-list find-or-create-pen (get-highlight-background-color) 1 'solid))
+(define (outline-brush) (send the-brush-list find-or-create-brush (get-highlight-background-color) 'solid))
 (define clear-brush (send the-brush-list find-or-create-brush "WHITE" 'solid))
 
 (define (showcaret>= a b)
@@ -1105,7 +1105,9 @@
                                  start)]
                               [(eq? 'line kind)
                                (line-start-position (position-line start posateol?))]
-                              [else (max 0 (sub1 start))]))])
+                              [else
+                               (grapheme-position
+                                (max 0 (sub1 (position-grapheme start))))]))])
                       (let-values ([(start end)
                                     (if extend?
                                         (if leftshrink?
@@ -1133,7 +1135,9 @@
                                  end)]
                               [(eq? 'line kind)
                                (line-end-position (position-line end posateol?))]
-                              [else (add1 end)]))])
+                              [else
+                               (grapheme-position
+                                (add1 (position-grapheme end)))]))])
                       (let-values ([(start end)
                                     (if extend?
                                         (if rightshrink?
@@ -1230,7 +1234,7 @@
                                                             (let* ([newtop (find-scroll-line (+ vy scroll-height))]
                                                                    [y (scroll-line-location (+ newtop 1))]
                                                                    [newtop (if (y . > . (+ vy scroll-height))
-                                                                               (sub1 newtop)
+                                                                               (max 0 (sub1 newtop))
                                                                                newtop)]
                                                                    [y (scroll-line-location newtop)])
                                                               ;; y is the new top location
@@ -1313,7 +1317,7 @@
 
   ;; ----------------------------------------
 
-  (define/private (do-insert isnip str snipsl start end scroll-ok?)
+  (define/private (do-insert isnip str snipsl start end scroll-ok? force-keep-caret?)
     (assert (consistent-snip-lines 'do-insert))
     (unless (or write-locked?
                 s-user-locked?
@@ -1322,8 +1326,9 @@
             [str (and str (positive? (string-length str)) str)])
         ;; turn off pending style, if it doesn't apply
         (when caret-style
-          (when (or (not (equal? end start)) (not (= startpos start)))
-            (set! caret-style #f)))
+          (unless force-keep-caret?
+            (when (or (not (or (eq? end 'same) (equal? end start))) (not (= startpos start)))
+              (set! caret-style #f))))
         (let ([deleted? (and (not (eq? end 'same))
                              (start . < . end)
                              (begin
@@ -1664,14 +1669,19 @@
                     (let loop ([pos (- start s)] [snip snip] [size (+ addlen s)])
                       (cond
                        [(size . > . MAX-COUNT-FOR-SNIP)
-                        (define half (quotient size 2))
-                        
-                        (define intm-snip
-                          (split-one half snip #f))
-                        
-                        (define-values (next-snip next-pos)
-                          (loop pos intm-snip half))
-                        (loop next-pos next-snip (- size half))]
+                        (define half (send snip grapheme-position
+                                           (send snip position-grapheme (quotient size 2))))
+                        (cond
+                          [(< 0 half size)
+                           (define intm-snip
+                             (split-one half snip #f))
+                           
+                           (define-values (next-snip next-pos)
+                             (loop pos intm-snip half))
+                           (loop next-pos next-snip (- size half))]
+                          [else
+                           ;; split wouldn't make anything smaller, susprisingly, so give up
+                           (values snip s)])]
                        [else
                         (define new-snip (split-one* size snip))
                         (values (snip->next new-snip) (+ pos size))]))
@@ -1749,24 +1759,26 @@
                                         (set-mline-snip! line (mline-snip old-line))
 
                                         ;; retarget snips moved to new line:
-                                        (define delta
-                                          (let loop ([c-snip (mline-snip old-line)] [delta 0])
+                                        (define-values (delta grapheme-delta)
+                                          (let loop ([c-snip (mline-snip old-line)] [delta 0] [grapheme-delta 0])
                                             (cond
                                              [(eq? c-snip snip)
-                                              (+ delta (snip->count snip))]
+                                              (values (+ delta (snip->count snip))
+                                                      (+ grapheme-delta (snip->grapheme-count snip)))]
                                              [else
                                               (set-snip-line! c-snip line)
                                               (loop (snip->next c-snip)
-                                                    (+ delta (snip->count c-snip)))])))
+                                                    (+ delta (snip->count c-snip))
+                                                    (+ grapheme-delta (snip->grapheme-count c-snip)))])))
                                         
                                         (set-mline-snip! old-line (snip->next snip))
 
-                                        (mline-adjust-line-length old-line (- delta))
+                                        (mline-adjust-line-length old-line (- delta) (- grapheme-delta))
                                         (mline-mark-recalculate old-line)
                                         (when (max-width . > . 0)
                                           (mline-mark-check-flow old-line))
 
-                                        (mline-adjust-line-length line delta)
+                                        (mline-adjust-line-length line delta grapheme-delta)
                                         (mline-mark-recalculate line)
                                         (when (max-width . > . 0)
                                           (mline-mark-check-flow line)))
@@ -1845,30 +1857,45 @@
     (case-args
      args
      [([string? str])
-      (do-insert #f str #f startpos endpos #t)]
+      (do-insert #f str #f startpos endpos #t #f)]
      [([string? str] 
        [exact-nonnegative-integer? start] 
        [(make-alts exact-nonnegative-integer? (symbol-in same)) [end 'same]]
-       [any? [scroll-ok? #t]])
-      (do-insert #f str #f start end scroll-ok?)]
+       [any? [scroll-ok? #t]]
+       [any? [join-graphemes? #f]])
+      (if join-graphemes?
+          (do-insert-graphemes str start end scroll-ok?)
+          (do-insert #f str #f start end scroll-ok? #f))]
      [([exact-nonnegative-integer? len] 
-       [string? str])
+       [string? str]
+       [any? [join-graphemes? #f]])
       (check-len str len)
-      (do-insert #f (substring str 0 len) #f startpos endpos #t)]
+      (let ([str (if (= len (string-length str))
+                     str
+                     (substring str 0 len))])
+        (if join-graphemes?
+            (do-insert-graphemes str startpos endpos #t)
+            (do-insert #f str #f startpos endpos #t #f)))]
      [([exact-nonnegative-integer? len] 
        [string? str] 
        [exact-nonnegative-integer? start] 
        [(make-alts exact-nonnegative-integer? (symbol-in same)) [end 'same]]
-       [any? [scroll-ok? #t]])
+       [any? [scroll-ok? #t]]
+       [any? [join-graphemes? #f]])
       (check-len str len)
-      (do-insert #f (substring str 0 len) #f start end scroll-ok?)]
+      (let ([str (if (= len (string-length str))
+                     str
+                     (substring str 0 len))])
+        (if join-graphemes?
+            (do-insert-graphemes str startpos endpos #t)
+            (do-insert #f str #f start end scroll-ok? #f)))]
      [([snip% snip])
-      (do-insert snip #f #f startpos endpos #t)]
+      (do-insert snip #f #f startpos endpos #t #f)]
      [([snip% snip]
        [exact-nonnegative-integer? [start startpos]]
        [(make-alts exact-nonnegative-integer? (symbol-in same)) [end 'same]]
        [any? [scroll-ok? #t]])
-      (do-insert snip #f #f start end scroll-ok?)]
+      (do-insert snip #f #f start end scroll-ok? #f)]
      [([char? ch])
       (do-insert-char ch startpos endpos)]
      [([char? ch] 
@@ -1878,16 +1905,57 @@
      (method-name 'text% 'insert)))
 
   (define/public (do-insert-snips snips pos)
-    (do-insert #f #f snips pos pos #t))
+    (do-insert #f #f snips pos pos #t #f))
 
   (define/private (do-insert-char ch start end)
     (let ([streak? typing-streak?]
           [ifs? insert-force-streak?])
       (end-streaks '(delayed))
       (set! insert-force-streak? streak?)
-      (do-insert #f (string ch) #f start end #t)
+
+      (cond
+        [(char-iso-control? ch)
+         ;; shortcut for character that never joins, especially #\newline
+         (do-insert #f (string ch) #f start end #t #f)]
+        [else
+         (do-insert-graphemes (string ch) start end #t)])
+
       (set! insert-force-streak? ifs?)
       (set! typing-streak? #t)))
+
+  (define/private (do-insert-graphemes str start-in end-in scroll-ok?)
+    ;; maybe join characters to form a grapheme; we limit
+    ;; the search for a grapheme to one surrounding snip on
+    ;; the grounds that this makes sense when graphemes are
+    ;; already joined
+    (define start (max 0 (min start-in len)))
+    (define end (if (eq? end-in 'same) start (max start (min end-in len))))
+    (define keep-caret? (and (= start startpos)
+                             (or (eq? end 'same) (eqv? end start))))
+    (let loop ([s str] [start start] [end end])
+      (define pre-s (do-find-snip start 'before))
+      (define pre-pos (get-snip-position pre-s))
+      (define pre-count (snip->count pre-s))
+      (define txt (send pre-s get-text 0 (- start pre-pos) #f))
+      (cond
+        [(grapheme-spans? txt 0 (- start pre-pos)
+                          s 0 (string-length s))
+         (loop (string-append (string (string-ref txt (- start pre-pos 1))) s)
+               (sub1 start)
+               end)]
+        [else
+         (define post-s (do-find-snip end 'after))
+         (define post-pos (get-snip-position post-s))
+         (define post-count (snip->count post-s))
+         (define txt (send post-s get-text 0 post-count #f))
+         (cond
+           [(grapheme-spans? s 0 (string-length s)
+                             txt (- end post-pos) post-count)
+            (loop (string-append s (string (string-ref txt (- end post-pos))))
+                  start
+                  (add1 end))]
+           [else
+            (do-insert #f s #f start end #t keep-caret?)])])))
 
   (define/private (do-delete start end with-undo? [scroll-ok? #t])
     (assert (consistent-snip-lines 'do-delete))
@@ -1896,7 +1964,10 @@
                     (if (eq? end 'back)
                         (if (zero? start)
                             (values 0 0 #f)
-                            (values (sub1 start) start #t))
+                            (values (grapheme-position
+                                     (sub1 (position-grapheme start)))
+                                    start
+                                    #t))
                         (values start end (and (= start startpos)
                                                (= end endpos))))])
         (end-streaks '(delayed))
@@ -1954,8 +2025,10 @@
                                                         (let ([rl? read-locked?])
                                                           (set! read-locked? #t)
                                                           (send s-caret-snip own-caret #f)
+                                                          (do-own-caret #t)
                                                           (set! read-locked? rl?)
                                                           (set! s-caret-snip #f)
+                                                          (on-focus #t)
                                                           #t))
                                                    update-cursor?)])
                                           
@@ -2776,9 +2849,10 @@
                               [s2 (if (equal? #\return (string-ref s1 (sub1 len)))
                                       (substring s1 0 (sub1 len))
                                       s1)])
-                         (insert (regexp-replace* #rx"\r\n" 
-                                                  (if saved-cr? (string-append "\r" s2) s2)
-                                                  "\n"))
+                         (let ([str (regexp-replace* #rx"\r\n" 
+                                                     (if saved-cr? (string-append "\r" s2) s2)
+                                                     "\n")])
+                           (insert (string-length str) str #t))
                          (loop (not (eq? s1 s2))))))))
                #f])])
         
@@ -2847,11 +2921,11 @@
   (define/override (do-read-insert snip)
     (if (list? snip)
         (let ([oldlen len])
-          (do-insert #f #f snip startpos startpos #t)
+          (do-insert #f #f snip startpos startpos #t #f)
           (set! read-insert (+ read-insert (- len oldlen)))
           #t)
         (let ([addpos (snip->count snip)])
-          (do-insert snip #f #f startpos startpos #t)
+          (do-insert snip #f #f startpos startpos #t #f)
           (set! read-insert (+ addpos read-insert))
           #t)))
 
@@ -3083,26 +3157,27 @@
                              (- x))))
              0]
             [else
-              ;; binary search for position within snip:
-              (let loop ([range c]
-                         [i (quotient c 2)]
-                         [offset 0])
-                (let ([dl (send snip partial-offset dc X Y (+ offset i))])
-                  (if (dl . > . x)
-                      (loop i (quotient i 2) offset)
-                      (let ([dr (send snip partial-offset dc X Y (+ offset i 1))])
-                        (if (dr . <= . x)
-                            (let ([range (- range i)])
-                              (loop range (quotient range 2) (+ offset i)))
-                            (begin
-                              (when how-close
-                                (set-box! how-close
-                                          (if ((- dr x) . < . (- x dl))
-                                              (- dr x)
-                                              (- dl x))))
-                              (set! write-locked? wl?)
-                              (set! flow-locked? fl?)
-                              (+ i offset)))))))])))]))
+             ;; binary search for grapheme position within snip, returning character position:
+             (let ([c (snip->grapheme-count snip)])
+               (let loop ([range c]
+                          [i (quotient c 2)]
+                          [offset 0])
+                 (let ([dl (send snip partial-offset dc X Y (send snip grapheme-position (+ offset i)))])
+                   (if (dl . > . x)
+                       (loop i (quotient i 2) offset)
+                       (let ([dr (send snip partial-offset dc X Y (send snip grapheme-position (+ offset i 1)))])
+                         (if (dr . <= . x)
+                             (let ([range (- range i)])
+                               (loop range (quotient range 2) (+ offset i)))
+                             (begin
+                               (when how-close
+                                 (set-box! how-close
+                                           (if ((- dr x) . < . (- x dl))
+                                               (- dr x)
+                                               (- dl x))))
+                               (set! write-locked? wl?)
+                               (set! flow-locked? fl?)
+                               (send snip grapheme-position (+ i offset)))))))))])))]))
 
   (def/public (find-line [real? y] [maybe-box? [onit? #f]])
     (when onit?
@@ -3160,6 +3235,30 @@
                        (mline-prev line)
                        line)])
         (mline-get-line line))]))
+
+  (def/public (position-grapheme [exact-nonnegative-integer? start]
+                                 [any? [eog? #f]])
+    (cond
+     [(not (check-recalc (max-width . > . 0) #f #t)) 0]
+     [(start . <= . 0) 0]
+     [(start . >= . len)
+      (+ (mline-get-grapheme-position last-line)
+         (mline-grapheme-len last-line))]
+     [else
+      (let* ([line (mline-find-position (unbox line-root-box) start)])
+        (let loop ([pos (mline-get-position line)]
+                   [grapheme-pos (mline-get-grapheme-position line)]
+                   [snip (mline-snip line)])
+          (cond
+            [(= pos start) grapheme-pos]
+            [(not snip) grapheme-pos]
+            [else
+             (define c (snip->count snip))
+             (cond
+               [(>= start (+ pos c))
+                (loop (+ pos c) (+ grapheme-pos (snip->grapheme-count snip)) (snip->next snip))]
+               [else
+                (+ grapheme-pos (send snip position-grapheme (- start pos)))])])))]))
 
   
   (def/public-final (get-snip-position-and-location [snip% thesnip] [maybe-box? pos] 
@@ -3407,6 +3506,29 @@
                                  [any? [visible-only? #t]])
     (do-line-position #f i visible-only?))
 
+  (def/public (grapheme-position [exact-nonnegative-integer? start]
+                                 [any? [eog? #f]])
+    (cond
+     [(not (check-recalc (max-width . > . 0) #f #t)) 0]
+     [(start . <= . 0) 0]
+     [(start . >= . (+ (mline-get-grapheme-position last-line)
+                       (mline-grapheme-len last-line)))
+      len]
+     [else
+      (let* ([line (mline-find-grapheme-position (unbox line-root-box) start)])
+        (let loop ([pos (mline-get-position line)]
+                   [grapheme-pos (mline-get-grapheme-position line)]
+                   [snip (mline-snip line)])
+          (cond
+            [(= grapheme-pos start) pos]
+            [(not snip) pos]
+            [else
+             (define c (snip->grapheme-count snip))
+             (cond
+               [(>= start (+ grapheme-pos c))
+                (loop (+ pos (snip->count snip)) (+ grapheme-pos c) (snip->next snip))]
+               [else
+                (+ pos (send snip grapheme-position (- start grapheme-pos)))])])))]))
 
   (def/public (line-length [exact-nonnegative-integer? i])
     (cond
@@ -3720,15 +3842,15 @@
            (cond
              [(not latest-snip)
               (define fst (find-first-snip))
-              (values fst (and fst 0) (and fst (send fst get-count)))]
+              (values fst (and fst 0) (and fst (snip->count fst)))]
              [forward?
-              (define next (send latest-snip next))
+              (define next (snip->next latest-snip))
               (values next
                       (and next (+ latest-snip-position latest-snip-len))
-                      (and next (send next get-count)))]
+                      (and next (snip->count next)))]
              [else
-              (define prev (send latest-snip previous))
-              (define pc (and prev (send prev get-count)))
+              (define prev (snip->prev latest-snip))
+              (define pc (and prev (snip->count prev)))
               (values prev
                       (and prev (- latest-snip-position pc))
                       pc)]))
@@ -3744,7 +3866,7 @@
             (set! latest-snip (find-snip i 'after-or-none b))
             (when latest-snip
               (set! latest-snip-position (unbox b))
-              (set! latest-snip-len (send latest-snip get-count)))])
+              (set! latest-snip-len (snip->count latest-snip)))])
          
          (when (or (not latest-snip-str)
                    (< (string-length latest-snip-str)
@@ -3776,13 +3898,13 @@
                             (define this-one (loop inner-snip))
                             (if just-one?
                                 (or this-one
-                                    (inner-loop (send inner-snip next)))
+                                    (inner-loop (snip->next inner-snip)))
                                 (if this-one
                                     (cons this-one
-                                          (inner-loop (send inner-snip next)))
-                                    (inner-loop (send inner-snip next))))]
+                                          (inner-loop (snip->next inner-snip)))
+                                    (inner-loop (snip->next inner-snip))))]
                            [(not inner-snip) (if just-one? #f '())]
-                           [else (inner-loop (send inner-snip next))])))
+                           [else (inner-loop (snip->next inner-snip))])))
                  (and inner-result 
                       (pair? inner-result) 
                       (cons ed inner-result))]))]
@@ -5605,7 +5727,7 @@
                                                   (if show-outline-for-inactive?
                                                       (let ([first-hilite? (-startpos . >= . pcounter)]
                                                             [last-hilite? (-endpos . <= . (+ pcounter (mline-len line)))])
-                                                        (send dc set-pen outline-inactive-pen)
+                                                        (send dc set-pen (outline-inactive-pen))
                                                         (let ([prevwasfirst
                                                                (cond
                                                                 [first-hilite?
@@ -5626,13 +5748,13 @@
                                                       prevwasfirst)
                                                   (let ([save-brush (send dc get-brush)])
                                                     (send dc set-pen outline-pen)
-                                                    (send dc set-brush outline-brush)
+                                                    (send dc set-brush (outline-brush))
                                                     
                                                     (send dc draw-rectangle (+ hsxs dx) (+ hsys dy) 
                                                           (max 0.0 (- hsxe hsxs)) (max 0.0 (- hsye hsys)))
                                                     (when ALLOW-X-STYLE-SELECTION?
                                                       (when show-xsel?
-                                                        (send dc set-brush outline-nonowner-brush)
+                                                        (send dc set-brush (outline-brush))
                                                         (send dc draw-rectangle (+ hsxs dx) (+ hsys dy) 
                                                               (max 0.0 (- hsxe hsxs)) (max 0.0 (- hsye hsys)))))
                                                     (send dc set-brush save-brush)

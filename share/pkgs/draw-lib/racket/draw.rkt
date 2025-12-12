@@ -27,6 +27,7 @@
          font-list% the-font-list make-font
          font-name-directory<%> the-font-name-directory
 	 (contract-out
+          [current-font-list (parameter/c (or/c (is-a?/c font-list%) #f))]
           [the-pen-list (instanceof/c pen-list%/c)]
           [the-brush-list (instanceof/c brush-list%/c)])
          dc<%>
@@ -73,7 +74,8 @@
          font-weight/c
          font-style/c
          font-smoothing/c
-         font-hinting/c)
+         font-hinting/c
+         font-feature-settings/c)
 
 (provide/contract [color%            color%/c]
                   [point%            point%/c]

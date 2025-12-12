@@ -1,5 +1,5 @@
-5052
-((3) 0 () 15 ((q lib "file/tar.rkt") (q lib "file/gif.rkt") (q lib "file/unzip.rkt") (q lib "file/convertible.rkt") (q lib "file/ico.rkt") (q 13793 . 8) (q lib "file/resource.rkt") (q 10661 . 4) (q lib "file/zip.rkt") (q lib "file/cache.rkt") (q lib "file/glob.rkt") (q lib "file/gunzip.rkt") (q lib "file/untar.rkt") (q lib "file/gzip.rkt") (q lib "file/sha1.rkt")) () (h ! (equal) ((c def c (c (? . 0) q tar->output)) q (11814 . 21)) ((c def c (c (? . 12) q untar)) q (14154 . 24)) ((c def c (c (? . 0) q tar-entry-size)) c (? . 5)) ((c def c (c (? . 1) q gif-state)) q (17456 . 3)) ((c def c (c (? . 6) q write-resource)) q (21263 . 14)) ((c def c (c (? . 3) q prop:convertible)) q (0 . 41)) ((c def c (c (? . 1) q dimension?)) q (17400 . 3)) ((c def c (c (? . 4) q argb->ico)) q (20458 . 6)) ((c def c (c (? . 2) q exn:fail:unzip:no-such-entry?)) c (? . 7)) ((c def c (c (? . 13) q gzip-through-ports)) q (4098 . 9)) ((c def c (c (? . 0) q tar-gzip)) q (12829 . 20)) ((c def c (c (? . 1) q color?)) q (17348 . 3)) ((c def c (c (? . 2) q zip-directory-contains?)) q (9207 . 4)) ((c def c (c (? . 3) q convert)) q (2243 . 41)) ((c def c (c (? . 1) q image-ready-gif-stream?)) q (17077 . 3)) ((c def c (c (? . 2) q call-with-unzip)) q (7994 . 7)) ((c def c (c (? . 1) q empty-gif-stream?)) q (17226 . 3)) ((c def c (c (? . 4) q ico-depth)) q (19449 . 3)) ((c def c (c (? . 2) q path->zip-path)) q (10590 . 3)) ((c def c (c (? . 0) q tar-entry-path)) c (? . 5)) ((c def c (c (? . 6) q get-resource)) q (20735 . 14)) ((c def c (c (? . 8) q zip)) q (5031 . 20)) ((c def c (c (? . 2) q zip-directory-entries)) q (9113 . 3)) ((c def c (c (? . 4) q ico-width)) q (19302 . 3)) ((c def c (c (? . 2) q make-filesystem-entry-reader)) q (8290 . 13)) ((c def c (c (? . 4) q read-icos-from-exe)) q (19695 . 3)) ((c def c (c (? . 2) q exn:fail:unzip:no-such-entry)) c (? . 7)) ((c def c (c (? . 0) q tar-entry?)) c (? . 5)) ((q def ((lib "file/md5.rkt") md5)) q (16364 . 4)) ((c def c (c (? . 4) q ico->argb)) q (20341 . 3)) ((c def c (c (? . 8) q zip-verbose)) q (7128 . 4)) ((c def c (c (? . 2) q exn:fail:unzip:no-such-entry-entry)) c (? . 7)) ((c def c (c (? . 4) q replace-icos)) q (20111 . 4)) ((c def c (c (? . 9) q cache-file)) q (21923 . 28)) ((c def c (c (? . 4) q read-icos)) q (19602 . 3)) ((c def c (c (? . 9) q cache-remove)) q (23319 . 11)) ((c def c (c (? . 10) q glob-capture-dotfiles?)) q (24808 . 5)) ((c def c (c (? . 4) q ico-height)) q (19375 . 3)) ((c def c (c (? . 1) q gif-add-comment)) q (18824 . 4)) ((c def c (c (? . 0) q tar-entry-content)) c (? . 5)) ((c def c (c (? . 1) q gif-add-control)) q (18259 . 11)) ((c def c (c (? . 4) q ico?)) q (19252 . 3)) ((c def c (c (? . 2) q struct:exn:fail:unzip:no-such-entry)) c (? . 7)) ((c def c (c (? . 4) q ico-format)) q (19533 . 3)) ((c def c (c (? . 2) q call-with-unzip-entry)) q (10421 . 5)) ((c def c (c (? . 10) q glob/c)) q (23843 . 2)) ((c def c (c (? . 1) q gif-stream?)) q (17020 . 3)) ((c def c (c (? . 14) q hex-string->bytes)) q (16953 . 3)) ((c def c (c (? . 11) q inflate)) q (4943 . 4)) ((c def c (c (? . 0) q make-tar-entry)) c (? . 5)) ((c def c (c (? . 4) q png-bytes->ico)) q (20672 . 3)) ((c def c (c (? . 4) q ico->png-bytes)) q (20397 . 3)) ((c def c (c (? . 1) q quantize)) q (19036 . 5)) ((c def c (c (? . 0) q tar)) q (10815 . 23)) ((c def c (c (? . 4) q write-icos)) q (19797 . 7)) ((c def c (c (? . 1) q gif-colormap?)) q (17289 . 3)) ((c def c (c (? . 11) q gunzip-through-ports)) q (4842 . 4)) ((c def c (c (? . 12) q handle-tar-entry)) q (15243 . 11)) ((c def c (c (? . 10) q glob-quote)) q (24698 . 5)) ((c def c (c (? . 0) q tar-entry)) c (? . 5)) ((c def c (c (? . 2) q make-exn:fail:unzip:no-such-entry)) c (? . 7)) ((c def c (c (? . 2) q zip-directory?)) q (9053 . 3)) ((c def c (c (? . 4) q replace-all-icos)) q (20213 . 4)) ((c def c (c (? . 8) q zip->output)) q (6055 . 21)) ((c def c (c (? . 2) q read-zip-directory)) q (8953 . 3)) ((c def c (c (? . 1) q image-or-control-ready-gif-stream?)) q (17146 . 3)) ((c def c (c (? . 2) q unzip-entry)) q (9535 . 18)) ((c def c (c (? . 11) q gunzip)) q (4620 . 5)) ((c def c (c (? . 13) q gzip)) q (3930 . 5)) ((c def c (c (? . 10) q in-glob)) q (24137 . 6)) ((c def c (c (? . 1) q gif-end)) q (18947 . 3)) ((c def c (c (? . 2) q unzip)) q (7214 . 15)) ((c def c (c (? . 0) q tar-entry-kind)) c (? . 5)) ((c def c (c (? . 14) q bytes->hex-string)) q (16884 . 3)) ((c def c (c (? . 10) q glob-match?)) q (24375 . 7)) ((c def c (c (? . 3) q convertible?)) q (2185 . 3)) ((c def c (c (? . 14) q sha1)) q (16495 . 5)) ((q def ((lib "file/untgz.rkt") untgz)) q (15674 . 16)) ((c def c (c (? . 1) q gif-start)) q (17526 . 7)) ((c def c (c (? . 1) q gif-add-loop-control)) q (18699 . 4)) ((c def c (c (? . 0) q tar-entry-attribs)) c (? . 5)) ((c def c (c (? . 1) q gif-add-image)) q (17722 . 17)) ((c def c (c (? . 10) q glob)) q (23909 . 6)) ((c def c (c (? . 2) q zip-directory-includes-directory?)) q (9343 . 5)) ((c def c (c (? . 13) q deflate)) q (4417 . 6)) ((c def c (c (? . 0) q struct:tar-entry)) c (? . 5))))
+5051
+((3) 0 () 15 ((q lib "file/gif.rkt") (q lib "file/tar.rkt") (q 14578 . 8) (q lib "file/ico.rkt") (q lib "file/unzip.rkt") (q lib "file/zip.rkt") (q 11446 . 4) (q lib "file/gzip.rkt") (q lib "file/convertible.rkt") (q lib "file/untar.rkt") (q lib "file/sha1.rkt") (q lib "file/cache.rkt") (q lib "file/glob.rkt") (q lib "file/resource.rkt") (q lib "file/gunzip.rkt")) () (h ! (equal) ((c def c (c (? . 3) q png-bytes->ico)) q (21449 . 3)) ((c def c (c (? . 0) q dimension?)) q (18185 . 3)) ((c def c (c (? . 0) q empty-gif-stream?)) q (18011 . 3)) ((c def c (c (? . 5) q zip->output)) q (6050 . 21)) ((c def c (c (? . 1) q tar-entry-attribs)) c (? . 2)) ((c def c (c (? . 1) q tar-entry-content)) c (? . 2)) ((c def c (c (? . 10) q sha1)) q (17280 . 5)) ((c def c (c (? . 1) q tar-entry-kind)) c (? . 2)) ((c def c (c (? . 3) q replace-icos)) q (20892 . 4)) ((c def c (c (? . 0) q gif-start)) q (18311 . 7)) ((c def c (c (? . 0) q gif-add-control)) q (19044 . 11)) ((c def c (c (? . 1) q tar-gzip)) q (13614 . 20)) ((c def c (c (? . 4) q path->zip-path)) q (11375 . 3)) ((c def c (c (? . 4) q zip-directory-contains?)) q (9598 . 4)) ((c def c (c (? . 3) q ico?)) q (20037 . 3)) ((c def c (c (? . 1) q tar-entry-size)) c (? . 2)) ((c def c (c (? . 4) q make-filesystem-entry-reader)) q (8647 . 13)) ((q def ((lib "file/untgz.rkt") untgz)) q (16459 . 16)) ((c def c (c (? . 8) q prop:convertible)) q (0 . 41)) ((c def c (c (? . 1) q tar->output)) q (12599 . 21)) ((c def c (c (? . 1) q tar)) q (11600 . 23)) ((c def c (c (? . 3) q replace-all-icos)) q (20994 . 4)) ((c def c (c (? . 3) q ico-format)) q (20314 . 3)) ((c def c (c (? . 13) q write-resource)) q (22040 . 14)) ((c def c (c (? . 12) q glob/c)) q (24620 . 2)) ((c def c (c (? . 0) q gif-add-loop-control)) q (19484 . 4)) ((c def c (c (? . 4) q zip-directory-includes-directory?)) q (9734 . 5)) ((c def c (c (? . 4) q read-zip-directory)) q (9344 . 3)) ((c def c (c (? . 5) q zip-verbose)) q (7123 . 4)) ((c def c (c (? . 3) q ico->png-bytes)) q (21178 . 3)) ((c def c (c (? . 4) q exn:fail:unzip:no-such-entry)) c (? . 6)) ((c def c (c (? . 0) q gif-end)) q (19732 . 3)) ((c def c (c (? . 3) q read-icos-from-exe)) q (20476 . 3)) ((c def c (c (? . 0) q gif-stream?)) q (17805 . 3)) ((c def c (c (? . 1) q struct:tar-entry)) c (? . 2)) ((c def c (c (? . 4) q call-with-unzip)) q (8351 . 7)) ((c def c (c (? . 4) q make-exn:fail:unzip:no-such-entry)) c (? . 6)) ((c def c (c (? . 7) q gzip)) q (3930 . 5)) ((c def c (c (? . 7) q gzip-through-ports)) q (4098 . 9)) ((c def c (c (? . 0) q image-or-control-ready-gif-stream?)) q (17931 . 3)) ((c def c (c (? . 8) q convertible?)) q (2185 . 3)) ((c def c (c (? . 9) q untar)) q (14939 . 24)) ((c def c (c (? . 9) q handle-tar-entry)) q (16028 . 11)) ((c def c (c (? . 7) q deflate)) q (4412 . 6)) ((c def c (c (? . 3) q write-icos)) q (20578 . 7)) ((c def c (c (? . 4) q unzip-entry)) q (9926 . 25)) ((c def c (c (? . 0) q gif-add-image)) q (18507 . 17)) ((c def c (c (? . 11) q cache-file)) q (22700 . 28)) ((c def c (c (? . 4) q exn:fail:unzip:no-such-entry-entry)) c (? . 6)) ((c def c (c (? . 14) q inflate)) q (4938 . 4)) ((c def c (c (? . 1) q tar-entry-path)) c (? . 2)) ((c def c (c (? . 3) q ico->argb)) q (21122 . 3)) ((c def c (c (? . 4) q zip-directory?)) q (9444 . 3)) ((c def c (c (? . 10) q hex-string->bytes)) q (17738 . 3)) ((c def c (c (? . 3) q ico-width)) q (20087 . 3)) ((c def c (c (? . 11) q cache-remove)) q (24096 . 11)) ((c def c (c (? . 3) q ico-depth)) q (20234 . 3)) ((c def c (c (? . 12) q in-glob)) q (24911 . 6)) ((c def c (c (? . 3) q ico-height)) q (20160 . 3)) ((c def c (c (? . 1) q tar-entry?)) c (? . 2)) ((q def ((lib "file/md5.rkt") md5)) q (17149 . 4)) ((c def c (c (? . 13) q get-resource)) q (21512 . 14)) ((c def c (c (? . 14) q gunzip-through-ports)) q (4837 . 4)) ((c def c (c (? . 4) q call-with-unzip-entry)) q (11206 . 5)) ((c def c (c (? . 8) q convert)) q (2243 . 41)) ((c def c (c (? . 5) q zip)) q (5026 . 20)) ((c def c (c (? . 0) q image-ready-gif-stream?)) q (17862 . 3)) ((c def c (c (? . 10) q bytes->hex-string)) q (17669 . 3)) ((c def c (c (? . 4) q unzip)) q (7209 . 22)) ((c def c (c (? . 1) q make-tar-entry)) c (? . 2)) ((c def c (c (? . 4) q struct:exn:fail:unzip:no-such-entry)) c (? . 6)) ((c def c (c (? . 12) q glob-match?)) q (25142 . 7)) ((c def c (c (? . 12) q glob)) q (24686 . 5)) ((c def c (c (? . 3) q read-icos)) q (20383 . 3)) ((c def c (c (? . 0) q gif-add-comment)) q (19609 . 4)) ((c def c (c (? . 0) q quantize)) q (19821 . 5)) ((c def c (c (? . 0) q gif-colormap?)) q (18074 . 3)) ((c def c (c (? . 12) q glob-quote)) q (25465 . 5)) ((c def c (c (? . 4) q zip-directory-entries)) q (9504 . 3)) ((c def c (c (? . 1) q tar-entry)) c (? . 2)) ((c def c (c (? . 12) q glob-capture-dotfiles?)) q (25575 . 5)) ((c def c (c (? . 0) q gif-state)) q (18241 . 3)) ((c def c (c (? . 3) q argb->ico)) q (21239 . 6)) ((c def c (c (? . 14) q gunzip)) q (4615 . 5)) ((c def c (c (? . 4) q exn:fail:unzip:no-such-entry?)) c (? . 6)) ((c def c (c (? . 0) q color?)) q (18133 . 3))))
 value
 prop:convertible
  : (struct-type-property/c
@@ -97,7 +97,7 @@ procedure
                     timestamp)    -> void?
   in : input-port?
   out : output-port?
-  orig-filename : (or/c string? false/c)
+  orig-filename : (or/c string? #f)
   timestamp : exact-integer?
 procedure
 (deflate in out) -> exact-nonnegative-integer?
@@ -167,15 +167,22 @@ procedure
 (unzip  in                                              
        [entry-reader                                    
         #:must-unzip? must-unzip?                       
+        #:preserve-attributes? preserve-attributes?     
         #:preserve-timestamps? preserve-timestamps?     
         #:utc-timestamps? utc-timestamps?])         -> void?
   in : (or/c path-string? input-port?)
-  entry-reader : (if preserve-timestamps?
-                     (bytes? boolean? input-port? (or/c #f exact-integer?)
-                      . -> . any)
-                     (bytes? boolean? input-port? . -> . any))
+  entry-reader : (cond
+                   [preserve-attributes?
+                    (bytes? boolean? input-port? (and/c hash? immutable?)
+                            . -> . any)]
+                   [preserve-timestamps?
+                    (bytes? boolean? input-port? (or/c #f exact-integer?)
+                            . -> . (or/c #f (-> any)))]
+                   [else
+                    (bytes? boolean? input-port? . -> . any)])
                = (make-filesystem-entry-reader)
   must-unzip? : any/c = #t
+  preserve-attributes? : any/c = #f
   preserve-timestamps? : any/c = #f
   utc-timestamps? : any/c = #f
 procedure
@@ -190,8 +197,8 @@ procedure
                                #:strip-count strip-count 
                                #:permissive? permissive? 
                                #:exists exists])         
- -> ((bytes? boolean? input-port?) ((or/c #f exact-integer?))
-     . ->* . any)
+ -> ((bytes? boolean? input-port?) ((or/c hash? #f exact-integer?))
+     . ->* . (or/c void? #f (-> void?)))
   dest-path : (or/c path-string? #f) = #f
   strip-count : exact-nonnegative-integer? = 0
   permissive? : any/c = #f
@@ -221,17 +228,24 @@ procedure
               zipdir                                      
               entry                                       
              [entry-reader                                
+              #:preserve-attributes? preserve-attributes? 
               #:preserve-timestamps? preserve-timestamps? 
               #:utc-timestamps? utc-timestamps?])         
- -> void?
+ -> (if preserve-attributes? void? (or/c #f (-> any)))
   in : (or/c path-string? input-port?)
   zipdir : zip-directory?
   entry : (or/c bytes? path-string?)
-  entry-reader : (if preserve-timestamps?
-                     (bytes? boolean? input-port? (or/c #f exact-integer?)
-                      . -> . any)
-                     (bytes? boolean? input-port? . -> . any))
+  entry-reader : (cond
+                   [preserve-attributes?
+                    (bytes? boolean? input-port? (and/c hash? immutable?)
+                            . -> . any)]
+                   [preserve-timestamps?
+                    (bytes? boolean? input-port? (or/c #f exact-integer?)
+                            . -> . any)]
+                   [else
+                    (bytes? boolean? input-port? . -> . any)])
                = (make-filesystem-entry-reader)
+  preserve-attributes? : any/c = #f
   preserve-timestamps? : any/c = #f
   utc-timestamps? : any/c = #f
 procedure
@@ -474,7 +488,7 @@ procedure
 (ico-height ico) -> exact-positive-integer?
   ico : ico?
 procedure
-(ico-depth ico) -> (one-of/c 1 2 4 8 16 24 32)
+(ico-depth ico) -> (or/c 1 2 4 8 16 24 32)
   ico : ico?
 procedure
 (ico-format ico) -> (or/c 'bmp 'png)
@@ -511,7 +525,7 @@ procedure
   width : (integer-in 1 256)
   height : (integer-in 1 256)
   bstr : bytes?
-  depth : (one-of/c 1 2 4 8 24 32) = 32
+  depth : (or/c 1 2 4 8 24 32) = 32
 procedure
 (png-bytes->ico bstr) -> ico?
   bstr : bytes?
@@ -585,15 +599,14 @@ procedure
 value
 glob/c : (or/c path-string? (sequence/c path-string?))
 procedure
-(glob  pattern                                 
-      [#:capture-dotfiles? capture-dotfiles?]) 
- -> (listof path-string?)
+(glob  pattern                                     
+      [#:capture-dotfiles? capture-dotfiles?]) -> (listof path?)
   pattern : glob/c
   capture-dotfiles? : boolean? = (glob-capture-dotfiles?)
 procedure
 (in-glob  pattern                                 
          [#:capture-dotfiles? capture-dotfiles?]) 
- -> (sequence/c path-string?)
+ -> (sequence/c path?)
   pattern : glob/c
   capture-dotfiles? : boolean? = (glob-capture-dotfiles?)
 procedure

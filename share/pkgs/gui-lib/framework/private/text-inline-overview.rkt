@@ -183,6 +183,17 @@
           (union-invalid ps pe)
           (maybe-queue-do-a-little-work?)))
 
+      (define style-has-changed-callback-pending? #f)
+      (define/override (style-has-changed s)
+        (unless style-has-changed-callback-pending?
+          (set! style-has-changed-callback-pending? #t)
+          (queue-callback
+           (λ ()
+             (set! style-has-changed-callback-pending? #f)
+             (reset-entire-overview))
+           #f))
+        (super style-has-changed s))
+
       (define last-time-on-paint-called #f)
       (define/override (on-paint before? dc left top right bottom dx dy draw-caret)
         (super on-paint before? dc left top right bottom dx dy draw-caret)
@@ -211,11 +222,23 @@
                      (- top-paragraph bitmap-first-visible-paragraph))
                   (+ extra-blue-parts-margin (send primary-bmp get-width))
                   visible-height)
+            (define top-region-to-skip
+              (if (<= bitmap-y-coordinate top (+ bitmap-y-coordinate view-height))
+                  (- top bitmap-y-coordinate)
+                  0))
+            (define bottom-region-to-skip
+              (if (<= bitmap-y-coordinate bottom (+ bitmap-y-coordinate view-height))
+                  (- (+ bitmap-y-coordinate view-height) bottom)
+                  0))
             (send dc draw-bitmap-section primary-bmp
                   (+ dx bitmap-x-coordinate)
-                  (+ dy bitmap-y-coordinate)
-                  0 bitmap-first-visible-paragraph
-                  (send primary-bmp get-width) view-height)
+                  (+ dy bitmap-y-coordinate top-region-to-skip)
+                  0
+                  (+ bitmap-first-visible-paragraph top-region-to-skip)
+                  (send primary-bmp get-width)
+                  (- view-height
+                     top-region-to-skip
+                     bottom-region-to-skip))
 
             (send dc set-brush old-brush)
             (send dc set-pen old-pen))))

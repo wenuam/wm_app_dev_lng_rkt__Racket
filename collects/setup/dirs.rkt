@@ -14,15 +14,18 @@
                      config:gui-bin-search-dirs
                      config:config-tethered-console-bin-dir
                      config:config-tethered-gui-bin-dir
+                     config:config-tethered-apps-dir
                      config:lib-search-dirs
                      config:share-search-dirs
                      config:man-search-dirs
                      config:doc-search-dirs
+                     config:info-domain-root
                      define-finder
                      get-config-table
                      to-path)
          find-cross-dll-dir
          find-dll-dir
+         get-info-domain-root
          get-lib-search-dirs)
 
 ;; ----------------------------------------
@@ -45,7 +48,8 @@
     [(unix) "bin"]))
 
 (provide find-config-tethered-console-bin-dir
-         find-config-tethered-gui-bin-dir)
+         find-config-tethered-gui-bin-dir
+         find-config-tethered-apps-dir)
 
 (define (find-config-tethered-console-bin-dir)
   (force config:config-tethered-console-bin-dir))
@@ -53,8 +57,12 @@
 (define (find-config-tethered-gui-bin-dir)
   (force config:config-tethered-gui-bin-dir))
 
+(define (find-config-tethered-apps-dir)
+  (force config:config-tethered-apps-dir))
+
 (provide find-addon-tethered-console-bin-dir
-         find-addon-tethered-gui-bin-dir)
+         find-addon-tethered-gui-bin-dir
+         find-addon-tethered-apps-dir)
 
 (define addon-bin-table
   (delay/sync
@@ -86,6 +94,9 @@
 
 (define (find-addon-tethered-gui-bin-dir)
   (find-addon-bin-dir 'addon-tethered-gui-bin-dir))
+
+(define (find-addon-tethered-apps-dir)
+  (find-addon-bin-dir 'addon-tethered-apps-dir))
 
 ;; ----------------------------------------
 ;; Extra search paths
@@ -141,6 +152,12 @@
 
 (define (get-cross-lib-extra-search-dirs)
   (make-extra-search-list config:lib-search-dirs))
+
+;; ----------------------------------------
+;; info-domain root
+
+(define (get-info-domain-root)
+  (force config:info-domain-root))
 
 ;; ----------------------------------------
 ;; DLLs
@@ -245,16 +262,19 @@
     (force host-lib-search-dirs)]))
 
 (define host-config
-  (get-config-table
-   (lambda () (exe-relative-path->complete-path (find-system-path 'host-config-dir)))))
+  (get-config-table find-host-main-config))
+
+(define host-user-lib-dir
+  (delay/sync (simplify-path (build-path (find-system-path 'host-addon-dir)
+                                         (get-installation-name)
+                                         "lib"))))
 
 (define host-lib-search-dirs
   (delay/sync
    (combine-search
     (to-path (hash-ref (force host-config) 'lib-search-dirs #f))
-    (list (find-user-lib-dir)
-          (let ([coll-dir (exe-relative-path->complete-path
-                           (find-system-path 'host-collects-dir))])
+    (list (force host-user-lib-dir)
+          (let ([coll-dir (find-host-main-collects)])
             (or (let ([p (hash-ref (force host-config) 'lib-dir #f)])
                   (and p
                        (path->complete-path p coll-dir)))

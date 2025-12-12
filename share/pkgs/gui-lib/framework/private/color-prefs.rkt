@@ -160,22 +160,12 @@
                  (λ (color-button evt)
                    (define pref (get-from-pref-sym))
                    (define orig-add (send pref get-foreground-add))
-                   (define orig-mult (send pref get-foreground-mult))
-                   (define (avg x y z) (/ (+ x y z) 3))
-                   (define (pin-between lo x hi) (min (max lo x) hi))
-                   (define orig-α
-                     (- 1 (pin-between 0
-                                       (avg (send orig-mult get-r)
-                                            (send orig-mult get-g)
-                                            (send orig-mult get-b))
-                                       1)))
-                   (define (to-byte v) (pin-between 0 (inexact->exact (round v)) 255))
                    (define color
                      (make-object color%
-                       (to-byte (- 255 (/ (- 255 (send orig-add get-r)) orig-α)))
-                       (to-byte (- 255 (/ (- 255 (send orig-add get-g)) orig-α)))
-                       (to-byte (- 255 (/ (- 255 (send orig-add get-b)) orig-α)))
-                       orig-α))
+                                  (send orig-add get-r)
+                                  (send orig-add get-g)
+                                  (send orig-add get-b)
+                                  (send orig-add get-a)))
                    (define users-choice
                      (get-color-from-user
                       (format (string-constant syntax-coloring-choose-color) example-text)
@@ -185,15 +175,7 @@
                    (when users-choice
                      (update-style-delta
                       (λ (delta)
-                        (define new-α (send users-choice alpha))
-                        (define α*users-choice
-                          (make-object color%
-                            (to-byte (- 255 (* (- 255 (send users-choice red)) new-α)))
-                            (to-byte (- 255 (* (- 255 (send users-choice green)) new-α)))
-                            (to-byte (- 255 (* (- 255 (send users-choice blue)) new-α)))))
-                        (send delta set-delta-foreground α*users-choice)
-                        (define new-mult (send delta get-foreground-mult))
-                        (send new-mult set (- 1 new-α) (- 1 new-α) (- 1 new-α))))))])))
+                        (send delta set-delta-foreground users-choice)))))])))
 
     (define background-color-button
       (and (>= (get-display-depth) 8)
@@ -209,7 +191,8 @@
                           [color (make-object color%
                                    (send add get-r)
                                    (send add get-g)
-                                   (send add get-b))]
+                                   (send add get-b)
+                                   (send add get-a))]
                           [users-choice
                            (get-color-from-user
                             (format (string-constant syntax-coloring-choose-color) example-text)
@@ -249,19 +232,90 @@
        (send underline-check set-value (send sd get-underlined-on))
        (send smoothing-menu set-selection (smoothing->index (send sd get-smoothing-on)))))
     (void))
+
+(define (normalize-color-selection-button-widths parent)
+  (send parent reflow-container)
+  (define button-labels
+    (list (string-constant cs-background-color)
+          (string-constant cs-foreground-color)
+          (string-constant cs-change-color)))
+  (define buttons '())
+
+  (let loop ([obj parent])
+    (cond
+      [(is-a? obj area-container<%>)
+       (for ([child (in-list (send obj get-children))])
+           (loop child))]
+      [(is-a? obj button%)
+       (when (member (send obj get-label)
+                     button-labels)
+         (set! buttons (cons obj buttons)))]))
+
+  (define max-width
+    (for/fold ([biggest 0])
+              ([button (in-list buttons)])
+      (max biggest (send button get-width))))
+  (for ([button (in-list buttons)])
+    (send button min-width max-width)))
+
+  (define (add/mult-get c)
+    (list (send c get-r)
+          (send c get-g)
+          (send c get-b)
+          (send c get-a)))
+
+  (define (add/mult-set c v)
+    (send c set (car v) (cadr v) (caddr v) (cadddr v)))
+
+  (define (avg x y z) (/ (+ x y z) 3))
+  (define (pin-between lo x hi) (min (max lo x) hi))
+  (define (to-byte v) (pin-between 0 (inexact->exact (round v)) 255))
   
-  (define (add/mult-set m v)
+  (define (encoded-add-get a)
+    ;; for historical reasons, the alpha component is
+    ;; encoded in a combination of `add` and `mult`;
+    ;; we just get the add part of the encoding here
+    (let ([r (send a get-r)]
+          [g (send a get-g)]
+          [b (send a get-b)]
+          [α (send a get-a)])
+      (list 
+       (to-byte (- 255 (* (- 255 r) α)))
+       (to-byte (- 255 (* (- 255 g) α)))
+       (to-byte (- 255 (* (- 255 b) α))))))
+  
+  (define (encoded-add-set m v)
+    ;; still in encoded form, to be fixed up by `mult-set`
     (send m set (car v) (cadr v) (caddr v)))
-  
-  (define (add/mult-get m)
-    (let ([b1 (box 0)]
-          [b2 (box 0)]
-          [b3 (box 0)])
-      (send m get b1 b2 b3)
-      (map unbox (list b1 b2 b3))))
+
+  (define (encoded-mult-get m a)
+    ;; encodes part of `a`; we can only represent
+    ;; style deltas that fit into the encoding, which corresponds
+    ;; to a `set-delta-foreground` or `set-delta-background`
+    (let ([α (send a get-a)])
+      (list (- 1 α) (- 1 α) (- 1 α))))
+
+  (define (encoded-mult-set m a v)
+    ;; updates both `m` and `a`, assuming that first part of
+    ;; encoding has been installed in `a`:
+    (let ([α (- 1 (pin-between 0
+                               (avg (car v) (cadr v) (caddr v))
+                               1))]
+          [r (send a get-r)]
+          [g (send a get-g)]
+          [b (send a get-b)])
+      (send m set 0.0 0.0 0.0 0.0)
+      (if (zero? α)
+          (send a set 0 0 0 0.0)
+          (send a set
+                (to-byte (- 255 (/ (- 255 r) α)))
+                (to-byte (- 255 (/ (- 255 g) α)))
+                (to-byte (- 255 (/ (- 255 b) α)))
+                α))))
   
   (define style-delta-get/set
-    (let ([lo3n (λ (x) (and (list? x) (= (length x) 3) (andmap number? x)))])
+    (let ([lo3n (λ (x) (and (list? x) (= (length x) 3) (andmap number? x)))]
+          [lo4n (λ (x) (and (list? x) (= (length x) 4) (andmap number? x)))])
       (list (list (λ (x) (send x get-alignment-off))
                   (λ (x v) (send x set-alignment-off v))
                   (λ (x) (memq x '(base top center bottom))))
@@ -270,12 +324,15 @@
                   (λ (x v) (send x set-alignment-on v))
                   (λ (x) (memq x '(base top center bottom))))
             
-            (list (λ (x) (add/mult-get (send x get-background-add)))
-                  (λ (x v) (add/mult-set (send x get-background-add) v))
+            ;; encoded form is replaced later by direct form, if present:
+            (list (λ (x) (encoded-add-get (send x get-background-add)))
+                  (λ (x v) (encoded-add-set (send x get-background-add) v))
                   lo3n)
-            
-            (list (λ (x) (add/mult-get (send x get-background-mult)))
-                  (λ (x v) (add/mult-set (send x get-background-mult) v))
+
+            ;; encoded form is replaced later by direct form, if present:
+            (list (λ (x) (encoded-mult-get (send x get-background-mult) (send x get-background-add)))
+                  ;; setter relies on `add-set` running first:
+                  (λ (x v) (encoded-mult-set (send x get-background-mult) (send x get-background-add) v))
                   lo3n)
             
             (list (λ (x) (send x get-face))
@@ -286,12 +343,15 @@
                   (λ (x v) (send x set-family v))
                   (λ (x) (memq x '(base default decorative roman script swiss modern symbol system))))
             
-            (list (λ (x) (add/mult-get (send x get-foreground-add)))
-                  (λ (x v) (add/mult-set (send x get-foreground-add) v))
+            ;; encoded form is replaced later by direct form, if present:
+            (list (λ (x) (encoded-add-get (send x get-foreground-add)))
+                  (λ (x v) (encoded-add-set (send x get-foreground-add) v))
                   lo3n)
-            
-            (list (λ (x) (add/mult-get (send x get-foreground-mult)))
-                  (λ (x v) (add/mult-set (send x get-foreground-mult) v))
+
+            ;; encoded form is replaced later by direct form, if present:
+            (list (λ (x) (encoded-mult-get (send x get-foreground-mult) (send x get-foreground-add)))
+                  ;; setter relies on `add-set` running first:
+                  (λ (x v) (encoded-mult-set (send x get-foreground-mult) (send x get-foreground-add) v))
                   lo3n)
             
             (list (λ (x) (send x get-size-add))
@@ -324,7 +384,23 @@
             
             (list (λ (x) (send x get-weight-on))
                   (λ (x v) (send x set-weight-on v))
-                  (λ (x) (memq x '(base normal bold light)))))))
+                  (λ (x) (memq x '(base normal bold light))))
+
+            ;; replaces whatever is read through the encoded form:
+            (list (λ (x) (add/mult-get (send x get-background-add)))
+                  (λ (x v) (add/mult-set (send x get-background-add) v))
+                  lo4n)
+            (list (λ (x) (add/mult-get (send x get-background-mult)))
+                  (λ (x v) (add/mult-set (send x get-background-mult) v))
+                  lo4n)
+
+            ;; replaces whatever is read through the encoded form:
+            (list (λ (x) (add/mult-get (send x get-foreground-add)))
+                  (λ (x v) (add/mult-set (send x get-foreground-add) v))
+                  lo4n)
+            (list (λ (x) (add/mult-get (send x get-foreground-mult)))
+                  (λ (x v) (add/mult-set (send x get-foreground-mult) v))
+                  lo4n))))
   
   (define (marshall-style-delta style)
     (map (λ (fs) ((car fs) style)) style-delta-get/set))
@@ -346,6 +422,12 @@
                           (cdr info)))])))
       
       style))
+
+  (define (unmarshall-style-delta-with-background info)
+    (define style (unmarshall-style-delta info))
+    (send style set-transparent-text-backing-on #f)
+    (send style set-transparent-text-backing-off #t)
+    style)
   
   (define (make-style-delta color bold underline? italic? #:background [background #f])
     (define sd (make-object style-delta%))
@@ -529,7 +611,9 @@
                           color/sd
                           (to-color white-on-black-color 'register-color-preference))
                     color-scheme-colors)))
-      (preferences:set-un/marshall pref-name marshall-style-delta unmarshall-style-delta)
+      (preferences:set-un/marshall pref-name marshall-style-delta (if background
+                                                                      unmarshall-style-delta-with-background
+                                                                      unmarshall-style-delta))
       (preferences:add-callback pref-name
                                 (λ (sym v)
                                   (editor:set-standard-style-list-delta style-name v)))
@@ -620,11 +704,11 @@
   (string-append
    "#lang racket   ; draw a graph of\n"
    "(require plot) ; cos and log\n"
-   "(plot #:label \"y = cos(x) & y = log(x)\"\n"
+   "(plot #:title \"y = cos(x) & y = log(x)\"\n"
    "      (list (function cos -5 5) (function log -5 5)))\n"
    "\"an unclosed string is an error"))
 
-(struct color-scheme (name button-label white-on-black-base? mapping example) #:transparent)
+(struct color-scheme (name button-label white-on-black-base? mapping example inverted-base-name) #:transparent)
 (define black-on-white-color-scheme-name 'classic)
 (define white-on-black-color-scheme-name 'white-on-black)
 (define known-color-schemes
@@ -632,10 +716,12 @@
   ;; and the second must the white-on-black color scheme
   (list (color-scheme black-on-white-color-scheme-name
                       (string-constant classic-color-scheme)
-                      #f (make-hash) default-example)
+                      #f (make-hash) default-example
+                      white-on-black-color-scheme-name)
         (color-scheme white-on-black-color-scheme-name
                       (string-constant white-on-black-color-scheme)
-                      #t (make-hash) default-example)))
+                      #t (make-hash) default-example
+                      black-on-white-color-scheme-name)))
 
 (define color-change-callbacks (make-hash))
 
@@ -667,7 +753,7 @@
                                     #f)])
                    (get-info/full dir)))
     (when info
-      (define cs-info (info 'framework:color-schemes))
+      (define cs-info (info 'framework:color-schemes (lambda () "wrong answer")))
       (cond
         [(info-file-result-check? cs-info)
          (for ([one-scheme (in-list cs-info)])
@@ -678,16 +764,22 @@
                                         (format "~a" d)
                                         (format "~s" d)))))
            (define white-on-black-base? (hash-ref one-scheme 'white-on-black-base? #f))
+           (define inverted-base-name (hash-ref one-scheme 'inverted-base-name #f))
            (define mapping (hash-ref one-scheme 'colors '()))
            (define example (hash-ref one-scheme 'example default-example))
-           (register-color-scheme (if (symbol? name)
-                                      (if (string-constant? name)
-                                          (dynamic-string-constant name)
-                                          (symbol->string name))
-                                      name)
+           (define (tidy-name name)
+             (if (symbol? name)
+                 (if (string-constant? name)
+                     (dynamic-string-constant name)
+                     (symbol->string name))
+                 name))
+           (register-color-scheme (tidy-name name)
                                   white-on-black-base?
                                   mapping
-                                  example))]
+                                  example
+                                  #:inverted-base-name
+                                  (and inverted-base-name
+                                       (tidy-name inverted-base-name))))]
         [else
          (when cs-info
            (log-color-scheme-warning
@@ -695,6 +787,7 @@
             (pretty-format (contract-name info-file-result-check?))
             dir
             (pretty-format cs-info)))])))
+  (check/fix-inverted-base-names)
   ;; the color-scheme saved in the user's preferences may not be known
   ;; until after the code above executes, which would mean that the 
   ;; color scheme in effect up to that point may be wrong. So fix that here:
@@ -705,7 +798,8 @@
 ;; props = (or/c 'bold 'italic 'underline 
 ;;              
 ;; called based on the contents of info.rkt files
-(define (register-color-scheme scheme-name white-on-black-base? mapping example)
+(define (register-color-scheme scheme-name white-on-black-base? mapping example
+                               #:inverted-base-name [inverted-base-name #f])
   (define (good-line? line)
     (or (set-member? known-color-names (car line))
         (set-member? known-style-names (car line))))
@@ -733,7 +827,58 @@
                               (props->color (cdr line))]
                              [(set-member? known-style-names name)
                               (props->style-delta (cdr line))]))))
-                  example)))))
+                  example
+                  (cond
+                    [(symbol? inverted-base-name)
+                     inverted-base-name]
+                    [(not inverted-base-name) #f]
+                    [else
+                     (string->symbol inverted-base-name)]))))))
+
+(define (check/fix-inverted-base-names)
+  (define name->scheme
+    (for/hash ([a-color-scheme (in-list known-color-schemes)])
+      (values (color-scheme-name a-color-scheme)
+              a-color-scheme)))
+  (set! known-color-schemes
+        (for/list ([a-color-scheme (in-list known-color-schemes)])
+          (match-define (color-scheme name button-label white-on-black-base?
+                                      mapping example inverted-base-name)
+            a-color-scheme)
+          (let/ec escape
+            (define (fail why-fmt . args)
+              (log-error (apply format why-fmt args))
+              (escape (color-scheme name button-label white-on-black-base?
+                                    mapping example #f)))
+            (when inverted-base-name
+              (define inverted (hash-ref name->scheme inverted-base-name #f))
+              (unless inverted (fail "color scheme named ~s has an inverted-base-name ~s but that color scheme does not exist"
+                                     name inverted-base-name))
+              (unless (equal? (not (color-scheme-white-on-black-base? inverted))
+                              white-on-black-base?)
+                (fail "color scheme named ~s has ~s and so does its inverted-base-name color scheme, ~s"
+                      name
+                      (if white-on-black-base?
+                          "a white on black base"
+                          "a black on white base")
+                      inverted-base-name)))
+            a-color-scheme))))
+
+(define (get-inverted-base-color-scheme cs-name)
+  (define cs (lookup-color-scheme cs-name))
+  (cond
+    [cs
+     (define inverted-base-name (color-scheme-inverted-base-name cs))
+     (cond
+       [inverted-base-name
+        (define inverted-base (lookup-color-scheme inverted-base-name))
+        (cond
+          [(equal? (white-on-black-panel-scheme?)
+                   (color-scheme-white-on-black-base? inverted-base))
+           inverted-base-name]
+          [else #f])]
+       [else #f])]
+    [else #f]))
 
 (define color-vector/c
   (or/c (vector/c byte? byte? byte? #:flat? #t)
@@ -893,18 +1038,37 @@
       (if new-wob
           (white-on-black)
           (black-on-white)))
-    (for ([(color-name fns) (in-hash color-change-callbacks)])
-      (for ([fn/b (in-list fns)])
-        (define fn (if (weak-box? fn/b) (weak-box-value fn/b) fn/b))
-        (when fn
-          (fn (lookup-in-color-scheme color-name)))))))
+    (define style-lists-begun '())
+    (dynamic-wind
+     (λ ()
+       (set! style-lists-begun
+             (for*/list ([(color-name fns+sls) (in-hash color-change-callbacks)]
+                         [fn+sl (in-list fns+sls)])
+               (define sl/b (cdr fn+sl))
+               (define sl (if (weak-box? sl/b)
+                              (weak-box-value sl/b)
+                              sl/b))
+               (and sl (send sl begin-style-change-sequence) sl))))
+     (λ ()
+       (for ([(color-name fns+sls) (in-hash color-change-callbacks)])
+         (for ([fn/b (in-list (map car fns+sls))])
+           (define fn (if (weak-box? fn/b) (weak-box-value fn/b) fn/b))
+           (when fn
+             (fn (lookup-in-color-scheme color-name))))))
+     (λ ()
+       (for ([style-list (in-list style-lists-begun)])
+         (when style-list
+           (send style-list end-style-change-sequence)))))))
 
 (define (get-available-color-schemes) 
   (for/list ([(name a-color-scheme) (in-hash known-color-schemes)])
     name))
 
-(define (register-color-scheme-entry-change-callback color fn [weak? #f])
-  (define wb/f (if weak? (make-weak-box fn) fn))
+(define (register-color-scheme-entry-change-callback color fn [weak? #f]
+                                                     #:style-list [style-list #f])
+  (define wb/f (if weak?
+                   (cons (make-weak-box fn) (make-weak-box style-list))
+                   (cons fn style-list)))
   ;; so we know which callbacks to call when a color scheme change happens
   (hash-set! color-change-callbacks 
              color
@@ -917,11 +1081,11 @@
      (λ (pref ht)
        (define fn
          (cond
-           [(weak-box? wb/f)
-            (define fn (weak-box-value wb/f))
+           [(weak-box? (car wb/f))
+            (define fn (weak-box-value (car wb/f)))
             (unless fn (remover))
             fn]
-           [else wb/f]))
+           [else (car wb/f)]))
        (when fn
          (fn (lookup-in-color-scheme/given-mapping 
               color
@@ -929,11 +1093,13 @@
               (get-current-color-scheme)))))))
   (void))
 
+;; we remove elements of the list when the function isn't reachable anymore
+;; if the style-list isn't reachable we'll keep the function in there.
 (define (remove-gones lst)
-  (for/list ([x (in-list lst)]
-             #:when (or (not (weak-box? x))
-                        (weak-box-value x)))
-    x))
+  (for/list ([fn+sl (in-list lst)]
+             #:when (or (not (weak-box? (car fn+sl)))
+                        (weak-box-value (car fn+sl))))
+    fn+sl))
 
 (define (known-color-scheme-name? n) 
   (or (set-member? known-color-names n) 
@@ -996,7 +1162,9 @@
         (hash (if (preferences:get 'framework:white-on-black?)
                   white-on-black-color-scheme-name
                   black-on-white-color-scheme-name)
-              (unmarshall-style-delta val))]
+              (if background
+                  (unmarshall-style-delta-with-background val)
+                  (unmarshall-style-delta val)))]
        [(unmarshall-color val)
         => 
         (λ (clr)
@@ -1012,7 +1180,9 @@
           (values 
            k 
            (if style-name
-               (unmarshall-style-delta v)
+               (if background
+                   (unmarshall-style-delta-with-background v)
+                   (unmarshall-style-delta v))
                (and (vector? v)
                     (= (vector-length v) 4)
                     (make-object color% 
@@ -1024,7 +1194,8 @@
     (register-color-scheme-entry-change-callback
      name
      (λ (sd)
-       (editor:set-standard-style-list-delta style-name sd)))
+       (editor:set-standard-style-list-delta style-name sd))
+     #:style-list (editor:get-standard-style-list))
     (define init-value (lookup-in-color-scheme name))
     (editor:set-standard-style-list-delta style-name init-value)))
 

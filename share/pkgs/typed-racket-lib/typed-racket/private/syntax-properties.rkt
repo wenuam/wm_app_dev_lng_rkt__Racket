@@ -55,10 +55,12 @@
   (external-check typechecker:external-check)
   (casted-expr typechecker:casted-expr) ; Type -> Void, takes the original type of the casted expr
   (with-type typechecker:with-type #:mark)
+  (untyped-struct-poly untyped-struct-poly #:mark) ;; whether an untyped struct imported via required/typed is polymorphic
   (struct-type struct-type)
   (type-ascription type-ascription)
   (type-inst type-inst)
   (row-inst row-inst)
+  (st-proc-ty st-proc-ty)
   (type-label type-label)
   (optional-non-immediate-arg optional-non-immediate-arg)
   (optional-immediate-arg optional-immediate-arg)
@@ -68,6 +70,7 @@
   (exn-body typechecker:exn-body #:mark)
   (exn-handlers typechecker:exn-handlers #:mark)
   (struct-info struct-info)
+  (rst-arg rst-arg)
   (opt-lambda opt-lambda)
   (kw-lambda kw-lambda)
   ; mark syntax objects for formal parameters in polymorphic lambdas forms.

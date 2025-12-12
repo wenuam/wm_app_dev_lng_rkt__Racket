@@ -59,6 +59,7 @@
               queue-about-event
               queue-file-event
               queue-start-empty-event
+              queue-dark-mode-event
 
               begin-busy-cursor
               end-busy-cursor
@@ -604,6 +605,10 @@
   (queue-event main-eventspace (application-start-empty-handler)
                'med))
 
+(define (queue-dark-mode-event)
+  ;; called in event-pump thread
+  (queue-event main-eventspace (application-dark-mode-handler) 'med))
+
 (define (begin-busy-cursor) 
   (let ([e (current-eventspace)])
     (atomically 
@@ -658,4 +663,19 @@
                 (filter v))
               (lambda (s skip evt v)
                 (filter v))))
+           (orig))))))
+
+;; Similar to `current-get-interaction-input-port`, but for contexts
+;; that don't use a port directly:
+(current-get-interaction-evt
+ (let ([orig (current-get-interaction-evt)])
+   (lambda ()
+     (let ([e (thread-cell-ref handler-thread-of)])
+       (if e
+           (choice-evt (orig)
+                       (wrap-evt (eventspace-event-evt e)
+                                 (lambda (v)
+                                   (lambda ()
+                                     (parameterize ([current-eventspace e])
+                                       (yield))))))
            (orig))))))

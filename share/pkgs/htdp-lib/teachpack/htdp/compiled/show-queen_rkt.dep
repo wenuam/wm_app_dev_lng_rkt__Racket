@@ -1,1 +1,1 @@
-("8.3" ta6nt ("a2d671d83a4bf190139f8e24cf6aeaff714b8ebc" "07b1e98f517ea22667217b5a30d96b1d7756050a" . "3aaa4e3be11e60bee0fb4363c1d5aa2edcfb43e7") (collects #"htdp" #"show-queen.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt"))
+("9.0" ta6nt ("a2d671d83a4bf190139f8e24cf6aeaff714b8ebc" "c98881e20a75096a16cd82f0d710ea46aa49caf8" . "e358b86e4d0ea5f7c94b5ae0eb37ba074527d20e") (collects #"htdp" #"show-queen.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt"))

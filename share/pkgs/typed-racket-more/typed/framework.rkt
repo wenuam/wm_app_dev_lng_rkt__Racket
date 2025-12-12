@@ -6,7 +6,6 @@
          framework/splash
          (for-syntax (only-in typed-racket/rep/type-rep
                               make-Instance
-                              make-HeterogeneousVector
                               [make-Opaque -opq]))
          "racket/private/gui-types.rkt"
          (for-syntax (submod "racket/private/gui-types.rkt" #%type-decl))
@@ -90,6 +89,7 @@
  (define -DC<%>-Instance (make-Instance -DC<%>)))
 
 (type-environment
+ #:default-T+ #true
  [application:current-app-name (-Param -String)]
  ;; 3 Autosave
  [autosave:register
@@ -191,7 +191,7 @@
                              -String
                              (-vec -Color%-Instance)
                              (Un (-val 'low) (-val 'high))))))]
- [color:misspelled-text-color-style-name (-> -String)]
+ [color:misspelled-text-color-style-name -String]
  ;; 8 Comment Box
  [comment-box:snip% (parse-type #'Comment-Box:Snip%)]
  [comment-box:snipclass (make-Instance -Snip-Class%)]
@@ -212,8 +212,8 @@
  [editor:set-current-preferred-font-size (-Nat . -> . -Void)]
  [editor:get-current-preferred-font-size (-> -Nat)]
  [editor:font-size-pref->current-font-size
-  ((make-HeterogeneousVector (list (-HT (-ne-lst (-Tuple (list -Nat -Nat))) -Nat)
-                                   -Nat))
+  ((-vec* (-HT (-ne-lst (-Tuple (list -Nat -Nat))) -Nat)
+          -Nat)
    . -> .
    -Nat)]
  [editor:get-change-font-size-when-monitors-change? (-> -Boolean)]
@@ -660,12 +660,11 @@
  [start-splash
   ((Un -Pathlike
        -Bitmap%-Instance
-       (make-HeterogeneousVector
-        (list
-         (Un (-DC<%>-Instance . -> . -Void)
-             (-DC<%>-Instance -Nat -Nat -Nat -Nat . -> . -Void))
-         -Nat
-         -Nat)))
+       (-vec*
+        (Un (-DC<%>-Instance . -> . -Void)
+            (-DC<%>-Instance -Nat -Nat -Nat -Nat . -> . -Void))
+        -Nat
+        -Nat))
    -String
    -Nat
    []

@@ -1,1 +1,1 @@
-("8.3" ta6nt ("9be2109bc3c5a06dd6f5bcc831e7bfdee11d76b9" "8a414721e1bd2c385ff3b57462892d8dfbe21fd9" . "bf1c3e16c69bf5c01aee22f56b42959427b8a89b") (collects #"eopl" #"lang" #"reader.rkt") (collects #"eopl" #"main.rkt") (collects #"eopl" #"tests" #"chapter3" #"lexaddr-lang" #"lang.rkt"))
+("9.0" ta6nt ("9be2109bc3c5a06dd6f5bcc831e7bfdee11d76b9" "ea77aa5844e9e617081fe36478a11fa7a44c8a19" . "dcae830235273278c4d8d4063bd4b0313d28549c") (collects #"eopl" #"lang" #"reader.rkt") (collects #"eopl" #"main.rkt") (collects #"eopl" #"tests" #"chapter3" #"lexaddr-lang" #"lang.rkt"))

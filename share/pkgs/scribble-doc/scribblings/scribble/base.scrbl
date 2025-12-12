@@ -2,7 +2,8 @@
 @(require scribble/manual "utils.rkt"
           (for-syntax racket/base)
           (for-label setup/main-collects
-          racket/runtime-path))
+                     racket/runtime-path
+                     scribble/manual-struct))
 
 @(define-syntax def-section-like
    (syntax-rules ()
@@ -196,7 +197,8 @@ Produces a @tech{nested flow} whose content is centered.}
 
 
 @defproc[(margin-note [pre-flow pre-flow?] ...
-                      [#:left? left? any/c #f])
+                      [#:left? left? any/c #f]
+                      [#:footnote? footnote? any/c #f])
          block?]{
 
 Produces a @tech{nested flow} that is typeset in the margin, instead
@@ -204,17 +206,24 @@ of inlined.
 
 If @racket[left?] is true, then the note is shown on the opposite as
 it would normally be shown (which is the left-hand side for HTML
-output). Beware of colliding with output for a table of contents.}
+output). Beware of colliding with output for a table of contents.
+
+If @racket[footnote?] is true, then the Latex renderer typesets the
+content as a footnote instead of a margin note.
+
+@history[#:changed "1.55" @elem{Added the @racket[#:footnote?] argument.}]}
 
 
 @defproc[(margin-note* [pre-content pre-content?] ...
-                       [#:left? left? any/c #f]) 
+                       [#:left? left? any/c #f]
+                       [#:footnote? footnote? any/c #f]) 
          element?]{
 
-Produces an @racket[element] that is typeset in the margin, instead of
-inlined. Unlike @racket[margin-note], @racket[margin-note*] can be
-used in the middle of a paragraph; at the same time, its content is
-constrained to form a single paragraph in the margin.}
+Like @racket[margin-note], but @racket[margin-note*] can be
+used in the middle of a paragraph. At the same time, its content is
+constrained to form a single paragraph in the margin.
+
+@history[#:changed "1.55" @elem{Added the @racket[#:footnote?] argument.}]}
 
 
 @defproc[(itemlist [itm items/c] ...
@@ -439,7 +448,7 @@ See also @racket[literal].}
                [#:style style (or/c style? string? symbol? #f) #f])
         element?]{
 
-Wraps the @tech{decode}d @racket[pre-content] as an element with style
+Wraps the @tech{decode}d @racket[pre-content] as an @racket[element] with style
 @racket[style].}
 
 
@@ -733,7 +742,8 @@ which is normally defined using @racket[elemtag].}
 @section[#:tag "base-indexing"]{Indexing}
 
 @defproc[(index [words (or/c string? (listof string?))]
-                [pre-content pre-content?] ...)
+                [pre-content pre-content?] ...
+                [#:extras extras desc-extras/c (hash)])
          index-element?]{
 
 Creates an index element given a plain-text string---or list of
@@ -742,37 +752,51 @@ strings for a hierarchy, such as @racket['("strings" "plain")] for a
 the strings are ``cleaned'' using @racket[clean-up-index-string]. The
 strings (without clean-up) also serve as the text to render in the
 index. The @tech{decode}d @racket[pre-content] is the text to appear
-inline as the index target.
+inline as the index target. The @racket[extras] argument is included
+in the generated index element as wrapped by @racket[index-desc].
 
 Use @racket[index] when an index entry should point to a specific word
 or phrase within the typeset document (i.e., the
 @racket[pre-content]). Use @racket[section-index], instead, to create
 an index entry that leads to a section, instead of a specific word or
-phrase within the section.}
+phrase within the section.
+
+@history[#:changed "1.54" @elem{Added the @racket[extras] argument.}]}
 
 
 @defproc[(index* [words (listof string?)]
                  [word-contents (listof list?)]
-                 [pre-content pre-content?] ...)
+                 [pre-content pre-content?] ...
+                 [#:extras extras desc-extras/c (hash)])
          index-element?]{
 Like @racket[index], except that @racket[words] must be a list, and
 the list of contents render in the index (in parallel to
 @racket[words]) is supplied as @racket[word-contents].
-}
 
-@defproc[(as-index [pre-content pre-content?] ...)
+@history[#:changed "1.54" @elem{Added the @racket[extras] argument.}]}
+
+
+@defproc[(as-index [pre-content pre-content?] ...
+                   [#:extras extras desc-extras/c (hash)])
          index-element?]{
 
 Like @racket[index], but the word to index is determined by applying
-@racket[content->string] on the @tech{decode}d @racket[pre-content].}
+@racket[content->string] on the @tech{decode}d @racket[pre-content].
+
+@history[#:changed "1.54" @elem{Added the @racket[extras] argument.}]}
 
 
-@defproc[(section-index [word string?] ...)
+@defproc[(section-index [word string?] ...
+                        [#:extras extras desc-extras/c (hash)])
          part-index-decl?]{
 
-Creates a @racket[part-index-decl] to be associated with the enclosing
+Creates a @racket[part-index-decl*] to be associated with the enclosing
 section by @racket[decode]. The @racket[word]s serve as both the keys
-and as the rendered forms of the keys within the index.}
+and as the rendered forms of the keys within the index. The @racket[extras]
+hash table is wrapped with @racket[index-desc] for the generated
+@racket[part-index-decl*].
+
+@history[#:changed "1.54" @elem{Added the @racket[extras] argument.}]}
 
 
 @defproc[(index-section [#:tag tag (or/c #f string?) "doc-index"])

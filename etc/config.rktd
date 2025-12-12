@@ -1,1 +1,1 @@
-#hash((build-stamp . "") (catalogs . ("https://download.racket-lang.org/releases/8.3/catalog/" #f)) (doc-search-url . "https://download.racket-lang.org/releases/8.3/doc/local-redirect/index.html"))
+#hash((build-stamp . "") (catalogs . ("https://download.racket-lang.org/releases/9.0/catalog/" #f)) (doc-search-url . "https://download.racket-lang.org/releases/9.0/doc/local-redirect/index.html"))

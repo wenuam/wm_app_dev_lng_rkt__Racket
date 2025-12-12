@@ -1,5 +1,5 @@
-12916
-((3) 0 () 23 ((q lib "pict/main.rkt") (q lib "pict/balloon.rkt") (q lib "pict/code.rkt") (q 455 . 10) (q 3274 . 37) (q 31646 . 13) (q 22810 . 46) (q lib "pict/tree-layout.rkt") (q lib "pict/color.rkt") (q 15465 . 31) (q lib "pict/conditional.rkt") (q 0 . 18) (q lib "pict/convert.rkt") (q 14701 . 25) (q lib "pict/face.rkt") (q 7782 . 13) (q 5025 . 21) (q 2664 . 9) (q 7618 . 7) (q lib "pict/flash.rkt") (q lib "pict/shadow.rkt") (q 8072 . 124) (q 5999 . 29)) () (h ! (equal) ((c def c (c (? . 0) q lb-superimpose)) c (? . 9)) ((c def c (c (? . 0) q reverse-animations)) q (39500 . 3)) ((c def c (c (? . 2) q keyword-color)) q (37948 . 2)) ((c def c (c (? . 0) q filled-ellipse)) c (? . 4)) ((c def c (c (? . 1) q balloon?)) c (? . 5)) ((c def c (c (? . 0) q pin-line)) c (? . 21)) ((c def c (c (? . 0) q drop-top-relative-to-ascent)) q (21867 . 7)) ((c def c (c (? . 1) q pin-balloon)) q (30977 . 11)) ((c def c (c (? . 0) q linewidth)) q (19295 . 4)) ((c def c (c (? . 12) q prop:pict-convertible?)) q (48895 . 2)) ((c def c (c (? . 2) q comment-color)) q (37889 . 2)) ((c def c (c (? . 2) q current-id-color)) q (35571 . 4)) ((c def c (c (? . 0) q child-sy)) c (? . 3)) ((c def c (c (? . 0) q fade-pict)) q (38701 . 6)) ((c def c (c (? . 0) q dc-for-text-size)) q (46560 . 4)) ((c def c (c (? . 0) q make-pict-drawer)) q (47776 . 4)) ((c def c (c (? . 0) q child-dx)) c (? . 3)) ((c def c (c (? . 2) q current-literal-list)) q (36651 . 4)) ((c def c (c (? . 0) q circle)) c (? . 4)) ((c def c (c (? . 1) q balloon)) q (31300 . 10)) ((c def c (c (? . 0) q pict-path?)) q (24251 . 3)) ((c def c (c (? . 1) q balloon-point-y)) c (? . 5)) ((c def c (c (? . 0) q show-pict)) q (47896 . 15)) ((c def c (c (? . 0) q table)) q (17274 . 15)) ((c def c (c (? . 0) q inset/clip)) q (20047 . 14)) ((c def c (c (? . 0) q angel-wing)) q (25855 . 5)) ((c def c (c (? . 0) q convert-bounds-padding)) q (46697 . 5)) ((c def c (c (? . 0) q pict-draw)) c (? . 11)) ((c def c (c (? . 8) q green)) q (40212 . 3)) ((c def c (c (? . 0) q lt-find)) c (? . 6)) ((c def c (c (? . 2) q current-reader-forms)) q (36211 . 4)) ((c def c (c (? . 10) q show)) q (43448 . 4)) ((c def c (c (? . 0) q black-and-white)) q (20544 . 4)) ((c def c (c (? . 2) q current-literal-color)) q (35726 . 4)) ((c def c (c (? . 0) q cbl-find)) c (? . 6)) ((c def c (c (? . 0) q split-phase)) q (39947 . 3)) ((c def c (c (? . 0) q ellipse)) c (? . 4)) ((c def c (c (? . 0) q panorama)) q (22519 . 3)) ((c def c (c (? . 7) q tree-layout)) q (43626 . 4)) ((c def c (c (? . 19) q filled-flash)) q (33869 . 11)) ((c def c (c (? . 0) q fast-end)) q (39705 . 3)) ((c def c (c (? . 7) q binary-tree-layout?)) q (44639 . 3)) ((c def c (c (? . 1) q wrap-balloon)) q (29902 . 14)) ((c def c (c (? . 0) q child-dy)) c (? . 3)) ((c def c (c (? . 0) q rc-find)) c (? . 6)) ((c def c (c (? . 0) q slide-pict/center)) q (39203 . 7)) ((c def c (c (? . 8) q brown)) q (40428 . 3)) ((c def c (c (? . 8) q orange)) q (40102 . 3)) ((c def c (c (? . 0) q struct:child)) c (? . 3)) ((c def c (c (? . 2) q current-const-list)) q (36526 . 4)) ((c def c (c (? . 0) q lc-superimpose)) c (? . 9)) ((c form c (c (? . 10) q pict-case)) q (43310 . 5)) ((c def c (c (? . 0) q pict-ascent)) c (? . 11)) ((c def c (c (? . 0) q unsafe-dc)) q (2003 . 7)) ((c def c (c (? . 0) q standard-fish)) q (24861 . 13)) ((c def c (c (? . 0) q rtl-find)) c (? . 6)) ((c def c (c (? . 0) q rt-superimpose)) c (? . 9)) ((c def c (c (? . 12) q prop:pict-convertible)) q (48841 . 2)) ((c def c (c (? . 1) q current-balloon-color)) q (32037 . 4)) ((c def c (c (? . 2) q mzscheme-const-list)) q (36831 . 2)) ((c def c (c (? . 2) q id-color)) q (38007 . 2)) ((c def c (c (? . 0) q hb-append)) c (? . 13)) ((c form c (c (? . 0) q scale/improve-new-text)) q (20425 . 3)) ((c def c (c (? . 0) q current-expected-text-scale)) q (48686 . 4)) ((c def c (c (? . 0) q text-style/c)) q (14570 . 2)) ((c def c (c (? . 2) q code-pict-bottom-line-pict)) q (38120 . 3)) ((c def c (c (? . 2) q current-token-class->color)) q (38489 . 5)) ((c def c (c (? . 0) q launder)) q (24307 . 3)) ((c def c (c (? . 0) q pip-line)) c (? . 15)) ((c def c (c (? . 0) q ct-find)) c (? . 6)) ((c def c (c (? . 1) q balloon-pict)) c (? . 5)) ((c def c (c (? . 0) q arrowhead)) c (? . 18)) ((c def c (c (? . 0) q ctl-superimpose)) c (? . 9)) ((c def c (c (? . 8) q white)) q (40535 . 3)) ((c def c (c (? . 0) q cb-find)) c (? . 6)) ((c form c (c (? . 2) q code)) q (34699 . 2)) ((c def c (c (? . 0) q pict->argb-pixels)) q (47495 . 4)) ((c def c (c (? . 2) q get-current-code-font-size)) q (34969 . 4)) ((c def c (c (? . 2) q code-colorize-quote-enabled)) q (36985 . 4)) ((c def c (c (? . 0) q pin-under)) q (16898 . 11)) ((c def c (c (? . 0) q rbl-find)) c (? . 6)) ((c def c (c (? . 14) q face)) q (32363 . 4)) ((c def c (c (? . 0) q scale)) q (18081 . 8)) ((c def c (c (? . 2) q current-keyword-list)) q (36397 . 4)) ((c def c (c (? . 0) q freeze)) q (20638 . 10)) ((c def c (c (? . 0) q drop-below-ascent)) q (22236 . 4)) ((c def c (c (? . 0) q cc-superimpose)) c (? . 9)) ((c def c (c (? . 0) q cb-superimpose)) c (? . 9)) ((c def c (c (? . 0) q vr-append)) c (? . 13)) ((c def c (c (? . 0) q use-last)) q (22588 . 4)) ((c def c (c (? . 8) q purple)) q (40319 . 3)) ((c def c (c (? . 0) q make-child)) c (? . 3)) ((c def c (c (? . 8) q light)) q (40698 . 3)) ((c def c (c (? . 0) q slide-pict)) q (39038 . 7)) ((c def c (c (? . 2) q pict->code-pict)) q (38207 . 4)) ((c def c (c (? . 0) q hc-append)) c (? . 13)) ((c def c (c (? . 0) q fast-start)) q (39624 . 3)) ((c def c (c (? . 1) q balloon-enable-3d)) q (32202 . 4)) ((c def c (c (? . 0) q lc-find)) c (? . 6)) ((c def c (c (? . 0) q rt-find)) c (? . 6)) ((c def c (c (? . 2) q code-italic-underscore-enabled)) q (37103 . 4)) ((c def c (c (? . 2) q racket/base-const-list)) q (36780 . 2)) ((c def c (c (? . 0) q standard-cat)) q (27135 . 53)) ((c def c (c (? . 0) q baseless)) q (22337 . 3)) ((c def c (c (? . 0) q rectangle)) c (? . 16)) ((c def c (c (? . 0) q desktop-machine)) q (25954 . 4)) ((c def c (c (? . 0) q ghost)) q (19229 . 3)) ((c def c (c (? . 2) q code-transformer?)) q (37656 . 3)) ((c def c (c (? . 0) q pict-children)) c (? . 11)) ((c def c (c (? . 0) q inset)) q (21076 . 14)) ((c def c (c (? . 0) q disk)) c (? . 4)) ((c def c (c (? . 14) q default-face-color)) q (32300 . 2)) ((c def c (c (? . 8) q blue)) q (40266 . 3)) ((c def c (c (? . 0) q file-icon)) q (24687 . 6)) ((c def c (c (? . 0) q child-syx)) c (? . 3)) ((c def c (c (? . 0) q color-series)) q (45956 . 17)) ((c def c (c (? . 0) q htl-append)) c (? . 13)) ((c def c (c (? . 0) q translate)) q (19071 . 6)) ((c def c (c (? . 12) q pict-convert)) q (49013 . 3)) ((c def c (c (? . 0) q lbl-find)) c (? . 6)) ((c def c (c (? . 10) q hide)) q (43537 . 4)) ((c def c (c (? . 14) q face*)) q (32498 . 30)) ((c def c (c (? . 0) q clip-ascent)) q (21512 . 3)) ((c def c (c (? . 20) q blur)) q (40850 . 5)) ((c def c (c (? . 8) q dark)) q (40758 . 3)) ((c def c (c (? . 0) q child)) c (? . 3)) ((c def c (c (? . 0) q lift-above-baseline)) q (22133 . 4)) ((c def c (c (? . 2) q current-comment-color)) q (35241 . 4)) ((c def c (c (? . 2) q code-colorize-enabled)) q (36879 . 4)) ((c def c (c (? . 0) q pip-arrow-line)) c (? . 15)) ((c def c (c (? . 0) q blank)) q (2187 . 15)) ((c def c (c (? . 0) q cbl-superimpose)) c (? . 9)) ((c form c (c (? . 10) q pict-cond)) q (43182 . 5)) ((c def c (c (? . 0) q hline)) c (? . 17)) ((c def c (c (? . 2) q current-base-color)) q (36052 . 4)) ((c def c (c (? . 0) q pict->bitmap)) q (47045 . 9)) ((c def c (c (? . 0) q lbl-superimpose)) c (? . 9)) ((c def c (c (? . 0) q ht-append)) c (? . 13)) ((c def c (c (? . 0) q frame)) q (2926 . 9)) ((c def c (c (? . 0) q cloud)) q (24375 . 8)) ((c def c (c (? . 0) q filled-rectangle)) c (? . 16)) ((c def c (c (? . 0) q thermometer)) q (26070 . 20)) ((c def c (c (? . 0) q pict-height)) c (? . 11)) ((c def c (c (? . 0) q explain-child)) q (1197 . 15)) ((c def c (c (? . 0) q lb-find)) c (? . 6)) ((c def c (c (? . 2) q current-const-color)) q (35891 . 4)) ((c def c (c (? . 0) q use-last*)) q (22695 . 4)) ((c def c (c (? . 0) q ctl-find)) c (? . 6)) ((c form c (c (? . 10) q pict-if)) q (43052 . 5)) ((c def c (c (? . 0) q ct-superimpose)) c (? . 9)) ((c def c (c (? . 0) q scale-to-fit)) q (18298 . 14)) ((c def c (c (? . 7) q tree-edge)) q (43795 . 15)) ((c def c (c (? . 2) q code-align)) q (36338 . 3)) ((c def c (c (? . 1) q balloon-point-x)) c (? . 5)) ((c def c (c (? . 0) q draw-pict)) q (46905 . 6)) ((c def c (c (? . 0) q rtl-superimpose)) c (? . 9)) ((c def c (c (? . 0) q jack-o-lantern)) q (25455 . 9)) ((c def c (c (? . 0) q hbl-append)) c (? . 13)) ((c def c (c (? . 0) q pict)) c (? . 11)) ((c def c (c (? . 7) q hv-alternating)) q (45417 . 7)) ((c def c (c (? . 7) q tree-layout?)) q (44581 . 3)) ((c def c (c (? . 0) q refocus)) q (22406 . 4)) ((c def c (c (? . 0) q text)) q (2477 . 6)) ((c def c (c (? . 8) q red)) q (40050 . 3)) ((c def c (c (? . 2) q literal-color)) q (38061 . 2)) ((c form c (c (? . 2) q define-exec-code)) q (37719 . 3)) ((c def c (c (? . 2) q code-scripts-enabled)) q (37227 . 4)) ((c def c (c (? . 0) q rb-superimpose)) c (? . 9)) ((c def c (c (? . 0) q shear)) q (18939 . 5)) ((c def c (c (? . 0) q struct:pict)) c (? . 11)) ((c def c (c (? . 0) q pict-panbox)) c (? . 11)) ((c def c (c (? . 7) q tree-edge?)) q (44704 . 3)) ((c def c (c (? . 0) q clip-descent)) q (21439 . 3)) ((c def c (c (? . 1) q make-balloon)) c (? . 5)) ((c def c (c (? . 0) q dc)) q (1826 . 7)) ((c form c (c (? . 2) q define-code)) q (37331 . 3)) ((c def c (c (? . 0) q rc-superimpose)) c (? . 9)) ((c def c (c (? . 0) q vline)) c (? . 17)) ((c def c (c (? . 2) q codeblock-pict)) q (38314 . 5)) ((c def c (c (? . 2) q prop:code-transformer)) q (37602 . 2)) ((c def c (c (? . 0) q fast-edges)) q (39784 . 3)) ((c def c (c (? . 0) q pip-arrows-line)) c (? . 15)) ((c def c (c (? . 0) q bitmap)) q (7441 . 6)) ((c def c (c (? . 0) q fast-middle)) q (39865 . 3)) ((c def c (c (? . 8) q magenta)) q (40642 . 3)) ((c def c (c (? . 2) q current-keyword-color)) q (35406 . 4)) ((c def c (c (? . 0) q pin-over)) q (16531 . 11)) ((c def c (c (? . 8) q color/c)) q (40817 . 2)) ((c def c (c (? . 0) q bitmap-draft-mode)) q (14603 . 4)) ((c def c (c (? . 0) q arrow)) c (? . 18)) ((c def c (c (? . 8) q cyan)) q (40589 . 3)) ((c def c (c (? . 1) q balloon-color)) q (31978 . 2)) ((c def c (c (? . 8) q black)) q (40374 . 3)) ((c def c (c (? . 0) q scale-color)) q (45825 . 4)) ((c def c (c (? . 0) q pict?)) c (? . 11)) ((c def c (c (? . 0) q vc-append)) c (? . 13)) ((c def c (c (? . 2) q current-code-font)) q (34725 . 4)) ((c def c (c (? . 2) q make-code-transformer)) q (37429 . 4)) ((c def c (c (? . 0) q child?)) c (? . 3)) ((c def c (c (? . 2) q current-code-tt)) q (34838 . 4)) ((c def c (c (? . 0) q explain)) q (674 . 13)) ((c def c (c (? . 8) q yellow)) q (40157 . 3)) ((c def c (c (? . 0) q filled-rounded-rectangle)) c (? . 22)) ((c def c (c (? . 0) q colorize)) q (19694 . 5)) ((c def c (c (? . 19) q outline-flash)) q (34251 . 11)) ((c def c (c (? . 0) q child-sx)) c (? . 3)) ((c def c (c (? . 0) q ltl-superimpose)) c (? . 9)) ((c def c (c (? . 1) q pip-wrap-balloon)) q (30429 . 14)) ((c def c (c (? . 0) q clip)) q (19983 . 3)) ((c def c (c (? . 12) q pict-convertible?)) q (48950 . 3)) ((c def c (c (? . 8) q gray)) q (40482 . 3)) ((c def c (c (? . 7) q naive-layered)) q (44760 . 7)) ((c def c (c (? . 0) q cc-find)) c (? . 6)) ((c def c (c (? . 0) q vl-append)) c (? . 13)) ((c def c (c (? . 0) q ltl-find)) c (? . 6)) ((c def c (c (? . 0) q argb-pixels->pict)) q (47659 . 4)) ((c def c (c (? . 0) q pict-width)) c (? . 11)) ((c def c (c (? . 0) q linestyle)) q (19396 . 7)) ((c def c (c (? . 2) q typeset-code)) q (34638 . 3)) ((c def c (c (? . 0) q hyperlinkize)) q (45752 . 3)) ((c def c (c (? . 0) q sequence-animations)) q (39375 . 3)) ((c def c (c (? . 0) q lt-superimpose)) c (? . 9)) ((c def c (c (? . 0) q make-pict)) c (? . 11)) ((c def c (c (? . 0) q pict-last)) c (? . 11)) ((c def c (c (? . 20) q shadow)) q (41036 . 13)) ((c def c (c (? . 0) q lift-bottom-relative-to-baseline)) q (21584 . 7)) ((c def c (c (? . 7) q binary-tidier)) q (45085 . 7)) ((c form c (c (? . 2) q define-exec-code/scale)) q (37795 . 3)) ((c def c (c (? . 0) q child-pict)) c (? . 3)) ((c def c (c (? . 0) q rb-find)) c (? . 6)) ((c def c (c (? . 0) q rotate)) q (18845 . 4)) ((c def c (c (? . 2) q current-code-line-sep)) q (35138 . 4)) ((c def c (c (? . 0) q pin-arrows-line)) c (? . 21)) ((c def c (c (? . 0) q fade-around-pict)) q (38896 . 5)) ((c def c (c (? . 0) q pict-descent)) c (? . 11)) ((c def c (c (? . 0) q rounded-rectangle)) c (? . 22)) ((c def c (c (? . 0) q child-sxy)) c (? . 3)) ((c def c (c (? . 0) q rbl-superimpose)) c (? . 9)) ((c def c (c (? . 0) q pin-arrow-line)) c (? . 21)) ((c def c (c (? . 20) q shadow-frame)) q (41589 . 27)) ((c def c (c (? . 0) q cellophane)) q (19871 . 4))))
+13008
+((3) 0 () 24 ((q lib "pict/main.rkt") (q lib "pict/color.rkt") (q lib "pict/code.rkt") (q 23082 . 61) (q 15468 . 31) (q 0 . 18) (q lib "pict/tree-layout.rkt") (q 14704 . 25) (q 455 . 10) (q lib "pict/balloon.rkt") (q 5025 . 21) (q 3274 . 37) (q lib "pict/conditional.rkt") (q lib "pict/face.rkt") (q 7782 . 13) (q 33058 . 13) (q lib "pict/convert.rkt") (q 5999 . 29) (q lib "pict/shadow.rkt") (q 8072 . 124) (q 2664 . 9) (q lib "pict/flash.rkt") (q 7618 . 7) (q 18301 . 5)) () (h ! (equal) ((c def c (c (? . 0) q unsafe-dc)) q (2003 . 7)) ((c def c (c (? . 0) q lift-bottom-relative-to-baseline)) q (21856 . 7)) ((c def c (c (? . 0) q color-series)) q (48177 . 17)) ((c def c (c (? . 0) q scale-color)) q (48046 . 4)) ((c def c (c (? . 1) q brown)) q (42276 . 3)) ((c def c (c (? . 0) q current-expected-text-scale)) q (50907 . 4)) ((c def c (c (? . 0) q filled-rounded-rectangle)) c (? . 17)) ((c def c (c (? . 6) q binary-tree-layout?)) q (46487 . 3)) ((c def c (c (? . 1) q green)) q (42060 . 3)) ((c def c (c (? . 0) q scale)) q (18084 . 8)) ((c def c (c (? . 0) q cb-superimpose)) c (? . 4)) ((c def c (c (? . 2) q current-literal-color)) q (37138 . 4)) ((c def c (c (? . 2) q mzscheme-const-list)) q (38243 . 2)) ((c def c (c (? . 0) q lc-find)) c (? . 3)) ((c def c (c (? . 0) q fast-end)) q (41553 . 3)) ((c def c (c (? . 0) q rectangle)) c (? . 10)) ((c def c (c (? . 1) q gray)) q (42330 . 3)) ((c def c (c (? . 0) q explain)) q (674 . 13)) ((c form c (c (? . 0) q scale/improve-new-text)) q (20697 . 3)) ((c def c (c (? . 0) q lbl-find)) c (? . 3)) ((c def c (c (? . 0) q translate)) q (19198 . 6)) ((c def c (c (? . 0) q pict-height)) c (? . 5)) ((c def c (c (? . 9) q balloon-enable-3d)) q (33614 . 4)) ((c def c (c (? . 0) q lt-superimpose)) c (? . 4)) ((c def c (c (? . 0) q fade-around-pict)) q (40532 . 9)) ((c def c (c (? . 0) q drop-below-ascent)) q (22508 . 4)) ((c def c (c (? . 0) q rbl-superimpose)) c (? . 4)) ((c def c (c (? . 0) q ht-append)) c (? . 7)) ((c def c (c (? . 0) q ghost)) q (19356 . 3)) ((c form c (c (? . 2) q define-code)) q (38743 . 3)) ((c def c (c (? . 2) q current-code-font)) q (36137 . 4)) ((c def c (c (? . 0) q flip-x)) c (? . 23)) ((c def c (c (? . 0) q inset)) q (21348 . 14)) ((c def c (c (? . 0) q child-syx)) c (? . 8)) ((c def c (c (? . 0) q blank)) q (2187 . 15)) ((c def c (c (? . 2) q pict->code-pict)) q (39619 . 4)) ((c def c (c (? . 0) q make-pict)) c (? . 5)) ((c def c (c (? . 0) q refocus)) q (22678 . 4)) ((c def c (c (? . 1) q black)) q (42222 . 3)) ((c def c (c (? . 0) q lb-superimpose)) c (? . 4)) ((c def c (c (? . 6) q hv-alternating)) q (47513 . 9)) ((c def c (c (? . 0) q hc-append)) c (? . 7)) ((c def c (c (? . 2) q code-colorize-quote-enabled)) q (38397 . 4)) ((c def c (c (? . 0) q slide-pict/center)) q (41051 . 7)) ((c def c (c (? . 0) q pict->argb-pixels)) q (49716 . 4)) ((c def c (c (? . 0) q struct:child)) c (? . 8)) ((c def c (c (? . 0) q text)) q (2477 . 6)) ((c def c (c (? . 9) q balloon-point-x)) c (? . 15)) ((c def c (c (? . 0) q lift-above-baseline)) q (22405 . 4)) ((c def c (c (? . 0) q filled-rectangle)) c (? . 10)) ((c def c (c (? . 0) q pict-draw)) c (? . 5)) ((c def c (c (? . 1) q cyan)) q (42437 . 3)) ((c def c (c (? . 9) q current-balloon-color)) q (33449 . 4)) ((c def c (c (? . 2) q current-keyword-list)) q (37809 . 4)) ((c def c (c (? . 0) q htl-append)) c (? . 7)) ((c def c (c (? . 0) q frame)) q (2926 . 9)) ((c def c (c (? . 0) q use-last)) q (22860 . 4)) ((c def c (c (? . 0) q file-icon)) q (26099 . 6)) ((c form c (c (? . 12) q pict-if)) q (44900 . 5)) ((c def c (c (? . 6) q naive-layered)) q (46608 . 9)) ((c def c (c (? . 0) q rb-superimpose)) c (? . 4)) ((c def c (c (? . 0) q ctl-superimpose)) c (? . 4)) ((c def c (c (? . 0) q ct-superimpose)) c (? . 4)) ((c def c (c (? . 0) q lt-find)) c (? . 3)) ((c def c (c (? . 0) q clip)) q (20255 . 3)) ((c def c (c (? . 0) q thermometer)) q (27482 . 20)) ((c def c (c (? . 0) q drop-top-relative-to-ascent)) q (22139 . 7)) ((c def c (c (? . 0) q draw-pict)) q (49126 . 6)) ((c def c (c (? . 0) q ltl-superimpose)) c (? . 4)) ((c def c (c (? . 2) q code-align)) q (37750 . 3)) ((c def c (c (? . 2) q code-pict-bottom-line-pict)) q (39532 . 3)) ((c def c (c (? . 13) q face*)) q (33910 . 30)) ((c def c (c (? . 2) q current-comment-color)) q (36653 . 4)) ((c def c (c (? . 1) q yellow)) q (42005 . 3)) ((c def c (c (? . 9) q wrap-balloon)) q (31314 . 14)) ((c def c (c (? . 1) q dark)) q (42606 . 3)) ((c def c (c (? . 1) q color/c)) q (42665 . 2)) ((c def c (c (? . 2) q current-literal-list)) q (38063 . 4)) ((c def c (c (? . 0) q rc-find)) c (? . 3)) ((c def c (c (? . 0) q pip-arrows-line)) c (? . 14)) ((c def c (c (? . 0) q bitmap)) q (7441 . 6)) ((c def c (c (? . 0) q make-pict-drawer)) q (49997 . 4)) ((c def c (c (? . 0) q disk)) c (? . 11)) ((c def c (c (? . 0) q argb-pixels->pict)) q (49880 . 4)) ((c def c (c (? . 0) q table)) q (17277 . 15)) ((c def c (c (? . 0) q pict)) c (? . 5)) ((c def c (c (? . 0) q dc)) q (1826 . 7)) ((c def c (c (? . 0) q reverse-animations)) q (41348 . 3)) ((c def c (c (? . 2) q code-transformer?)) q (39068 . 3)) ((c def c (c (? . 2) q current-code-line-sep)) q (36550 . 4)) ((c def c (c (? . 0) q standard-fish)) q (26273 . 13)) ((c def c (c (? . 2) q literal-color)) q (39473 . 2)) ((c def c (c (? . 0) q struct:pict)) c (? . 5)) ((c def c (c (? . 6) q tree-layout)) q (45474 . 4)) ((c def c (c (? . 21) q filled-flash)) q (35281 . 11)) ((c def c (c (? . 0) q pin-arrow-line)) c (? . 19)) ((c def c (c (? . 2) q keyword-color)) q (39360 . 2)) ((c def c (c (? . 0) q lbl-superimpose)) c (? . 4)) ((c def c (c (? . 2) q current-keyword-color)) q (36818 . 4)) ((c def c (c (? . 0) q cloud)) q (25787 . 8)) ((c def c (c (? . 2) q current-base-color)) q (37464 . 4)) ((c def c (c (? . 0) q child-sxy)) c (? . 8)) ((c def c (c (? . 0) q rtl-superimpose)) c (? . 4)) ((c def c (c (? . 2) q current-reader-forms)) q (37623 . 4)) ((c def c (c (? . 0) q ellipse)) c (? . 11)) ((c def c (c (? . 0) q colorize)) q (19821 . 5)) ((c def c (c (? . 0) q child?)) c (? . 8)) ((c def c (c (? . 0) q convert-bounds-padding)) q (48918 . 5)) ((c form c (c (? . 2) q define-exec-code)) q (39131 . 3)) ((c def c (c (? . 0) q fast-edges)) q (41632 . 3)) ((c def c (c (? . 2) q code-colorize-enabled)) q (38291 . 4)) ((c def c (c (? . 0) q hline)) c (? . 20)) ((c form c (c (? . 12) q pict-cond)) q (45030 . 5)) ((c def c (c (? . 0) q circle)) c (? . 11)) ((c def c (c (? . 0) q vc-append)) c (? . 7)) ((c def c (c (? . 2) q current-token-class->color)) q (39901 . 5)) ((c def c (c (? . 2) q racket/base-const-list)) q (38192 . 2)) ((c def c (c (? . 0) q pict-descent)) c (? . 5)) ((c def c (c (? . 0) q pict-ascent)) c (? . 5)) ((c def c (c (? . 0) q clip-descent)) q (21711 . 3)) ((c def c (c (? . 0) q pin-under)) q (16901 . 11)) ((c def c (c (? . 1) q orange)) q (41950 . 3)) ((c def c (c (? . 2) q get-current-code-font-size)) q (36381 . 4)) ((c def c (c (? . 0) q angel-wing)) q (27267 . 5)) ((c def c (c (? . 0) q arrowhead)) c (? . 22)) ((c def c (c (? . 0) q child-sy)) c (? . 8)) ((c def c (c (? . 6) q tree-edge?)) q (46552 . 3)) ((c def c (c (? . 0) q cbl-find)) c (? . 3)) ((c def c (c (? . 1) q red)) q (41898 . 3)) ((c def c (c (? . 0) q explain-child)) q (1197 . 15)) ((c def c (c (? . 0) q linestyle)) q (19523 . 7)) ((c def c (c (? . 9) q pin-balloon)) q (32389 . 11)) ((c form c (c (? . 12) q pict-case)) q (45158 . 5)) ((c def c (c (? . 0) q linewidth)) q (19422 . 4)) ((c def c (c (? . 16) q prop:pict-convertible)) q (51062 . 2)) ((c def c (c (? . 0) q rt-superimpose)) c (? . 4)) ((c def c (c (? . 0) q dc-for-text-size)) q (48781 . 4)) ((c def c (c (? . 2) q make-code-transformer)) q (38841 . 4)) ((c def c (c (? . 2) q codeblock-pict)) q (39726 . 5)) ((c def c (c (? . 0) q ct-find)) c (? . 3)) ((c def c (c (? . 13) q face)) q (33775 . 4)) ((c def c (c (? . 0) q desktop-machine)) q (27366 . 4)) ((c def c (c (? . 0) q pict-panbox)) c (? . 5)) ((c def c (c (? . 12) q hide)) q (45385 . 4)) ((c def c (c (? . 0) q bitmap-draft-mode)) q (14606 . 4)) ((c def c (c (? . 0) q text-style/c)) q (14573 . 2)) ((c def c (c (? . 0) q inset/clip)) q (20319 . 14)) ((c def c (c (? . 0) q pip-line)) c (? . 14)) ((c def c (c (? . 0) q child-pict)) c (? . 8)) ((c form c (c (? . 2) q define-exec-code/scale)) q (39207 . 3)) ((c def c (c (? . 0) q pict->bitmap)) q (49266 . 9)) ((c def c (c (? . 6) q tree-layout?)) q (46429 . 3)) ((c def c (c (? . 2) q current-const-list)) q (37938 . 4)) ((c def c (c (? . 0) q hyperlinkize)) q (47973 . 3)) ((c def c (c (? . 1) q light)) q (42546 . 3)) ((c def c (c (? . 9) q balloon-pict)) c (? . 15)) ((c def c (c (? . 0) q pin-over)) q (16534 . 11)) ((c def c (c (? . 0) q vr-append)) c (? . 7)) ((c def c (c (? . 0) q shear)) q (19066 . 5)) ((c def c (c (? . 0) q rtl-find)) c (? . 3)) ((c def c (c (? . 0) q cc-superimpose)) c (? . 4)) ((c def c (c (? . 0) q slide-pict)) q (40886 . 7)) ((c def c (c (? . 0) q fade-pict)) q (40113 . 11)) ((c def c (c (? . 9) q balloon-color)) q (33390 . 2)) ((c def c (c (? . 0) q fast-middle)) q (41713 . 3)) ((c form c (c (? . 2) q code)) q (36111 . 2)) ((c def c (c (? . 13) q default-face-color)) q (33712 . 2)) ((c def c (c (? . 0) q ltl-find)) c (? . 3)) ((c def c (c (? . 0) q cbl-superimpose)) c (? . 4)) ((c def c (c (? . 0) q pict?)) c (? . 5)) ((c def c (c (? . 18) q blur)) q (42698 . 5)) ((c def c (c (? . 0) q child-sx)) c (? . 8)) ((c def c (c (? . 0) q rt-find)) c (? . 3)) ((c def c (c (? . 0) q sequence-animations)) q (41223 . 3)) ((c def c (c (? . 9) q balloon)) q (32712 . 10)) ((c def c (c (? . 2) q comment-color)) q (39301 . 2)) ((c def c (c (? . 16) q pict-convert)) q (51234 . 3)) ((c def c (c (? . 0) q rbl-find)) c (? . 3)) ((c def c (c (? . 2) q current-id-color)) q (36983 . 4)) ((c def c (c (? . 1) q blue)) q (42114 . 3)) ((c def c (c (? . 0) q child-dx)) c (? . 8)) ((c def c (c (? . 0) q pict-path?)) q (25663 . 3)) ((c def c (c (? . 12) q show)) q (45296 . 4)) ((c def c (c (? . 0) q baseless)) q (22609 . 3)) ((c def c (c (? . 0) q cellophane)) q (19998 . 7)) ((c def c (c (? . 0) q black-and-white)) q (20816 . 4)) ((c def c (c (? . 0) q rounded-rectangle)) c (? . 17)) ((c def c (c (? . 18) q shadow-frame)) q (43437 . 27)) ((c def c (c (? . 0) q rotate)) q (18972 . 4)) ((c def c (c (? . 6) q binary-tidier)) q (47057 . 9)) ((c def c (c (? . 0) q lb-find)) c (? . 3)) ((c def c (c (? . 0) q pin-arrows-line)) c (? . 19)) ((c def c (c (? . 0) q vline)) c (? . 20)) ((c def c (c (? . 21) q outline-flash)) q (35663 . 11)) ((c def c (c (? . 18) q shadow)) q (42884 . 13)) ((c def c (c (? . 2) q code-italic-underscore-enabled)) q (38515 . 4)) ((c def c (c (? . 16) q pict-convertible?)) q (51171 . 3)) ((c def c (c (? . 9) q balloon?)) c (? . 15)) ((c def c (c (? . 0) q arrow)) c (? . 22)) ((c def c (c (? . 1) q magenta)) q (42490 . 3)) ((c def c (c (? . 0) q fast-start)) q (41472 . 3)) ((c def c (c (? . 0) q panorama)) q (22791 . 3)) ((c def c (c (? . 2) q current-const-color)) q (37303 . 4)) ((c def c (c (? . 0) q scale-to-fit)) q (18425 . 14)) ((c def c (c (? . 0) q show-pict)) q (50117 . 15)) ((c def c (c (? . 0) q pict-width)) c (? . 5)) ((c def c (c (? . 0) q clip-ascent)) q (21784 . 3)) ((c def c (c (? . 0) q hb-append)) c (? . 7)) ((c def c (c (? . 0) q child)) c (? . 8)) ((c def c (c (? . 9) q make-balloon)) c (? . 15)) ((c def c (c (? . 2) q id-color)) q (39419 . 2)) ((c def c (c (? . 0) q flip-y)) c (? . 23)) ((c def c (c (? . 0) q rc-superimpose)) c (? . 4)) ((c def c (c (? . 0) q freeze)) q (20910 . 10)) ((c def c (c (? . 0) q standard-cat)) q (28547 . 53)) ((c def c (c (? . 0) q cb-find)) c (? . 3)) ((c def c (c (? . 0) q pin-line)) c (? . 19)) ((c def c (c (? . 0) q jack-o-lantern)) q (26867 . 9)) ((c def c (c (? . 0) q cc-find)) c (? . 3)) ((c def c (c (? . 9) q balloon-point-y)) c (? . 15)) ((c def c (c (? . 0) q ctl-find)) c (? . 3)) ((c def c (c (? . 0) q pict-children)) c (? . 5)) ((c def c (c (? . 1) q purple)) q (42167 . 3)) ((c def c (c (? . 9) q pip-wrap-balloon)) q (31841 . 14)) ((c def c (c (? . 0) q pict-last)) c (? . 5)) ((c def c (c (? . 1) q white)) q (42383 . 3)) ((c def c (c (? . 0) q lc-superimpose)) c (? . 4)) ((c def c (c (? . 0) q launder)) q (25719 . 3)) ((c def c (c (? . 6) q tree-edge)) q (45643 . 15)) ((c def c (c (? . 2) q current-code-tt)) q (36250 . 4)) ((c def c (c (? . 0) q pip-arrow-line)) c (? . 14)) ((c def c (c (? . 0) q use-last*)) q (22967 . 4)) ((c def c (c (? . 16) q prop:pict-convertible?)) q (51116 . 2)) ((c def c (c (? . 0) q rb-find)) c (? . 3)) ((c def c (c (? . 0) q split-phase)) q (41795 . 3)) ((c def c (c (? . 2) q prop:code-transformer)) q (39014 . 2)) ((c def c (c (? . 2) q typeset-code)) q (36050 . 3)) ((c def c (c (? . 0) q filled-ellipse)) c (? . 11)) ((c def c (c (? . 0) q child-dy)) c (? . 8)) ((c def c (c (? . 0) q vl-append)) c (? . 7)) ((c def c (c (? . 0) q hbl-append)) c (? . 7)) ((c def c (c (? . 0) q make-child)) c (? . 8)) ((c def c (c (? . 2) q code-scripts-enabled)) q (38639 . 4))))
 struct
 (struct pict (draw
               width
@@ -251,7 +251,7 @@ procedure
   end-pull : real? = 1/4
   line-width : (or/c #f real?) = #f
   color : (or/c #f string? (is-a?/c color%)) = #f
-  alpha : (real-in 0.0 1.0) = #f
+  alpha : (real-in 0.0 1.0) = 1.0
   style : (or/c 'transparent 'solid 'xor 'hilite        = #f
                 'dot 'long-dash 'short-dash 'dot-dash
                 'xor-dot 'xor-long-dash 'xor-short-dash
@@ -292,7 +292,7 @@ procedure
   end-pull : real? = 1/4
   line-width : (or/c #f real?) = #f
   color : (or/c #f string? (is-a?/c color%)) = #f
-  alpha : (real-in 0.0 1.0) = #f
+  alpha : (real-in 0.0 1.0) = 1.0
   style : (or/c 'transparent 'solid 'xor 'hilite        = #f
                 'dot 'long-dash 'short-dash 'dot-dash
                 'xor-dot 'xor-long-dash 'xor-short-dash
@@ -335,7 +335,7 @@ procedure
   end-pull : real? = 1/4
   line-width : (or/c #f real?) = #f
   color : (or/c #f string? (is-a?/c color%)) = #f
-  alpha : (real-in 0.0 1.0) = #f
+  alpha : (real-in 0.0 1.0) = 1.0
   style : (or/c 'transparent 'solid 'xor 'hilite        = #f
                 'dot 'long-dash 'short-dash 'dot-dash
                 'xor-dot 'xor-long-dash 'xor-short-dash
@@ -454,6 +454,11 @@ procedure
   w-factor : real?
   h-factor : real?
 procedure
+(flip-x pict) -> pict?
+  pict : pict-convertible?
+(flip-y pict) -> pict?
+  pict : pict-convertible?
+procedure
 (scale-to-fit pict size-pict [#:mode mode]) -> pict?
   pict : pict-convertible?
   size-pict : pict-convertible?
@@ -502,9 +507,12 @@ procedure
   color : (or/c string? (is-a?/c color%)
                 (list/c byte? byte? byte?))
 procedure
-(cellophane pict opacity) -> pict?
+(cellophane  pict                          
+             opacity                       
+            [#:composite? composite?]) -> pict?
   pict : pict-convertible?
   opacity : (real-in 0 1)
+  composite? : any/c = #t
 procedure
 (clip pict) -> pict
   pict : pict-convertible?
@@ -600,51 +608,66 @@ procedure
   pict : pict-convertible?
   sub-pict : pict-convertible?
 procedure
-(lt-find pict find) -> real? real?
+(lt-find pict find [#:nth nth]) -> real? real?
   pict : pict-convertible?
   find : pict-path?
-(ltl-find pict find) -> real? real?
+  nth : (or/c exact-nonnegative-integer? 'unique) = 0
+(ltl-find pict find [#:nth nth]) -> real? real?
   pict : pict-convertible?
   find : pict-path?
-(lc-find pict find) -> real? real?
+  nth : (or/c exact-nonnegative-integer? 'unique) = 0
+(lc-find pict find [#:nth nth]) -> real? real?
   pict : pict-convertible?
   find : pict-path?
-(lbl-find pict find) -> real? real?
+  nth : (or/c exact-nonnegative-integer? 'unique) = 0
+(lbl-find pict find [#:nth nth]) -> real? real?
   pict : pict-convertible?
   find : pict-path?
-(lb-find pict find) -> real? real?
+  nth : (or/c exact-nonnegative-integer? 'unique) = 0
+(lb-find pict find [#:nth nth]) -> real? real?
   pict : pict-convertible?
   find : pict-path?
-(ct-find pict find) -> real? real?
+  nth : (or/c exact-nonnegative-integer? 'unique) = 0
+(ct-find pict find [#:nth nth]) -> real? real?
   pict : pict-convertible?
   find : pict-path?
-(ctl-find pict find) -> real? real?
+  nth : (or/c exact-nonnegative-integer? 'unique) = 0
+(ctl-find pict find [#:nth nth]) -> real? real?
   pict : pict-convertible?
   find : pict-path?
-(cc-find pict find) -> real? real?
+  nth : (or/c exact-nonnegative-integer? 'unique) = 0
+(cc-find pict find [#:nth nth]) -> real? real?
   pict : pict-convertible?
   find : pict-path?
-(cbl-find pict find) -> real? real?
+  nth : (or/c exact-nonnegative-integer? 'unique) = 0
+(cbl-find pict find [#:nth nth]) -> real? real?
   pict : pict-convertible?
   find : pict-path?
-(cb-find pict find) -> real? real?
+  nth : (or/c exact-nonnegative-integer? 'unique) = 0
+(cb-find pict find [#:nth nth]) -> real? real?
   pict : pict-convertible?
   find : pict-path?
-(rt-find pict find) -> real? real?
+  nth : (or/c exact-nonnegative-integer? 'unique) = 0
+(rt-find pict find [#:nth nth]) -> real? real?
   pict : pict-convertible?
   find : pict-path?
-(rtl-find pict find) -> real? real?
+  nth : (or/c exact-nonnegative-integer? 'unique) = 0
+(rtl-find pict find [#:nth nth]) -> real? real?
   pict : pict-convertible?
   find : pict-path?
-(rc-find pict find) -> real? real?
+  nth : (or/c exact-nonnegative-integer? 'unique) = 0
+(rc-find pict find [#:nth nth]) -> real? real?
   pict : pict-convertible?
   find : pict-path?
-(rbl-find pict find) -> real? real?
+  nth : (or/c exact-nonnegative-integer? 'unique) = 0
+(rbl-find pict find [#:nth nth]) -> real? real?
   pict : pict-convertible?
   find : pict-path?
-(rb-find pict find) -> real? real?
+  nth : (or/c exact-nonnegative-integer? 'unique) = 0
+(rb-find pict find [#:nth nth]) -> real? real?
   pict : pict-convertible?
   find : pict-path?
+  nth : (or/c exact-nonnegative-integer? 'unique) = 0
 procedure
 (pict-path? v) -> boolean?
   v : any/c
@@ -1027,16 +1050,25 @@ parameter
 (current-token-class->color to-color) -> void?
   to-color : (-> symbol? (or/c string? (is-a?/c color%)))
 procedure
-(fade-pict n p1 p2 [#:combine combine]) -> pict?
+(fade-pict  n                             
+            p1                            
+            p2                            
+           [#:combine combine             
+            #:composite? composite?]) -> pict?
   n : (real-in 0.0 1.0)
   p1 : pict?
   p2 : pict?
   combine : (pict? pict? . -> . pict?) = cc-superimpose
+  composite? : any/c = #t
 procedure
-(fade-around-pict n p1 make-p2) -> pict?
+(fade-around-pict  n                             
+                   p1                            
+                   make-p2                       
+                  [#:composite? composite?]) -> pict?
   n : (real-in 0.0 1.0)
   p1 : pict?
   make-p2 : (pict? . -> . pict?)
+  composite? : any/c = #t
 procedure
 (slide-pict base p p-from p-to n) -> pict?
   base : pict?
@@ -1215,24 +1247,30 @@ procedure
 procedure
 (naive-layered  tree-layout                 
                [#:x-spacing x-spacing       
-                #:y-spacing y-spacing]) -> pict?
+                #:y-spacing y-spacing       
+                #:transform transform]) -> pict?
   tree-layout : tree-layout?
   x-spacing : (or/c (and/c real? positive?) #f) = #f
   y-spacing : (or/c (and/c real? positive?) #f) = #f
+  transform : (-> real? real? (values real? real?)) = values
 procedure
 (binary-tidier  tree-layout                 
                [#:x-spacing x-spacing       
-                #:y-spacing y-spacing]) -> pict?
+                #:y-spacing y-spacing       
+                #:transform transform]) -> pict?
   tree-layout : binary-tree-layout?
   x-spacing : (or/c (and/c real? positive?) #f) = #f
   y-spacing : (or/c (and/c real? positive?) #f) = #f
+  transform : (-> real? real? (values real? real?)) = values
 procedure
 (hv-alternating  tree-layout                 
                 [#:x-spacing x-spacing       
-                 #:y-spacing y-spacing]) -> pict?
+                 #:y-spacing y-spacing       
+                 #:transform transform]) -> pict?
   tree-layout : binary-tree-layout?
   x-spacing : (or/c (and/c real? positive?) #f) = #f
   y-spacing : (or/c (and/c real? positive?) #f) = #f
+  transform : (-> real? real? (values real? real?)) = values
 procedure
 (hyperlinkize pict) -> pict?
   pict : pict-convertible?

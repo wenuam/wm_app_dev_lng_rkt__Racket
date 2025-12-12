@@ -1,5 +1,5 @@
-25439
-((3) 0 () 13 ((q lib "plot/main.rkt") (q lib "plot/utils.rkt") (q 99277 . 4) (q 99143 . 5) (q 99562 . 5) (q 91331 . 5) (q lib "plot/compat.rkt") (q 105795 . 5) (q 106240 . 7) (q lib "plot/bitmap.rkt") (q lib "plot/snip.rkt") (q lib "plot/pict.rkt") (c (? . 10) q 2d-plot-snip%)) () (h ! (equal) ((c def c (c (? . 0) q invisible-rect3d)) q (87978 . 13)) ((c def c (c (? . 0) q line-width)) q (114513 . 5)) ((c def c (c (? . 0) q vector-field-line-width)) q (117692 . 5)) ((c def c (c (? . 0) q pre-tick-value)) c (? . 3)) ((c def c (c (? . 0) q uk-currency-formats)) q (97483 . 3)) ((c def c (c (? . 1) q clamp-real)) q (106046 . 4)) ((c def c (c (? . 0) q plot-y-far-tick-label-anchor)) q (111652 . 5)) ((c def c (c (? . 0) q log-ticks)) q (93109 . 7)) ((c def c (c (? . 0) q error-bar-width)) q (119077 . 5)) ((c def c (c (? . 0) q plot)) q (0 . 31)) ((c def c (c (? . 0) q inverse-label)) q (48934 . 32)) ((c def c (c (? . 0) q candlestick-alpha)) q (120355 . 5)) ((c def c (c (? . 0) q point-color)) q (116639 . 5)) ((c def c (c (? . 0) q plot-x-axis?)) q (112280 . 5)) ((c def c (c (? . 0) q bit/byte-ticks-format)) q (97854 . 5)) ((c def c (c (? . 0) q bit/byte-ticks)) q (98055 . 7)) ((c def c (c (? . 0) q default-contour-fill-colors)) q (120962 . 5)) ((c def c (c (? . 0) q isoline)) q (31042 . 25)) ((c def c (c (? . 0) q rectangle-line-style)) q (123991 . 5)) ((c def c (c (? . 0) q plot-foreground-alpha)) q (109484 . 5)) ((c def c (c (? . 0) q polar-axes-labels?)) q (126849 . 5)) ((c def c (c (? . 0) q point-label)) q (43803 . 29)) ((c def c (c (? . 1) q anchor/c)) q (129898 . 6)) ((c def c (c (? . 0) q discrete-histogram-skip)) q (124394 . 5)) ((c def c (c (? . 0) q arrow-head-angle)) q (118956 . 5)) ((c def c (c (? . 0) q interval-line2-style)) q (115720 . 5)) ((c def c (c (? . 1) q plot-file-format/c)) q (133178 . 3)) ((c def c (c (? . 1) q ivl?)) c (? . 7)) ((c def c (c (? . 0) q tick-label)) c (? . 2)) ((c def c (c (? . 1) q seconds->plot-time)) q (106548 . 3)) ((c def c (c (? . 0) q y-axis-ticks?)) q (125834 . 5)) ((c def c (c (? . 0) q linear-scale)) q (100041 . 4)) ((c def c (c (? . 1) q kde)) q (102428 . 7)) ((c def c (c (? . 0) q surface-alpha)) q (127734 . 5)) ((c def c (c (? . 0) q vector-field-scale)) q (117965 . 6)) ((c def c (c (? . 0) q plot-x-far-axis?)) q (112589 . 5)) ((c def c (c (? . 0) q plot-y-label)) q (107852 . 5)) ((c def c (c (? . 1) q plot-pen-style/c)) q (130883 . 5)) ((c def c (c (? . 0) q error-bars)) q (9669 . 23)) ((c def c (c (? . 0) q isosurfaces3d)) q (77903 . 42)) ((c def c (c (? . 0) q isoline3d)) q (71168 . 29)) ((c def c (c (? . 0) q line-style)) q (114613 . 5)) ((c def c (c (? . 1) q bounds->intervals)) q (105965 . 3)) ((c def c (c (? . 0) q label-angle)) q (116967 . 5)) ((c def c (c (? . 0) q vector-field-color)) q (117570 . 5)) ((c def c (c (? . 1) q vrational?)) q (105727 . 3)) ((c def c (c (? . 0) q candlesticks)) q (10757 . 23)) ((c def c (c (? . 0) q contour-colors)) q (121558 . 5)) ((c def c (c (? . 0) q arrows-alpha)) q (118645 . 5)) ((c def c (c (? . 0) q plot-snip)) q (3364 . 3)) ((c def c (c (? . 0) q tick?)) c (? . 2)) ((c def c (c (? . 0) q error-bar-line-style)) q (119431 . 5)) ((c def c (c (? . 0) q interval-line1-style)) q (115335 . 5)) ((c def c (c (? . 1) q digits-for-range)) q (100146 . 9)) ((c def c (c (? . 0) q plot3d-snip)) q (3487 . 3)) ((c def c (c (? . 0) q date-ticks)) q (93685 . 5)) ((c def c (c (? . 1) q plot-brush-styles/c)) q (134022 . 4)) ((c def c (c (? . 0) q point-z-jitter)) q (116525 . 5)) ((c def c (c (? . 0) q point-pict)) q (45355 . 19)) ((c def c (c (? . 6) q plot3d)) q (137516 . 39)) ((c def c (c (? . 1) q plot-time-day)) c (? . 8)) ((c def c (c (? . 0) q contour-alphas)) q (122074 . 5)) ((c def c (c (? . 0) q discrete-histogram3d)) q (81462 . 41)) ((c def c (c (? . 1) q labels/c)) q (134322 . 4)) ((c def c (c (? . 0) q plot-y-transform)) q (88573 . 5)) ((c def c (c (? . 0) q polygons3d)) q (69779 . 29)) ((c def c (c (? . 0) q contour-samples)) q (121198 . 5)) ((c def c (c (? . 0) q cbrt-transform)) q (89155 . 2)) ((c def c (c (? . 0) q y-axis-far?)) q (126262 . 5)) ((c def c (c (? . 0) q plot3d-specular-light?)) q (109121 . 5)) ((c def c (c (? . 0) q invertible-function-g)) c (? . 4)) ((c def c (c (? . 1) q datetime->real)) q (106117 . 3)) ((c def c (c (? . 0) q error-bar-line-width)) q (119303 . 5)) ((c def c (c (? . 0) q plot-z-far-ticks)) q (90604 . 5)) ((c def c (c (? . 0) q x-axis-labels?)) q (125941 . 5)) ((c def c (c (? . 0) q currency-ticks-formats)) q (96943 . 5)) ((c def c (c (? . 0) q ticks-layout)) c (? . 5)) ((c def c (c (? . 0) q arrows3d)) q (62958 . 32)) ((c def c (c (? . 0) q default-contour-colors)) q (120748 . 5)) ((c def c (c (? . 0) q pre-tick-major?)) c (? . 3)) ((c meth c (c (? . 12) q set-overlay-renderers)) q (57074 . 3)) ((c def c (c (? . 0) q isosurface-levels)) q (128297 . 6)) ((c def c (c (? . 0) q point-size)) q (116085 . 5)) ((c def c (c (? . 0) q plot-decorations?)) q (113872 . 5)) ((c def c (c (? . 0) q invertible-function-f)) c (? . 4)) ((c def c (c (? . 0) q plot/dc)) q (5246 . 15)) ((c def c (c (? . 0) q struct:ticks)) c (? . 5)) ((c def c (c (? . 0) q parametric3d)) q (61618 . 31)) ((c def c (c (? . 0) q ticks?)) c (? . 5)) ((c def c (c (? . 0) q pre-tick?)) c (? . 3)) ((c def c (c (? . 1) q treeof)) q (129817 . 3)) ((c def c (c (? . 0) q point-y-jitter)) q (116411 . 5)) ((c def c (c (? . 0) q interval-color)) q (114844 . 5)) ((c def c (c (? . 0) q polar-label)) q (54197 . 31)) ((c def c (c (? . 6) q line)) q (139319 . 17)) ((c def c (c (? . 0) q eu-currency-scales)) q (97297 . 2)) ((c def c (c (? . 1) q ivl-min)) c (? . 7)) ((c def c (c (? . 0) q candlestick-up-color)) q (119816 . 5)) ((c def c (c (? . 0) q point-x-jitter)) q (116297 . 5)) ((c def c (c (? . 0) q linear-ticks-layout)) q (91748 . 10)) ((c def c (c (? . 0) q contour-intervals)) q (33276 . 36)) ((c def c (c (? . 0) q invertible-inverse)) q (99950 . 3)) ((c def c (c (? . 0) q plot-y-axis?)) q (112383 . 5)) ((c def c (c (? . 1) q plot-time-second)) c (? . 8)) ((c def c (c (? . 0) q surface-line-style)) q (127591 . 5)) ((c def c (c (? . 0) q y-axis-alpha)) q (126477 . 5)) ((c def c (c (? . 0) q contour-ticks)) q (90736 . 11)) ((c def c (c (? . 0) q polar-axes-alpha)) q (126968 . 5)) ((c def c (c (? . 0) q fraction-ticks)) q (98612 . 5)) ((c def c (c (? . 0) q plot-font-face)) q (109859 . 5)) ((c def c (c (? . 0) q plot-deprecation-warnings?)) q (106614 . 5)) ((c def c (c (? . 6) q derivative)) q (141959 . 4)) ((c def c (c (? . 0) q plot-y-far-tick-label-angle)) q (112154 . 5)) ((c def c (c (? . 0) q surface-style)) q (127206 . 5)) ((c def c (c (? . 0) q surface-line-color)) q (127335 . 5)) ((c def c (c (? . 0) q candlestick-line-width)) q (120072 . 5)) ((c def c (c (? . 0) q x-axis)) q (41756 . 11)) ((c def c (c (? . 0) q contour-interval-colors)) q (122223 . 5)) ((c def c (c (? . 1) q v*)) q (104818 . 4)) ((c def c (c (? . 0) q plot-foreground)) q (109252 . 5)) ((c def c (c (? . 1) q plot-colors/c)) q (133583 . 4)) ((c def c (c (? . 1) q vcross2)) q (105239 . 4)) ((c def c (c (? . 1) q vcenter)) q (105641 . 3)) ((c def c (c (? . 0) q axis-transform-append)) q (89385 . 5)) ((c def c (c (? . 1) q plot-pen-styles/c)) q (133869 . 4)) ((c def c (c (? . 0) q lines-interval)) q (25182 . 33)) ((c def c (c (? . 0) q discrete-histogram)) q (37750 . 36)) ((c def c (c (? . 0) q surface3d)) q (64630 . 31)) ((c def c (c (? . 1) q real->string/trunc)) q (100853 . 4)) ((c def c (c (? . 0) q ticks-format)) c (? . 5)) ((c def c (c (? . 0) q parametric-surface3d)) q (67548 . 43)) ((c def c (c (? . 0) q label-anchor)) q (116859 . 5)) ((c def c (c (? . 1) q real->decimal-string*)) q (100944 . 7)) ((c def c (c (? . 0) q contour-levels)) q (121351 . 6)) ((c def c (c (? . 6) q surface)) q (141473 . 10)) ((c def c (c (? . 0) q plot-legend-anchor)) q (110560 . 5)) ((c def c (c (? . 0) q inverse)) q (13609 . 23)) ((c def c (c (? . 0) q fraction-ticks-format)) q (98349 . 5)) ((c def c (c (? . 0) q plot-tick-size)) q (111139 . 5)) ((c def c (c (? . 0) q us-currency-scales)) q (97141 . 2)) ((c def c (c (? . 0) q plot-title)) q (107600 . 5)) ((c def c (c (? . 0) q stacked-histogram-line-colors)) q (125015 . 5)) ((c def c (c (? . 0) q interval-line2-color)) q (115474 . 5)) ((c def c (c (? . 6) q points)) q (139070 . 6)) ((c def c (c (? . 0) q uk-currency-scales)) q (97218 . 2)) ((c def c (c (? . 0) q shade)) q (135733 . 6)) ((c def c (c (? . 0) q plot3d-bitmap)) q (5119 . 3)) ((c def c (c (? . 1) q renderer2d?)) q (129621 . 3)) ((c def c (c (? . 0) q surface-color)) q (127094 . 5)) ((c def c (c (? . 1) q nonlinear-seq)) q (101975 . 13)) ((c def c (c (? . 0) q polar)) q (16541 . 27)) ((c def c (c (? . 0) q plot-z-tick-labels?)) q (113156 . 5)) ((c def c (c (? . 0) q interval-line1-width)) q (115215 . 5)) ((c def c (c (? . 0) q error-bar-color)) q (119187 . 5)) ((c def c (c (? . 0) q axis-transform-compose)) q (89651 . 4)) ((c def c (c (? . 0) q y-ticks)) q (87533 . 4)) ((c def c (c (? . 0) q density)) q (17617 . 27)) ((c def c (c (? . 0) q polar-interval)) q (29038 . 39)) ((c def c (c (? . 0) q area-histogram)) q (36298 . 29)) ((c def c (c (? . 0) q plot-x-tick-label-anchor)) q (111246 . 5)) ((c def c (c (? . 0) q polar3d)) q (66102 . 31)) ((c def c (c (? . 0) q plot-x-far-tick-labels?)) q (113273 . 4)) ((c def c (c (? . 0) q hand-drawn-transform)) q (89197 . 3)) ((c def c (c (? . 0) q currency-ticks-scales)) q (96786 . 5)) ((c def c (c (? . 1) q vcross)) q (105089 . 4)) ((c def c (c (? . 0) q plot-z-label)) q (107983 . 5)) ((c def c (c (? . 0) q plot3d-diffuse-light?)) q (108994 . 5)) ((c def c (c (? . 0) q isosurface-line-styles)) q (129269 . 5)) ((c def c (c (? . 0) q make-pre-tick)) c (? . 3)) ((c def c (c (? . 0) q plot-y-far-ticks)) q (90361 . 5)) ((c def c (c (? . 1) q known-point-symbols)) q (131530 . 22)) ((c def c (c (? . 1) q v-)) q (104643 . 4)) ((c def c (c (? . 0) q stacked-histogram3d)) q (83620 . 45)) ((c def c (c (? . 0) q plot-legend-layout)) q (110848 . 6)) ((c def c (c (? . 0) q plot3d)) q (1442 . 41)) ((c def c (c (? . 0) q stretch-transform)) q (88944 . 5)) ((c def c (c (? . 0) q stacked-histogram-line-widths)) q (125214 . 5)) ((c def c (c (? . 9) q plot3d)) q (6878 . 3)) ((c def c (c (? . 0) q plot-y-far-label)) q (108241 . 5)) ((c def c (c (? . 0) q vector-field3d-samples)) q (117426 . 5)) ((c def c (c (? . 0) q plot-legend-font-face)) q (110258 . 5)) ((c def c (c (? . 1) q point-sym/c)) q (131420 . 3)) ((c def c (c (? . 1) q plot-time-minute)) c (? . 8)) ((c def c (c (? . 6) q contour)) q (140717 . 13)) ((c def c (c (? . 0) q plot-z-far-label)) q (108374 . 5)) ((c def c (c (? . 0) q rectangle-line-color)) q (123595 . 5)) ((c def c (c (? . 0) q stacked-histogram-alphas)) q (125578 . 5)) ((c def c (c (? . 0) q struct:invertible-function)) c (? . 4)) ((c def c (c (? . 0) q date-ticks-layout)) q (93418 . 3)) ((c def c (c (? . 0) q time-ticks-format)) q (94936 . 3)) ((c def c (c (? . 1) q ->color)) q (103334 . 3)) ((c def c (c (? . 0) q plot-x-transform)) q (88428 . 5)) ((c def c (c (? . 0) q x-ticks)) q (87419 . 4)) ((c def c (c (? . 0) q animated-samples)) q (113743 . 3)) ((c def c (c (? . 1) q pen-widths/c)) q (133728 . 4)) ((c def c (c (? . 1) q plot-time->seconds)) q (106482 . 3)) ((c def c (c (? . 0) q vector-field3d)) q (58995 . 31)) ((c def c (c (? . 1) q plot-color/c)) q (130814 . 2)) ((c def c (c (? . 0) q plot-r-ticks)) q (91220 . 5)) ((c def c (c (? . 0) q axis-transform-bound)) q (89528 . 5)) ((c def c (c (? . 6) q error-bars)) q (140022 . 5)) ((c def c (c (? . 0) q vector-field-line-style)) q (117820 . 5)) ((c def c (c (? . 1) q make-plot-time)) c (? . 8)) ((c def c (c (? . 0) q rectangle3d-line-width)) q (123857 . 5)) ((c def c (c (? . 0) q function-label)) q (46329 . 32)) ((c def c (c (? . 0) q color-field-samples)) q (120483 . 5)) ((c def c (c (? . 0) q line-samples)) q (114259 . 5)) ((c def c (c (? . 0) q plot-y-far-tick-labels?)) q (113390 . 4)) ((c def c (c (? . 1) q v+)) q (104539 . 4)) ((c def c (c (? . 0) q plot-z-transform)) q (88718 . 5)) ((c def c (c (? . 0) q parametric)) q (15403 . 27)) ((c def c (c (? . 1) q linear-seq*)) q (101658 . 9)) ((c def c (c (? . 0) q plot-y-ticks)) q (90250 . 5)) ((c def c (c (? . 0) q plot-x-far-ticks)) q (90118 . 5)) ((c def c (c (? . 0) q invertible-function?)) c (? . 4)) ((c def c (c (? . 0) q ticks-mimic)) q (98853 . 3)) ((c def c (c (? . 0) q log-transform)) q (88903 . 2)) ((c def c (c (? . 0) q plot-height)) q (107004 . 5)) ((c def c (c (? . 0) q interval-style)) q (114958 . 5)) ((c def c (c (? . 0) q default-isosurface-colors)) q (127852 . 5)) ((c def c (c (? . 0) q polar-axes)) q (43267 . 9)) ((c def c (c (? . 0) q isosurface-line-widths)) q (129086 . 5)) ((c def c (c (? . 0) q plot-x-tick-label-angle)) q (111792 . 5)) ((c def c (c (? . 0) q invisible-rect)) q (87761 . 6)) ((c def c (c (? . 0) q polar-axes-number)) q (126593 . 5)) ((c def c (c (? . 0) q plot-z-axis?)) q (112486 . 5)) ((c def c (c (? . 0) q plot3d-angle)) q (108658 . 5)) ((c def c (c (? . 1) q ->plot-label)) q (100750 . 4)) ((c def c (c (? . 0) q isosurface3d)) q (76311 . 33)) ((c def c (c (? . 0) q parametric-pict)) q (53140 . 22)) ((c def c (c (? . 0) q polar-pict)) q (55831 . 21)) ((c def c (c (? . 0) q no-ticks)) q (97782 . 2)) ((c def c (c (? . 0) q plot-bitmap)) q (5000 . 3)) ((c def c (c (? . 0) q time-ticks-layout)) q (94800 . 3)) ((c def c (c (? . 1) q color-seq*)) q (103013 . 10)) ((c def c (c (? . 6) q mix)) q (141819 . 3)) ((c def c (c (? . 1) q linear-seq)) q (101298 . 11)) ((c def c (c (? . 1) q ceiling-log/base)) q (104208 . 4)) ((c def c (c (? . 0) q rectangle-style)) q (123462 . 5)) ((c def c (c (? . 0) q interval-line2-width)) q (115600 . 5)) ((c def c (c (? . 0) q ticks)) c (? . 5)) ((c def c (c (? . 0) q apply-axis-transform)) q (89864 . 5)) ((c def c (c (? . 0) q axis-transform/c)) q (89280 . 3)) ((c def c (c (? . 0) q point-sym)) q (115981 . 5)) ((c def c (c (? . 1) q floor-log/base)) q (104327 . 4)) ((c def c (c (? . 0) q discrete-histogram-gap)) q (124260 . 5)) ((c def c (c (? . 0) q point-label3d)) q (85927 . 30)) ((c def c (c (? . 0) q 24h-descending-date-ticks-formats)) q (94080 . 18)) ((c def c (c (? . 0) q lines)) q (14566 . 21)) ((c def c (c (? . 0) q plot-new-window?)) q (106751 . 5)) ((c def c (c (? . 0) q lines3d)) q (60599 . 25)) ((c def c (c (? . 0) q ticks-layout/c)) q (99384 . 2)) ((c def c (c (? . 0) q time-ticks-formats)) q (95294 . 5)) ((c def c (c (? . 0) q plot-y-tick-labels?)) q (113039 . 5)) ((c def c (c (? . 0) q make-ticks)) c (? . 5)) ((c def c (c (? . 1) q polar->cartesian)) q (103976 . 4)) ((c def c (c (? . 0) q plot-font-size)) q (109752 . 5)) ((c def c (c (? . 0) q isosurface-styles)) q (128696 . 5)) ((c def c (c (? . 0) q x-axis-ticks?)) q (125727 . 5)) ((c def c (c (? . 0) q stacked-histogram-styles)) q (124840 . 5)) ((c def c (c (? . 1) q integer->superscript)) q (101224 . 3)) ((c def c (c (? . 1) q ->pen-color)) q (103410 . 3)) ((c def c (c (? . 0) q contour-interval-styles)) q (122421 . 6)) ((c def c (c (? . 0) q surface-line-width)) q (127465 . 5)) ((c def c (c (? . 0) q contour-interval-line-colors)) q (122778 . 5)) ((c def c (c (? . 0) q discrete-histogram-invert?)) q (124518 . 5)) ((c def c (c (? . 1) q color/c)) q (130678 . 5)) ((c def c (c (? . 0) q isosurface-alphas)) q (129464 . 5)) ((c def c (c (? . 1) q maybe-function/c)) q (133284 . 5)) ((c def c (c (? . 0) q vector-field-samples)) q (117285 . 5)) ((c def c (c (? . 0) q 12h-descending-date-ticks-formats)) q (94428 . 18)) ((c def c (c (? . 0) q z-ticks)) q (87647 . 4)) ((c def c (c (? . 0) q invertible-compose)) q (99821 . 4)) ((c def c (c (? . 1) q color-map-names)) q (103720 . 2)) ((c def c (c (? . 1) q ivl)) c (? . 7)) ((c def c (c (? . 0) q contour-styles)) q (121892 . 5)) ((c def c (c (? . 0) q points3d)) q (57387 . 35)) ((c def c (c (? . 0) q plot-y-far-axis?)) q (112700 . 5)) ((c def c (c (? . 1) q vmag^2)) q (105444 . 3)) ((c def c (c (? . 0) q y-axis-labels?)) q (126052 . 5)) ((c def c (c (? . 0) q rectangles)) q (35077 . 25)) ((c def c (c (? . 0) q line-color)) q (114407 . 5)) ((c def c (c (? . 0) q id-transform)) q (88863 . 2)) ((c def c (c (? . 0) q make-tick)) c (? . 2)) ((c def c (c (? . 0) q stacked-histogram-line-styles)) q (125389 . 5)) ((c def c (c (? . 0) q arrows-color)) q (118286 . 5)) ((c def c (c (? . 1) q vdot)) q (105350 . 4)) ((c def c (c (? . 0) q ticks-format/c)) q (99463 . 3)) ((c def c (c (? . 0) q rectangles3d)) q (80027 . 29)) ((c def c (c (? . 0) q error-bar-alpha)) q (119578 . 5)) ((c def c (c (? . 0) q ticks-generate)) q (91476 . 5)) ((c def c (c (? . 0) q function)) q (12641 . 23)) ((c def c (c (? . 0) q inverse-pict)) q (50501 . 22)) ((c def c (c (? . 1) q 3d-polar->3d-cartesian)) q (104075 . 5)) ((c def c (c (? . 0) q default-isosurface-line-colors)) q (128075 . 5)) ((c def c (c (? . 0) q contour-interval-alphas)) q (122613 . 5)) ((c def c (c (? . 0) q plot-x-far-tick-label-anchor)) q (111510 . 5)) ((c def c (c (? . 1) q ->brush-color)) q (103495 . 3)) ((c def c (c (? . 1) q legend-anchor/c)) q (130133 . 9)) ((c def c (c (? . 0) q interval-line1-color)) q (115089 . 5)) ((c def c (c (? . 0) q no-ticks-format)) q (97741 . 2)) ((c def c (c (? . 0) q points)) q (6998 . 29)) ((c def c (c (? . 0) q plot-aspect-ratio)) q (107421 . 5)) ((c def c (c (? . 0) q pre-tick)) c (? . 3)) ((c def c (c (? . 1) q v/)) q (104906 . 4)) ((c def c (c (? . 0) q plot-frame)) q (3604 . 3)) ((c def c (c (? . 9) q plot)) q (6766 . 3)) ((c def c (c (? . 0) q candlestick-width)) q (119702 . 5)) ((c def c (c (? . 1) q renderer3d?)) q (129686 . 3)) ((c def c (c (? . 0) q plot-x-far-tick-label-angle)) q (112028 . 5)) ((c def c (c (? . 1) q vnormalize)) q (105564 . 3)) ((c def c (c (? . 0) q y-tick-lines)) q (43712 . 2)) ((c def c (c (? . 6) q plot)) q (136344 . 29)) ((c def c (c (? . 1) q register-color-map)) q (103839 . 4)) ((c def c (c (? . 0) q line)) q (134577 . 17)) ((c def c (c (? . 0) q no-ticks-layout)) q (97700 . 2)) ((c def c (c (? . 0) q parametric-label)) q (51514 . 32)) ((c def c (c (? . 0) q date-ticks-formats)) q (93912 . 5)) ((c def c (c (? . 1) q ivl-max)) c (? . 7)) ((c def c (c (? . 0) q make-invertible-function)) c (? . 4)) ((c def c (c (? . 0) q stacked-histogram)) q (39731 . 41)) ((c def c (c (? . 0) q point-line-width)) q (116747 . 5)) ((c def c (c (? . 1) q v=)) q (104994 . 4)) ((c def c (c (? . 0) q ticks-add)) q (98923 . 5)) ((c def c (c (? . 1) q plot-time)) c (? . 8)) ((c def c (c (? . 6) q make-vec)) q (142221 . 5)) ((c def c (c (? . 0) q plot-legend-font-family)) q (110399 . 5)) ((c def c (c (? . 0) q plot-file)) q (3840 . 9)) ((c def c (c (? . 1) q real->plot-label)) q (100483 . 5)) ((c def c (c (? . 0) q contour-interval-line-styles)) q (123148 . 6)) ((c def c (c (? . 0) q axes)) q (42580 . 17)) ((c def c (c (? . 0) q struct:pre-tick)) c (? . 3)) ((c def c (c (? . 0) q log-ticks-format)) q (92895 . 5)) ((c def c (c (? . 1) q font-family/c)) q (131381 . 2)) ((c def c (c (? . 0) q isosurface-colors)) q (128510 . 5)) ((c def c (c (? . 0) q hrule)) q (20191 . 17)) ((c def c (c (? . 0) q time-ticks)) q (95067 . 5)) ((c def c (c (? . 0) q point-alpha)) q (116183 . 5)) ((c def c (c (? . 0) q eu-currency-formats)) q (97590 . 3)) ((c def c (c (? . 0) q tick)) c (? . 2)) ((c def c (c (? . 0) q plot-width)) q (106874 . 5)) ((c def c (c (? . 0) q plot-animating?)) q (113624 . 5)) ((c def c (c (? . 0) q plot-ps/pdf-interactive?)) q (107280 . 5)) ((c def c (c (? . 0) q date-ticks-format)) q (93554 . 3)) ((c def c (c (? . 0) q 12h-descending-time-ticks-formats)) q (95684 . 12)) ((c def c (c (? . 0) q ticks-scale)) q (99049 . 4)) ((c def c (c (? . 0) q plot-y-tick-label-angle)) q (111910 . 5)) ((c def c (c (? . 1) q plot-time-hour)) c (? . 8)) ((c def c (c (? . 0) q plot-background-alpha)) q (109618 . 5)) ((c def c (c (? . 0) q label-point-size)) q (117175 . 5)) ((c def c (c (? . 0) q tick-grid)) q (43754 . 2)) ((c def c (c (? . 0) q plot-z-far-axis?)) q (112811 . 5)) ((c def c (c (? . 0) q arrow-head-size-or-scale)) q (118761 . 6)) ((c def c (c (? . 0) q plot3d-ambient-light)) q (108864 . 5)) ((c def c (c (? . 0) q plot-z-far-tick-labels?)) q (113507 . 4)) ((c def c (c (? . 0) q plot-x-label)) q (107721 . 5)) ((c def c (c (? . 6) q plot-color?)) q (141902 . 3)) ((c def c (c (? . 0) q plot-x-far-label)) q (108108 . 5)) ((c def c (c (? . 0) q color-field-alpha)) q (120622 . 5)) ((c def c (c (? . 0) q vector-field)) q (8303 . 27)) ((c def c (c (? . 0) q x-axis-far?)) q (126163 . 5)) ((c def c (c (? . 1) q alphas/c)) q (134179 . 4)) ((c def c (c (? . 0) q x-axis-alpha)) q (126361 . 5)) ((c def c (c (? . 1) q vneg)) q (104747 . 3)) ((c def c (c (? . 0) q us-currency-formats)) q (97375 . 3)) ((c def c (c (? . 1) q maybe-inexact->exact)) q (104444 . 3)) ((c def c (c (? . 0) q color-field)) q (11915 . 16)) ((c def c (c (? . 0) q function-pict)) q (47911 . 22)) ((c def c (c (? . 6) q gradient)) q (142068 . 5)) ((c def c (c (? . 0) q plot3d/dc)) q (5880 . 15)) ((c def c (c (? . 0) q contours3d)) q (72381 . 30)) ((c def c (c (? . 1) q maybe-apply)) q (133479 . 4)) ((c def c (c (? . 0) q candlestick-line-style)) q (120204 . 5)) ((c def c (c (? . 0) q plot-d-ticks)) q (91109 . 5)) ((c def c (c (? . 0) q 24h-descending-time-ticks-formats)) q (95462 . 12)) ((c def c (c (? . 0) q stacked-histogram-colors)) q (124653 . 5)) ((c def c (c (? . 0) q label-alpha)) q (117061 . 5)) ((c def c (c (? . 11) q plot)) q (6560 . 3)) ((c def c (c (? . 0) q parametric-interval)) q (26936 . 39)) ((c def c (c (? . 1) q ivl->plot-label)) q (100633 . 4)) ((c def c (c (? . 0) q plot-brush-color-map)) q (114120 . 5)) ((c def c (c (? . 0) q function-interval)) q (21455 . 35)) ((c def c (c (? . 1) q struct:ivl)) c (? . 7)) ((c def c (c (? . 1) q struct:plot-time)) c (? . 8)) ((c def c (c (? . 0) q plot-background)) q (109368 . 5)) ((c def c (c (? . 0) q id-function)) q (99723 . 3)) ((c def c (c (? . 0) q rectangle-line-width)) q (123729 . 5)) ((c def c (c (? . 1) q ->brush-style)) q (103649 . 3)) ((c def c (c (? . 0) q plot3d-altitude)) q (108755 . 5)) ((c def c (c (? . 0) q contour-intervals3d)) q (73790 . 49)) ((c def c (c (? . 0) q vector-field-alpha)) q (118158 . 5)) ((c def c (c (? . 0) q plot-y-tick-label-anchor)) q (111377 . 5)) ((c def c (c (? . 1) q rational-ivl?)) q (105906 . 3)) ((c def c (c (? . 1) q ->pen-style)) q (103582 . 3)) ((c def c (c (? . 0) q contours)) q (32062 . 26)) ((c def c (c (? . 1) q color-seq)) q (102659 . 12)) ((c def c (c (? . 0) q mix)) q (134476 . 3)) ((c def c (c (? . 0) q interval-alpha)) q (115859 . 5)) ((c def c (c (? . 0) q plot-x-ticks)) q (90007 . 5)) ((c def c (c (? . 0) q plot-pict)) q (4784 . 3)) ((c def c (c (? . 0) q log-ticks-layout)) q (92660 . 5)) ((c def c (c (? . 0) q invertible-function)) c (? . 4)) ((c def c (c (? . 0) q plot-x-tick-labels?)) q (112922 . 5)) ((c def c (c (? . 0) q linear-ticks)) q (92311 . 7)) ((c def c (c (? . 0) q inverse-interval)) q (23327 . 35)) ((c def c (c (? . 0) q plot-legend-box-alpha)) q (110712 . 5)) ((c def c (c (? . 0) q isosurface-line-colors)) q (128877 . 5)) ((c def c (c (? . 0) q vrule)) q (20823 . 17)) ((c def c (c (? . 0) q plot-pen-color-map)) q (113985 . 5)) ((c def c (c (? . 0) q surface)) q (136002 . 9)) ((c def c (c (? . 0) q rectangle-color)) q (123346 . 5)) ((c def c (c (? . 0) q line-alpha)) q (114732 . 5)) ((c def c (c (? . 0) q plot3d-samples)) q (108507 . 5)) ((c def c (c (? . 0) q plot-legend-font-size)) q (110113 . 5)) ((c def c (c (? . 0) q arrows)) q (18739 . 28)) ((c def c (c (? . 1) q plot-time?)) c (? . 8)) ((c def c (c (? . 0) q arrows-line-style)) q (118512 . 5)) ((c def c (c (? . 0) q collapse-transform)) q (89064 . 4)) ((c def c (c (? . 0) q make-axis-transform)) q (89772 . 3)) ((c def c (c (? . 0) q plot3d-file)) q (4298 . 9)) ((c def c (c (? . 0) q currency-ticks-format)) q (95922 . 8)) ((c def c (c (? . 0) q candlestick-down-color)) q (119942 . 5)) ((c def c (c (? . 6) q shade)) q (141181 . 7)) ((c def c (c (? . 0) q rectangle-alpha)) q (124138 . 5)) ((c def c (c (? . 0) q plot-jpeg-quality)) q (107138 . 5)) ((c def c (c (? . 10) q plot-mouse-event-callback/c)) q (57201 . 7)) ((c def c (c (? . 11) q plot3d)) q (6659 . 3)) ((c def c (c (? . 0) q struct:tick)) c (? . 2)) ((c def c (c (? . 0) q contour-interval-line-widths)) q (122963 . 5)) ((c def c (c (? . 0) q y-axis)) q (42168 . 11)) ((c def c (c (? . 6) q vector-field)) q (140205 . 12)) ((c def c (c (? . 0) q plot-font-family)) q (109986 . 5)) ((c def c (c (? . 1) q make-ivl)) c (? . 7)) ((c def c (c (? . 0) q plot3d-pict)) q (4888 . 3)) ((c def c (c (? . 0) q contour-widths)) q (121735 . 5)) ((c def c (c (? . 0) q linear-ticks-format)) q (92207 . 4)) ((c def c (c (? . 0) q currency-ticks)) q (96311 . 10)) ((c def c (c (? . 0) q arrows-line-width)) q (118396 . 5)) ((c def c (c (? . 0) q plot3d-frame)) q (3721 . 3)) ((c def c (c (? . 1) q nonrenderer?)) q (129751 . 3)) ((c def c (c (? . 0) q ticks-default-number)) q (91598 . 5)) ((c def c (c (? . 1) q plot-brush-style/c)) q (131080 . 6)) ((c def c (? . 12)) q (56886 . 3)) ((c def c (c (? . 0) q contour)) q (135258 . 12)) ((c def c (c (? . 1) q color-map-size)) q (103771 . 3)) ((c def c (c (? . 0) q polar-axes-ticks?)) q (126734 . 5)) ((c def c (c (? . 0) q plot-z-ticks)) q (90493 . 5)) ((c def c (c (? . 0) q x-tick-lines)) q (43670 . 2)) ((c def c (c (? . 1) q vmag)) q (105505 . 3)) ((c meth c (c (? . 12) q set-mouse-event-callback)) q (56940 . 3))))
+26651
+((3) 0 () 14 ((q lib "plot/main.rkt") (q lib "plot/utils.rkt") (c (? . 1) q plot-metrics<%>) (q lib "plot/compat.rkt") (q 99811 . 5) (q 114453 . 5) (q 108042 . 5) (q 107623 . 5) (q 114898 . 7) (q 107757 . 4) (q lib "plot/pict.rkt") (q lib "plot/snip.rkt") (c (? . 11) q 2d-plot-snip%) (q lib "plot/bitmap.rkt")) () (h ! (equal) ((c def c (c (? . 0) q plot-y-tick-labels?)) q (123333 . 5)) ((c def c (c (? . 0) q plot-deprecation-warnings?)) q (116217 . 5)) ((c def c (c (? . 0) q isosurface-line-colors)) q (139278 . 5)) ((c def c (c (? . 0) q contour-ticks)) q (99216 . 11)) ((c def c (c (? . 0) q point-size)) q (126486 . 5)) ((c def c (c (? . 0) q pre-tick-value)) c (? . 7)) ((c def c (c (? . 0) q invisible-rect)) q (96241 . 6)) ((c def c (c (? . 0) q plot3d-snip)) q (3598 . 4)) ((c meth c (c (? . 2) q plane-vector)) q (115631 . 2)) ((c def c (c (? . 1) q plot-color/c)) q (141215 . 2)) ((c def c (c (? . 0) q points)) q (7197 . 29)) ((c def c (c (? . 0) q plot-legend-font-family)) q (120450 . 5)) ((c def c (c (? . 0) q point-label)) q (52283 . 29)) ((c def c (c (? . 0) q parametric)) q (18747 . 27)) ((c def c (c (? . 0) q color-field-alpha)) q (131023 . 5)) ((c def c (c (? . 0) q point-pict)) q (53835 . 19)) ((c def c (c (? . 0) q currency-ticks-format)) q (104402 . 8)) ((c def c (c (? . 0) q vector-field-color)) q (127971 . 5)) ((c def c (c (? . 0) q vector-field)) q (8502 . 27)) ((c def c (c (? . 0) q plot-legend-font-face)) q (120309 . 5)) ((c def c (c (? . 1) q struct:ivl)) c (? . 5)) ((c def c (c (? . 0) q plot-y-axis?)) q (122677 . 5)) ((c def c (c (? . 0) q plot3d-angle)) q (118261 . 5)) ((c def c (c (? . 0) q x-axis-alpha)) q (136762 . 5)) ((c def c (c (? . 0) q plot-pen-color-map)) q (124279 . 5)) ((c def c (c (? . 0) q point-y-jitter)) q (126812 . 5)) ((c def c (c (? . 3) q make-vec)) q (152700 . 5)) ((c def c (c (? . 1) q ->brush-color)) q (112049 . 3)) ((c def c (c (? . 0) q plot-z-tick-labels?)) q (123450 . 5)) ((c def c (c (? . 0) q isosurface-colors)) q (138911 . 5)) ((c def c (c (? . 1) q color-seq*)) q (111567 . 10)) ((c def c (? . 2)) q (115272 . 2)) ((c def c (c (? . 0) q color-field)) q (12114 . 16)) ((c def c (c (? . 1) q legend-anchor/c)) q (140534 . 9)) ((c def c (c (? . 0) q point-sym)) q (126382 . 5)) ((c def c (c (? . 0) q plot-z-far-axis?)) q (123105 . 5)) ((c def c (c (? . 0) q polar-axes-ticks?)) q (137135 . 5)) ((c def c (c (? . 0) q x-axis-far?)) q (136564 . 5)) ((c def c (c (? . 0) q plot-y-tick-label-angle)) q (122204 . 5)) ((c def c (c (? . 0) q ticks-scale)) q (107529 . 4)) ((c def c (c (? . 0) q id-function)) q (108203 . 3)) ((c def c (c (? . 0) q ticks?)) c (? . 4)) ((c def c (c (? . 0) q contour-colors)) q (131959 . 5)) ((c def c (c (? . 0) q plot-z-far-ticks)) q (99084 . 5)) ((c def c (c (? . 0) q plot-x-tick-label-anchor)) q (121540 . 5)) ((c def c (c (? . 0) q z-ticks)) q (96127 . 4)) ((c def c (c (? . 0) q interval-style)) q (125359 . 5)) ((c def c (c (? . 0) q plot-legend-font-size)) q (120164 . 5)) ((c def c (c (? . 0) q rectangle-line-color)) q (133996 . 5)) ((c def c (c (? . 0) q label-alpha)) q (127462 . 5)) ((c def c (c (? . 0) q animated-samples)) q (124037 . 3)) ((c def c (c (? . 0) q contour-intervals)) q (36620 . 36)) ((c def c (c (? . 1) q plot-pict-dc->plot)) q (115994 . 4)) ((c def c (c (? . 0) q isosurface-line-styles)) q (139670 . 5)) ((c def c (c (? . 1) q vrational?)) q (114385 . 3)) ((c def c (c (? . 0) q arrow-head-size-or-scale)) q (129162 . 6)) ((c def c (c (? . 0) q currency-ticks-scales)) q (105266 . 5)) ((c def c (c (? . 0) q isosurface-styles)) q (139097 . 5)) ((c def c (c (? . 1) q plot-file-format/c)) q (143657 . 3)) ((c def c (c (? . 0) q isosurface-levels)) q (138698 . 6)) ((c def c (c (? . 0) q fraction-ticks)) q (107092 . 5)) ((c def c (c (? . 0) q interval-alpha)) q (126260 . 5)) ((c def c (c (? . 0) q contour-styles)) q (132293 . 5)) ((c def c (c (? . 0) q plot-snip)) q (3437 . 4)) ((c def c (c (? . 0) q cbrt-transform)) q (97635 . 2)) ((c def c (c (? . 0) q ticks-default-number)) q (100078 . 5)) ((c def c (c (? . 0) q vector-field-line-style)) q (128221 . 5)) ((c def c (c (? . 0) q function-interval)) q (24799 . 35)) ((c def c (c (? . 0) q default-isosurface-line-colors)) q (138476 . 5)) ((c def c (c (? . 0) q plot3d-diffuse-light?)) q (118597 . 5)) ((c def c (c (? . 0) q 24h-descending-date-ticks-formats)) q (102560 . 18)) ((c def c (c (? . 0) q polar-axes-number)) q (136994 . 5)) ((c meth c (c (? . 2) q get-plot-bounds)) q (115313 . 3)) ((c def c (c (? . 0) q plot-d-ticks)) q (99589 . 5)) ((c def c (c (? . 0) q plot-frame)) q (3753 . 3)) ((c def c (c (? . 0) q y-axis-far?)) q (136663 . 5)) ((c def c (c (? . 0) q plot-y-ticks)) q (98730 . 5)) ((c def c (c (? . 0) q id-transform)) q (97343 . 2)) ((c def c (c (? . 0) q surface-color)) q (137495 . 5)) ((c def c (c (? . 0) q plot3d-altitude)) q (118358 . 5)) ((c def c (c (? . 0) q us-currency-scales)) q (105621 . 2)) ((c def c (c (? . 1) q known-point-symbols)) q (142009 . 22)) ((c def c (c (? . 0) q candlesticks)) q (10956 . 23)) ((c def c (c (? . 0) q lines)) q (16786 . 36)) ((c def c (c (? . 0) q plot-x-ticks)) q (98487 . 5)) ((c def c (c (? . 0) q plot-foreground-alpha)) q (119535 . 5)) ((c def c (c (? . 0) q ticks-layout/c)) q (107864 . 2)) ((c def c (c (? . 0) q x-axis-ticks?)) q (136128 . 5)) ((c def c (c (? . 1) q ivl->plot-label)) q (109113 . 4)) ((c def c (c (? . 0) q plot-font-face)) q (119910 . 5)) ((c def c (c (? . 3) q points)) q (149549 . 6)) ((c def c (c (? . 3) q vector-field)) q (150684 . 12)) ((c def c (c (? . 0) q time-ticks-formats)) q (103774 . 5)) ((c def c (c (? . 0) q line-style)) q (124907 . 5)) ((c def c (c (? . 0) q struct:tick)) c (? . 9)) ((c def c (c (? . 1) q ->pen-color)) q (111964 . 3)) ((c def c (c (? . 1) q maybe-inexact->exact)) q (112998 . 3)) ((c def c (c (? . 0) q axis-transform/c)) q (97760 . 3)) ((c def c (c (? . 0) q ticks-format)) c (? . 4)) ((c def c (c (? . 0) q error-bar-color)) q (129588 . 5)) ((c def c (c (? . 1) q plot-time-minute)) c (? . 8)) ((c def c (c (? . 0) q plot3d)) q (1479 . 41)) ((c def c (c (? . 0) q ticks-add)) q (107403 . 5)) ((c def c (c (? . 3) q plot3d)) q (147995 . 39)) ((c def c (c (? . 1) q plot-pen-styles/c)) q (144348 . 4)) ((c def c (c (? . 0) q linear-ticks-layout)) q (100228 . 10)) ((c def c (c (? . 1) q 3d-polar->3d-cartesian)) q (112629 . 5)) ((c def c (c (? . 0) q interval-line1-width)) q (125616 . 5)) ((c def c (c (? . 0) q plot-x-far-axis?)) q (122883 . 5)) ((c def c (c (? . 0) q axes)) q (51060 . 17)) ((c def c (c (? . 1) q ivl)) c (? . 5)) ((c def c (c (? . 0) q polygons3d)) q (78259 . 29)) ((c def c (c (? . 0) q invertible-function?)) c (? . 6)) ((c def c (c (? . 0) q make-ticks)) c (? . 4)) ((c def c (c (? . 1) q register-color-map)) q (112393 . 4)) ((c def c (c (? . 0) q point-color)) q (127040 . 5)) ((c def c (c (? . 0) q plot-x-far-tick-label-anchor)) q (121804 . 5)) ((c def c (c (? . 0) q isoline)) q (34386 . 25)) ((c def c (c (? . 0) q invertible-function)) c (? . 6)) ((c def c (c (? . 0) q polar-pict)) q (64311 . 21)) ((c def c (c (? . 1) q real->decimal-string*)) q (109424 . 7)) ((c def c (c (? . 0) q plot-x-label)) q (117324 . 5)) ((c def c (c (? . 3) q mix)) q (152298 . 3)) ((c def c (c (? . 1) q plot-pict-plane-vector)) q (116129 . 3)) ((c def c (c (? . 1) q nonrenderer?)) q (140152 . 3)) ((c def c (c (? . 0) q error-bar-alpha)) q (129979 . 5)) ((c def c (c (? . 0) q bit/byte-ticks)) q (106535 . 7)) ((c def c (c (? . 1) q floor-log/base)) q (112881 . 4)) ((c def c (c (? . 0) q time-ticks)) q (103547 . 5)) ((c def c (c (? . 1) q v=)) q (113652 . 4)) ((c def c (c (? . 0) q lines3d)) q (69079 . 25)) ((c def c (c (? . 0) q plot-x-tick-label-angle)) q (122086 . 5)) ((c def c (c (? . 0) q struct:ticks)) c (? . 4)) ((c def c (c (? . 1) q v*)) q (113476 . 4)) ((c def c (c (? . 1) q plot-brush-style/c)) q (141559 . 6)) ((c def c (c (? . 0) q plot-x-transform)) q (96908 . 5)) ((c def c (c (? . 0) q polar3d)) q (74582 . 31)) ((c def c (c (? . 0) q plot-y-far-axis?)) q (122994 . 5)) ((c def c (c (? . 0) q polar-label)) q (62677 . 31)) ((c def c (c (? . 0) q plot-x-far-label)) q (117711 . 5)) ((c def c (c (? . 0) q make-pre-tick)) c (? . 7)) ((c def c (c (? . 1) q plot-time?)) c (? . 8)) ((c def c (c (? . 0) q axis-transform-compose)) q (98131 . 4)) ((c def c (c (? . 1) q plot-pen-style/c)) q (141284 . 5)) ((c def c (c (? . 0) q isosurface3d)) q (84791 . 33)) ((c def c (c (? . 0) q candlestick-down-color)) q (130343 . 5)) ((c def c (c (? . 0) q plot-y-far-label)) q (117844 . 5)) ((c def c (c (? . 1) q linear-seq*)) q (110138 . 9)) ((c def c (c (? . 1) q plot-pict?)) q (115698 . 3)) ((c def c (c (? . 1) q max*)) q (113145 . 3)) ((c def c (c (? . 0) q plot/dc)) q (5481 . 16)) ((c def c (c (? . 0) q point-alpha)) q (126584 . 5)) ((c def c (c (? . 1) q color-map-names)) q (112274 . 2)) ((c def c (c (? . 0) q rectangle-alpha)) q (134539 . 5)) ((c def c (c (? . 1) q plot-pict-bounds)) q (115758 . 3)) ((c def c (c (? . 13) q plot)) q (6965 . 3)) ((c def c (c (? . 1) q pen-widths/c)) q (144207 . 4)) ((c def c (c (? . 0) q vrule)) q (24167 . 17)) ((c def c (c (? . 0) q plot3d-ambient-light)) q (118467 . 5)) ((c def c (c (? . 0) q box-and-whisker)) q (46664 . 66)) ((c def c (c (? . 1) q linear-seq)) q (109778 . 11)) ((c def c (c (? . 0) q plot-x-far-ticks)) q (98598 . 5)) ((c def c (c (? . 0) q contour-interval-line-styles)) q (133549 . 6)) ((c def c (c (? . 0) q fraction-ticks-format)) q (106829 . 5)) ((c def c (c (? . 0) q candlestick-alpha)) q (130756 . 5)) ((c def c (c (? . 0) q vector-field-alpha)) q (128559 . 5)) ((c def c (c (? . 1) q alphas/c)) q (144658 . 4)) ((c def c (c (? . 0) q arrows-line-width)) q (128797 . 5)) ((c def c (c (? . 0) q plot-tick-size)) q (121433 . 5)) ((c def c (c (? . 0) q inverse-pict)) q (58981 . 22)) ((c def c (c (? . 0) q function)) q (12840 . 37)) ((c def c (c (? . 0) q function-pict)) q (56391 . 22)) ((c def c (c (? . 0) q no-ticks-layout)) q (106180 . 2)) ((c def c (c (? . 1) q point-sym/c)) q (141899 . 3)) ((c def c (c (? . 10) q plot3d)) q (6858 . 3)) ((c def c (c (? . 0) q uk-currency-formats)) q (105963 . 3)) ((c def c (c (? . 0) q vector-field-line-width)) q (128093 . 5)) ((c def c (c (? . 1) q rational-ivl?)) q (114564 . 3)) ((c def c (c (? . 1) q plot-time-day)) c (? . 8)) ((c def c (c (? . 1) q silverman-bandwidth)) q (111139 . 3)) ((c def c (c (? . 0) q polar-axes-alpha)) q (137369 . 5)) ((c def c (c (? . 0) q log-ticks)) q (101589 . 7)) ((c def c (c (? . 0) q stacked-histogram-styles)) q (135241 . 5)) ((c def c (c (? . 0) q parametric3d)) q (70098 . 31)) ((c def c (c (? . 0) q hrule)) q (23535 . 17)) ((c def c (c (? . 0) q isosurface-alphas)) q (139865 . 5)) ((c def c (c (? . 0) q uk-currency-scales)) q (105698 . 2)) ((c def c (c (? . 1) q ivl?)) c (? . 5)) ((c def c (c (? . 0) q plot-width)) q (116477 . 5)) ((c def c (c (? . 0) q error-bar-line-width)) q (129704 . 5)) ((c def c (c (? . 0) q ticks-mimic)) q (107333 . 3)) ((c def c (c (? . 0) q line)) q (145056 . 17)) ((c def c (c (? . 0) q interval-line2-width)) q (126001 . 5)) ((c def c (c (? . 0) q plot-y-transform)) q (97053 . 5)) ((c def c (c (? . 0) q candlestick-width)) q (130103 . 5)) ((c def c (c (? . 1) q vmag^2)) q (114102 . 3)) ((c def c (c (? . 0) q plot-legend-padding)) q (121190 . 6)) ((c def c (c (? . 0) q plot-font-size)) q (119803 . 5)) ((c def c (c (? . 3) q plot-color?)) q (152381 . 3)) ((c def c (c (? . 0) q discrete-histogram-gap)) q (134661 . 5)) ((c def c (c (? . 0) q isoline3d)) q (79648 . 29)) ((c def c (c (? . 0) q interval-line2-style)) q (126121 . 5)) ((c def c (c (? . 1) q ceiling-log/base)) q (112762 . 4)) ((c def c (c (? . 0) q contour-widths)) q (132136 . 5)) ((c def c (c (? . 0) q rectangle-line-style)) q (134392 . 5)) ((c def c (c (? . 0) q point-z-jitter)) q (126926 . 5)) ((c def c (c (? . 1) q vmag)) q (114163 . 3)) ((c def c (c (? . 0) q y-tick-lines)) q (52192 . 2)) ((c def c (c (? . 0) q arrows-alpha)) q (129046 . 5)) ((c def c (c (? . 0) q arrows-color)) q (128687 . 5)) ((c def c (c (? . 0) q plot-legend-anchor)) q (120611 . 5)) ((c def c (c (? . 1) q vdot)) q (114008 . 4)) ((c def c (c (? . 0) q invisible-rect3d)) q (96458 . 13)) ((c meth c (c (? . 12) q set-mouse-event-callback)) q (65420 . 3)) ((c def c (c (? . 0) q mix)) q (144955 . 3)) ((c def c (c (? . 1) q v-)) q (113301 . 4)) ((c def c (c (? . 0) q plot3d-file)) q (4447 . 9)) ((c def c (c (? . 0) q invertible-function-f)) c (? . 6)) ((c def c (c (? . 0) q 24h-descending-time-ticks-formats)) q (103942 . 12)) ((c def c (c (? . 0) q ticks-format/c)) q (107943 . 3)) ((c def c (c (? . 0) q pre-tick?)) c (? . 7)) ((c def c (c (? . 0) q tick?)) c (? . 9)) ((c def c (c (? . 0) q plot3d-bitmap)) q (5316 . 4)) ((c def c (c (? . 0) q label-angle)) q (127368 . 5)) ((c def c (c (? . 0) q y-axis-labels?)) q (136453 . 5)) ((c def c (c (? . 0) q plot-foreground)) q (119303 . 5)) ((c def c (c (? . 0) q function-label)) q (54809 . 32)) ((c def c (c (? . 1) q v/)) q (113564 . 4)) ((c def c (c (? . 0) q error-bar-line-style)) q (129832 . 5)) ((c def c (c (? . 0) q vector-field-samples)) q (127686 . 5)) ((c def c (c (? . 0) q tick)) c (? . 9)) ((c def c (c (? . 0) q line-cap)) q (125026 . 5)) ((c def c (c (? . 0) q plot-file)) q (3989 . 9)) ((c def c (c (? . 0) q date-ticks-format)) q (102034 . 3)) ((c def c (c (? . 0) q rectangle-line-width)) q (134130 . 5)) ((c def c (c (? . 1) q plot-colors/c)) q (144062 . 4)) ((c def c (c (? . 0) q pre-tick-major?)) c (? . 7)) ((c def c (c (? . 3) q line)) q (149798 . 17)) ((c def c (c (? . 0) q time-ticks-format)) q (103416 . 3)) ((c def c (c (? . 0) q struct:pre-tick)) c (? . 7)) ((c def c (c (? . 0) q linear-scale)) q (108521 . 4)) ((c def c (c (? . 0) q contour-interval-styles)) q (132822 . 6)) ((c def c (c (? . 0) q no-ticks-format)) q (106221 . 2)) ((c def c (c (? . 0) q surface-style)) q (137607 . 5)) ((c def c (c (? . 0) q contour-samples)) q (131599 . 5)) ((c def c (c (? . 0) q plot-background)) q (119419 . 5)) ((c def c (c (? . 0) q interval-line1-color)) q (125490 . 5)) ((c def c (c (? . 0) q x-axis-labels?)) q (136342 . 5)) ((c def c (c (? . 0) q surface)) q (146481 . 9)) ((c def c (c (? . 1) q vnormalize)) q (114222 . 3)) ((c def c (c (? . 1) q plot-pen-cap/c)) q (141481 . 2)) ((c def c (c (? . 0) q contour-interval-colors)) q (132624 . 5)) ((c def c (c (? . 0) q plot-r-ticks)) q (99700 . 5)) ((c def c (c (? . 0) q plot-height)) q (116607 . 5)) ((c def c (c (? . 0) q hand-drawn-transform)) q (97677 . 3)) ((c def c (c (? . 0) q stacked-histogram)) q (43075 . 41)) ((c def c (c (? . 1) q digits-for-range)) q (108626 . 9)) ((c def c (c (? . 0) q rectangle-color)) q (133747 . 5)) ((c def c (c (? . 0) q date-ticks)) q (102165 . 5)) ((c def c (c (? . 0) q make-tick)) c (? . 9)) ((c def c (c (? . 0) q plot-y-far-tick-labels?)) q (123684 . 4)) ((c def c (c (? . 0) q plot-x-far-tick-labels?)) q (123567 . 4)) ((c def c (c (? . 0) q vector-field-scale)) q (128366 . 6)) ((c def c (c (? . 0) q plot-pict)) q (4933 . 3)) ((c def c (c (? . 0) q plot-decorations?)) q (124166 . 5)) ((c def c (c (? . 0) q y-ticks)) q (96013 . 4)) ((c def c (c (? . 0) q plot-title)) q (117203 . 5)) ((c def c (c (? . 0) q stacked-histogram-line-styles)) q (135790 . 5)) ((c def c (c (? . 0) q violin)) q (45100 . 35)) ((c def c (c (? . 0) q y-axis-ticks?)) q (136235 . 5)) ((c def c (c (? . 1) q plot-time)) c (? . 8)) ((c def c (c (? . 3) q gradient)) q (152547 . 5)) ((c def c (c (? . 0) q point-x-jitter)) q (126698 . 5)) ((c def c (c (? . 0) q plot-line-cap)) q (118965 . 5)) ((c def c (c (? . 0) q label-point-size)) q (127576 . 5)) ((c def c (c (? . 1) q maybe-function/c)) q (143763 . 5)) ((c def c (c (? . 0) q interval-line1-style)) q (125736 . 5)) ((c def c (c (? . 0) q surface-line-color)) q (137736 . 5)) ((c def c (c (? . 1) q ->brush-style)) q (112203 . 3)) ((c def c (c (? . 1) q vneg)) q (113405 . 3)) ((c def c (c (? . 0) q y-axis)) q (50648 . 11)) ((c def c (c (? . 0) q contour-interval-line-colors)) q (133179 . 5)) ((c def c (c (? . 1) q anchor/c)) q (140299 . 6)) ((c def c (c (? . 0) q polar-axes)) q (51747 . 9)) ((c def c (c (? . 10) q plot)) q (6759 . 3)) ((c def c (c (? . 0) q date-ticks-formats)) q (102392 . 5)) ((c def c (c (? . 0) q interval-line2-color)) q (125875 . 5)) ((c def c (c (? . 3) q plot)) q (146823 . 29)) ((c def c (c (? . 0) q arrows-line-style)) q (128913 . 5)) ((c def c (c (? . 1) q plot-time-hour)) c (? . 8)) ((c def c (c (? . 3) q derivative)) q (152438 . 4)) ((c def c (c (? . 0) q inverse)) q (14822 . 37)) ((c def c (c (? . 0) q tick-label)) c (? . 9)) ((c def c (c (? . 0) q discrete-histogram3d)) q (89942 . 41)) ((c def c (c (? . 0) q surface-line-style)) q (137992 . 5)) ((c def c (c (? . 1) q labels/c)) q (144801 . 4)) ((c def c (c (? . 0) q make-axis-transform)) q (98252 . 3)) ((c meth c (c (? . 2) q plot->dc)) q (115403 . 3)) ((c def c (c (? . 0) q ticks)) c (? . 4)) ((c def c (c (? . 0) q candlestick-up-color)) q (130217 . 5)) ((c def c (c (? . 0) q rectangles)) q (38421 . 25)) ((c def c (c (? . 0) q area-histogram)) q (39642 . 29)) ((c def c (c (? . 3) q shade)) q (151660 . 7)) ((c def c (c (? . 0) q plot-font-family)) q (120037 . 5)) ((c def c (c (? . 0) q plot-z-transform)) q (97198 . 5)) ((c def c (c (? . 0) q point-label3d)) q (94407 . 30)) ((c def c (c (? . 0) q default-isosurface-colors)) q (138253 . 5)) ((c def c (c (? . 0) q plot-x-far-tick-label-angle)) q (122322 . 5)) ((c def c (c (? . 0) q 12h-descending-date-ticks-formats)) q (102908 . 18)) ((c def c (c (? . 0) q ticks-layout)) c (? . 4)) ((c def c (c (? . 0) q eu-currency-scales)) q (105777 . 2)) ((c def c (c (? . 0) q stacked-histogram-colors)) q (135054 . 5)) ((c def c (c (? . 0) q point-line-width)) q (127148 . 5)) ((c def c (c (? . 0) q contour-intervals3d)) q (82270 . 49)) ((c def c (c (? . 0) q contours)) q (35406 . 26)) ((c def c (c (? . 0) q stacked-histogram-alphas)) q (135979 . 5)) ((c def c (c (? . 0) q plot-x-axis?)) q (122574 . 5)) ((c def c (c (? . 1) q make-ivl)) c (? . 5)) ((c def c (c (? . 1) q renderer3d?)) q (140087 . 3)) ((c def c (c (? . 0) q plot3d-samples)) q (118110 . 5)) ((c def c (c (? . 0) q log-ticks-layout)) q (101140 . 5)) ((c def c (c (? . 1) q polar->cartesian)) q (112530 . 4)) ((c def c (c (? . 0) q parametric-interval)) q (30280 . 39)) ((c def c (c (? . 0) q line-alpha)) q (125133 . 5)) ((c def c (c (? . 0) q vector-field3d-samples)) q (127827 . 5)) ((c def c (c (? . 0) q density)) q (20961 . 27)) ((c def c (c (? . 1) q make-plot-time)) c (? . 8)) ((c def c (c (? . 0) q log-ticks-format)) q (101375 . 5)) ((c def c (c (? . 11) q plot-mouse-event-callback/c)) q (65681 . 7)) ((c def c (c (? . 0) q lines-interval)) q (28526 . 33)) ((c def c (c (? . 0) q surface-alpha)) q (138135 . 5)) ((c def c (c (? . 0) q 12h-descending-time-ticks-formats)) q (104164 . 12)) ((c def c (c (? . 0) q plot-new-window?)) q (116354 . 5)) ((c def c (c (? . 1) q vcross2)) q (113897 . 4)) ((c def c (c (? . 1) q color-seq)) q (111213 . 12)) ((c def c (c (? . 1) q nonlinear-seq)) q (110455 . 13)) ((c def c (c (? . 0) q contour)) q (145737 . 12)) ((c def c (c (? . 1) q renderer2d?)) q (140022 . 3)) ((c def c (c (? . 0) q contours3d)) q (80861 . 30)) ((c def c (c (? . 0) q apply-axis-transform)) q (98344 . 5)) ((c def c (c (? . 0) q axis-transform-bound)) q (98008 . 5)) ((c def c (c (? . 0) q bit/byte-ticks-format)) q (106334 . 5)) ((c def c (c (? . 0) q plot-aspect-ratio)) q (117024 . 5)) ((c def c (c (? . 0) q invertible-inverse)) q (108430 . 3)) ((c def c (c (? . 1) q ->plot-label)) q (109230 . 4)) ((c def c (c (? . 0) q linear-ticks-format)) q (100687 . 4)) ((c def c (c (? . 1) q vcross)) q (113747 . 4)) ((c def c (c (? . 0) q plot-jpeg-quality)) q (116741 . 5)) ((c def c (c (? . 0) q make-invertible-function)) c (? . 6)) ((c def c (c (? . 0) q shade)) q (146212 . 6)) ((c def c (c (? . 1) q plot-brush-styles/c)) q (144501 . 4)) ((c def c (c (? . 0) q us-currency-formats)) q (105855 . 3)) ((c def c (c (? . 0) q candlestick-line-style)) q (130605 . 5)) ((c meth c (c (? . 12) q set-overlay-renderers)) q (65554 . 3)) ((c def c (c (? . 13) q plot3d)) q (7077 . 3)) ((c def c (c (? . 0) q log-transform)) q (97383 . 2)) ((c def c (c (? . 0) q struct:invertible-function)) c (? . 6)) ((c def c (c (? . 0) q color-field-samples)) q (130884 . 5)) ((c def c (c (? . 0) q x-ticks)) q (95899 . 4)) ((c def c (c (? . 0) q parametric-pict)) q (61620 . 22)) ((c def c (c (? . 0) q contour-interval-alphas)) q (133014 . 5)) ((c def c (c (? . 1) q font-family/c)) q (141860 . 2)) ((c def c (c (? . 0) q ticks-generate)) q (99956 . 5)) ((c def c (c (? . 0) q error-bars)) q (9868 . 23)) ((c def c (c (? . 1) q datetime->real)) q (114775 . 3)) ((c def c (c (? . 0) q plot-y-far-tick-label-anchor)) q (121946 . 5)) ((c def c (c (? . 0) q arrows)) q (22083 . 28)) ((c def c (c (? . 0) q plot3d/dc)) q (6097 . 16)) ((c def c (c (? . 1) q ivl-max)) c (? . 5)) ((c def c (c (? . 0) q discrete-histogram-skip)) q (134795 . 5)) ((c def c (c (? . 0) q line-width)) q (124807 . 5)) ((c def c (c (? . 0) q surface-line-width)) q (137866 . 5)) ((c def c (c (? . 0) q y-axis-alpha)) q (136878 . 5)) ((c def c (c (? . 0) q plot-legend-layout)) q (120899 . 6)) ((c def c (c (? . 0) q pre-tick)) c (? . 7)) ((c def c (c (? . 1) q ->color)) q (111888 . 3)) ((c def c (c (? . 0) q linear-ticks)) q (100791 . 7)) ((c def c (c (? . 0) q isosurfaces3d)) q (86383 . 42)) ((c def c (c (? . 1) q vcenter)) q (114299 . 3)) ((c def c (c (? . 1) q color/c)) q (141079 . 5)) ((c def c (c (? . 0) q plot-x-tick-labels?)) q (123216 . 5)) ((c def c (c (? . 1) q plot-pict-plot->dc)) q (115859 . 4)) ((c def c (c (? . 3) q contour)) q (151196 . 13)) ((c def c (c (? . 0) q isosurface-line-widths)) q (139487 . 5)) ((c def c (c (? . 0) q plot-bitmap)) q (5159 . 4)) ((c def c (c (? . 0) q stretch-transform)) q (97424 . 5)) ((c def c (c (? . 0) q no-ticks)) q (106262 . 2)) ((c def c (c (? . 0) q x-tick-lines)) q (52150 . 2)) ((c def c (c (? . 1) q v+)) q (113197 . 4)) ((c def c (c (? . 0) q plot-animating?)) q (123918 . 5)) ((c def c (c (? . 3) q error-bars)) q (150501 . 5)) ((c def c (c (? . 1) q treeof)) q (140218 . 3)) ((c def c (c (? . 0) q time-ticks-layout)) q (103280 . 3)) ((c def c (c (? . 0) q plot-ps/pdf-interactive?)) q (116883 . 5)) ((c def c (c (? . 0) q polar)) q (19885 . 27)) ((c def c (c (? . 0) q rectangle3d-line-width)) q (134258 . 5)) ((c def c (c (? . 0) q x-axis)) q (50236 . 11)) ((c def c (c (? . 0) q invertible-compose)) q (108301 . 4)) ((c def c (c (? . 0) q polar-interval)) q (32382 . 39)) ((c def c (c (? . 0) q stacked-histogram-line-colors)) q (135416 . 5)) ((c def c (c (? . 0) q plot-legend-box-alpha)) q (120763 . 5)) ((c def c (c (? . 0) q plot-z-far-label)) q (117977 . 5)) ((c def c (c (? . 1) q real->plot-label)) q (108963 . 5)) ((c def c (c (? . 0) q vector-field3d)) q (67475 . 31)) ((c def c (c (? . 0) q surface3d)) q (73110 . 31)) ((c def c (c (? . 0) q plot)) q (0 . 31)) ((c def c (c (? . 0) q contour-alphas)) q (132475 . 5)) ((c def c (c (? . 1) q real->string/trunc)) q (109333 . 4)) ((c def c (c (? . 0) q line-samples)) q (124553 . 5)) ((c def c (c (? . 0) q plot-brush-color-map)) q (124414 . 5)) ((c def c (c (? . 0) q collapse-transform)) q (97544 . 4)) ((c def c (c (? . 0) q currency-ticks-formats)) q (105423 . 5)) ((c def c (c (? . 0) q plot-background-alpha)) q (119669 . 5)) ((c def c (c (? . 0) q rectangles3d)) q (88507 . 29)) ((c def c (c (? . 0) q plot-y-far-ticks)) q (98841 . 5)) ((c def c (c (? . 0) q contour-levels)) q (131752 . 6)) ((c def c (c (? . 0) q axis-transform-append)) q (97865 . 5)) ((c def c (c (? . 1) q min*)) q (113093 . 3)) ((c def c (c (? . 0) q plot-y-label)) q (117455 . 5)) ((c def c (c (? . 0) q plot-y-tick-label-anchor)) q (121671 . 5)) ((c def c (c (? . 0) q eu-currency-formats)) q (106070 . 3)) ((c def c (c (? . 0) q discrete-histogram)) q (41094 . 36)) ((c def c (? . 12)) q (65366 . 3)) ((c def c (c (? . 0) q invertible-function-g)) c (? . 6)) ((c def c (c (? . 1) q kde)) q (110908 . 7)) ((c def c (c (? . 1) q seconds->plot-time)) q (115206 . 3)) ((c def c (c (? . 1) q integer->superscript)) q (109704 . 3)) ((c def c (c (? . 1) q color-map-size)) q (112325 . 3)) ((c def c (c (? . 0) q plot-z-ticks)) q (98973 . 5)) ((c def c (c (? . 0) q plot-z-far-tick-labels?)) q (123801 . 4)) ((c def c (c (? . 0) q polar-axes-labels?)) q (137250 . 5)) ((c def c (c (? . 0) q plot-z-label)) q (117586 . 5)) ((c def c (c (? . 3) q surface)) q (151952 . 10)) ((c def c (c (? . 0) q line-color)) q (124701 . 5)) ((c def c (c (? . 0) q discrete-histogram-invert?)) q (134919 . 5)) ((c def c (c (? . 0) q date-ticks-layout)) q (101898 . 3)) ((c def c (c (? . 0) q parametric-surface3d)) q (76028 . 43)) ((c def c (c (? . 1) q ivl-min)) c (? . 5)) ((c def c (c (? . 1) q clamp-real)) q (114704 . 4)) ((c def c (c (? . 1) q plot-time-second)) c (? . 8)) ((c def c (c (? . 1) q plot-time->seconds)) q (115140 . 3)) ((c def c (c (? . 0) q points3d)) q (65867 . 35)) ((c def c (c (? . 0) q default-contour-fill-colors)) q (131363 . 5)) ((c def c (c (? . 0) q plot-inset)) q (119082 . 6)) ((c def c (c (? . 1) q struct:plot-time)) c (? . 8)) ((c def c (c (? . 0) q currency-ticks)) q (104791 . 10)) ((c def c (c (? . 0) q arrow-head-angle)) q (129357 . 5)) ((c def c (c (? . 0) q plot-z-axis?)) q (122780 . 5)) ((c def c (c (? . 0) q stacked-histogram3d)) q (92100 . 45)) ((c def c (c (? . 0) q plot3d-specular-light?)) q (118724 . 5)) ((c def c (c (? . 0) q plot-y-far-tick-label-angle)) q (122448 . 5)) ((c def c (c (? . 0) q plot-line-width)) q (118855 . 5)) ((c def c (c (? . 1) q maybe-apply)) q (143958 . 4)) ((c def c (c (? . 0) q stacked-histogram-line-widths)) q (135615 . 5)) ((c def c (c (? . 0) q inverse-label)) q (57414 . 32)) ((c def c (c (? . 0) q rectangle-style)) q (133863 . 5)) ((c def c (c (? . 0) q default-contour-colors)) q (131149 . 5)) ((c def c (c (? . 0) q interval-color)) q (125245 . 5)) ((c def c (c (? . 0) q contour-interval-line-widths)) q (133364 . 5)) ((c def c (c (? . 0) q label-anchor)) q (127260 . 5)) ((c def c (c (? . 0) q error-bar-width)) q (129478 . 5)) ((c def c (c (? . 0) q arrows3d)) q (71438 . 32)) ((c def c (c (? . 0) q candlestick-line-width)) q (130473 . 5)) ((c def c (c (? . 0) q plot3d-frame)) q (3870 . 3)) ((c def c (c (? . 0) q plot3d-pict)) q (5042 . 3)) ((c def c (c (? . 0) q inverse-interval)) q (26671 . 35)) ((c def c (c (? . 1) q ->pen-style)) q (112136 . 3)) ((c meth c (c (? . 2) q dc->plot)) q (115517 . 3)) ((c def c (c (? . 0) q tick-grid)) q (52234 . 2)) ((c def c (c (? . 0) q parametric-label)) q (59994 . 32)) ((c def c (c (? . 1) q bounds->intervals)) q (114623 . 3))))
 procedure
 (plot  renderer-tree                 
       [#:x-min x-min                 
@@ -15,7 +15,7 @@ procedure
        #:legend-anchor legend-anchor 
        #:out-file out-file           
        #:out-kind out-kind])         
- -> (or/c (is-a?/c snip%) void?)
+ -> (or/c (and/c (is-a?/c snip%) (is-a?/c plot-metrics<%>)) void?)
   renderer-tree : (treeof (or/c renderer2d? nonrenderer?))
   x-min : (or/c rational? #f) = #f
   x-max : (or/c rational? #f) = #f
@@ -51,7 +51,7 @@ procedure
          #:legend-anchor legend-anchor 
          #:out-file out-file           
          #:out-kind out-kind])         
- -> (or/c (is-a?/c snip%) void?)
+ -> (or/c (and/c (is-a?/c snip%) (is-a/c plot-metrics<%>)) void?)
   renderer-tree : (treeof (or/c renderer3d? nonrenderer?))
   x-min : (or/c rational? #f) = #f
   x-max : (or/c rational? #f) = #f
@@ -73,10 +73,12 @@ procedure
   out-file : (or/c path-string? output-port? #f) = #f
   out-kind : plot-file-format/c = 'auto
 procedure
-(plot-snip <plot-argument> ...) -> (is-a?/c 2d-plot-snip%)
+(plot-snip <plot-argument> ...)
+ -> (and/c (is-a?/c 2d-plot-snip%) (is-a?/c plot-metrics<%>))
   <plot-argument> : <plot-argument-contract>
 procedure
-(plot3d-snip <plot-argument> ...) -> (is-a?/c snip%)
+(plot3d-snip <plot-argument> ...)
+ -> (and/c (is-a?/c snip%) (is-a?/c plot-metrics<%>))
   <plot-argument> : <plot-argument-contract>
 procedure
 (plot-frame <plot-argument> ...) -> (is-a?/c frame%)
@@ -103,25 +105,28 @@ procedure
   kind : plot-file-format/c = 'auto
   <plot3d-keyword> : <plot3d-keyword-contract>
 procedure
-(plot-pict <plot-argument> ...) -> pict?
+(plot-pict <plot-argument> ...) -> plot-pict?
   <plot-argument> : <plot-argument-contract>
 procedure
-(plot3d-pict <plot3d-argument> ...) -> pict?
+(plot3d-pict <plot3d-argument> ...) -> plot-pict?
   <plot3d-argument> : <plot3d-argument-contract>
 procedure
-(plot-bitmap <plot-argument> ...) -> (is-a?/c bitmap%)
+(plot-bitmap <plot-argument> ...)
+ -> (and/c (is-a?/c bitmap%) (is-a?/c plot-metrics<%>))
   <plot-argument> : <plot-argument-contract>
 procedure
-(plot3d-bitmap <plot3d-argument> ...) -> (is-a?/c bitmap%)
+(plot3d-bitmap <plot3d-argument> ...)
+ -> (and/c (is-a?/c bitmap%) (is-a?/c plot-metrics<%>))
   <plot3d-argument> : <plot3d-argument-contract>
 procedure
-(plot/dc renderer-tree                            
-         dc                                       
-         x                                        
-         y                                        
-         width                                    
-         height                                   
-         #:<plot-keyword> <plot-keyword> ...) -> void?
+(plot/dc renderer-tree                        
+         dc                                   
+         x                                    
+         y                                    
+         width                                
+         height                               
+         #:<plot-keyword> <plot-keyword> ...) 
+ -> (is-a?/c plot-metrics<%>)
   renderer-tree : (treeof (or/c renderer2d? nonrenderer?))
   dc : (is-a?/c dc<%>)
   x : real?
@@ -130,13 +135,14 @@ procedure
   height : (>=/c 0)
   <plot-keyword> : <plot-keyword-contract>
 procedure
-(plot3d/dc renderer-tree                                
-           dc                                           
-           x                                            
-           y                                            
-           width                                        
-           height                                       
-           #:<plot3d-keyword> <plot3d-keyword> ...) -> void?
+(plot3d/dc renderer-tree                            
+           dc                                       
+           x                                        
+           y                                        
+           width                                    
+           height                                   
+           #:<plot3d-keyword> <plot3d-keyword> ...) 
+ -> (is-a?/c plot-metrics<%>)
   renderer-tree : (treeof (or/c renderer3d? nonrenderer?))
   dc : (is-a?/c dc<%>)
   x : real?
@@ -275,17 +281,24 @@ procedure
   samples : exact-positive-integer? = (color-field-samples)
   alpha : (real-in 0 1) = (color-field-alpha)
 procedure
-(function  f                     
-          [x-min                 
-           x-max                 
-           #:y-min y-min         
-           #:y-max y-max         
-           #:samples samples     
-           #:color color         
-           #:width width         
-           #:style style         
-           #:alpha alpha         
-           #:label label])   -> renderer2d?
+(function  f                                         
+          [x-min                                     
+           x-max                                     
+           #:y-min y-min                             
+           #:y-max y-max                             
+           #:samples samples                         
+           #:color color                             
+           #:width width                             
+           #:style style                             
+           #:alpha alpha                             
+           #:marker marker                           
+           #:marker-color marker-color               
+           #:marker-fill-color marker-fill-color     
+           #:marker-size marker-size                 
+           #:marker-line-width marker-line-width     
+           #:marker-alpha marker-alpha               
+           #:marker-count marker-count               
+           #:label label])                       -> renderer2d?
   f : (real? . -> . real?)
   x-min : (or/c rational? #f) = #f
   x-max : (or/c rational? #f) = #f
@@ -296,19 +309,33 @@ procedure
   width : (>=/c 0) = (line-width)
   style : plot-pen-style/c = (line-style)
   alpha : (real-in 0 1) = (line-alpha)
+  marker : point-sym/c = 'none
+  marker-color : (or/c 'auto plot-color/c) = 'auto
+  marker-fill-color : (or/c 'auto plot-color/c) = 'auto
+  marker-size : (>=/c 0) = (point-size)
+  marker-line-width : (>=/c 0) = (point-line-width)
+  marker-alpha : (real-in 0 1) = (point-alpha)
+  marker-count : positive-integer? = 20
   label : (or/c string? pict? #f) = #f
 procedure
-(inverse  f                     
-         [y-min                 
-          y-max                 
-          #:x-min x-min         
-          #:x-max x-max         
-          #:samples samples     
-          #:color color         
-          #:width width         
-          #:style style         
-          #:alpha alpha         
-          #:label label])   -> renderer2d?
+(inverse  f                                         
+         [y-min                                     
+          y-max                                     
+          #:x-min x-min                             
+          #:x-max x-max                             
+          #:samples samples                         
+          #:color color                             
+          #:width width                             
+          #:style style                             
+          #:alpha alpha                             
+          #:marker marker                           
+          #:marker-color marker-color               
+          #:marker-fill-color marker-fill-color     
+          #:marker-size marker-size                 
+          #:marker-line-width marker-line-width     
+          #:marker-alpha marker-alpha               
+          #:marker-count marker-count               
+          #:label label])                       -> renderer2d?
   f : (real? . -> . real?)
   y-min : (or/c rational? #f) = #f
   y-max : (or/c rational? #f) = #f
@@ -319,18 +346,33 @@ procedure
   width : (>=/c 0) = (line-width)
   style : plot-pen-style/c = (line-style)
   alpha : (real-in 0 1) = (line-alpha)
+  marker : point-sym/c = 'none
+  marker-color : (or/c 'auto plot-color/c) = 'auto
+  marker-fill-color : (or/c 'auto plot-color/c) = 'auto
+  marker-size : (>=/c 0) = (point-size)
+  marker-line-width : (>=/c 0) = (point-line-width)
+  marker-alpha : (real-in 0 1) = (point-alpha)
+  marker-count : positive-integer? = 20
   label : (or/c string? pict? #f) = #f
 procedure
-(lines  vs                  
-       [#:x-min x-min       
-        #:x-max x-max       
-        #:y-min y-min       
-        #:y-max y-max       
-        #:color color       
-        #:width width       
-        #:style style       
-        #:alpha alpha       
-        #:label label]) -> renderer2d?
+(lines  vs                                                  
+       [#:x-min x-min                                       
+        #:x-max x-max                                       
+        #:y-min y-min                                       
+        #:y-max y-max                                       
+        #:color color                                       
+        #:width width                                       
+        #:style style                                       
+        #:alpha alpha                                       
+        #:marker marker                                     
+        #:marker-color marker-color                         
+        #:marker-fill-color marker-fill-color               
+        #:marker-size marker-size                           
+        #:marker-line-width marker-line-width               
+        #:marker-alpha marker-alpha                         
+        #:label label                                       
+        #:ignore-axis-transforms? ignore-axis-transforms?]) 
+ -> renderer2d?
   vs : (sequence/c (sequence/c #:min-count 2 real?))
   x-min : (or/c rational? #f) = #f
   x-max : (or/c rational? #f) = #f
@@ -340,7 +382,14 @@ procedure
   width : (>=/c 0) = (line-width)
   style : plot-pen-style/c = (line-style)
   alpha : (real-in 0 1) = (line-alpha)
+  marker : point-sym/c = 'none
+  marker-color : (or/c 'auto plot-color/c) = 'auto
+  marker-fill-color : (or/c 'auto plot-color/c) = 'auto
+  marker-size : (>=/c 0) = (point-size)
+  marker-line-width : (>=/c 0) = (point-line-width)
+  marker-alpha : (real-in 0 1) = (point-alpha)
   label : (or/c string? pict? #f) = #f
+  ignore-axis-transforms? : boolean? = #f
 procedure
 (parametric  f                     
              t-min                 
@@ -883,6 +932,107 @@ procedure
   labels : (labels/c nat/c) = '(#f)
   add-ticks? : boolean? = #t
   far-ticks? : boolean? = #f
+procedure
+(violin  vs                           
+        [#:x x                        
+         #:width width                
+         #:bandwidth bandwidth        
+         #:invert? invert?            
+         #:label label                
+         #:add-ticks? add-ticks?      
+         #:far-ticks? far-ticks?      
+         #:y-min y-min                
+         #:y-max y-max                
+         #:samples samples            
+         #:color color                
+         #:style style                
+         #:line-color line1-color     
+         #:line-width line1-width     
+         #:line-style line1-style     
+         #:alpha alpha])          -> renderer2d?
+  vs : (sequence/c real?)
+  x : real? = 0
+  width : (>=/c 0) = 1
+  bandwidth : (or/c real? #f) = #f
+  invert? : boolean? = #f
+  label : (or/c string? pict? #f) = #f
+  add-ticks? : boolean? = #t
+  far-ticks? : boolean? = #f
+  y-min : (or/c rational? #f) = #f
+  y-max : (or/c rational? #f) = #f
+  samples : (and/c exact-integer? (>=/c 2)) = (line-samples)
+  color : plot-color/c = (interval-color)
+  style : plot-brush-style/c = (interval-style)
+  line1-color : plot-color/c = (interval-line1-color)
+  line1-width : (>=/c 0) = (interval-line1-width)
+  line1-style : plot-pen-style/c = (interval-line1-style)
+  alpha : (real-in 0 1) = (interval-alpha)
+procedure
+(box-and-whisker  vs                                      
+                 [#:weights ws                            
+                  #:x x                                   
+                  #:width width                           
+                  #:iqr-scale iqr-scale                   
+                  #:invert? invert?                       
+                  #:label label                           
+                  #:add-ticks? add-ticks?                 
+                  #:far-ticks? far-ticks?                 
+                  #:box-color box-color                   
+                  #:box-style box-style                   
+                  #:box-line-color box-line-color         
+                  #:box-line-width box-line-width         
+                  #:box-line-style box-line-style         
+                  #:box-alpha box-alpha                   
+                  #:show-outliers? show-outliers?         
+                  #:outlier-color outlier-color           
+                  #:outlier-sym outlier-sym               
+                  #:outlier-fill-color outlier-fill-color 
+                  #:outlier-size outlier-size             
+                  #:outlier-line-width outlier-line-width 
+                  #:outlier-alpha outlier-alpha           
+                  #:show-whiskers? show-whiskers?         
+                  #:whisker-color whisker-color           
+                  #:whisker-width whisker-width           
+                  #:whisker-style whisker-style           
+                  #:whisker-alpha whisker-alpha           
+                  #:show-median? show-median?             
+                  #:median-color median-color             
+                  #:median-width median-width             
+                  #:median-style median-style             
+                  #:median-alpha median-alpha])           
+ -> renderer2d?
+  vs : (sequence/c real?)
+  ws : (sequence/c real?) = #f
+  x : real? = 0
+  width : (>=/c 0) = 1
+  iqr-scale : (>=/c 0) = 1.5
+  invert? : boolean? = #f
+  label : (or/c string? pict? #f) = #f
+  add-ticks? : boolean? = #t
+  far-ticks? : boolean? = #f
+  box-color : plot-color/c = (rectangle-color)
+  box-style : plot-brush-style/c = (rectangle-style)
+  box-line-color : plot-color/c = (rectangle-line-color)
+  box-line-width : (>=/c 0) = (rectangle-line-width)
+  box-line-style : plot-pen-style/c = (rectangle-line-style)
+  box-alpha : (real-in 0 1) = (rectangle-alpha)
+  show-outliers? : boolean? = #t
+  outlier-color : plot-color/c = (point-color)
+  outlier-sym : point-sym/c = (point-sym)
+  outlier-fill-color : (or/c plot-color/c 'auto) = 'auto
+  outlier-size : (>=/c 0) = (point-size)
+  outlier-line-width : (>=/c 0) = (point-line-width)
+  outlier-alpha : (real-in 0 1) = (point-alpha)
+  show-whiskers? : boolean? = #t
+  whisker-color : plot-color/c = (line-color)
+  whisker-width : (>=/c 0) = (line-width)
+  whisker-style : plot-pen-style/c = (line-style)
+  whisker-alpha : (real-in 0 1) = (line-alpha)
+  show-median? : boolean? = #t
+  median-color : plot-color/c = (line-color)
+  median-width : (>=/c 0) = (line-width)
+  median-style : plot-pen-style/c = (line-style)
+  median-alpha : (real-in 0 1) = (line-alpha)
 procedure
 (x-axis [y                     
          #:ticks? ticks?       
@@ -2309,6 +2459,9 @@ procedure
   h : (>/c 0)
   ws : (or/c (listof (>=/c 0)) #f) = #f
 procedure
+(silverman-bandwidth xs) -> real?
+  xs : (listof real?)
+procedure
 (color-seq  c1              
             c2              
             num             
@@ -2374,6 +2527,12 @@ procedure
 procedure
 (maybe-inexact->exact x) -> (or/c rational? #f)
   x : (or/c rational? #f)
+procedure
+(min* r ...) -> real?
+  r : real?
+procedure
+(max* r ...) -> real?
+  r : real?
 procedure
 (v+ v1 v2) -> (vectorof real?)
   v1 : (vectorof real?)
@@ -2455,6 +2614,36 @@ procedure
 procedure
 (seconds->plot-time s) -> plot-time?
   s : real?
+interface
+plot-metrics<%> : interface?
+method
+(send a-plot-metrics get-plot-bounds)
+ -> (vectorof (vector/c real? real?))
+method
+(send a-plot-metrics plot->dc coordinates) -> (vectorof real?)
+  coordinates : (vectorof real?)
+method
+(send a-plot-metrics dc->plot coordinates) -> (vectorof real?)
+  coordinates : (vectorof real?)
+method
+(send a-plot-metrics plane-vector) -> (vectorof real?)
+procedure
+(plot-pict? any) -> boolean?
+  any : any/c
+procedure
+(plot-pict-bounds plot) -> (vectorof (vector/c real? real?))
+  plot : plot-pict?
+procedure
+(plot-pict-plot->dc plot coordinates) -> (vectorof real?)
+  plot : plot-pict?
+  coordinates : (vectorof real?)
+procedure
+(plot-pict-dc->plot plot coordinates) -> (vectorof real?)
+  plot : plot-pict?
+  coordinates : (vectorof real?)
+procedure
+(plot-pict-plane-vector plot) -> (vectorof real?)
+  plot : plot-pict?
 parameter
 (plot-deprecation-warnings?) -> boolean?
 (plot-deprecation-warnings? warnings) -> void?
@@ -2556,6 +2745,22 @@ parameter
   specular? : boolean?
  = #t
 parameter
+(plot-line-width) -> (>=/c 0)
+(plot-line-width width) -> void?
+  width : (>=/c 0)
+ = 1
+parameter
+(plot-line-cap) -> plot-pen-cap/c
+(plot-line-cap cap) -> void?
+  cap : plot-pen-cap/c
+ = 'round
+parameter
+(plot-inset)
+ -> (or/c (>=/c 0) (list (>=/c 0) (>=/c 0) (>=/c 0) (>=/c 0)))
+(plot-inset inset) -> void?
+  inset : (or/c (>=/c 0) (list (>=/c 0) (>=/c 0) (>=/c 0) (>=/c 0)))
+ = 0
+parameter
 (plot-foreground) -> plot-color/c
 (plot-foreground color) -> void?
   color : plot-color/c
@@ -2621,6 +2826,12 @@ parameter
 (plot-legend-layout layout) -> void?
   layout : (list/c (or/c 'columns 'rows) positive-integer? (or/c 'equal-size 'compact))
  = '(columns 1 equal-size)
+parameter
+(plot-legend-padding)
+ -> (or/c (>=/c 0) (list (>=/c 0) (>=/c 0) (>=/c 0) (>=/c 0)))
+(plot-legend-padding padding) -> void?
+  padding : (or/c (>=/c 0) (list (>=/c 0) (>=/c 0) (>=/c 0) (>=/c 0)))
+ = 0
 parameter
 (plot-tick-size) -> (>=/c 0)
 (plot-tick-size size) -> void?
@@ -2766,6 +2977,11 @@ parameter
 (line-style style) -> void?
   style : plot-pen-style/c
  = 'solid
+parameter
+(line-cap) -> plot-pen-cap/c
+(line-cap cap) -> void?
+  cap : plot-pen-cap/c
+ = 'round
 parameter
 (line-alpha) -> (real-in 0 1)
 (line-alpha alpha) -> void?
@@ -3336,6 +3552,8 @@ plot-pen-style/c : contract?
  = (or/c exact-integer?
          (one-of/c 'transparent 'solid    'dot 'long-dash
                    'short-dash  'dot-dash))
+value
+plot-pen-cap/c : contract? = (one-of/c 'round 'projecting 'butt)
 value
 plot-brush-style/c : contract?
  = (or/c exact-integer?

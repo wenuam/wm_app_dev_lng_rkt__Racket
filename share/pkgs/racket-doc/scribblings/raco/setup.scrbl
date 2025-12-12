@@ -17,6 +17,8 @@
                     setup/cross-system
                     setup/path-to-relative
                     setup/xref scribble/xref
+                    (only-in scribble/core part)
+                    (only-in scribble/base title)
                     ;; info -- no bindings from this are used
                     (only-in info)
                     setup/pack
@@ -167,6 +169,10 @@ flags:
   is up-to-date, needs only a timestamp adjustment, or can be
   recompiled from an existing @filepath{.zo} in machine-independent
   format (when compiling to a machine-dependent format).}
+
+ @item{@DFlag{recompile-cache} @nonterm{dir} --- cache module
+  recompilations (from machine-independent format to machine-dependent
+  format) in @nonterm{dir}.}
 
  @item{@DFlag{sync-docs-only} --- synchronize or move documentation
    into place to ``build'' it, but do not run or render documentation
@@ -392,7 +398,8 @@ debugging:
          #:changed "7.2.0.8" @elem{Added @DFlag{recompile-only}.}
          #:changed "7.9.0.3" @elem{Added @envvar{PLT_SETUP_NO_FORCE_GC},
                                    @envvar{PLT_SETUP_SHOW_TIMESTAMPS},
-                                   and @DFlag{sync-docs-only}.}]
+                                   and @DFlag{sync-docs-only}.}
+         #:changed "8.17.0.2" @elem{Added the @litchar{recompile-cache} flag.}]
 
 @; ------------------------------------------------------------------------
 
@@ -463,7 +470,9 @@ Optional @filepath{info.rkt} fields trigger additional actions by
           (list src-string flags category name out-k order-n)]
      [flags (list mode-symbol ...)]
      [category (list category-string-or-symbol)
-               (list category-string-or-symbol sort-number)]
+               (list category-string-or-symbol sort-number)
+               (list category-string-or-symbol sort-number lang-fam)]
+     [lang-fam (list string ...)]
      [name string
            #f]
    ]
@@ -552,7 +561,9 @@ Optional @filepath{info.rkt} fields trigger additional actions by
     ]
 
     The @racket[_category] list specifies how to show the document in
-    the root table of contents. The list must start with a category,
+    the root table of contents and, for the @racket[_lang-fam] part,
+    how to classify the documentation's content for searching.
+    The list must start with a category,
     which determines where the manual appears in the root
     documentation page. A category is either a string or a symbol. If
     it is a string, then the string is the category label on the root
@@ -589,9 +600,10 @@ Optional @filepath{info.rkt} fields trigger additional actions by
 
      @item{All string categories as ordered by @racket[string<=?].}
      
-     @item{@racket['library] : Documentation for libraries; this
-           category is the default and used for unrecognized category
-           symbols.}
+     @item{@racket['library] : Documentation for miscellaneous libraries.}
+
+     @item{@racket['drracket-plugin] : Documentation for DrRacket 
+           Plugins.}
 
      @item{@racket['legacy] : Documentation for deprecated libraries,
            languages, and tools.}
@@ -610,13 +622,30 @@ Optional @filepath{info.rkt} fields trigger additional actions by
 
    ]
 
-   If the category list has a second element, it must be a real number
+   If the @racket[_category] list is not given, or if the category symbol is unrecognized,
+   the documentation is added to the Miscellaneous Libraries (@racket['library]) category.
+
+   If the category list has a second element, @racket[_sort-number], it must be a real number
    that designates the manual's sorting position with the category;
    manuals with the same sorting position are ordered
    alphabetically. For a pair of manuals with sorting numbers
    @racket[_n] and @racket[_m], the groups for the manuals are
    separated by space if @racket[(truncate (/ _n 10))]and
    @racket[(truncate (/ _m 10))] are different.
+
+   If the category list has a third element, @racket[_lang-fam], then
+   it must be a list of strings, where each string names a language
+   family. This language family list is used for index entries that
+   are extracted from the document and used for searching. The
+   document, a part within the document, or an individual index
+   entries may specify its own language family, and @racket[_lang-fam]
+   provides only a default for entries that do not otherwise specify a
+   language family. Alternatively, a document may specify a default
+   that can be overridden by @racket[_lang-fam] through a
+   @racket['default-language-family] key in @racket[tag-prefix] of the
+   document's @racket[part]; that specification, in turn, might be
+   supplied in the document's source via the @racket[#:tag-prefix]
+   argument to @racket[title].
 
    The @racket[_out-k] specification is a hint on whether to break the
    document's cross-reference information into multiple parts, which
@@ -645,7 +674,11 @@ Optional @filepath{info.rkt} fields trigger additional actions by
    @filepath{synced.rktd} file to represent the installation.
 
    @history[#:changed "6.4" @elem{Allow a category to be a string
-                                 instead of a symbol.}]}
+                                 instead of a symbol.}
+            #:changed "8.9.0.6" @elem{Add the @racket['drracket-plugin]
+                                      category symbol.}
+            #:changed "8.14.0.5" @elem{Added optional @racket[_lang-fam]
+                                       within @racket[_category].}]}
 
  @item{@as-index{@racketidfont{release-note-files}} : @racket[(listof (cons/c string? (cons/c string? list?)))] ---
    A list of release-notes text files to link from the main documentation pages.
@@ -801,12 +834,13 @@ Optional @filepath{info.rkt} fields trigger additional actions by
    is copied (which makes sense for precompiled packages).}
 
  @item{@indexed-racket[install-platform] : @racket[platform-spec?]
-   --- Determines whether files are copied or moved
-   for @racket[copy-foreign-libs], @racket[move-foreign-libs],
-   @racket[copy-shared-files], or @racket[move-shared-files]. 
-   See @racket[matching-platform?] for information on the way that the
-   specification is compared to @racket[(system-type)]
-   and @racket[(system-library-subpath #f)].}
+   If this specification matches the current platform, the foreign
+   libraries associated with this package are copied or moved into
+   useful locations. See @racket[copy-foreign-libs],
+   @racket[move-foreign-libs], @racket[copy-shared-files], and
+   @racket[move-shared-files]. Also see @racket[matching-platform?] for
+   information on the way that the specification is compared to
+   @racket[(system-type)] and @racket[(system-library-subpath #f)].}
 
  @item{@indexed-racket[install-collection] : @racket[path-string?] ---
    A library module relative to the collection that provides
@@ -998,6 +1032,7 @@ normal dependency counts as a build-time dependency, too).
                 [#:clean? clean? any/c #f]
                 [#:tidy? tidy? any/c #f]
                 [#:recompile-only? recompile-only? any/c #f]
+                [#:recompile-cache recompile-cache (or/c path-string? #f) #f]
                 [#:jobs jobs exact-nonnegative-integer? #f]
                 [#:fail-fast? fail-fast? any/c #f]
                 [#:get-target-dir get-target-dir (or/c #f (-> path-string?)) #f])
@@ -1060,6 +1095,9 @@ Runs @exec{raco setup} with various options:
        from source, allowing only timestamp adjustments and recompilation
        from machine-independent form}
 
+ @item{@racket[recompile-cache] --- if not @racket[#f], a directory to cache recompilations
+       from machine-independent form to machine-dependent form}
+
  @item{@racket[jobs] --- if not @racket[#f], determines the maximum number of parallel
        tasks used for setup}
 
@@ -1082,8 +1120,8 @@ sensitive to the @racket[use-compiled-file-check] parameter.
          #:changed "7.2.0.7" @elem{Added the @racket[check-pkg-deps?],
                                    @racket[fix-pkg-deps?] , and @racket[unused-pkg-deps?]
                                    arguments.}
-         #:changed "7.2.0.8" @elem{Added the @racket[recompile-only?] argument.}]}
-
+         #:changed "7.2.0.8" @elem{Added the @racket[recompile-only?] argument.}
+         #:changed "8.17.0.2" @elem{Added the @racket[recompile-cache] argument.}]}
 
 
 @subsection{@exec{raco setup} Unit}
@@ -1739,6 +1777,13 @@ current-system paths while @racket[get-cross-lib-search-dirs] and
 
   @history[#:added "8.1.0.6"]}
 
+@defproc[(get-info-domain-root) (or/c #false path?)]{
+  Returns @racket[#f] or a path to be used as a prefix to redirect the paths
+  used for recording and finding @filepath{info.rkt} information via
+  @racket[find-relevant-directories].
+
+  @history[#:added "8.10.0.4"]}
+
 @defproc[(get-doc-search-url) string?]{
   Returns a string that is used by the documentation system, augmented
   with a version and search-key query, for remote documentation links.
@@ -1756,16 +1801,69 @@ current-system paths while @racket[get-cross-lib-search-dirs] and
 
   @history[#:added "6.0.1.6"]}
 
-@defproc[(get-installation-name) string?]{ Returns the current
-  installation's name, which is often @racket[(version)] but can be
-  configured via @racket['installation-name] in @filepath{config.rktd}
-  (see @secref["config-file"]).}
+@defproc[(get-installation-name [config (read-installation-configuration-table)]) string?]{
+
+ Returns the current installation's name, which is often
+ @racket[(version)], but an installation name can be set through a
+ combination of a @racket['installation-name] value in @racket[config]
+ plus a user-specific directory state if
+ @racket[(use-user-specific-search-paths)] is @racket[#t].
+
+ A user-specific result depends on whether a directory
+ @as-index{@filepath{other-version}} exists within
+ @racket[(find-system-path 'addon-dir)]. If that directory exists, and
+ it no directory with the installation's configured name exists, then
+ @racket["other-version"] is used as the installation name. So, by
+ creating the @filepath{other-version} directory, a user can opt into
+ sharing of packages and collections across installations/versions,
+ while opting out for a specific installation/version by creating
+ a directory with that installation's name.
+
+ @history[#:changed "8.4.0.3" @elem{Added the @racket[config] argument and support for a
+                                    user-specific installation name.}]}
 
 @defproc[(get-build-stamp) (or/c #f string?)]{ Returns a string
    that identifies an installation build, which can be used to augment
    the Racket version number to more specifically identify the
    build. An empty string is normally produced for a release build.
-   The result is @racket[#f] if no build stamp is available.}
+   The result is @racket[#f] if no build stamp is available.
+
+   @see-config[build-stamp]}
+
+@defproc[(get-main-language-family) string?]{
+
+  Returns a string that names the installation's main language family.
+  A @deftech{language family} is a classification used in
+  documentation, and the main language family configuration affects
+  the way that documentation search results are printed. A language
+  family is not merely a module-based language, but instead stands
+  for a set of languages that share a module-naming convention; as a
+  rule of thumb, a language family is distinct enough that it might
+  have its own downloadable distribution. The default is
+  @racket["Racket"].
+
+  @see-config[main-language-family]
+
+  @history[#:added "8.14.0.5"]}
+}
+
+@deftogether[(
+@defproc[(get-base-documentation-packages) (listof string?)]
+@defproc[(get-distribution-documentation-packages) (listof string?)]
+)]{
+
+   Returns a list of package names that represent a distribution's
+   base-language documentation and all of the documentation that is
+   part of the distribution, respectively. These lists are used to
+   classify and sort documentation search results. If a package is
+   part of the base documentation, that classification takes precedence
+   over distribution documentation.
+
+   See also @racket['base-documentation-packages] and
+   @racket['distribution-documentation-packages] in
+   @secref["config-file"].
+
+   @history[#:added "8.14.0.5"]}
 
 @defproc[(get-absolute-installation?) boolean?]{
   Returns @racket[#t] if this installation uses
@@ -1775,9 +1873,11 @@ current-system paths while @racket[get-cross-lib-search-dirs] and
 @deftogether[(
 @defproc[(find-addon-tethered-console-bin-dir) (or/c #f path?)]
 @defproc[(find-addon-tethered-gui-bin-dir) (or/c #f path?)]
+@defproc[(find-addon-tethered-apps-dir) (or/c #f path?)]
 )]{
   Returns a path to a user-specific directory to hold an extra copy of
-  each installed executable, where the extra copy is created by
+  each installed executable and @filepath{.desktop}
+  file (for Unix), where the extra copy is created by
   @exec{raco setup} and tethered to a particular result for
   @racket[(find-system-path 'addon-dir)] and
   @racket[(find-config-dir)].
@@ -1785,33 +1885,39 @@ current-system paths while @racket[get-cross-lib-search-dirs] and
   Unlike other directories, which are configured via
   @filepath{config.rktd} in the @racket[(find-config-dir)] directory
   (see @secref["config-file"]), these paths are configured via
-  @racket['addon-tethered-console-bin-dir] and
-  @racket['addon-tethered-gui-bin-dir] entries in
+  @racket['addon-tethered-console-bin-dir],
+  @racket['addon-tethered-gui-bin-dir], and
+  @racket['addon-tethered-apps-dir] entries in
   @filepath{config.rktd} in @racket[(build-path (find-system-path
   'addon-dir) "etc")]. If no configuration is present, the result from
   the corresponding function,
-  @racket[find-addon-tethered-console-bin-dir] or
-  @racket[find-addon-tethered-gui-bin-dir], is @racket[#f] instead of
+  @racket[find-addon-tethered-console-bin-dir],
+  @racket[find-addon-tethered-gui-bin-dir], or
+  @racket[find-addon-tethered-apps-dir], is @racket[#f] instead of
   a path.
 
   See @secref["tethered-install"] for more information.
 
-  @history[#:added "6.5.0.2"]}
+  @history[#:added "6.5.0.2"
+           #:changed "8.3.0.11" @elem{Added @racket[find-addon-tethered-apps-dir].}]]}
 
 
 @deftogether[(
 @defproc[(find-config-tethered-console-bin-dir) (or/c #f path?)]
 @defproc[(find-config-tethered-gui-bin-dir) (or/c #f path?)]
+@defproc[(find-config-tethered-apps-dir) (or/c #f path?)]
 )]{
-  Similar to @racket[find-addon-tethered-console-bin-dir] and
-  @racket[find-addon-tethered-gui-bin-dir], but configured via
+  Similar to @racket[find-addon-tethered-console-bin-dir],
+  @racket[find-addon-tethered-gui-bin-dir], and
+  @racket[find-addon-tethered-apps-dir], but configured via
   @filepath{config.rktd} in the @racket[(find-config-dir)] directory
   (see @secref["config-file"]) and triggers executables that are
   tethered only to a particular value of @racket[(find-config-dir)].
 
   See @secref["tethered-install"] for more information.
 
-  @history[#:added "6.5.0.2"]}
+  @history[#:added "6.5.0.2"
+           #:changed "8.3.0.11" @elem{Added @racket[find-addon-tethered-apps-dir].}]}
  
 @; ------------------------------------------------------------------------
 
@@ -1827,7 +1933,7 @@ current-system paths while @racket[get-cross-lib-search-dirs] and
                    [#:namespace namespace (or/c namespace? #f) #f]
                    [#:bootstrap? bootstrap? any/c #f])
          (or/c
-          (symbol? [(-> any)] . -> . any)
+          ((symbol?) ((-> any)) . ->* . any)
           #f)]{
    Accepts a list of strings naming a collection or sub-collection,
    and calls @racket[get-info/full] with the full path corresponding to the
@@ -1836,8 +1942,9 @@ current-system paths while @racket[get-cross-lib-search-dirs] and
 @defproc[(get-info/full [path path-string?]
                         [#:namespace namespace (or/c namespace? #f) #f]
                         [#:bootstrap? bootstrap? any/c #f])
-         (or/c (->* (symbol?) ((-> any)) any)
-               #f)]{
+         (or/c
+          ((symbol?) ((-> any)) . ->* . any)
+          #f)]{
 
    Accepts a path to a directory. If it finds either a well-formed
    @filepath{info.rkt} file or an @filepath{info.ss} file (with
@@ -1858,10 +1965,10 @@ current-system paths while @racket[get-cross-lib-search-dirs] and
    using @racketmodname[info] or @racketmodname[setup/infotab]),
    or if the @filepath{info.rkt} file fails to load, then an exception
    is raised. If the @filepath{info.rkt} file loaded, @racket[get-info/full]
-   returns the @racket[get-info] file. If the @filepath{info.rkt} file does not exist, 
+   returns the info procedure. If the @filepath{info.rkt} file does not exist, 
    then @racket[get-info/full] does
    the same checks for the @filepath{info.ss} file, either raising an exception
-   or returning the @racket[get-info] function from the @filepath{info.ss} file.
+   or returning the info procedure from the @filepath{info.ss} file.
 
    The @filepath{info.rkt} (or @filepath{info.ss}) module is loaded
    into @racket[namespace] if it is not @racket[#f], or a private,
@@ -1910,15 +2017,22 @@ current-system paths while @racket[get-cross-lib-search-dirs] and
    @racket['no-planet], or @racket['no-user]. If @racket[mode] is
    @racket['all-available], @racket[find-relevant-directories] returns
    all installed directories whose info files contain the specified
-   symbols---for instance, all versions of all installed PLaneT
+   symbols---for instance, all versions of all installed @|PLaneT|
    packages will be searched if @racket['all-available] is
    specified. If @racket[mode] is @racket['preferred], then only a
    subset of ``preferred'' packages will be searched: only the
-   directory containing the most recent version of any PLaneT package
+   directory containing the most recent version of any @|PLaneT| package
    will be returned. If @racket[mode] is @racket['no-planet], then
-   PLaneT packages are not included in the search. If @racket[mode] is
+   @|PLaneT| packages are not included in the search. If @racket[mode] is
    @racket['no-user], then only installation-wide directories are
    searched, which means omitting @|PLaneT| package directories.
+
+   Regardless of @racket[mode], note that @racket[find-relevant-directories]
+   will not consider package-level @filepath{info.rkt} files for
+   @tech[#:doc pkg-doc]{multi-collection packages},
+   since those files are not part of any collection or @|PLaneT| package.
+   In contrast, a @tech[#:doc pkg-doc]{single-collection package}'s
+   @filepath{info.rkt} file is part of a collection, and thus will be considered.
 
    Collection links from the installation-wide @tech[#:doc
    reference-doc]{collection links file} or packages with installation
@@ -1928,7 +2042,9 @@ current-system paths while @racket[get-cross-lib-search-dirs] and
    the user-specific directory @racket[(build-path (find-system-path
    'addon-dir) "collects")] for all-version cases, and in @racket[(build-path
    (find-system-path 'addon-dir) (version) "collects")] for
-   version-specific cases.}
+   version-specific cases. These cache paths can be redirected
+   by an @racket['info-domain-root] entry in @filepath{config.rktd}
+   (see @secref["config-file"]).}
 
 @defproc[(find-relevant-directory-records
           [syms (listof symbol?)]
@@ -1968,7 +2084,7 @@ display such paths (e.g., in error messages).
 @defmodule[setup/collects]
 
 @defproc[(path->collects-relative [path path-string?]
-                                  [#:cache cache (or/c #f (and/c hash? (not/c immutable?)))])
+                                  [#:cache cache (or/c #f (and/c hash? (not/c immutable?))) #f])
          (or/c path-string?
                (cons/c 'collects
                        (cons/c bytes? (non-empty-listof bytes?))))]{
@@ -1993,8 +2109,8 @@ is a pair that starts with @racket['collects], then it is converted
 back to a path using @racket[collection-file-path].}
 
 @defproc[(path->module-path [path path-string?]
-                            [#:cache cache (or/c #f (and/c hash? (not/c immutable?)))])
-         (or/c path-string? module-path?)]{
+                            [#:cache cache (or/c #f (and/c hash? (not/c immutable?))) #f])
+         (or/c path-string? normalized-lib-module-path?)]{
 
 Like @racket[path->collects-relative], but the result is either
 @racket[path] or a normalized (in the sense of
@@ -2026,7 +2142,7 @@ See also @racket[collects-relative->path].}
           [rel (or/c bytes?
                      path-string?
                      (cons/c 'collects (non-empty-listof bytes?)))])
-         path>]{
+         path?]{
 
 The inverse of @racket[path->main-collects-relative]: if @racket[rel]
 is a pair that starts with @racket['collects], then it is converted
@@ -2075,7 +2191,7 @@ back to a path relative to @racket[(find-collects-dir)].}
   @racket["<doc>/"] or @racket["<user-doc>/"].
 
   If @racket[cache] is not @racket[#f], it is used as a cache argument
-  for @racket[pkg->path] to speed up detection and conversion of
+  for @racket[path->pkg] to speed up detection and conversion of
   package paths.
 
   If the path is not absolute, or if it is not in any of these, it is
@@ -2183,7 +2299,7 @@ directory exists.}
 @defproc[(normalized-lib-module-path? [v any/c]) boolean?]{
 
 Returns @racket[#t] if @racket[v] is a module path (in the sense of
-@racket[module-path?]) of the form @racket['(lib _str)] where
+@racket[module-path?]) of the form @racket['(lib @#,racket[_str])] where
 @racket[_str] contains at least one slash. The
 @racket[collapse-module-path] function produces such module paths for
 collection-based module references.}
@@ -2434,7 +2550,7 @@ installation or in a user-specific location, respectively, if
 
 @history[#:added "1.1"]
 
-@defproc[(materialize-user-docs [on-setup ((-> boolean?) -> any) (lambda (setup) (setup))]
+@defproc[(materialize-user-docs [on-setup ((-> boolean?) . -> . any) (lambda (setup) (setup))]
                                 [#:skip-user-doc-check? skip-user-doc-check? any/c #f])
          void?]{
 
@@ -2578,9 +2694,11 @@ layer:
        directory @nonterm{addon-dir} and a
        @filepath{@nonterm{addon-dir}/etc/config.rktd} file that maps
        @racket['addon-tethered-console-bin-dir] to
-       @nonterm{tethered-bin-dir} and
+       @nonterm{tethered-bin-dir},
        @racket['addon-tethered-gui-bin-dir] to
-       @nonterm{tethered-gui-bin-dir}. Initialize the tethered layer
+       @nonterm{tethered-gui-bin-dir}, and (optionally)
+       @racket['addon-tethered-apps-dir] to
+       @nonterm{tethered-apps-dir}. Initialize the tethered layer
        with
 
        @commandline{racket -A @nonterm{addon-dir} -l- raco setup --avoid-main}}
@@ -2588,10 +2706,12 @@ layer:
  @item{An @defterm{installation} layer with tethering is like a one
        without tethering (see @secref["layered-install"]), but where
        the layer's @filepath{@nonterm{layer-dir}/etc/config.rktd} file
-       that maps @racket['config-tethered-console-bin-dir] to
-       @nonterm{tethered-bin-dir} and
+       maps @racket['config-tethered-console-bin-dir] to
+       @nonterm{tethered-bin-dir},
        @racket['config-tethered-gui-bin-dir] to
-       @nonterm{tethered-gui-bin-dir}. The @racket['bin-dir] and
+       @nonterm{tethered-gui-bin-dir}, and (optionally)
+       @racket['config-tethered-apps-dir] to
+       @nonterm{tethered-apps-dir}. The @racket['bin-dir] and
        @racket['gui-bin-dir] configurations can point to the same
        directories, but executables are not specifically created there by
        @exec{raco setup}. Initialize the tethered layer with
@@ -2602,7 +2722,8 @@ layer:
 
 In either case, initialization creates tethered executables in the
 directories @nonterm{tethered-bin-dir} and
-@nonterm{tethered-gui-bin-dir}. Thereafter, tethered executables like
+@nonterm{tethered-gui-bin-dir}, writing @filepath{.desktop} files
+(for Unix) in @nonterm{tethered-apps-dir} (if specified). Thereafter, tethered executables like
 @exec{@nonterm{tethered-bin-dir}/racket} and
 @exec{@nonterm{tethered-bin-dir}/raco} can be used to work with the
 tethered layer.

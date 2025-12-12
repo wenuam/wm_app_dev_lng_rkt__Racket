@@ -111,9 +111,10 @@
      add-can-close-dialog-callback
      
      add-check
-     
+     add-boolean-option-with-ask-me
      show-dialog
-     hide-dialog))
+     hide-dialog
+     show-tab-panel))
   
   (define-signature autosave-class^
     (autosavable<%>))
@@ -184,6 +185,7 @@
    (open text-search^)
    (open text-first-line^)
    (open text-inline-overview^)
+   (open text-indent-guides^)
    (open text-mixed-in-classes^)))
 
 (define-signature text^ extends text-class^
@@ -288,6 +290,7 @@
      open-file
      install-recent-items
      add-to-recent
+     update-currently-open-files
      set-recent-position
      set-recent-items-frame-superclass
      size-recently-opened-files))
@@ -361,6 +364,7 @@
     (register-color-preference
      add-to-preferences-panel
      build-color-selection-panel
+     normalize-color-selection-button-widths
      add-background-preferences-panel
      marshall-style-delta
      unmarshall-style-delta
@@ -379,7 +383,8 @@
      register-color-scheme-entry-change-callback
      add-color-scheme-entry
      register-info-based-color-schemes
-     get-color-scheme-names))
+     get-color-scheme-names
+     get-inverted-base-color-scheme))
   
   (define-signature racket-class^
     (text<%>
@@ -398,7 +403,11 @@
     (get-wordbreak-map
      init-wordbreak-map
      get-keymap
+     get-paren-keymap
+     get-non-paren-keymap
      setup-keymap
+     add-pairs-keybinding-functions
+     map-pairs-keybinding-functions
      add-preferences-panel
      add-coloring-preferences-panel
      

@@ -1,10 +1,10 @@
-32318
-((3) 0 () 73 ((q lib "compiler/zo-structs.rkt") (q lib "launcher/launcher.rkt") (q 54319 . 7) (q lib "setup/xref.rkt") (q lib "setup/dirs.rkt") (q lib "compiler/embed.rkt") (q 50919 . 8) (q lib "setup/option-sig.rkt") (q 48199 . 6) (q lib "compiler/faslable-correlated.rkt") (q 53346 . 5) (q 52410 . 8) (q 47126 . 6) (q 49298 . 6) (q 45952 . 5) (q 46134 . 25) (q 53911 . 7) (q 49098 . 6) (q 49557 . 24) (q 49464 . 4) (q 51420 . 9) (q lib "setup/pack.rkt") (q 48878 . 4) (q 49007 . 4) (q lib "compiler/cm.rkt") (q 45694 . 4) (q 51739 . 6) (q 54893 . 17) (q 51917 . 6) (q 48598 . 4) (q 53632 . 8) (q 52872 . 7) (q 45777 . 5) (q lib "setup/plt-single-installer.rkt") (q 47820 . 5) (q 47423 . 6) (q lib "compiler/compiler.rkt") (q lib "setup/getinfo.rkt") (q 52662 . 6) (q 47981 . 6) (q 52101 . 9) (q 54711 . 6) (q lib "setup/path-to-relative.rkt") (q lib "raco/command-name.rkt") (q 54572 . 5) (q lib "compiler/bundle-dist.rkt") (q 54111 . 6) (q 50586 . 6) (q 53487 . 5) (q 53103 . 7) (q 50737 . 6) (q 48739 . 4) (q lib "compiler/compilation-path.rkt") (q 38903 . 8) (q 47647 . 5) (q lib "setup/collects.rkt") (q 47320 . 4) (q lib "compiler/zo-marshal.rkt") (q lib "setup/unpack.rkt") (q 51197 . 7) (q lib "compiler/sig.rkt") (q lib "setup/cross-system.rkt") (q 48415 . 5) (q lib "setup/main-collects.rkt") (q lib "setup/collection-name.rkt") (q lib "setup/matching-platform.rkt") (q lib "setup/collection-search.rkt") (q lib "compiler/cm-accomplice.rkt") (q lib "compiler/exe-dylib-path.rkt") (q lib "setup/parallel-build.rkt") (q lib "setup/main-doc.rkt") (q lib "compiler/option.rkt") (q lib "compiler/module-suffix.rkt")) () (h ! (equal) ((c def c (c (? . 3) q make-collections-xref)) q (43842 . 13)) ((q def ((lib "setup/materialize-user-docs.rkt") materialize-user-docs)) q (44842 . 7)) ((c def c (c (? . 0) q make-zo)) c (? . 25)) ((c def c (c (? . 5) q create-embedding-executable)) q (12143 . 59)) ((c def c (c (? . 0) q let-one?)) c (? . 6)) ((c def c (c (? . 0) q make-linkl-bundle)) c (? . 14)) ((c def c (c (? . 0) q make-linkl-directory)) c (? . 32)) ((c def c (c (? . 0) q make-with-immed-mark)) c (? . 2)) ((c def c (c (? . 1) q make-racket-program-launcher)) q (20022 . 7)) ((c def c (c (? . 33) q clean-planet-package)) q (34709 . 7)) ((c def c (c (? . 0) q beg0-seq)) c (? . 48)) ((c def c (c (? . 4) q find-gui-bin-dir)) q (36657 . 2)) ((c def c (c (? . 9) q faslable-correlated-linklet-name)) c (? . 41)) ((c sig-val c (c (? . 7) q setup-option^ setup-program-name)) q (30318 . 4)) ((c def c (c (? . 0) q struct:expr)) c (? . 19)) ((c def c (c (? . 1) q mzscheme-launcher-add-suffix)) q (24734 . 3)) ((c def c (c (? . 43) q current-command-name)) q (64018 . 4)) ((c def c (c (? . 0) q def-values)) c (? . 17)) ((c def c (c (? . 0) q with-immed-mark?)) c (? . 2)) ((c def c (c (? . 0) q make-primval)) c (? . 44)) ((c def c (c (? . 3) q get-current-doc-state)) q (44651 . 2)) ((c def c (c (? . 0) q struct:function-shape)) c (? . 12)) ((c def c (c (? . 4) q find-man-dir)) q (37142 . 2)) ((c def c (c (? . 5) q embedding-executable-is-actually-directory?)) q (18137 . 3)) ((c def c (c (? . 0) q make-inline-variant)) c (? . 13)) ((c def c (c (? . 55) q collects-relative->path)) q (39513 . 5)) ((c def c (c (? . 4) q find-user-share-dir)) q (36288 . 2)) ((c def c (c (? . 0) q make-application)) c (? . 38)) ((c def c (c (? . 0) q let-one)) c (? . 6)) ((c def c (c (? . 0) q make-let-one)) c (? . 6)) ((c def c (c (? . 4) q find-user-pkgs-dir)) q (35516 . 3)) ((c def c (c (? . 0) q make-mutator-shape)) c (? . 8)) ((c form c (c (? . 7) q setup-option^)) q (30280 . 2)) ((c def c (c (? . 0) q apply-values-args-expr)) c (? . 46)) ((c def c (c (? . 42) q path->relative-string/library)) q (40573 . 8)) ((c def c (c (? . 0) q mutator-shape-authentic?)) c (? . 8)) ((c def c (c (? . 0) q varref-dummy)) c (? . 30)) ((q form ((lib "compiler/embed-sig.rkt") compiler:embed^)) q (18618 . 2)) ((c def c (c (? . 1) q mred-program-launcher-path)) q (23640 . 7)) ((c def c (c (? . 0) q struct-type-shape?)) c (? . 35)) ((c def c (c (? . 71) q verbose)) q (11664 . 4)) ((c def c (c (? . 0) q toplevel-const?)) c (? . 11)) ((c def c (c (? . 0) q make-seq)) c (? . 10)) ((q def ((lib "compiler/xform.rkt") xform)) q (63605 . 11)) ((c sig-val c (c (? . 7) q setup-option^ fail-fast)) q (32297 . 4)) ((c def c (c (? . 0) q make-linkl)) c (? . 15)) ((c def c (c (? . 4) q get-gui-bin-search-dirs)) q (36931 . 2)) ((c sig-val c (c (? . 7) q setup-option^ make-planet)) q (31604 . 4)) ((c def c (c (? . 9) q faslable-correlated-props)) c (? . 27)) ((c def c (c (? . 4) q get-gui-bin-extra-search-dirs)) q (36988 . 2)) ((c def c (c (? . 36) q compile-directory-zos)) q (9683 . 18)) ((c def c (c (? . 0) q make-lam)) c (? . 18)) ((q def ((lib "compiler/compile-file.rkt") compile-file)) q (6415 . 8)) ((c def c (c (? . 0) q seq?)) c (? . 10)) ((c def c (c (? . 1) q gracket-program-launcher-path)) q (22080 . 9)) ((c def c (c (? . 3) q get-rendered-doc-directories)) q (44482 . 5)) ((c def c (c (? . 37) q reset-relevant-directories-state!)) q (39130 . 2)) ((c def c (c (? . 4) q get-collects-search-dirs)) q (35087 . 2)) ((c sig-val c (c (? . 7) q setup-option^ setup-compiled-file-paths)) q (30421 . 5)) ((c def c (c (? . 0) q make-let-void)) c (? . 59)) ((c def c (c (? . 0) q struct:property-accessor-shape)) c (? . 51)) ((c def c (c (? . 0) q toplevel)) c (? . 11)) ((c def c (c (? . 0) q struct:let-rec)) c (? . 26)) ((c def c (c (? . 4) q find-dll-dir)) q (36136 . 2)) ((c def c (c (? . 24) q parallel-lock-client)) q (2857 . 15)) ((c def c (c (? . 0) q function-shape-preserves-marks?)) c (? . 12)) ((c def c (c (? . 0) q struct:mutator-shape)) c (? . 8)) ((c def c (c (? . 0) q inline-variant)) c (? . 13)) ((c def c (c (? . 0) q make-branch)) c (? . 31)) ((c def c (c (? . 4) q get-doc-search-dirs)) q (35758 . 2)) ((c def c (c (? . 1) q available-gracket-variants)) q (26107 . 2)) ((c def c (c (? . 0) q toplevel-depth)) c (? . 11)) ((c def c (c (? . 0) q struct:struct-other-shape)) c (? . 22)) ((c def c (c (? . 0) q linkl-bundle)) c (? . 14)) ((c def c (c (? . 21) q pack-plt)) q (58404 . 30)) ((c def c (c (? . 0) q make-install-value)) c (? . 20)) ((c def c (c (? . 1) q make-gracket-program-launcher)) q (19778 . 7)) ((c def c (c (? . 4) q find-user-lib-dir)) q (35918 . 2)) ((c def c (c (? . 0) q linkl-internals)) c (? . 15)) ((c def c (c (? . 65) q matching-platform?)) q (42576 . 15)) ((c def c (c (? . 0) q assign-rhs)) c (? . 16)) ((c def c (c (? . 4) q find-addon-tethered-console-bin-dir)) q (37594 . 2)) ((c def c (c (? . 1) q mzscheme-launcher-is-actually-directory?)) q (24667 . 2)) ((c def c (c (? . 0) q boxenv?)) c (? . 28)) ((c def c (c (? . 4) q get-share-extra-search-dirs)) q (36386 . 2)) ((c def c (c (? . 0) q property-predicate-shape)) c (? . 29)) ((c def c (c (? . 0) q struct:assign)) c (? . 16)) ((c def c (c (? . 0) q form?)) c (? . 23)) ((c def c (c (? . 4) q get-console-bin-search-dirs)) q (36803 . 2)) ((c sig-val c (c (? . 7) q setup-option^ verbose)) q (30631 . 4)) ((c def c (c (? . 0) q struct:def-values)) c (? . 17)) ((c def c (c (? . 57) q zo-marshal-to)) q (45478 . 4)) ((c sig-val c (c (? . 7) q setup-option^ current-target-plt-directory-getter)) q (33584 . 9)) ((c sig-val c (c (? . 7) q setup-option^ make-only)) q (33126 . 4)) ((c def c (c (? . 61) q cross-installation?)) q (43687 . 2)) ((c def c (c (? . 69) q parallel-compile)) q (5091 . 19)) ((c def c (c (? . 4) q find-config-tethered-console-bin-dir)) q (37732 . 2)) ((c sig-val c (c (? . 7) q setup-option^ current-target-directory-getter)) q (33431 . 4)) ((c def c (c (? . 0) q linkl?)) c (? . 15)) ((c def c (c (? . 0) q lam-flags)) c (? . 18)) ((c def c (c (? . 1) q gracket-launcher-put-file-extension+style+filters)) q (23267 . 5)) ((c def c (c (? . 0) q expr)) c (? . 19)) ((c def c (c (? . 0) q localref-clear?)) c (? . 40)) ((c def c (c (? . 0) q make-predicate-shape)) c (? . 34)) ((c def c (c (? . 0) q install-value?)) c (? . 20)) ((c def c (c (? . 21) q pack)) q (59873 . 26)) ((c def c (c (? . 1) q mzscheme-launcher-put-file-extension+style+filters)) q (24826 . 5)) ((c def c (c (? . 0) q struct-other-shape?)) c (? . 22)) ((c def c (c (? . 0) q struct:form)) c (? . 23)) ((c def c (c (? . 0) q struct-other-shape)) c (? . 22)) ((c def c (c (? . 66) q collection-search)) q (41797 . 13)) ((c def c (c (? . 4) q get-doc-extra-search-dirs)) q (35811 . 2)) ((c def c (c (? . 0) q closure?)) c (? . 47)) ((c def c (c (? . 63) q path->main-collects-relative)) q (39907 . 4)) ((c def c (c (? . 1) q installed-desktop-path->icon-path)) q (25221 . 8)) ((c def c (c (? . 0) q install-value-count)) c (? . 20)) ((c def c (c (? . 4) q find-collects-dir)) q (34988 . 2)) ((c def c (c (? . 1) q mzscheme-launcher-is-directory?)) q (24609 . 2)) ((c def c (c (? . 24) q manager-trace-handler)) q (1759 . 4)) ((c def c (c (? . 0) q struct:zo)) c (? . 25)) ((c def c (c (? . 24) q install-module-hashes!)) q (4071 . 5)) ((c def c (c (? . 0) q seq-forms)) c (? . 10)) ((c def c (c (? . 0) q case-lam-clauses)) c (? . 50)) ((c def c (c (? . 0) q let-rec-procs)) c (? . 26)) ((c def c (c (? . 0) q make-function-shape)) c (? . 12)) ((c def c (c (? . 9) q faslable-correlated-source)) c (? . 27)) ((c def c (c (? . 0) q accessor-shape)) c (? . 39)) ((c def c (c (? . 0) q boxenv-pos)) c (? . 28)) ((c def c (c (? . 0) q make-constructor-shape)) c (? . 54)) ((c def c (c (? . 0) q struct:property-predicate-shape)) c (? . 29)) ((c def c (c (? . 0) q struct:varref)) c (? . 30)) ((c sig-val c (c (? . 7) q setup-option^ call-install)) q (31882 . 4)) ((c def c (c (? . 0) q branch-else)) c (? . 31)) ((c def c (c (? . 0) q linkl-directory-table)) c (? . 32)) ((c def c (c (? . 1) q mred-launcher-put-file-extension+style+filters)) q (24129 . 5)) ((c def c (c (? . 33) q reindex-user-documentation)) q (34659 . 2)) ((c def c (c (? . 0) q with-immed-mark)) c (? . 2)) ((c def c (c (? . 0) q assign?)) c (? . 16)) ((c def c (c (? . 64) q collection-name-element?)) q (41727 . 3)) ((q def ((lib "launcher/launcher-unit.rkt") launcher@)) q (26662 . 2)) ((c def c (c (? . 0) q inline-variant?)) c (? . 13)) ((c def c (c (? . 0) q expr?)) c (? . 19)) ((c def c (c (? . 4) q find-user-apps-dir)) q (37100 . 2)) ((c def c (c (? . 0) q lam?)) c (? . 18)) ((c sig-val c (c (? . 7) q setup-option^ make-user)) q (31522 . 4)) ((c def c (c (? . 0) q make-varref)) c (? . 30)) ((c def c (c (? . 0) q let-rec)) c (? . 26)) ((c def c (c (? . 0) q struct:let-one)) c (? . 6)) ((c def c (c (? . 1) q available-racket-variants)) q (26169 . 2)) ((c def c (c (? . 24) q file-stamp-in-collection)) q (2330 . 4)) ((c def c (c (? . 45) q bundle-put-file-extension+style+filters)) q (27989 . 5)) ((c def c (c (? . 0) q struct:predicate-shape)) c (? . 34)) ((q def ((lib "compiler/decompile.rkt") decompile)) q (45201 . 4)) ((c def c (c (? . 0) q struct:struct-type-shape)) c (? . 35)) ((c def c (c (? . 0) q install-value)) c (? . 20)) ((c form c (c (? . 60) q compiler^)) q (11875 . 2)) ((c def c (c (? . 4) q find-addon-tethered-gui-bin-dir)) q (37665 . 2)) ((c def c (c (? . 1) q mred-launcher-is-actually-directory?)) q (23978 . 2)) ((c def c (c (? . 1) q mred-launcher-is-directory?)) q (23924 . 2)) ((c def c (c (? . 0) q mutator-shape)) c (? . 8)) ((c def c (c (? . 4) q find-user-collects-dir)) q (35041 . 2)) ((c def c (c (? . 1) q available-mzscheme-variants)) q (26565 . 2)) ((c def c (c (? . 5) q embedding-executable-put-file-extension+style+filters)) q (18234 . 6)) ((c def c (c (? . 9) q faslable-correlated-line)) c (? . 27)) ((c def c (c (? . 36) q current-compiler-dynamic-require-wrapper)) q (11386 . 5)) ((c def c (c (? . 37) q directory-record-min)) c (? . 53)) ((c def c (c (? . 0) q struct:toplevel)) c (? . 11)) ((c def c (c (? . 0) q varref-constant?)) c (? . 30)) ((c def c (c (? . 24) q make-compilation-context-error-display-handler)) q (913 . 4)) ((c def c (c (? . 0) q lam)) c (? . 18)) ((q def ((lib "compiler/distribute.rkt") assemble-distribution)) q (27154 . 13)) ((c def c (c (? . 0) q property-predicate-shape?)) c (? . 29)) ((c def c (c (? . 4) q get-man-extra-search-dirs)) q (37284 . 2)) ((c def c (c (? . 0) q application-rands)) c (? . 38)) ((c def c (c (? . 0) q def-values-rhs)) c (? . 17)) ((c def c (c (? . 0) q assign)) c (? . 16)) ((c def c (c (? . 24) q make-compile-lock)) q (4021 . 2)) ((c def c (c (? . 58) q fold-plt-archive)) q (62231 . 29)) ((c def c (c (? . 4) q get-doc-open-url)) q (37387 . 2)) ((c sig-val c (c (? . 7) q setup-option^ archives)) q (33208 . 4)) ((c def c (c (? . 0) q function-shape)) c (? . 12)) ((c def c (c (? . 9) q faslable-correlated-column)) c (? . 27)) ((c def c (c (? . 0) q struct:accessor-shape)) c (? . 39)) ((c def c (c (? . 4) q get-include-search-dirs)) q (36544 . 2)) ((c def c (c (? . 0) q localref?)) c (? . 40)) ((c sig-val c (c (? . 7) q setup-option^ avoid-main-installation)) q (31690 . 4)) ((c def c (c (? . 9) q faslable-correlated-linklet-expr)) c (? . 41)) ((c def c (c (? . 0) q with-cont-mark-val)) c (? . 49)) ((c def c (c (? . 9) q faslable-correlated-position)) c (? . 27)) ((c def c (c (? . 5) q embedding-executable-is-directory?)) q (18050 . 3)) ((q def ((lib "compiler/compiler-unit.rkt") compiler@)) q (11950 . 2)) ((c def c (c (? . 0) q linkl-max-let-depth)) c (? . 15)) ((c def c (c (? . 0) q make-struct-shape)) c (? . 56)) ((c def c (c (? . 0) q inline-variant-inline)) c (? . 13)) ((c def c (c (? . 1) q mred-launcher-up-to-date?)) q (26230 . 4)) ((c def c (c (? . 0) q lam-toplevel-map)) c (? . 18)) ((c def c (c (? . 42) q make-path->relative-string)) q (41389 . 6)) ((c def c (c (? . 0) q struct:boxenv)) c (? . 28)) ((c def c (c (? . 1) q mred-launcher-add-suffix)) q (24041 . 3)) ((c def c (c (? . 43) q short-program+command-name)) q (64149 . 2)) ((c def c (c (? . 0) q struct:primval)) c (? . 44)) ((c def c (c (? . 45) q bundle-directory)) q (27839 . 5)) ((c def c (c (? . 9) q faslable-correlated-linklet?)) c (? . 41)) ((c def c (c (? . 4) q find-include-dir)) q (36447 . 2)) ((c sig-val c (c (? . 7) q setup-option^ specific-planet-dirs)) q (32628 . 11)) ((c def c (c (? . 0) q lam-max-let-depth)) c (? . 18)) ((c def c (c (? . 0) q make-apply-values)) c (? . 46)) ((c def c (c (? . 0) q linkl-body)) c (? . 15)) ((c def c (c (? . 24) q current-path->mode)) q (2110 . 6)) ((c def c (c (? . 0) q lam-closure-map)) c (? . 18)) ((c def c (c (? . 9) q struct:faslable-correlated)) c (? . 27)) ((c def c (c (? . 0) q make-struct-type-shape)) c (? . 35)) ((c def c (c (? . 0) q struct:closure)) c (? . 47)) ((c def c (c (? . 0) q with-immed-mark-def-val)) c (? . 2)) ((c def c (c (? . 0) q struct:localref)) c (? . 40)) ((c def c (c (? . 9) q struct:faslable-correlated-linklet)) c (? . 41)) ((c def c (c (? . 0) q install-value-pos)) c (? . 20)) ((c sig-val c (c (? . 7) q setup-option^ force-unpacks)) q (32379 . 4)) ((c def c (c (? . 0) q boxenv)) c (? . 28)) ((c def c (c (? . 1) q install-gracket-program-launcher)) q (20263 . 7)) ((c def c (c (? . 3) q doc-state-changed?)) q (44701 . 3)) ((c def c (c (? . 1) q racket-launcher-is-actually-directory?)) q (23021 . 2)) ((c def c (c (? . 0) q make-beg0)) c (? . 48)) ((c def c (c (? . 0) q toplevel-pos)) c (? . 11)) ((c def c (c (? . 36) q compile-collection-zos)) q (8954 . 14)) ((c def c (c (? . 0) q varref)) c (? . 30)) ((c def c (c (? . 4) q find-lib-dir)) q (35870 . 2)) ((c def c (c (? . 0) q let-one-body)) c (? . 6)) ((c def c (c (? . 37) q find-relevant-directories)) q (38516 . 5)) ((c def c (c (? . 0) q install-value-rhs)) c (? . 20)) ((c sig-val c (c (? . 7) q setup-option^ make-tidy)) q (31800 . 4)) ((c def c (c (? . 0) q with-cont-mark-body)) c (? . 49)) ((c def c (c (? . 4) q find-config-dir)) q (35208 . 2)) ((c def c (c (? . 1) q racket-launcher-put-file-extension+style+filters)) q (23454 . 5)) ((c def c (c (? . 1) q installed-executable-path->desktop-path)) q (25014 . 6)) ((c def c (c (? . 0) q toplevel?)) c (? . 11)) ((c def c (c (? . 0) q apply-values-proc)) c (? . 46)) ((c sig-val c (c (? . 7) q setup-option^ clean)) q (30893 . 4)) ((c def c (c (? . 1) q mzscheme-launcher-up-to-date?)) q (26366 . 4)) ((c def c (c (? . 1) q racket-launcher-add-suffix)) q (23177 . 3)) ((c def c (c (? . 0) q case-lam)) c (? . 50)) ((c def c (c (? . 0) q closure)) c (? . 47)) ((c def c (c (? . 0) q lam-param-types)) c (? . 18)) ((c def c (c (? . 0) q property-accessor-shape?)) c (? . 51)) ((c def c (c (? . 42) q path->relative-string/setup)) q (40984 . 8)) ((c def c (c (? . 0) q branch-test)) c (? . 31)) ((c def c (c (? . 1) q make-mzscheme-program-launcher)) q (21582 . 7)) ((c sig-val c (c (? . 7) q setup-option^ pause-on-errors)) q (32068 . 4)) ((c def c (c (? . 67) q register-external-file)) q (6001 . 5)) ((c def c (c (? . 0) q inline-variant-direct)) c (? . 13)) ((c def c (c (? . 0) q localref)) c (? . 40)) ((c def c (c (? . 0) q linkl-exports)) c (? . 15)) ((c def c (c (? . 0) q mutator-shape-field-count)) c (? . 8)) ((c def c (c (? . 4) q find-doc-dir)) q (35669 . 2)) ((c def c (c (? . 4) q find-apps-dir)) q (37051 . 2)) ((c def c (c (? . 0) q make-expr)) c (? . 19)) ((c def c (c (? . 0) q def-values-ids)) c (? . 17)) ((c def c (c (? . 0) q linkl-import-shapess)) c (? . 15)) ((c def c (c (? . 24) q manager-compile-notify-handler)) q (1602 . 4)) ((c def c (c (? . 52) q get-compilation-dir+name)) q (6754 . 12)) ((c def c (c (? . 0) q varref-from-unsafe?)) c (? . 30)) ((c def c (c (? . 52) q get-compilation-dir)) q (7339 . 11)) ((c def c (c (? . 24) q managed-compiled-context-key)) q (868 . 2)) ((c def c (c (? . 37) q directory-record)) c (? . 53)) ((c def c (c (? . 0) q predicate-shape-authentic?)) c (? . 34)) ((c def c (c (? . 37) q directory-record-path)) c (? . 53)) ((c def c (c (? . 1) q current-launcher-variant)) q (25986 . 4)) ((c def c (c (? . 4) q get-share-search-dirs)) q (36331 . 2)) ((q def ((lib "compiler/option-unit.rkt") compiler:option@)) q (11976 . 2)) ((c def c (c (? . 0) q constructor-shape-arity)) c (? . 54)) ((q def ((lib "setup/link.rkt") links)) q (55543 . 28)) ((c def c (c (? . 1) q available-mred-variants)) q (26506 . 2)) ((c def c (c (? . 5) q make-embedding-executable)) q (15836 . 29)) ((c def c (c (? . 55) q path->module-path)) q (39726 . 5)) ((c def c (c (? . 0) q struct-shape?)) c (? . 56)) ((q def ((lib "setup/setup-unit.rkt") setup@)) q (30227 . 2)) ((c def c (c (? . 0) q install-value-body)) c (? . 20)) ((c def c (c (? . 0) q branch-then)) c (? . 31)) ((c def c (c (? . 0) q primval)) c (? . 44)) ((c def c (c (? . 33) q install-planet-package)) q (34346 . 8)) ((c sig-val c (c (? . 7) q setup-option^ compiler-verbose)) q (30797 . 4)) ((c def c (c (? . 0) q form)) c (? . 23)) ((c def c (c (? . 0) q let-rec-body)) c (? . 26)) ((c def c (c (? . 0) q predicate-shape?)) c (? . 34)) ((c def c (c (? . 0) q application?)) c (? . 38)) ((c def c (c (? . 0) q lam-closure-types)) c (? . 18)) ((c sig-val c (c (? . 7) q setup-option^ parallel-workers)) q (32162 . 4)) ((c def c (c (? . 0) q struct-shape)) c (? . 56)) ((c def c (c (? . 4) q get-cross-lib-search-dirs)) q (36012 . 2)) ((c def c (c (? . 0) q make-assign)) c (? . 16)) ((c def c (c (? . 43) q program+command-name)) q (64201 . 2)) ((c def c (c (? . 1) q build-aux-from-path)) q (25776 . 3)) ((c def c (c (? . 0) q make-accessor-shape)) c (? . 39)) ((c def c (c (? . 4) q find-user-console-bin-dir)) q (36709 . 2)) ((c def c (c (? . 0) q accessor-shape-field-count)) c (? . 39)) ((c def c (c (? . 0) q struct-type-shape-authentic?)) c (? . 35)) ((c def c (c (? . 57) q zo-marshal)) q (45602 . 3)) ((c def c (c (? . 0) q struct:struct-shape)) c (? . 56)) ((c sig-val c (c (? . 7) q setup-option^ call-post-install)) q (31970 . 4)) ((c def c (c (? . 1) q install-mred-program-launcher)) q (21165 . 7)) ((c def c (c (? . 1) q mzscheme-program-launcher-path)) q (24313 . 7)) ((c def c (c (? . 24) q get-file-sha1)) q (2566 . 3)) ((c def c (c (? . 21) q std-filter)) q (60822 . 3)) ((c def c (c (? . 1) q racket-launcher-up-to-date?)) q (25638 . 4)) ((c def c (c (? . 0) q lam-name)) c (? . 18)) ((c def c (c (? . 0) q struct:linkl-bundle)) c (? . 14)) ((c def c (c (? . 0) q struct:branch)) c (? . 31)) ((c sig-val c (c (? . 7) q setup-option^ archive-implies-reindex)) q (33321 . 4)) ((c def c (c (? . 4) q find-user-man-dir)) q (37190 . 2)) ((c def c (c (? . 24) q file-stamp-in-paths)) q (2432 . 5)) ((c def c (c (? . 0) q let-one-unused?)) c (? . 6)) ((c def c (c (? . 0) q struct:with-immed-mark)) c (? . 2)) ((c def c (c (? . 58) q unpack)) q (61277 . 20)) ((c def c (c (? . 24) q trust-existing-zos)) q (1079 . 4)) ((c def c (c (? . 0) q branch?)) c (? . 31)) ((c def c (c (? . 0) q assign-undef-ok?)) c (? . 16)) ((q def ((lib "compiler/zo-parse.rkt") zo-parse)) q (45358 . 3)) ((c def c (c (? . 37) q make-directory-record)) c (? . 53)) ((c def c (c (? . 0) q seq)) c (? . 10)) ((c def c (c (? . 0) q let-void-boxes?)) c (? . 59)) ((c def c (c (? . 5) q embedding-executable-add-suffix)) q (18452 . 5)) ((c form c (c (? . 60) q compiler:option^)) q (11909 . 2)) ((c def c (c (? . 0) q struct:lam)) c (? . 18)) ((c def c (c (? . 0) q application-rator)) c (? . 38)) ((c def c (c (? . 0) q make-boxenv)) c (? . 28)) ((c def c (c (? . 0) q struct:seq)) c (? . 10)) ((c def c (c (? . 4) q get-main-collects-search-dirs)) q (35145 . 2)) ((c def c (c (? . 4) q get-doc-search-url)) q (37343 . 2)) ((c def c (c (? . 0) q property-accessor-shape)) c (? . 51)) ((c def c (c (? . 0) q case-lam-name)) c (? . 50)) ((c sig-val c (c (? . 7) q setup-option^ compile-mode)) q (30967 . 4)) ((c def c (c (? . 0) q make-closure)) c (? . 47)) ((c def c (c (? . 0) q let-rec?)) c (? . 26)) ((c def c (c (? . 0) q with-cont-mark-key)) c (? . 49)) ((c def c (c (? . 0) q lam-body)) c (? . 18)) ((c def c (c (? . 0) q make-toplevel)) c (? . 11)) ((c def c (c (? . 1) q make-gracket-launcher)) q (19166 . 9)) ((c sig-val c (c (? . 7) q setup-option^ make-verbose)) q (30709 . 4)) ((c def c (c (? . 9) q strip-correlated)) q (55484 . 3)) ((q def ((lib "raco/all-tools.rkt") all-tools)) q (64247 . 3)) ((c def c (c (? . 0) q toplevel-ready?)) c (? . 11)) ((c sig-val c (c (? . 7) q setup-option^ make-info-domain)) q (31156 . 4)) ((c def c (c (? . 0) q make-struct-type-property-shape)) c (? . 62)) ((c def c (c (? . 0) q primval-id)) c (? . 44)) ((c def c (c (? . 37) q directory-record?)) c (? . 53)) ((c def c (c (? . 0) q lam-num-params)) c (? . 18)) ((c def c (c (? . 9) q faslable-correlated-linklet)) c (? . 41)) ((c def c (c (? . 24) q get-compiled-file-sha1)) q (2636 . 3)) ((c def c (c (? . 4) q get-lib-search-dirs)) q (35959 . 2)) ((c def c (c (? . 0) q make-property-accessor-shape)) c (? . 51)) ((c def c (c (? . 0) q primval?)) c (? . 44)) ((c def c (c (? . 0) q beg0)) c (? . 48)) ((c def c (c (? . 0) q apply-values?)) c (? . 46)) ((c def c (c (? . 0) q struct:constructor-shape)) c (? . 54)) ((c def c (c (? . 0) q varref-toplevel)) c (? . 30)) ((c def c (c (? . 33) q run-single-installer)) q (33886 . 9)) ((c def c (c (? . 9) q faslable-correlated)) c (? . 27)) ((c def c (c (? . 0) q struct:apply-values)) c (? . 46)) ((q form ((lib "launcher/launcher-sig.rkt") launcher^)) q (26628 . 2)) ((c def c (c (? . 0) q zo)) c (? . 25)) ((c def c (c (? . 9) q faslable-correlated-e)) c (? . 27)) ((c def c (c (? . 4) q get-man-search-dirs)) q (37231 . 2)) ((c def c (c (? . 0) q accessor-shape-authentic?)) c (? . 39)) ((c def c (c (? . 55) q path->collects-relative)) q (39187 . 8)) ((c def c (c (? . 0) q make-def-values)) c (? . 17)) ((c def c (c (? . 4) q get-links-search-files)) q (35411 . 2)) ((c def c (c (? . 9) q make-faslable-correlated)) c (? . 27)) ((c def c (c (? . 0) q struct:linkl-directory)) c (? . 32)) ((c def c (c (? . 1) q install-racket-program-launcher)) q (20511 . 7)) ((c def c (c (? . 61) q cross-system-library-subpath)) q (43548 . 3)) ((c def c (c (? . 4) q find-user-links-file)) q (35310 . 3)) ((c def c (c (? . 0) q linkl-importss)) c (? . 15)) ((c def c (c (? . 0) q struct:struct-type-property-shape)) c (? . 62)) ((c def c (c (? . 0) q struct:let-void)) c (? . 59)) ((c def c (c (? . 68) q find-matching-library-path)) q (26688 . 5)) ((c def c (c (? . 1) q racket-program-launcher-path)) q (22463 . 9)) ((c def c (c (? . 37) q get-info)) q (37872 . 10)) ((c def c (c (? . 0) q with-cont-mark?)) c (? . 49)) ((c def c (c (? . 0) q let-void-body)) c (? . 59)) ((c def c (c (? . 5) q write-module-bundle)) q (17347 . 13)) ((c def c (c (? . 0) q struct-type-property-shape?)) c (? . 62)) ((c sig-val c (c (? . 7) q setup-option^ make-docs)) q (31440 . 4)) ((c def c (c (? . 4) q get-absolute-installation?)) q (37541 . 2)) ((c def c (c (? . 4) q find-share-dir)) q (36238 . 2)) ((c def c (c (? . 0) q closure-code)) c (? . 47)) ((c def c (c (? . 9) q faslable-correlated-span)) c (? . 27)) ((c def c (c (? . 37) q struct:directory-record)) c (? . 53)) ((c def c (c (? . 36) q compile-zos)) q (8513 . 11)) ((c def c (c (? . 21) q pack-collections-plt)) q (56768 . 19)) ((c def c (c (? . 0) q case-lam?)) c (? . 50)) ((c def c (c (? . 1) q gracket-launcher-add-suffix)) q (23086 . 3)) ((c def c (c (? . 24) q managed-compile-zo)) q (476 . 8)) ((q def ((lib "setup/option-unit.rkt") setup:option@)) q (30250 . 2)) ((c def c (c (? . 1) q make-racket-launcher)) q (19602 . 5)) ((c def c (c (? . 4) q get-pkgs-search-dirs)) q (35615 . 2)) ((c def c (c (? . 63) q main-collects-relative->path)) q (40065 . 5)) ((c def c (c (? . 0) q varref?)) c (? . 30)) ((c def c (c (? . 64) q collection-name?)) q (41665 . 3)) ((c def c (c (? . 4) q get-cross-lib-extra-search-dirs)) q (36071 . 2)) ((c def c (c (? . 0) q application)) c (? . 38)) ((c def c (c (? . 0) q linkl-source-names)) c (? . 15)) ((c def c (c (? . 0) q boxenv-body)) c (? . 28)) ((c def c (c (? . 3) q doc-state?)) q (44786 . 3)) ((c def c (c (? . 0) q function-shape?)) c (? . 12)) ((c def c (c (? . 0) q struct:inline-variant)) c (? . 13)) ((c def c (c (? . 0) q constructor-shape)) c (? . 54)) ((c def c (c (? . 1) q make-mzscheme-launcher)) q (21404 . 5)) ((c def c (c (? . 0) q with-immed-mark-key)) c (? . 2)) ((c def c (c (? . 4) q find-user-doc-dir)) q (35717 . 2)) ((c def c (c (? . 0) q localref-unbox?)) c (? . 40)) ((c def c (c (? . 1) q install-mzscheme-program-launcher)) q (21829 . 7)) ((c def c (c (? . 0) q linkl-need-instance-access?)) c (? . 15)) ((c def c (c (? . 24) q manager-skip-file-handler)) q (1902 . 5)) ((c def c (c (? . 65) q platform-spec?)) q (42516 . 3)) ((c def c (c (? . 0) q make-case-lam)) c (? . 50)) ((c def c (c (? . 0) q linkl-directory?)) c (? . 32)) ((c def c (c (? . 37) q directory-record-maj)) c (? . 53)) ((c def c (c (? . 24) q make-compilation-manager-load/use-compiled-handler)) q (0 . 7)) ((c def c (c (? . 9) q faslable-correlated?)) c (? . 27)) ((c def c (c (? . 0) q function-shape-arity)) c (? . 12)) ((c def c (c (? . 1) q gracket-launcher-is-actually-directory?)) q (22955 . 2)) ((c def c (c (? . 0) q localref-type)) c (? . 40)) ((c def c (c (? . 37) q get-info/full)) q (38193 . 9)) ((c def c (c (? . 0) q let-one-rhs)) c (? . 6)) ((c def c (c (? . 0) q install-value-boxes?)) c (? . 20)) ((c def c (c (? . 0) q linkl-bundle-table)) c (? . 14)) ((c def c (c (? . 0) q zo?)) c (? . 25)) ((c def c (c (? . 0) q struct-type-shape)) c (? . 35)) ((c def c (c (? . 0) q struct:case-lam)) c (? . 50)) ((c def c (c (? . 61) q cross-system-type)) q (43316 . 5)) ((c def c (c (? . 0) q with-immed-mark-body)) c (? . 2)) ((c def c (c (? . 66) q normalized-lib-module-path?)) q (42443 . 3)) ((q def ((lib "compiler/embed-unit.rkt") compiler:embed@)) q (18658 . 2)) ((c def c (c (? . 4) q find-console-bin-dir)) q (36601 . 2)) ((c def c (c (? . 0) q struct:application)) c (? . 38)) ((c def c (c (? . 0) q localref-other-clears?)) c (? . 40)) ((c def c (c (? . 4) q get-installation-name)) q (37441 . 2)) ((c def c (c (? . 0) q linkl-directory)) c (? . 32)) ((c def c (c (? . 3) q load-collections-xref)) q (43733 . 3)) ((c def c (c (? . 0) q linkl-lifts)) c (? . 15)) ((c def c (c (? . 1) q gracket-launcher-up-to-date?)) q (25499 . 4)) ((c def c (c (? . 0) q accessor-shape?)) c (? . 39)) ((c sig-val c (c (? . 7) q setup-option^ specific-collections)) q (32469 . 4)) ((c def c (c (? . 0) q lam-rest?)) c (? . 18)) ((c def c (c (? . 67) q register-external-module)) q (6206 . 5)) ((c def c (c (? . 0) q struct:with-cont-mark)) c (? . 49)) ((c def c (c (? . 0) q linkl-bundle?)) c (? . 14)) ((c def c (c (? . 0) q struct-type-property-shape-has-guard?)) c (? . 62)) ((c def c (c (? . 0) q let-void-count)) c (? . 59)) ((c def c (c (? . 4) q find-config-tethered-gui-bin-dir)) q (37804 . 2)) ((c def c (c (? . 0) q make-let-rec)) c (? . 26)) ((c def c (c (? . 0) q linkl-name)) c (? . 15)) ((c def c (c (? . 0) q make-localref)) c (? . 40)) ((c def c (c (? . 0) q struct:beg0)) c (? . 48)) ((c def c (c (? . 68) q update-matching-library-path)) q (26875 . 7)) ((q def ((lib "setup/setup.rkt") setup)) q (28166 . 42)) ((c def c (c (? . 21) q pack-collections)) q (57734 . 15)) ((c def c (c (? . 0) q make-property-predicate-shape)) c (? . 29)) ((c def c (c (? . 0) q make-struct-other-shape)) c (? . 22)) ((c def c (c (? . 70) q main-doc-relative->path)) q (40398 . 5)) ((c def c (c (? . 4) q find-user-gui-bin-dir)) q (36758 . 2)) ((c def c (c (? . 1) q racket-launcher-is-directory?)) q (22899 . 2)) ((c def c (c (? . 0) q def-values?)) c (? . 17)) ((c def c (c (? . 24) q with-compile-output)) q (2715 . 4)) ((c def c (c (? . 4) q get-console-bin-extra-search-dirs)) q (36864 . 2)) ((c def c (c (? . 4) q find-pkgs-dir)) q (35467 . 2)) ((c def c (c (? . 69) q parallel-compile-files)) q (4382 . 16)) ((c def c (c (? . 0) q let-void?)) c (? . 59)) ((c def c (c (? . 1) q make-mred-launcher)) q (20756 . 5)) ((c def c (c (? . 70) q path->main-doc-relative)) q (40250 . 4)) ((c def c (c (? . 21) q mztar)) q (60885 . 11)) ((c def c (c (? . 0) q assign-id)) c (? . 16)) ((c def c (c (? . 4) q find-cross-dll-dir)) q (36184 . 2)) ((c def c (c (? . 1) q extract-aux-from-path)) q (25880 . 3)) ((c def c (c (? . 0) q predicate-shape)) c (? . 34)) ((c def c (c (? . 0) q make-form)) c (? . 23)) ((c def c (c (? . 0) q mutator-shape?)) c (? . 8)) ((c def c (c (? . 0) q struct:install-value)) c (? . 20)) ((c def c (c (? . 0) q branch)) c (? . 31)) ((c def c (c (? . 0) q make-with-cont-mark)) c (? . 49)) ((c def c (c (? . 72) q get-module-suffix-regexp)) q (10987 . 8)) ((c def c (c (? . 71) q compile-subcollections)) q (11742 . 4)) ((q def ((lib "compiler/depend.rkt") module-recorded-dependencies)) q (12009 . 4)) ((c def c (c (? . 24) q compile-lock->parallel-lock-client)) q (3630 . 8)) ((c def c (c (? . 71) q somewhat-verbose)) q (11568 . 4)) ((c def c (c (? . 0) q with-cont-mark)) c (? . 49)) ((c def c (c (? . 52) q get-compilation-bytecode-file)) q (7915 . 12)) ((q def ((lib "compiler/find-exe.rkt") find-exe)) q (18690 . 11)) ((c def c (c (? . 0) q struct-type-shape-field-count)) c (? . 35)) ((c def c (c (? . 37) q directory-record-syms)) c (? . 53)) ((c def c (c (? . 9) q make-faslable-correlated-linklet)) c (? . 41)) ((c def c (c (? . 37) q find-relevant-directory-records)) q (38714 . 5)) ((c def c (c (? . 37) q directory-record-spec)) c (? . 53)) ((c def c (c (? . 4) q find-user-include-dir)) q (36499 . 2)) ((c def c (c (? . 4) q get-build-stamp)) q (37488 . 2)) ((c sig-val c (c (? . 7) q setup-option^ make-foreign-lib)) q (31344 . 4)) ((c def c (c (? . 0) q beg0?)) c (? . 48)) ((c def c (c (? . 0) q constructor-shape?)) c (? . 54)) ((c def c (c (? . 1) q make-mred-program-launcher)) q (20930 . 7)) ((c def c (c (? . 72) q get-module-suffixes)) q (10599 . 8)) ((c def c (c (? . 0) q localref-pos)) c (? . 40)) ((c def c (c (? . 0) q apply-values)) c (? . 46)) ((c def c (c (? . 4) q find-links-file)) q (35259 . 2)) ((c def c (c (? . 0) q let-void)) c (? . 59)) ((c def c (c (? . 0) q struct:linkl)) c (? . 15)) ((c def c (c (? . 0) q struct-type-property-shape)) c (? . 62)) ((c def c (c (? . 0) q closure-gen-id)) c (? . 47)) ((c sig-val c (c (? . 7) q setup-option^ make-launchers)) q (31252 . 4)) ((c def c (c (? . 0) q let-one-type)) c (? . 6)) ((c def c (c (? . 24) q make-caching-managed-compile-zo)) q (1185 . 8)) ((c def c (c (? . 0) q linkl)) c (? . 15)) ((c def c (c (? . 1) q gracket-launcher-is-directory?)) q (22842 . 2)) ((c sig-val c (c (? . 7) q setup-option^ make-zo)) q (31078 . 4)) ((c def c (c (? . 24) q current-multi-compile-any)) q (4268 . 4))))
+33012
+((3) 0 () 74 ((q lib "compiler/zo-structs.rkt") (q lib "compiler/compiler.rkt") (q lib "setup/option-sig.rkt") (q lib "setup/dirs.rkt") (q 49890 . 6) (q 52693 . 9) (q lib "launcher/launcher.rkt") (q 52012 . 9) (q 54911 . 7) (q 54703 . 6) (q 46369 . 5) (q lib "compiler/cm.rkt") (q 48573 . 6) (q lib "compiler/faslable-correlated.rkt") (q 55303 . 6) (q lib "setup/unpack.rkt") (q 49331 . 4) (q 46726 . 25) (q lib "raco/testing.rkt") (q 49690 . 6) (q 55164 . 5) (q 46544 . 5) (q 51789 . 7) (q 55485 . 17) (q lib "setup/getinfo.rkt") (q 39377 . 8) (q 46286 . 4) (q 47718 . 6) (q 53254 . 6) (q lib "setup/xref.rkt") (q lib "setup/cross-system.rkt") (q 51329 . 6) (q 50149 . 24) (q lib "compiler/sig.rkt") (q 51511 . 8) (q 48791 . 6) (q lib "setup/plt-single-installer.rkt") (q lib "setup/pack.rkt") (q 54503 . 7) (q 54224 . 8) (q 52331 . 6) (q 53002 . 8) (q 52509 . 6) (q 53464 . 7) (q 51178 . 6) (q 53695 . 7) (q 48239 . 5) (q 54079 . 5) (q 53938 . 5) (q 49599 . 4) (q 48015 . 6) (q 50056 . 4) (q 49007 . 5) (q 49190 . 4) (q lib "raco/command-name.rkt") (q 47912 . 4) (q lib "compiler/compilation-path.rkt") (q lib "compiler/embed.rkt") (q lib "setup/collects.rkt") (q 48412 . 5) (q lib "compiler/bundle-dist.rkt") (q lib "setup/path-to-relative.rkt") (q lib "compiler/option.rkt") (q lib "setup/matching-platform.rkt") (q lib "setup/main-doc.rkt") (q lib "compiler/zo-marshal.rkt") (q lib "setup/collection-search.rkt") (q lib "setup/collection-name.rkt") (q lib "compiler/module-suffix.rkt") (q lib "setup/parallel-build.rkt") (q lib "compiler/exe-dylib-path.rkt") (q lib "compiler/cm-accomplice.rkt") (q lib "setup/main-collects.rkt") (q 49470 . 4)) () (h ! (equal) ((c form c (c (? . 33) q compiler^)) q (11826 . 2)) ((c sig-val c (c (? . 2) q setup-option^ archives)) q (33236 . 4)) ((c def c (c (? . 0) q struct:varref)) c (? . 39)) ((c def c (c (? . 1) q current-compiler-dynamic-require-wrapper)) q (11362 . 5)) ((c def c (c (? . 0) q struct:inline-variant)) c (? . 4)) ((c def c (c (? . 1) q compile-directory-zos)) q (9659 . 18)) ((c sig-val c (c (? . 2) q setup-option^ setup-compiled-file-paths)) q (30449 . 5)) ((c def c (c (? . 0) q localref)) c (? . 5)) ((c def c (c (? . 3) q get-include-search-dirs)) q (36572 . 2)) ((c def c (c (? . 6) q racket-launcher-is-directory?)) q (22771 . 2)) ((c def c (c (? . 3) q get-main-language-family)) q (37692 . 2)) ((c def c (c (? . 24) q directory-record-path)) c (? . 25)) ((c def c (c (? . 11) q install-module-hashes!)) q (4066 . 5)) ((c def c (c (? . 3) q find-pkgs-dir)) q (35495 . 2)) ((c def c (c (? . 3) q find-user-doc-dir)) q (35745 . 2)) ((q def ((lib "launcher/launcher-unit.rkt") launcher@)) q (26592 . 2)) ((c def c (c (? . 0) q make-inline-variant)) c (? . 4)) ((c def c (c (? . 0) q struct:localref)) c (? . 5)) ((c def c (c (? . 0) q with-immed-mark-key)) c (? . 8)) ((c def c (c (? . 37) q mztar)) q (62168 . 11)) ((c def c (c (? . 0) q application-rands)) c (? . 28)) ((c def c (c (? . 66) q collection-search)) q (42306 . 13)) ((q def ((lib "compiler/xform.rkt") xform)) q (64881 . 11)) ((c def c (c (? . 71) q register-external-module)) q (6201 . 5)) ((c sig-val c (c (? . 2) q setup-option^ parallel-workers)) q (32190 . 4)) ((c def c (c (? . 29) q get-rendered-doc-directories)) q (44991 . 5)) ((c def c (c (? . 30) q cross-system-type)) q (43825 . 5)) ((c def c (c (? . 0) q struct:assign)) c (? . 38)) ((c sig-val c (c (? . 2) q setup-option^ clean)) q (30921 . 4)) ((c def c (c (? . 0) q make-apply-values)) c (? . 9)) ((c def c (c (? . 0) q toplevel-pos)) c (? . 41)) ((c def c (c (? . 13) q faslable-correlated-linklet)) c (? . 14)) ((c def c (c (? . 0) q def-values)) c (? . 19)) ((c def c (c (? . 0) q beg0)) c (? . 47)) ((c def c (c (? . 64) q path->main-doc-relative)) q (40759 . 4)) ((c def c (c (? . 3) q get-cross-lib-extra-search-dirs)) q (36099 . 2)) ((c def c (c (? . 0) q case-lam-name)) c (? . 31)) ((c def c (c (? . 0) q make-install-value)) c (? . 7)) ((c def c (c (? . 3) q find-lib-dir)) q (35898 . 2)) ((c def c (c (? . 0) q struct:primval)) c (? . 20)) ((c def c (c (? . 0) q make-seq)) c (? . 48)) ((c def c (c (? . 60) q bundle-directory)) q (27764 . 5)) ((c def c (c (? . 3) q find-console-bin-dir)) q (36629 . 2)) ((c def c (c (? . 6) q gracket-launcher-is-directory?)) q (22714 . 2)) ((c def c (c (? . 0) q struct:linkl-bundle)) c (? . 21)) ((c def c (c (? . 0) q install-value-rhs)) c (? . 7)) ((c form c (c (? . 2) q setup-option^)) q (30308 . 2)) ((c sig-val c (c (? . 2) q setup-option^ make-foreign-lib)) q (31372 . 4)) ((c def c (c (? . 0) q with-immed-mark-body)) c (? . 8)) ((c def c (c (? . 6) q racket-launcher-add-suffix)) q (23049 . 3)) ((c def c (c (? . 0) q make-linkl-directory)) c (? . 10)) ((c sig-val c (c (? . 2) q setup-option^ avoid-main-installation)) q (31718 . 4)) ((c def c (c (? . 0) q install-value?)) c (? . 7)) ((c def c (c (? . 18) q test-log-enabled?)) q (65590 . 5)) ((c sig-val c (c (? . 2) q setup-option^ make-verbose)) q (30737 . 4)) ((c def c (c (? . 58) q path->module-path)) q (40211 . 5)) ((c def c (c (? . 0) q linkl-max-let-depth)) c (? . 17)) ((c def c (c (? . 0) q apply-values-args-expr)) c (? . 9)) ((c def c (c (? . 70) q find-matching-library-path)) q (26618 . 5)) ((c def c (c (? . 3) q get-main-collects-search-dirs)) q (35173 . 2)) ((c def c (c (? . 15) q fold-plt-archive)) q (63511 . 29)) ((c def c (c (? . 0) q let-void-boxes?)) c (? . 22)) ((c def c (c (? . 68) q get-module-suffixes)) q (10575 . 8)) ((q def ((lib "setup/setup-unit.rkt") setup@)) q (30255 . 2)) ((c sig-val c (c (? . 2) q setup-option^ verbose)) q (30659 . 4)) ((c def c (c (? . 0) q struct:linkl-directory)) c (? . 10)) ((c def c (c (? . 6) q racket-launcher-put-file-extension+style+filters)) q (23317 . 5)) ((c def c (c (? . 0) q struct-type-shape-field-count)) c (? . 50)) ((c def c (c (? . 0) q struct:accessor-shape)) c (? . 12)) ((c def c (c (? . 6) q make-racket-launcher)) q (19474 . 5)) ((c def c (c (? . 3) q get-share-extra-search-dirs)) q (36414 . 2)) ((c sig-val c (c (? . 2) q setup-option^ setup-program-name)) q (30346 . 4)) ((c def c (c (? . 11) q manager-skip-file-handler)) q (1897 . 5)) ((c def c (c (? . 0) q install-value)) c (? . 7)) ((c def c (c (? . 0) q struct-type-property-shape?)) c (? . 52)) ((c def c (c (? . 0) q function-shape?)) c (? . 27)) ((c def c (c (? . 11) q file-stamp-in-paths)) q (2427 . 5)) ((c def c (c (? . 0) q accessor-shape?)) c (? . 12)) ((c def c (c (? . 13) q faslable-correlated-linklet-expr)) c (? . 14)) ((c def c (c (? . 0) q property-accessor-shape?)) c (? . 16)) ((c def c (c (? . 15) q unpack)) q (62557 . 20)) ((c def c (c (? . 0) q make-property-accessor-shape)) c (? . 16)) ((c def c (c (? . 0) q linkl?)) c (? . 17)) ((c def c (c (? . 0) q linkl-import-shapess)) c (? . 17)) ((c def c (c (? . 3) q find-apps-dir)) q (37079 . 2)) ((c def c (c (? . 13) q faslable-correlated-column)) c (? . 23)) ((c def c (c (? . 1) q compile-zos)) q (8508 . 11)) ((c def c (c (? . 0) q linkl-need-instance-access?)) c (? . 17)) ((c def c (c (? . 18) q test-log!)) q (65294 . 3)) ((c def c (c (? . 3) q find-config-tethered-gui-bin-dir)) q (38211 . 2)) ((c def c (c (? . 0) q struct:expr)) c (? . 51)) ((c def c (c (? . 3) q get-cross-lib-search-dirs)) q (36040 . 2)) ((c def c (c (? . 3) q find-user-collects-dir)) q (35069 . 2)) ((q def ((lib "compiler/embed-unit.rkt") compiler:embed@)) q (18526 . 2)) ((c def c (c (? . 0) q def-values-rhs)) c (? . 19)) ((c def c (c (? . 0) q primval-id)) c (? . 20)) ((c def c (c (? . 0) q branch-else)) c (? . 43)) ((c def c (c (? . 3) q find-links-file)) q (35287 . 2)) ((c def c (c (? . 3) q find-dll-dir)) q (36164 . 2)) ((c def c (c (? . 0) q linkl-bundle)) c (? . 21)) ((c def c (c (? . 18) q current-test-invocation-directory)) q (65706 . 5)) ((c def c (c (? . 0) q constructor-shape)) c (? . 46)) ((c def c (c (? . 0) q let-rec-body)) c (? . 40)) ((c def c (c (? . 0) q accessor-shape-authentic?)) c (? . 12)) ((c def c (c (? . 0) q struct:closure)) c (? . 44)) ((c def c (c (? . 0) q make-boxenv)) c (? . 42)) ((c def c (c (? . 0) q zo)) c (? . 26)) ((c def c (c (? . 0) q let-one-unused?)) c (? . 34)) ((c def c (c (? . 0) q linkl-name)) c (? . 17)) ((c def c (c (? . 0) q install-value-pos)) c (? . 7)) ((c def c (c (? . 0) q let-void-count)) c (? . 22)) ((c def c (c (? . 13) q faslable-correlated-e)) c (? . 23)) ((c def c (c (? . 24) q directory-record?)) c (? . 25)) ((c def c (c (? . 1) q compile-collection-zos)) q (8930 . 14)) ((c def c (c (? . 0) q zo?)) c (? . 26)) ((c def c (c (? . 13) q faslable-correlated?)) c (? . 23)) ((c def c (c (? . 65) q zo-marshal)) q (46194 . 3)) ((c def c (c (? . 0) q make-function-shape)) c (? . 27)) ((c def c (c (? . 0) q make-struct-shape)) c (? . 55)) ((c def c (c (? . 0) q lam-rest?)) c (? . 32)) ((c def c (c (? . 0) q application)) c (? . 28)) ((c def c (c (? . 13) q faslable-correlated)) c (? . 23)) ((c def c (c (? . 29) q doc-state?)) q (45295 . 3)) ((c def c (c (? . 6) q available-racket-variants)) q (26099 . 2)) ((c def c (c (? . 0) q make-zo)) c (? . 26)) ((c def c (c (? . 30) q cross-system-library-subpath)) q (44057 . 3)) ((c def c (c (? . 18) q test-report)) q (65356 . 7)) ((c def c (c (? . 0) q case-lam?)) c (? . 31)) ((c def c (c (? . 0) q lam-name)) c (? . 32)) ((c def c (c (? . 13) q faslable-correlated-span)) c (? . 23)) ((c def c (c (? . 3) q get-base-documentation-packages)) q (37742 . 2)) ((c def c (c (? . 11) q make-caching-managed-compile-zo)) q (1180 . 8)) ((c def c (c (? . 36) q install-planet-package)) q (34374 . 8)) ((c def c (c (? . 6) q build-aux-from-path)) q (25706 . 3)) ((c def c (c (? . 6) q make-gracket-program-launcher)) q (19650 . 7)) ((c form c (c (? . 33) q compiler:option^)) q (11860 . 2)) ((c def c (c (? . 0) q linkl-exports)) c (? . 17)) ((q def ((lib "setup/materialize-user-docs.rkt") materialize-user-docs)) q (45351 . 8)) ((c def c (c (? . 0) q make-mutator-shape)) c (? . 35)) ((q def ((lib "compiler/compiler-unit.rkt") compiler@)) q (11901 . 2)) ((q def ((lib "compiler/zo-parse.rkt") zo-parse)) q (45950 . 3)) ((c def c (c (? . 0) q with-cont-mark)) c (? . 45)) ((c def c (c (? . 0) q make-with-immed-mark)) c (? . 8)) ((c def c (c (? . 0) q localref-unbox?)) c (? . 5)) ((c def c (c (? . 6) q mred-launcher-add-suffix)) q (23895 . 3)) ((c def c (c (? . 6) q mred-launcher-is-directory?)) q (23778 . 2)) ((c def c (c (? . 72) q main-collects-relative->path)) q (40574 . 5)) ((c def c (c (? . 56) q get-compilation-bytecode-file)) q (7910 . 12)) ((c def c (c (? . 0) q let-one-body)) c (? . 34)) ((c def c (c (? . 13) q faslable-correlated-line)) c (? . 23)) ((c def c (c (? . 0) q mutator-shape-field-count)) c (? . 35)) ((c def c (c (? . 36) q clean-planet-package)) q (34737 . 7)) ((c def c (c (? . 37) q pack-plt)) q (59692 . 30)) ((c def c (c (? . 11) q get-file-sha1)) q (2561 . 3)) ((c def c (c (? . 6) q make-racket-program-launcher)) q (19894 . 7)) ((c def c (c (? . 0) q linkl-directory?)) c (? . 10)) ((c def c (c (? . 11) q compile-lock->parallel-lock-client)) q (3625 . 8)) ((c def c (c (? . 0) q assign?)) c (? . 38)) ((c def c (c (? . 0) q with-immed-mark?)) c (? . 8)) ((c def c (c (? . 0) q make-property-predicate-shape)) c (? . 53)) ((c def c (c (? . 0) q localref?)) c (? . 5)) ((c def c (c (? . 3) q find-user-man-dir)) q (37218 . 2)) ((c def c (c (? . 0) q linkl-directory-table)) c (? . 10)) ((c def c (c (? . 0) q varref-toplevel)) c (? . 39)) ((c def c (c (? . 61) q make-path->relative-string)) q (41898 . 6)) ((c def c (c (? . 0) q inline-variant-inline)) c (? . 4)) ((c def c (c (? . 0) q make-let-rec)) c (? . 40)) ((c def c (c (? . 24) q directory-record-maj)) c (? . 25)) ((c def c (c (? . 0) q make-toplevel)) c (? . 41)) ((c def c (c (? . 0) q boxenv-pos)) c (? . 42)) ((c def c (c (? . 0) q branch)) c (? . 43)) ((c def c (c (? . 0) q make-closure)) c (? . 44)) ((c def c (c (? . 0) q varref-constant?)) c (? . 39)) ((c def c (c (? . 13) q make-faslable-correlated-linklet)) c (? . 14)) ((c def c (c (? . 3) q get-doc-extra-search-dirs)) q (35839 . 2)) ((c def c (c (? . 0) q varref)) c (? . 39)) ((c def c (c (? . 0) q toplevel-const?)) c (? . 41)) ((c def c (c (? . 3) q get-doc-search-dirs)) q (35786 . 2)) ((c def c (c (? . 0) q predicate-shape)) c (? . 59)) ((c def c (c (? . 0) q varref?)) c (? . 39)) ((c def c (c (? . 0) q struct:with-cont-mark)) c (? . 45)) ((c def c (c (? . 0) q lam-closure-map)) c (? . 32)) ((c sig-val c (c (? . 2) q setup-option^ current-target-plt-directory-getter)) q (33612 . 9)) ((q def ((lib "compiler/compile-file.rkt") compile-file)) q (6410 . 8)) ((c def c (c (? . 3) q get-pkgs-search-dirs)) q (35643 . 2)) ((c def c (c (? . 0) q struct:let-void)) c (? . 22)) ((c def c (c (? . 0) q localref-other-clears?)) c (? . 5)) ((c def c (c (? . 0) q let-void)) c (? . 22)) ((c def c (c (? . 0) q make-constructor-shape)) c (? . 46)) ((c def c (c (? . 0) q form)) c (? . 49)) ((c def c (c (? . 0) q closure-code)) c (? . 44)) ((c def c (c (? . 0) q beg0-seq)) c (? . 47)) ((q def ((lib "raco/all-tools.rkt") all-tools)) q (66103 . 3)) ((c def c (c (? . 0) q struct:struct-other-shape)) c (? . 73)) ((c def c (c (? . 0) q with-cont-mark-body)) c (? . 45)) ((c def c (c (? . 0) q case-lam-clauses)) c (? . 31)) ((c def c (c (? . 13) q faslable-correlated-props)) c (? . 23)) ((c def c (c (? . 0) q property-accessor-shape)) c (? . 16)) ((c def c (c (? . 6) q gracket-launcher-put-file-extension+style+filters)) q (23139 . 5)) ((c def c (c (? . 29) q doc-state-changed?)) q (45210 . 3)) ((c def c (c (? . 3) q find-user-gui-bin-dir)) q (36786 . 2)) ((c def c (c (? . 0) q seq)) c (? . 48)) ((c def c (c (? . 0) q apply-values-proc)) c (? . 9)) ((c def c (c (? . 0) q struct:constructor-shape)) c (? . 46)) ((c def c (c (? . 0) q form?)) c (? . 49)) ((c def c (c (? . 0) q struct:mutator-shape)) c (? . 35)) ((c def c (c (? . 24) q directory-record-min)) c (? . 25)) ((c def c (c (? . 0) q struct:with-immed-mark)) c (? . 8)) ((c def c (c (? . 0) q mutator-shape?)) c (? . 35)) ((c def c (c (? . 6) q mzscheme-launcher-add-suffix)) q (24579 . 3)) ((c def c (c (? . 0) q linkl-source-names)) c (? . 17)) ((c def c (c (? . 0) q lam-param-types)) c (? . 32)) ((c def c (c (? . 11) q trust-existing-zos)) q (1074 . 4)) ((c def c (c (? . 11) q managed-compiled-context-key)) q (863 . 2)) ((c def c (c (? . 0) q let-void-body)) c (? . 22)) ((c def c (c (? . 0) q let-rec)) c (? . 40)) ((c def c (c (? . 0) q make-accessor-shape)) c (? . 12)) ((c def c (c (? . 0) q struct:boxenv)) c (? . 42)) ((c def c (c (? . 0) q linkl)) c (? . 17)) ((c def c (c (? . 0) q assign-rhs)) c (? . 38)) ((c def c (c (? . 0) q struct-type-shape)) c (? . 50)) ((c def c (c (? . 0) q seq-forms)) c (? . 48)) ((c def c (c (? . 0) q function-shape)) c (? . 27)) ((c def c (c (? . 0) q struct:application)) c (? . 28)) ((c def c (c (? . 0) q struct:property-accessor-shape)) c (? . 16)) ((c def c (c (? . 24) q get-info/full)) q (38668 . 10)) ((c def c (c (? . 6) q installed-executable-path->desktop-path)) q (24850 . 8)) ((c def c (c (? . 0) q struct:seq)) c (? . 48)) ((c def c (c (? . 0) q toplevel)) c (? . 41)) ((c def c (c (? . 3) q find-user-console-bin-dir)) q (36737 . 2)) ((c def c (c (? . 11) q with-compile-output)) q (2710 . 4)) ((q form ((lib "compiler/embed-sig.rkt") compiler:embed^)) q (18486 . 2)) ((c sig-val c (c (? . 2) q setup-option^ make-launchers)) q (31280 . 4)) ((c def c (c (? . 0) q struct:install-value)) c (? . 7)) ((c def c (c (? . 63) q platform-spec?)) q (43025 . 3)) ((c def c (c (? . 3) q find-addon-tethered-apps-dir)) q (38075 . 2)) ((q form ((lib "launcher/launcher-sig.rkt") launcher^)) q (26558 . 2)) ((c def c (c (? . 0) q expr)) c (? . 51)) ((c def c (c (? . 6) q mzscheme-launcher-put-file-extension+style+filters)) q (24671 . 5)) ((c def c (c (? . 0) q struct:toplevel)) c (? . 41)) ((c def c (c (? . 0) q install-value-body)) c (? . 7)) ((c def c (c (? . 0) q toplevel-ready?)) c (? . 41)) ((c def c (c (? . 0) q closure?)) c (? . 44)) ((c def c (c (? . 0) q boxenv-body)) c (? . 42)) ((c def c (c (? . 6) q current-launcher-variant)) q (25916 . 4)) ((c def c (c (? . 0) q primval?)) c (? . 20)) ((c def c (c (? . 3) q get-console-bin-search-dirs)) q (36831 . 2)) ((q def ((lib "setup/option-unit.rkt") setup:option@)) q (30278 . 2)) ((c def c (c (? . 0) q make-struct-type-property-shape)) c (? . 52)) ((c def c (c (? . 24) q directory-record)) c (? . 25)) ((c def c (c (? . 0) q linkl-bundle-table)) c (? . 21)) ((c def c (c (? . 3) q find-cross-dll-dir)) q (36212 . 2)) ((c def c (c (? . 69) q parallel-compile)) q (5086 . 19)) ((c def c (c (? . 6) q gracket-launcher-add-suffix)) q (22958 . 3)) ((c def c (c (? . 0) q expr?)) c (? . 51)) ((c def c (c (? . 0) q let-one-rhs)) c (? . 34)) ((c def c (c (? . 3) q find-gui-bin-dir)) q (36685 . 2)) ((c def c (c (? . 62) q compile-subcollections)) q (11718 . 4)) ((c def c (c (? . 0) q make-varref)) c (? . 39)) ((c def c (c (? . 54) q short-program+command-name)) q (66005 . 2)) ((c def c (c (? . 0) q struct:let-rec)) c (? . 40)) ((c def c (c (? . 0) q linkl-directory)) c (? . 10)) ((c def c (c (? . 3) q get-share-search-dirs)) q (36359 . 2)) ((c def c (c (? . 0) q property-predicate-shape)) c (? . 53)) ((c def c (c (? . 0) q with-cont-mark-val)) c (? . 45)) ((c def c (c (? . 3) q get-absolute-installation?)) q (37884 . 2)) ((c def c (c (? . 3) q find-user-apps-dir)) q (37128 . 2)) ((c def c (c (? . 11) q manager-compile-notify-handler)) q (1597 . 4)) ((c sig-val c (c (? . 2) q setup-option^ compiler-verbose)) q (30825 . 4)) ((c def c (c (? . 54) q program+command-name)) q (66057 . 2)) ((c def c (c (? . 0) q lam-max-let-depth)) c (? . 32)) ((c def c (c (? . 0) q application-rator)) c (? . 28)) ((c def c (c (? . 37) q pack-collections-plt)) q (58056 . 19)) ((c def c (c (? . 6) q make-mzscheme-launcher)) q (21276 . 5)) ((c def c (c (? . 0) q varref-from-unsafe?)) c (? . 39)) ((c def c (c (? . 0) q function-shape-preserves-marks?)) c (? . 27)) ((c def c (c (? . 0) q struct-type-property-shape)) c (? . 52)) ((c def c (c (? . 3) q get-console-bin-extra-search-dirs)) q (36892 . 2)) ((c def c (c (? . 0) q linkl-body)) c (? . 17)) ((c def c (c (? . 3) q get-links-search-files)) q (35439 . 2)) ((c def c (c (? . 0) q struct:struct-shape)) c (? . 55)) ((c def c (c (? . 0) q struct:lam)) c (? . 32)) ((c def c (c (? . 0) q let-void?)) c (? . 22)) ((c def c (c (? . 0) q make-assign)) c (? . 38)) ((c sig-val c (c (? . 2) q setup-option^ specific-planet-dirs)) q (32656 . 11)) ((c def c (c (? . 0) q make-def-values)) c (? . 19)) ((c def c (c (? . 6) q install-mzscheme-program-launcher)) q (21701 . 7)) ((c def c (c (? . 0) q varref-dummy)) c (? . 39)) ((c def c (c (? . 0) q struct:apply-values)) c (? . 9)) ((c sig-val c (c (? . 2) q setup-option^ make-planet)) q (31632 . 4)) ((c def c (c (? . 0) q lam-body)) c (? . 32)) ((c def c (c (? . 0) q with-immed-mark)) c (? . 8)) ((c def c (c (? . 6) q mzscheme-launcher-is-directory?)) q (24454 . 2)) ((c def c (c (? . 6) q gracket-launcher-up-to-date?)) q (25429 . 4)) ((c sig-val c (c (? . 2) q setup-option^ pause-on-errors)) q (32096 . 4)) ((c def c (c (? . 0) q make-linkl)) c (? . 17)) ((c def c (c (? . 24) q find-relevant-directory-records)) q (39188 . 5)) ((c sig-val c (c (? . 2) q setup-option^ make-only)) q (33154 . 4)) ((c def c (c (? . 0) q struct:case-lam)) c (? . 31)) ((c sig-val c (c (? . 2) q setup-option^ current-target-directory-getter)) q (33459 . 4)) ((c def c (c (? . 0) q branch?)) c (? . 43)) ((c def c (c (? . 0) q lam-closure-types)) c (? . 32)) ((c def c (c (? . 3) q get-doc-open-url)) q (37475 . 2)) ((c def c (c (? . 13) q faslable-correlated-position)) c (? . 23)) ((c def c (c (? . 6) q mred-launcher-put-file-extension+style+filters)) q (23983 . 5)) ((c def c (c (? . 11) q manager-trace-handler)) q (1754 . 4)) ((c def c (c (? . 36) q run-single-installer)) q (33914 . 9)) ((c def c (c (? . 13) q struct:faslable-correlated-linklet)) c (? . 14)) ((c def c (c (? . 3) q find-user-share-dir)) q (36316 . 2)) ((c def c (c (? . 13) q faslable-correlated-linklet-name)) c (? . 14)) ((c def c (c (? . 6) q installed-desktop-path->icon-path)) q (25151 . 8)) ((c def c (c (? . 56) q get-compilation-dir+name)) q (6749 . 12)) ((c sig-val c (c (? . 2) q setup-option^ call-install)) q (31910 . 4)) ((c def c (c (? . 36) q reindex-user-documentation)) q (34687 . 2)) ((c def c (c (? . 0) q let-one?)) c (? . 34)) ((c def c (c (? . 13) q make-faslable-correlated)) c (? . 23)) ((c def c (c (? . 57) q embedding-executable-put-file-extension+style+filters)) q (18111 . 6)) ((c def c (c (? . 0) q make-branch)) c (? . 43)) ((c def c (c (? . 57) q create-embedding-executable)) q (12094 . 59)) ((c def c (c (? . 57) q embedding-executable-is-directory?)) q (17927 . 3)) ((c def c (c (? . 0) q closure-gen-id)) c (? . 44)) ((c def c (c (? . 0) q make-form)) c (? . 49)) ((c def c (c (? . 3) q find-user-pkgs-dir)) q (35544 . 3)) ((q def ((lib "setup/setup.rkt") setup)) q (28082 . 44)) ((c def c (c (? . 3) q get-build-stamp)) q (37639 . 2)) ((c def c (c (? . 0) q constructor-shape-arity)) c (? . 46)) ((c def c (c (? . 0) q struct:struct-type-property-shape)) c (? . 52)) ((c def c (c (? . 3) q find-config-tethered-apps-dir)) q (38279 . 2)) ((c def c (c (? . 0) q toplevel?)) c (? . 41)) ((c def c (c (? . 11) q make-compilation-context-error-display-handler)) q (908 . 4)) ((c def c (c (? . 3) q get-info-domain-root)) q (37371 . 2)) ((c def c (c (? . 6) q available-mzscheme-variants)) q (26495 . 2)) ((c def c (c (? . 0) q inline-variant?)) c (? . 4)) ((c def c (c (? . 13) q struct:faslable-correlated)) c (? . 23)) ((c def c (c (? . 0) q property-predicate-shape?)) c (? . 53)) ((c def c (c (? . 0) q struct:property-predicate-shape)) c (? . 53)) ((c def c (c (? . 0) q apply-values?)) c (? . 9)) ((c def c (c (? . 6) q install-racket-program-launcher)) q (20383 . 7)) ((c def c (c (? . 29) q get-current-doc-state)) q (45160 . 2)) ((c def c (c (? . 58) q path->collects-relative)) q (39661 . 8)) ((c def c (c (? . 6) q make-mred-program-launcher)) q (20802 . 7)) ((c def c (c (? . 0) q install-value-boxes?)) c (? . 7)) ((c def c (c (? . 0) q struct:linkl)) c (? . 17)) ((c def c (c (? . 3) q find-user-lib-dir)) q (35946 . 2)) ((c def c (c (? . 0) q predicate-shape-authentic?)) c (? . 59)) ((c def c (c (? . 0) q let-one-type)) c (? . 34)) ((c def c (c (? . 0) q make-let-void)) c (? . 22)) ((q def ((lib "setup/link.rkt") links)) q (56831 . 28)) ((c sig-val c (c (? . 2) q setup-option^ archive-implies-reindex)) q (33349 . 4)) ((c sig-val c (c (? . 2) q setup-option^ force-unpacks)) q (32407 . 4)) ((c def c (c (? . 6) q install-mred-program-launcher)) q (21037 . 7)) ((c def c (c (? . 60) q bundle-put-file-extension+style+filters)) q (27914 . 5)) ((c def c (c (? . 6) q mzscheme-launcher-is-actually-directory?)) q (24512 . 2)) ((c def c (c (? . 0) q lam?)) c (? . 32)) ((c def c (c (? . 0) q install-value-count)) c (? . 7)) ((c def c (c (? . 0) q assign-id)) c (? . 38)) ((c def c (c (? . 0) q struct-shape?)) c (? . 55)) ((c def c (c (? . 6) q racket-program-launcher-path)) q (22335 . 9)) ((c def c (c (? . 37) q std-filter)) q (62105 . 3)) ((c def c (c (? . 11) q parallel-lock-client)) q (2852 . 15)) ((c def c (c (? . 3) q find-config-tethered-console-bin-dir)) q (38139 . 2)) ((c def c (c (? . 61) q path->relative-string/setup)) q (41493 . 8)) ((c def c (c (? . 3) q find-addon-tethered-gui-bin-dir)) q (38008 . 2)) ((c def c (c (? . 0) q struct:def-values)) c (? . 19)) ((c def c (c (? . 62) q verbose)) q (11640 . 4)) ((c def c (c (? . 0) q make-lam)) c (? . 32)) ((c def c (c (? . 0) q with-cont-mark?)) c (? . 45)) ((c def c (c (? . 3) q get-installation-name)) q (37529 . 3)) ((c def c (c (? . 3) q find-user-include-dir)) q (36527 . 2)) ((c def c (c (? . 6) q racket-launcher-is-actually-directory?)) q (22893 . 2)) ((c sig-val c (c (? . 2) q setup-option^ make-zo)) q (31106 . 4)) ((c def c (c (? . 0) q lam-toplevel-map)) c (? . 32)) ((c def c (c (? . 0) q boxenv?)) c (? . 42)) ((c def c (c (? . 0) q make-localref)) c (? . 5)) ((c def c (c (? . 11) q current-multi-compile-any)) q (4263 . 4)) ((c def c (c (? . 0) q localref-pos)) c (? . 5)) ((c def c (c (? . 57) q embedding-executable-is-actually-directory?)) q (18014 . 3)) ((c def c (c (? . 0) q localref-type)) c (? . 5)) ((c def c (c (? . 3) q get-collects-search-dirs)) q (35115 . 2)) ((c def c (c (? . 3) q find-doc-dir)) q (35697 . 2)) ((c def c (c (? . 57) q embedding-executable-add-suffix)) q (18320 . 5)) ((c def c (c (? . 0) q struct:struct-type-shape)) c (? . 50)) ((c def c (c (? . 0) q struct-type-shape?)) c (? . 50)) ((c def c (c (? . 67) q collection-name?)) q (42174 . 3)) ((c def c (c (? . 24) q get-info)) q (38344 . 10)) ((c def c (c (? . 63) q matching-platform?)) q (43085 . 15)) ((c def c (c (? . 0) q linkl-internals)) c (? . 17)) ((c def c (c (? . 0) q def-values?)) c (? . 19)) ((c def c (c (? . 3) q find-collects-dir)) q (35016 . 2)) ((c sig-val c (c (? . 2) q setup-option^ specific-collections)) q (32497 . 4)) ((c def c (c (? . 0) q struct-shape)) c (? . 55)) ((q def ((lib "compiler/depend.rkt") module-recorded-dependencies)) q (11960 . 4)) ((c def c (c (? . 0) q linkl-importss)) c (? . 17)) ((c def c (c (? . 0) q lam-flags)) c (? . 32)) ((c def c (c (? . 3) q get-gui-bin-search-dirs)) q (36959 . 2)) ((c def c (c (? . 0) q struct:form)) c (? . 49)) ((c def c (c (? . 0) q struct-type-shape-authentic?)) c (? . 50)) ((c def c (c (? . 64) q main-doc-relative->path)) q (40907 . 5)) ((c def c (c (? . 3) q find-include-dir)) q (36475 . 2)) ((c def c (c (? . 0) q make-primval)) c (? . 20)) ((c def c (c (? . 6) q make-gracket-launcher)) q (19038 . 9)) ((c def c (c (? . 0) q make-beg0)) c (? . 47)) ((c sig-val c (c (? . 2) q setup-option^ make-tidy)) q (31828 . 4)) ((c def c (c (? . 6) q make-mzscheme-program-launcher)) q (21454 . 7)) ((c def c (c (? . 0) q assign)) c (? . 38)) ((c def c (c (? . 24) q directory-record-syms)) c (? . 25)) ((c def c (c (? . 57) q write-module-bundle)) q (17248 . 13)) ((c def c (c (? . 0) q constructor-shape?)) c (? . 46)) ((c def c (c (? . 0) q let-rec?)) c (? . 40)) ((c def c (c (? . 56) q get-compilation-dir)) q (7334 . 11)) ((c def c (c (? . 13) q strip-correlated)) q (56076 . 3)) ((c def c (c (? . 0) q accessor-shape)) c (? . 12)) ((c def c (c (? . 65) q zo-marshal-to)) q (46070 . 4)) ((c def c (c (? . 29) q make-collections-xref)) q (44351 . 13)) ((c def c (c (? . 0) q inline-variant)) c (? . 4)) ((c def c (c (? . 11) q current-path->mode)) q (2105 . 6)) ((c def c (c (? . 0) q let-one)) c (? . 34)) ((c def c (c (? . 0) q toplevel-depth)) c (? . 41)) ((c sig-val c (c (? . 2) q setup-option^ make-user)) q (31550 . 4)) ((c def c (c (? . 6) q racket-launcher-up-to-date?)) q (25568 . 4)) ((c def c (c (? . 61) q path->relative-string/library)) q (41082 . 8)) ((c def c (c (? . 0) q accessor-shape-field-count)) c (? . 12)) ((c def c (c (? . 13) q faslable-correlated-linklet?)) c (? . 14)) ((c def c (c (? . 6) q available-gracket-variants)) q (26037 . 2)) ((c def c (c (? . 0) q make-linkl-bundle)) c (? . 21)) ((c def c (c (? . 24) q directory-record-spec)) c (? . 25)) ((c def c (c (? . 0) q let-rec-procs)) c (? . 40)) ((c def c (c (? . 24) q struct:directory-record)) c (? . 25)) ((c def c (c (? . 66) q normalized-lib-module-path?)) q (42952 . 3)) ((c def c (c (? . 67) q collection-name-element?)) q (42236 . 3)) ((c def c (c (? . 6) q available-mred-variants)) q (26436 . 2)) ((c def c (c (? . 68) q get-module-suffix-regexp)) q (10963 . 8)) ((c def c (c (? . 6) q mred-launcher-is-actually-directory?)) q (23832 . 2)) ((c def c (c (? . 0) q predicate-shape?)) c (? . 59)) ((c sig-val c (c (? . 2) q setup-option^ call-post-install)) q (31998 . 4)) ((c def c (c (? . 6) q extract-aux-from-path)) q (25810 . 3)) ((c sig-val c (c (? . 2) q setup-option^ make-docs)) q (31468 . 4)) ((c def c (c (? . 69) q parallel-compile-files)) q (4377 . 16)) ((c def c (c (? . 0) q with-cont-mark-key)) c (? . 45)) ((c def c (c (? . 70) q update-matching-library-path)) q (26805 . 7)) ((c def c (c (? . 54) q current-command-name)) q (65874 . 4)) ((c def c (c (? . 0) q mutator-shape)) c (? . 35)) ((c def c (c (? . 0) q beg0?)) c (? . 47)) ((c def c (c (? . 0) q make-struct-type-shape)) c (? . 50)) ((c def c (c (? . 0) q with-immed-mark-def-val)) c (? . 8)) ((c def c (c (? . 3) q find-user-links-file)) q (35338 . 3)) ((c sig-val c (c (? . 2) q setup-option^ fail-fast)) q (32325 . 4)) ((c def c (c (? . 0) q struct:branch)) c (? . 43)) ((c def c (c (? . 3) q get-man-extra-search-dirs)) q (37312 . 2)) ((c def c (c (? . 0) q def-values-ids)) c (? . 19)) ((c def c (c (? . 3) q get-gui-bin-extra-search-dirs)) q (37016 . 2)) ((c def c (c (? . 0) q application?)) c (? . 28)) ((c def c (c (? . 0) q make-case-lam)) c (? . 31)) ((c def c (c (? . 71) q register-external-file)) q (5996 . 5)) ((c def c (c (? . 37) q pack)) q (61156 . 26)) ((c def c (c (? . 3) q find-share-dir)) q (36266 . 2)) ((c def c (c (? . 3) q find-addon-tethered-console-bin-dir)) q (37937 . 2)) ((c def c (c (? . 0) q struct:predicate-shape)) c (? . 59)) ((c def c (c (? . 13) q faslable-correlated-source)) c (? . 23)) ((c def c (c (? . 11) q file-stamp-in-collection)) q (2325 . 4)) ((c sig-val c (c (? . 2) q setup-option^ compile-mode)) q (30995 . 4)) ((c def c (c (? . 0) q linkl-bundle?)) c (? . 21)) ((c def c (c (? . 0) q struct:function-shape)) c (? . 27)) ((c def c (c (? . 62) q somewhat-verbose)) q (11544 . 4)) ((c def c (c (? . 0) q lam-num-params)) c (? . 32)) ((c def c (c (? . 0) q closure)) c (? . 44)) ((c def c (c (? . 6) q mzscheme-program-launcher-path)) q (24158 . 7)) ((c def c (c (? . 6) q mred-launcher-up-to-date?)) q (26160 . 4)) ((c def c (c (? . 0) q make-application)) c (? . 28)) ((c def c (c (? . 0) q struct:zo)) c (? . 26)) ((c def c (c (? . 0) q assign-undef-ok?)) c (? . 38)) ((c def c (c (? . 0) q apply-values)) c (? . 9)) ((c def c (c (? . 72) q path->main-collects-relative)) q (40416 . 4)) ((c def c (c (? . 3) q get-doc-search-url)) q (37431 . 2)) ((c def c (c (? . 3) q get-man-search-dirs)) q (37259 . 2)) ((c def c (c (? . 11) q make-compilation-manager-load/use-compiled-handler)) q (0 . 7)) ((c def c (c (? . 57) q make-embedding-executable)) q (15763 . 29)) ((c def c (c (? . 24) q find-relevant-directories)) q (38990 . 5)) ((c def c (c (? . 11) q managed-compile-zo)) q (471 . 8)) ((c def c (c (? . 0) q struct-other-shape?)) c (? . 73)) ((c def c (c (? . 0) q branch-then)) c (? . 43)) ((c def c (c (? . 24) q make-directory-record)) c (? . 25)) ((c def c (c (? . 0) q mutator-shape-authentic?)) c (? . 35)) ((c def c (c (? . 0) q struct-type-property-shape-has-guard?)) c (? . 52)) ((c def c (c (? . 0) q function-shape-arity)) c (? . 27)) ((c def c (c (? . 6) q mzscheme-launcher-up-to-date?)) q (26296 . 4)) ((c def c (c (? . 0) q inline-variant-direct)) c (? . 4)) ((c def c (c (? . 24) q reset-relevant-directories-state!)) q (39604 . 2)) ((q def ((lib "compiler/option-unit.rkt") compiler:option@)) q (11927 . 2)) ((c def c (c (? . 58) q collects-relative->path)) q (39998 . 5)) ((c def c (c (? . 0) q primval)) c (? . 20)) ((c def c (c (? . 3) q find-man-dir)) q (37170 . 2)) ((c def c (c (? . 0) q struct:beg0)) c (? . 47)) ((c def c (c (? . 0) q make-expr)) c (? . 51)) ((c def c (c (? . 0) q branch-test)) c (? . 43)) ((c def c (c (? . 3) q get-distribution-documentation-packages)) q (37809 . 2)) ((c def c (c (? . 30) q cross-installation?)) q (44196 . 2)) ((q def ((lib "compiler/distribute.rkt") assemble-distribution)) q (27084 . 13)) ((c def c (c (? . 0) q case-lam)) c (? . 31)) ((c def c (c (? . 11) q make-compile-lock)) q (4016 . 2)) ((c def c (c (? . 0) q seq?)) c (? . 48)) ((c def c (c (? . 0) q make-let-one)) c (? . 34)) ((c def c (c (? . 0) q localref-clear?)) c (? . 5)) ((c sig-val c (c (? . 2) q setup-option^ make-info-domain)) q (31184 . 4)) ((q def ((lib "compiler/decompile.rkt") decompile)) q (45727 . 5)) ((c def c (c (? . 6) q install-gracket-program-launcher)) q (20135 . 7)) ((c def c (c (? . 0) q lam)) c (? . 32)) ((c def c (c (? . 0) q make-with-cont-mark)) c (? . 45)) ((c def c (c (? . 3) q find-config-dir)) q (35236 . 2)) ((c def c (c (? . 0) q make-predicate-shape)) c (? . 59)) ((c def c (c (? . 6) q gracket-launcher-is-actually-directory?)) q (22827 . 2)) ((c def c (c (? . 29) q load-collections-xref)) q (44242 . 3)) ((c def c (c (? . 6) q mred-program-launcher-path)) q (23494 . 7)) ((c def c (c (? . 6) q make-mred-launcher)) q (20628 . 5)) ((c def c (c (? . 0) q struct:let-one)) c (? . 34)) ((c def c (c (? . 3) q get-lib-search-dirs)) q (35987 . 2)) ((c def c (c (? . 11) q get-compiled-file-sha1)) q (2631 . 3)) ((c def c (c (? . 37) q pack-collections)) q (59022 . 15)) ((c def c (c (? . 0) q make-struct-other-shape)) c (? . 73)) ((q def ((lib "compiler/find-exe.rkt") find-exe)) q (18558 . 11)) ((c def c (c (? . 0) q linkl-lifts)) c (? . 17)) ((c def c (c (? . 0) q struct-other-shape)) c (? . 73)) ((c def c (c (? . 0) q boxenv)) c (? . 42)) ((c def c (c (? . 6) q gracket-program-launcher-path)) q (21952 . 9))))
 procedure
 (make-compilation-manager-load/use-compiled-handler                                           
                                                     [delete-zos-when-rkt-file-does-not-exist? 
                                                      #:security-guard security-guard])        
- -> (path? (or/c symbol? false/c) . -> . any)
+ -> (path? (or/c symbol? #f) . -> . any)
   delete-zos-when-rkt-file-does-not-exist? : any/c = #f
   security-guard : (or/c security-guard? #f) = #f
 procedure
@@ -197,13 +197,13 @@ procedure
 ((compile-zos  expr                      
               [#:module? module?         
                #:verbose? verbose?])     
-               racket-files              
-               dest-dir)             -> void?
+ racket-files                            
+ dest-dir)                           -> void?
   expr : any/c
   module? : any/c = #f
   verbose? : any/c = #f
   racket-files : (listof path-string?)
-  dest-dir : (or/c path-string? false/c (one-of/c 'auto))
+  dest-dir : (or/c path-string? #f 'auto)
 procedure
 (compile-collection-zos                                            
                          collection ...+                           
@@ -266,9 +266,9 @@ parameter
 (verbose on?) -> void?
   on? : any/c
 parameter
-(compile-subcollections) -> (one-of/c #t #f)
-(compile-subcollections cols) -> void?
-  cols : (one-of/c #t #f)
+(compile-subcollections) -> boolean?
+(compile-subcollections on?) -> void?
+  on? : any/c
 signature
 compiler^ : signature
 signature
@@ -306,9 +306,9 @@ procedure
                               #:get-extra-imports extras-proc])               
  -> void?
   dest : path-string?
-  mod-list : (listof (or/c (list/c (or/c symbol? (one-of/c #t #f))
+  mod-list : (listof (or/c (list/c (or/c symbol? #f #t)
                                    (or/c module-path? path?))
-                           (list/c (or/c symbol? (one-of/c #t #f))
+                           (list/c (or/c symbol? #f #t)
                                    (or/c module-path? path?)
                                    (listof symbol?))))
   early-literal-sexps : list? = null
@@ -355,9 +355,9 @@ procedure
   dest : path-string?
   mred? : any/c
   verbose? : any/c
-  mod-list : (listof (or/c (list/c (or/c symbol? (one-of/c #t #f))
+  mod-list : (listof (or/c (list/c (or/c symbol? #f #t)
                                    (or/c module-path? path?))
-                           (list/c (or/c symbol? (one-of/c #t #f))
+                           (list/c (or/c symbol? #f #t)
                                    (or/c module-path? path?)
                                    (listof symbol?))))
   literal-files : (listof path-string?)
@@ -365,7 +365,7 @@ procedure
   cmdline : (listof string?)
   aux : (listof (cons/c symbol? any/c)) = null
   launcher? : any/c = #f
-  variant : (one-of/c 'cgc '3m'cs) = (system-type 'gc)
+  variant : (or/c 'cgc '3m 'cs) = (system-type 'gc)
   collects-path : (or/c #f                     = #f
                         path-string?
                         (listof path-string?))
@@ -375,9 +375,9 @@ procedure
                      literal-files     
                      literal-sexp) -> void?
   verbose? : any/c
-  mod-list : (listof (or/c (list/c (or/c symbol? (one-of/c #t #f))
+  mod-list : (listof (or/c (list/c (or/c symbol? #f #t)
                                    (or/c module-path? path?))
-                           (list/c (or/c symbol? (one-of/c #t #f))
+                           (list/c (or/c symbol? #f #t)
                                    (or/c module-path? path?)
                                    (listof symbol?))))
   literal-files : (listof path-string?)
@@ -390,8 +390,8 @@ procedure
   mred? : any/c
 procedure
 (embedding-executable-put-file-extension+style+filters mred?)
- -> (or/c string? false/c)
-    (listof (one-of/c 'packages 'enter-packages))
+ -> (or/c string? #f)
+    (listof (or/c 'packages 'enter-packages))
     (listof (list/c string? string?))
   mred? : any/c
 procedure
@@ -404,10 +404,10 @@ compiler:embed^ : signature
 value
 compiler:embed@ : unit?
 procedure
-(find-exe [#:cross? cross?              
-           #:untetherd? untethered?     
-           gracket?                     
-           variant])                -> path?
+(find-exe [#:cross? cross?               
+           #:untethered? untethered?     
+           gracket?                      
+           variant])                 -> path?
   cross? : any/c = #f
   untethered? : any/c = #f
   gracket? : any/c = #f
@@ -528,13 +528,13 @@ procedure
   path-string? : path
 procedure
 (gracket-launcher-put-file-extension+style+filters)
- -> (or/c string? false/c)
-    (listof (one-of/c 'packages 'enter-packages))
+ -> (or/c string? #f)
+    (listof (or/c 'packages 'enter-packages))
     (listof (list/c string? string?))
 procedure
 (racket-launcher-put-file-extension+style+filters)
- -> (or/c string? false/c)
-    (listof (one-of/c 'packages 'enter-packages))
+ -> (or/c string? #f)
+    (listof (or/c 'packages 'enter-packages))
     (listof (list/c string? string?))
 procedure
 (mred-program-launcher-path  name                        
@@ -552,8 +552,8 @@ procedure
   path-string? : path
 procedure
 (mred-launcher-put-file-extension+style+filters)
- -> (or/c string? false/c)
-    (listof (one-of/c 'packages 'enter-packages))
+ -> (or/c string? #f)
+    (listof (or/c 'packages 'enter-packages))
     (listof (list/c string? string?))
 procedure
 (mzscheme-program-launcher-path  name                        
@@ -571,15 +571,17 @@ procedure
   path-string? : path
 procedure
 (mzscheme-launcher-put-file-extension+style+filters)
- -> (or/c string? false/c)
-    (listof (one-of/c 'packages 'enter-packages))
+ -> (or/c string? #f)
+    (listof (or/c 'packages 'enter-packages))
     (listof (list/c string? string?))
 procedure
-(installed-executable-path->desktop-path exec-path 
-                                         user?)    
- -> (and/c path? complete-path?)
+(installed-executable-path->desktop-path exec-path  
+                                         user?      
+                                         tethered?) 
+ -> (or/c (and/c path? complete-path?) #f)
   exec-path : path-string?
   user? : any/c
+  tethered? : any/c
 procedure
 (installed-desktop-path->icon-path desktop-path 
                                    user?        
@@ -649,7 +651,7 @@ procedure
   exec-files : (listof path-string?)
   executables? : any/c = #t
   relative-base : (or/c path-string? #f) = #f
-  path : (or/c false/c (and/c path-string? relative-path?)) = #f
+  path : (or/c #f (and/c path-string? relative-path?)) = #f
   dirs : (listof path-string?) = null
 procedure
 (bundle-directory dist-file dir [for-exe?]) -> void?
@@ -658,8 +660,8 @@ procedure
   for-exe? : any/c = #f
 procedure
 (bundle-put-file-extension+style+filters)
- -> (or/c string? false/c)
-    (listof (one-of/c 'packages 'enter-packages))
+ -> (or/c string? #f)
+    (listof (or/c 'packages 'enter-packages))
     (listof (list/c string? string?))
 procedure
 (setup [#:file file                             
@@ -677,6 +679,7 @@ procedure
         #:clean? clean?                         
         #:tidy? tidy?                           
         #:recompile-only? recompile-only?       
+        #:recompile-cache recompile-cache       
         #:jobs jobs                             
         #:fail-fast? fail-fast?                 
         #:get-target-dir get-target-dir])   -> boolean?
@@ -700,6 +703,7 @@ procedure
   clean? : any/c = #f
   tidy? : any/c = #f
   recompile-only? : any/c = #f
+  recompile-cache : (or/c path-string? #f) = #f
   jobs : exact-nonnegative-integer? = #f
   fail-fast? : any/c = #f
   get-target-dir : (or/c #f (-> path-string?)) = #f
@@ -953,13 +957,22 @@ procedure
 procedure
 (get-man-extra-search-dirs) -> (listof path?)
 procedure
+(get-info-domain-root) -> (or/c #false path?)
+procedure
 (get-doc-search-url) -> string?
 procedure
 (get-doc-open-url) -> (or/c string? #f)
 procedure
-(get-installation-name) -> string?
+(get-installation-name config) -> string?
+  config : (read-installation-configuration-table)
 procedure
 (get-build-stamp) -> (or/c #f string?)
+procedure
+(get-main-language-family) -> string?
+procedure
+(get-base-documentation-packages) -> (listof string?)
+procedure
+(get-distribution-documentation-packages) -> (listof string?)
 procedure
 (get-absolute-installation?) -> boolean?
 procedure
@@ -967,15 +980,19 @@ procedure
 procedure
 (find-addon-tethered-gui-bin-dir) -> (or/c #f path?)
 procedure
+(find-addon-tethered-apps-dir) -> (or/c #f path?)
+procedure
 (find-config-tethered-console-bin-dir) -> (or/c #f path?)
 procedure
 (find-config-tethered-gui-bin-dir) -> (or/c #f path?)
+procedure
+(find-config-tethered-apps-dir) -> (or/c #f path?)
 procedure
 (get-info  collection-names          
           [#:namespace namespace     
            #:bootstrap? bootstrap?]) 
  -> (or/c
-     (symbol? [(-> any)] . -> . any)
+     ((symbol?) ((-> any)) . ->* . any)
      #f)
   collection-names : (listof string?)
   namespace : (or/c namespace? #f) = #f
@@ -984,8 +1001,9 @@ procedure
 (get-info/full  path                      
                [#:namespace namespace     
                 #:bootstrap? bootstrap?]) 
- -> (or/c (->* (symbol?) ((-> any)) any)
-          #f)
+ -> (or/c
+     ((symbol?) ((-> any)) . ->* . any)
+     #f)
   path : path-string?
   namespace : (or/c namespace? #f) = #f
   bootstrap? : any/c = #f
@@ -1010,29 +1028,29 @@ struct
 procedure
 (reset-relevant-directories-state!) -> void?
 procedure
-(path->collects-relative path           
-                         #:cache cache) 
+(path->collects-relative  path            
+                         [#:cache cache]) 
  -> (or/c path-string?
           (cons/c 'collects
                   (cons/c bytes? (non-empty-listof bytes?))))
   path : path-string?
-  cache : (or/c #f (and/c hash? (not/c immutable?)))
+  cache : (or/c #f (and/c hash? (not/c immutable?))) = #f
 procedure
 (collects-relative->path rel) -> path-string?
   rel : (or/c path-string?
               (cons/c 'collects
                       (cons/c bytes? (non-empty-listof bytes?))))
 procedure
-(path->module-path path #:cache cache)
- -> (or/c path-string? module-path?)
+(path->module-path path [#:cache cache])
+ -> (or/c path-string? normalized-lib-module-path?)
   path : path-string?
-  cache : (or/c #f (and/c hash? (not/c immutable?)))
+  cache : (or/c #f (and/c hash? (not/c immutable?))) = #f
 procedure
 (path->main-collects-relative path)
  -> (or/c path? (cons/c 'collects (non-empty-listof bytes?)))
   path : (or/c bytes? path-string?)
 procedure
-(main-collects-relative->path rel) -> path>
+(main-collects-relative->path rel) -> path?
   rel : (or/c bytes?
               path-string?
               (cons/c 'collects (non-empty-listof bytes?)))
@@ -1151,12 +1169,14 @@ procedure
                        [on-setup                                      
                         #:skip-user-doc-check? skip-user-doc-check?]) 
  -> void?
-  on-setup : ((-> boolean?) -> any) = (lambda (setup) (setup))
+  on-setup : ((-> boolean?) . -> . any)
+           = (lambda (setup) (setup))
   skip-user-doc-check? : any/c = #f
 procedure
-(decompile top) -> any/c
+(decompile top [#:to-linklets? to-linklets?]) -> any/c
   top : (or/c linkl-directory? linkl-bundle? linkl?
               linklet? faslable-correlated-linklet?)
+  to-linklets? : any/c = #f
 procedure
 (zo-parse [in]) -> (or/c linkl-directory? linkl-bundle?)
   in : input-port? = (current-input-port)
@@ -1459,6 +1479,31 @@ struct
 procedure
 (strip-correlated e) -> any/c
   e : any/c
+syntax
+module-path
+option
+...
+ 
+     option = mode
+            | #:include (mod-spec ...)
+            | #:exclude (mod-spec ...)
+            | #:submodule-include (submod-spec ...)
+            | #:submodule-exclude (submod-spec ...)
+            | #:prune-definitions
+            | #:dump file
+            | #:dump-mi file
+            | #:no-demod
+               
+       mode = #:exe
+            | #:dynamic
+            | #:static
+               
+   mod-spec = #:module module-path
+            | #:dir dir-path
+            | #:collect collect-name
+               
+submod-spec = identifier
+            | (identifier ...)
 procedure
 (links  dir                                 
         ...                                 
@@ -1547,7 +1592,7 @@ procedure
   collection-list : (listof path-string?) = null
   plt-relative? : any/c = #f
   at-plt-home? : any/c = #f
-  dirs : (or/c (listof path-string?) false/c) = #f
+  dirs : (or/c (listof path-string?) #f) = #f
   mod-and-version-list : (listof (listof path-string?)    = null
                                  (listof exact-integer?))
   mod-list : (listof (listof path-string?)) = null
@@ -1590,7 +1635,7 @@ procedure
   as-path : path-string? = path
   output : output-port?
   filter : (path-string? . -> . boolean?)
-  file-mode : (symbols 'file 'file-replace)
+  file-mode : (or/c 'file 'file-replace)
 procedure
 (unpack  archive                        
         [main-collects-parent-dir       
@@ -1636,7 +1681,7 @@ procedure
                          (list/c (or/c 'collects 'doc 'lib 'include)
                                  path-string?))
                    input-port?
-                   (one-of/c 'file 'file-replace)
+                   (or/c 'file 'file-replace)
                    any/c
                    . -> . any/c))
   initial-value : any/c
@@ -1651,6 +1696,26 @@ procedure
   output-file : path-string?
   include-dirs : (listof path-string?)
   keep-lines? : boolean? = #f
+procedure
+(test-log! result) -> void?
+  result : any/c
+procedure
+(test-report [#:display? display? 
+              #:exit? exit?])     
+ -> (cons/c exact-nonnegative-integer?
+            exact-nonnegative-integer?)
+  display? : any/c = #f
+  exit? : any/c = #f
+parameter
+(test-log-enabled?) -> boolean?
+(test-log-enabled? enabled?) -> void?
+  enabled? : any/c
+ = #t
+parameter
+(current-test-invocation-directory) -> (or/c #f path?)
+(current-test-invocation-directory path) -> void?
+  path : (or/c #f path-string?)
+ = #f
 parameter
 (current-command-name) -> (or/c string? #f)
 (current-command-name name) -> void?

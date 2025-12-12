@@ -179,13 +179,15 @@
          (exit)
          (exit:set-exiting #f))))
     
-    (define/public (make-visible filename) (void))
+    (define/public (make-visible filename #:start-pos [start-pos #f] #:end-pos [end-pos start-pos]) (void))
     (define/public get-filename
       (case-lambda
         [() (get-filename #f)]
         [(b) #f]))
     
     (define/public (editing-this-file? filename) #f)
+
+    (define/public (get-all-open-files) '())
     
     (define/override (on-superwindow-show shown?)
       (send (group:get-the-frame-group) frame-shown/hidden this)
@@ -363,8 +365,8 @@
            (if (and l t mw mh)
                (values (- delta-x l) 
                        (- delta-y t)
-                       (and (<= 0 l mw)
-                            (<= 0 t mh)))
+                       (and (<= 0 delta-x mw)
+                            (<= 0 delta-y mh)))
                (values #f #f #f))]
           [else
            (values #f #f #f)]))
@@ -510,7 +512,8 @@
     (define/override (on-activate on?)
       (super on-activate on?)
       (when on?
-        (send (group:get-the-frame-group) set-active-frame this)))
+        (send (group:get-the-frame-group) set-active-frame this))
+      (handler:update-currently-open-files))
     
     (super-new)
     (send (group:get-the-frame-group) insert-frame this)))
@@ -528,20 +531,20 @@
         (refresh)))
     (inherit get-client-size get-dc)
     (define/override (on-paint)
-      (let* ([dc (get-dc)]
-             [draw
-              (λ (str bg-color bg-style line-color line-style)
-                (send dc set-font small-control-font)
-                (let-values ([(w h) (get-client-size)]
-                             [(tw th _1 _2) (send dc get-text-extent str)])
-                  (send dc set-pen (send the-pen-list find-or-create-pen line-color 1 line-style))
-                  (send dc set-brush (send the-brush-list find-or-create-brush bg-color bg-style))
-                  (send dc draw-rectangle 0 0 w h)
-                  (send dc draw-text str
-                        (- (/ w 2) (/ tw 2))
-                        (- (/ h 2) (/ th 2)))))])
-        (when locked?
-          (draw locked-message "yellow" 'solid "black" 'solid))))
+      (define dc (get-dc))
+      (define (draw str bg-color bg-style line-color line-style)
+        (send dc set-font small-control-font)
+        (define-values (w h) (get-client-size))
+        (define-values (tw th _1 _2) (send dc get-text-extent str #f 'grapheme))
+        (send dc set-pen (send the-pen-list find-or-create-pen line-color 1 line-style))
+        (send dc set-brush (send the-brush-list find-or-create-brush bg-color bg-style))
+        (send dc draw-rectangle 0 0 w h)
+        (send dc draw-text str
+              (- (/ w 2) (/ tw 2))
+              (- (/ h 2) (/ th 2))
+              'grapheme))
+      (when locked?
+        (draw locked-message "yellow" 'solid "black" 'solid)))
     
     (inherit get-parent min-width min-height stretchable-width stretchable-height)
     (define/private (setup-sizes)
@@ -993,18 +996,18 @@
       (update-client-width str)
       (refresh))
     (define/private (update-client-width str)
-      (let ([dc (get-dc)])
-        (let-values ([(cw _4) (get-client-size)]
-                     [(tw _1 _2 _3) (send dc get-text-extent str normal-control-font)])
-          (when (< cw tw)
-            (min-client-width (inexact->exact (ceiling tw)))))))
+      (define dc (get-dc))
+      (define-values (cw _4) (get-client-size))
+      (define-values (tw _1 _2 _3) (send dc get-text-extent str normal-control-font 'grapheme))
+      (when (< cw tw)
+        (min-client-width (inexact->exact (ceiling tw)))))
     (define/override (on-paint)
       (define dc (get-dc))
       (send dc set-font normal-control-font)
       (send dc set-text-foreground (get-label-foreground-color))
       (define-values (cw ch) (get-client-size))
       (define-values (tw th _1 _2) (send dc get-text-extent str))
-      (send dc draw-text str 0 (/ (- ch th) 2)))
+      (send dc draw-text str 0 (/ (- ch th) 2) 'grapheme))
     (define/override (on-event evt)
       (when button-up
         (when (send evt button-up?)
@@ -1063,7 +1066,8 @@
        (λ (p v)
          (editor-position-changed-offset/numbers
           v
-          (preferences:get 'framework:display-line-numbers))
+          (preferences:get 'framework:display-line-numbers)
+          (preferences:get 'framework:display-character-offsets?))
          #t)))
     (define remove-second
       (preferences:add-callback
@@ -1071,50 +1075,68 @@
        (λ (p v)
          (editor-position-changed-offset/numbers
           (preferences:get 'framework:col-offsets)
+          v
+          (preferences:get 'framework:display-character-offsets?))
+         #t)))
+    (define remove-third
+      (preferences:add-callback
+       'framework:display-character-offsets?
+       (λ (p v)
+         (editor-position-changed-offset/numbers
+          (preferences:get 'framework:col-offsets)
+          (preferences:get 'framework:display-line-numbers)
           v)
          #t)))
     (define/augment (on-close)
       (remove-first)
       (remove-second)
+      (remove-third)
       (inner (void) on-close))
     [define last-start #f]
     [define last-end #f]
     [define last-params #f]
-    (define/private (editor-position-changed-offset/numbers offset? line-numbers?)
-      (let* ([edit (get-info-editor)]
-             [make-one
-              (λ (pos)
-                (if line-numbers?
-                    (let* ([line (send edit position-paragraph pos)]
-                           [col (find-col edit line pos)])
-                      (format "~a:~a"
-                              (add1 line)
-                              (if offset?
-                                  (add1 col)
-                                  col)))
-                    (format "~a" pos)))])
+    (define/private (editor-position-changed-offset/numbers offset?
+                                                            line-numbers?
+                                                            character-offsets?)
+      (when (object? position-canvas)
+        (define edit (get-info-editor))
+        (define (make-one pos)
+          (define (line-numbers)
+            (define para (send edit position-paragraph pos))
+            (define col (find-col edit para pos))
+            (define para-start (send edit paragraph-start-position para))
+            (format "~a:~a"
+                    (add1 para)
+                    (if offset?
+                        (add1 col)
+                        col)))
+          (cond
+            [(and line-numbers? character-offsets?)
+             (format "~a@~a" pos (line-numbers))]
+            [line-numbers?
+             (line-numbers)]
+            [else (format "~a" pos)]))
         (cond
-          [(not (object? position-canvas))
-           (void)]
           [edit
            (unless (send position-canvas is-shown?)
              (send position-canvas show #t))
-           (let ([start (send edit get-start-position)]
-                 [end (send edit get-end-position)])
-             (unless (and last-start
-                          (equal? last-params (list offset? line-numbers?))
-                          (= last-start start)
-                          (= last-end end))
-               (set! last-params (list offset? line-numbers?))
-               (set! last-start start)
-               (set! last-end end)
-               (when (object? position-canvas)
-                 (change-position-edit-contents
-                  (if (= start end)
-                      (make-one start)
-                      (string-append (make-one start)
-                                     "-"
-                                     (make-one end)))))))]
+           (define start (send edit get-start-position))
+           (define end (send edit get-end-position))
+           (define this-params (list offset? line-numbers? character-offsets?))
+           (unless (and last-start
+                        (equal? last-params this-params)
+                        (= last-start start)
+                        (= last-end end))
+             (set! last-params this-params)
+             (set! last-start start)
+             (set! last-end end)
+             (change-position-edit-contents
+              (if (= start end)
+                  (make-one start)
+                  (string-append
+                   (make-one start)
+                   (if (and line-numbers? character-offsets?) " - " "-")
+                   (make-one end)))))]
           [else
            (when (send position-canvas is-shown?)
              (send position-canvas show #f))])))
@@ -1208,7 +1230,8 @@
     (define/public (editor-position-changed)
       (editor-position-changed-offset/numbers
        (preferences:get 'framework:col-offsets)
-       (preferences:get 'framework:display-line-numbers)))
+       (preferences:get 'framework:display-line-numbers)
+       (preferences:get 'framework:display-character-offsets?)))
     (define/public (overwrite-status-changed)
       (let ([info-edit (get-info-editor)]
             [failed
@@ -1356,22 +1379,23 @@
     (define/override (on-subwindow-event receiver evt)
       (cond
         [(send evt button-down?)
-         (let ([menu (new popup-menu%)]
-               [line-numbers? (preferences:get 'framework:display-line-numbers)])
-           (new checkable-menu-item%
-                [parent menu]
-                [label (string-constant show-line-and-column-numbers)]
-                [callback (λ (x y) (preferences:set 'framework:display-line-numbers #t))]
-                [checked line-numbers?])
-           (new checkable-menu-item%
-                [parent menu]
-                [label (string-constant show-character-offsets)]
-                [callback (λ (x y) (preferences:set 'framework:display-line-numbers #f))]
-                [checked (not line-numbers?)])
-           (extra-menu-items menu)
-           (popup-menu menu 
-                       (+ 1 (send evt get-x))
-                       (+ 1 (send evt get-y))))
+         (define menu (new popup-menu%))
+         (define line-numbers? (preferences:get 'framework:display-line-numbers))
+         (define character-offsets? (preferences:get 'framework:display-character-offsets?))
+         (new checkable-menu-item%
+              [parent menu]
+              [label (string-constant show-line-and-column-numbers)]
+              [callback (λ (x y) (preferences:set 'framework:display-line-numbers (not line-numbers?)))]
+              [checked line-numbers?])
+         (new checkable-menu-item%
+              [parent menu]
+              [label (string-constant show-character-offsets)]
+              [callback (λ (x y) (preferences:set 'framework:display-character-offsets? (not character-offsets?)))]
+              [checked character-offsets?])
+         (extra-menu-items menu)
+         (popup-menu menu 
+                     (+ 1 (send evt get-x))
+                     (+ 1 (send evt get-y)))
          #t]
         [else
          (super on-subwindow-event receiver evt)]))
@@ -1425,9 +1449,23 @@
                (with-handlers ((exn:fail? (λ (x) #f)))
                  (equal? (normal-case-path (normalize-path x))
                          (normal-case-path (normalize-path y)))))])
-        (let ([this-fn (get-filename)])
-          (and this-fn
-               (path-equal? filename (get-filename))))))
+        (define ed (get-editor))
+        (cond
+          [(let ([fn (get-filename)])
+             (and fn (path-equal? filename (get-filename))))
+           ;; it would be nice to remove this case, as
+           ;; port-name-matches? is doing something similar.
+           ;; unfortunately, it isn't quite the same; here
+           ;; normalize-path is used and there it isn't.
+           #t]
+          [(is-a? ed text:basic<%>)
+           (send ed port-name-matches? filename)]
+          [else
+           #f])))
+
+    (define/override (get-all-open-files)
+      (with-handlers ((exn:fail? (λ (x) '())))
+        (list (normalize-path (get-filename)))))
     
     (define/augment (on-close)
       (send (get-editor) on-close)
@@ -2408,7 +2446,12 @@
                [root (make-object % s-root)])
           (set! super-root s-root)
           root)))
-    
+
+    (define/override (on-activate on?)
+      (super on-activate on?)
+      (when on?
+        (try-to-update-canvas-in-case-font-size-changed)))
+
     (define text-to-search #f)
     (define/public-final (get-text-to-search) text-to-search)
 
@@ -2479,12 +2522,15 @@
         (when focus?
           (send find-edit set-position 0 (send find-edit last-position))
           (send (send find-edit get-canvas) focus))
-        (let ([c (send find-edit get-canvas)])
-          (when (and c (send c get-line-count))
-            ;; try to update the canvas so that the font size is correctly accounted for
-            (send c set-editor (send c get-editor))))
+        (try-to-update-canvas-in-case-font-size-changed)
         (send find-edit end-edit-sequence)))
-    
+
+    (define/private (try-to-update-canvas-in-case-font-size-changed)
+      (when find-edit
+        (define c (send find-edit get-canvas))
+        (when (and c (send c get-line-count))
+          (send c set-editor (send c get-editor)))))
+
     (define/public (unhide-search-and-toggle-focus #:new-search-string-from-selection? [new-search-string-from-selection? #f])
       (if hidden?
         (unhide-search #t #:new-search-string-from-selection? new-search-string-from-selection?)

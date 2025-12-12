@@ -140,10 +140,14 @@ A @deftech{block} is either a @techlink{table}, an
                          uncollapsible spaces that cannot be broken
                          across lines.}
 
-                   @item{A symbol content is either @racket['mdash],
-                         @racket['ndash], @racket['ldquo],
-                         @racket['lsquo], @racket['rdquo], @racket['rsquo], @racket['larr],
-                         @racket['rarr], or @racket['prime]; it is
+                   @item{A symbol content is either
+                         @racket['mdash], @racket['ndash],
+                         @racket['ldquo], @racket['rdquo],
+                         @racket['lsquo], @racket['rsquo],
+                         @racket['lang], @racket['rang],
+                         @racket['larr], @racket['rarr],
+                         @racket['nbsp], @racket['prime],
+                         @racket['alpha], or @racket['infin]; it is
                          rendered as the corresponding HTML entity
                          (even for Latex output).}
 
@@ -358,11 +362,23 @@ The @racket[resolve-get] information accepts both a @racket[part] and
 a @racket[resolve-info] argument. The @racket[part] argument enables
 searching for information in each enclosing part before sibling parts.
 
+During the @techlink{collect pass} and @techlink{resolve pass},
+@deftech{part context} information is accumulated from enclosing
+parts. The context starts as an empty table. When a
+@racket[part-tag-prefix] for a part reports a hash table, then for
+each key in the table, the value in the table is merged with the
+context from enclosing parts. A value is merged by adding the key and
+value to the accumulation if the key is not yet present, or by
+@racket[cons]ing the new value to the context's current value when the
+key is present. Use @racket[current-part-context-accumulation] during
+the @techlink{collect pass} or @techlink{resolve pass} to retrieve the
+value that has been accumulated from enclosing parts.
+
 @; ------------------------------------------------------------------------
 
 @section{Structure Reference}
 
-@defstruct[part ([tag-prefix (or/c #f string?)]
+@defstruct[part ([tag-prefix (or/c #f string? hash?)]
                  [tags (listof tag?)]
                  [title-content (or/c #f list?)]
                  [style style?]
@@ -371,7 +387,10 @@ searching for information in each enclosing part before sibling parts.
                  [parts (listof part?)])]{
 
 The @racket[tag-prefix] field determines the optional @techlink{tag
-prefix} for the part.
+prefix} for the part and/or @techlink{part context} accumulation. When
+@racket[tag-prefix] is a hash table, the value associated with the
+@racket['tag-prefix] key is used as the tag prefix when the value
+is a string.
 
 The @racket[tags] indicates a list of @techlink{tags} that each link
 to the section. Normally, @racket[tags] should be a non-empty list, so
@@ -415,7 +434,7 @@ The recognized @tech{style properties} are as follows:
        part acts like a ``part'' in a book where chapter numbering is
        continuous across parts.}
 
- @item{@tech{numberer} --- A @tech{numberer} created with
+ @item{@tech{numberer} instance --- A @tech{numberer} created with
        @racket[make-numberer] determines a representation of the
        part's section number as an extension of it's parent's number.
        A @tech{numberer} overrides the default representation, which
@@ -504,6 +523,9 @@ The recognized @tech{style properties} are as follows:
        content for the @tt{<head>} tag when the part corresponds to
        its own HTML page.}
 
+ @item{@racket[head-addition] structure --- Like @racket[head-extra],
+        but also propagated to enclosing and nested HTML pages.}
+
  @item{@racket[color-property] structure --- For HTML, applies a color
        to the part title.}
 
@@ -529,6 +551,17 @@ The recognized @tech{style properties} are as follows:
        section. See also @racket[link-element] and
        @racket[current-link-render-style].}
 
+ @item{@racket[part-title-and-content-wrapper] structure --- For HTML,
+       adds a tag with attributes around the part title and its
+       content, including any content before the title from a
+       @racket[paragraph] with the @racket['pretitle] style. The
+       wrapper is not used around a subpart that is rendered on a
+       different HTML page.}
+
+ @item{@racket[part-link-redirect] structure --- For HTML, redirects
+       hyperlinks that would otherwise go to the part so that they
+       refer to a different URL.}
+
  @item{@racket['enable-index-merge] --- On an index parts or one of
        its enclosing parts for Latex output, causes index entries to
        be merged when they have the same content, with multiple
@@ -550,7 +583,9 @@ The @racket[parts] field contains sub-parts.
 
 @history[#:changed "1.25" @elem{Added @racket['no-index] support.}
          #:changed "1.26" @elem{Added @racket[link-render-style] support.}
-         #:changed "1.27" @elem{Added @racket['no-toc+aux] support.}]}
+         #:changed "1.27" @elem{Added @racket['no-toc+aux] support.}
+         #:changed "1.54" @elem{Changed @racket[tag-prefix] field to allow a
+                                @tech{part context} hash table.}]}
 
 
 @defstruct[paragraph ([style style?] [content content?])]{
@@ -1057,7 +1092,13 @@ properties for all @racket[element]s:
        provide an external-link URL, then the resolution of the
        hyperlink can be deferred until the link is clicked (or, in
        some cases, patched by JavaScript when the documentation is
-       viewed in a browser).}
+       viewed in a browser).
+
+       Note that deferred resolution relies on cooperation with the page
+       pointed to by the external-link URL, and arbitrary tags are not supported.
+       Functions and forms like @racket[seclink], @racket[other-doc],
+       @racket[racketmodname], @racket[tech], and @racket[techlink] provide
+       higher-level interfaces for creating supported kinds of indirect links.}
 
 ]
 
@@ -1085,11 +1126,30 @@ The @racket[entry-seq] list must have the same length as
 final document.
 
 The @racket[desc] field provides additional information about the
-index entry as supplied by the entry creator. For example, a reference
-to a procedure binding can be recognized when @racket[desc] is an
-instance of @racket[procedure-index-desc]. See
-@racketmodname[scribble/manual-struct] for other typical types of
-@racket[desc] values.
+index entry as supplied by the entry creator. For example, a reference to
+a procedure binding can be recognized when @racket[desc] is an instance of
+@racket[exported-index-desc*] with the @racket['("procedure")] kind.
+See @racketmodname[scribble/manual-struct] for other types of @racket[desc] values,
+but generally @racket[index-desc] or @racket[exported-index-desc*] should be used.
+A @racket[delayed-index-desc] is also recognized, and its @racket[resolve]
+function is called during the @link{resolve pass} to provide the index
+entry's description (which should normally produce a @racket[index-desc]
+or @racket[exported-index-desc*]).
+
+When @racket[desc] is @racket[index-desc],
+@racket[exported-index-desc], or @racket[exported-index-desc*], and
+when @tech{part context} is accumulated for @racket['index-extras],
+the accumulated context is merged with the @racket[extras] field of
+@racket[desc] (after promoting @racket[exported-index-desc] to
+@racket[exported-index-desc*] with an empty @racket[extras] hash
+table). An accumulated @racket['index-extras] contribution should be a
+@racket[cons] tree of hash tables, which are processed in order so
+that a subpart takes precedence over its enclosing part. For each
+accumulated table, if a key in the table is not present in
+@racket[extras] table, it is added with its value to the table. These
+additions are performed as an index entry is recorded during the
+@tech{collect pass} or @tech{resolve pass} (the latter for a
+@racket[delayed-index-desc]).
 
 See also @racket[index].}
 
@@ -1141,7 +1201,7 @@ calling the function in the @racket[resolve] field.
 
 The @racket[resolve] function can call @racket[collect-info-parents]
 to obtain a list of @techlink{parts} that enclose the element,
-starting with the nearest enclosing section. Functions like
+starting with the nearest enclosing part. Functions like
 @racket[part-collected-info] and @racket[collected-info-number] can
 extract information like the part number.}
 
@@ -1166,6 +1226,12 @@ If a @racket[render-element] instance is serialized (such as when
 saving collected info), it is reduced to a @racket[element] instance.}
 
 
+@defstruct[delayed-index-desc ([resolve (any/c part? resolve-info? . -> . any/c)])]{
+
+Like @racket[index-desc], but the @racket[resolve] procedure is called
+during the @techlink{resolve pass}. See also @racket[index-element].}
+
+
 @defstruct[collected-info ([number (listof part-number-item?)]
                            [parent (or/c #f part?)]
                            [info any/c])]{
@@ -1186,7 +1252,7 @@ reverse order):
        which is shown as part of the combined section number only when
        it's the first element.}
 
- @item{A a list corresponds to a @tech{numberer}-generated section
+ @item{A list corresponds to a @tech{numberer}-generated section
        string plus its separator string, where the separator is used
        in a combined section number after the section string and
        before a subsection's number (or, for some output modes, before
@@ -1616,7 +1682,12 @@ checking, such as when using @exec{racket setup} to re-build
 documentation, all attempts are recorded (in case external changes
 mean that an earlier attempt would succeed next time).
 
-}
+The @racket[dep-key] can be any value, but when it is a pair with
+@racket[#f] as its @racket[car], then a failed search (possibly after
+re-builds) is not reported for the key.
+
+@history[#:changed "1.43" @elem{Added the convention to suppress reporting
+                                for a @racket[dep-key] starts with @racket[#f].}]}
 
 @defproc[(resolve-get/tentative [p (or/c part? #f)] [ri resolve-info?] [key info-key?])
          any/c]{
@@ -1647,6 +1718,16 @@ Returns the information collected for @racket[p] as recorded within
 @racket[ri].
 
 }
+
+
+@defproc[(current-part-context-accumulation [key any/c]) any/c]{
+
+Retrieves the accumulated value for a key in the @tech{part context}
+for enclosing parts, returning @racket[#f] if no value has been
+accumulated for the key.
+
+@history[#:added "1.54"]}
+
 
 @defproc[(tag-key [t tag?] [ri resolve-info?]) tag?]{
 
@@ -1876,6 +1957,17 @@ via @racket[head-addition] appear before additions via @racket[head-extra].
 As a @tech{style property} on a @tech{part}, causes hyperiinks to the
 part to be redirected to @racket[url] instead of the rendered part.}
 
+
+@defstruct[part-title-and-content-wrapper ([tag string?]
+                                           [attribs (listof (list/c symbol? string?))])]{
+
+Used as a @tech{style property} on a @racket[part] to add a tag with
+attributes around a part title and its content that is rendered on the
+same HTML page.
+
+@history[#:added "1.49"]}
+
+
 @defstruct[link-resource ([path path-string?])]{
 
 As a @tech{style property} on an @racket[element], causes the elements
@@ -1937,20 +2029,42 @@ mode if none are supplied via @DFlag{prefix} and @DFlag{style} (where
 byte-string value is used directly like file content, and a path can
 be a result of @racket[path->main-collects-relative].
 
-Languages (used with @hash-lang[]) like
-@racketmodname[scribble/manual] and @racketmodname[scribble/sigplan]
-add this property to a document to specify appropriate files for Latex
-rendering.
+ Languages (used with @hash-lang[]) like
+ @racketmodname[scribble/manual] and
+ @racketmodname[scribble/sigplan] add this property to a
+ document to specify appropriate files for Latex rendering.
+ With @racketmodname[scribble/base], not specifying a
+ @racket[latex-defaults] struct is equivalent to using this
+ one:
+ @racketblock[
+ (latex-defaults
+  (list 'collects #"scribble" #"scribble-prefix.tex")
+  (list 'collects #"scribble" #"scribble-style.tex")
+  '())]
 
 See also @racketmodname[scribble/latex-prefix].}
 
 @defstruct[(latex-defaults+replacements latex-defaults)
            ([replacements (hash/c string? (or/c bytes? path-string?
                                                 (cons/c 'collects (listof bytes?))))])]{
-  Like @racket[latex-defaults] but it allows for more configuration. For example if
-  the @racket[replacements] maps @racket["scribble-load-replace.tex"] to @racket["my-scribble.tex"],
-  then the @racket["my-scribble.tex"] file in the current directory will we used in place
-  of the standard scribble package inclusion header.
+  Like @racket[latex-defaults] but it allows for more configuration.
+
+ For example if the @racket[replacements] maps
+ @racket["scribble-load-replace.tex"] to
+ @racket["my-scribble.tex"], then the
+ @racket["my-scribble.tex"] file in the current directory
+ will be used in place of the standard scribble package
+ inclusion header. Using @racket["scribble-load-replace.tex"]
+ can disable the use of possibly-conflicting packages in the
+ LaTeX output. The file
+ @racket[(collection-file-path "scribble" "scribble.tex")]
+ contains a number of macros of the form @tt{\packageMathabx}
+ that will, by default, load the corresponding packages. Use
+ a @racket["scribble-load-replace.tex"] replacement
+ with content like
+ @racket[#"\\renewcommand{\\packageMathabx}{\\relax}\n"] to
+ disable the loading of those packages.
+
 }
 
 

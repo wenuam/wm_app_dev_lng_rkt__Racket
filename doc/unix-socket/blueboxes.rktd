@@ -1,5 +1,5 @@
 623
-((3) 0 () 1 ((q lib "racket/unix-socket.rkt")) () (h ! (equal) ((c def c (c (? . 0) q unix-socket-accept)) q (554 . 3)) ((c def c (c (? . 0) q unix-socket-path?)) q (156 . 3)) ((c def c (c (? . 0) q unix-socket-listen)) q (219 . 4)) ((c def c (c (? . 0) q unix-socket-listener?)) q (388 . 3)) ((c def c (c (? . 0) q unix-socket-close-listener)) q (455 . 3)) ((c def c (c (? . 0) q unix-socket-accept-evt)) q (665 . 3)) ((c def c (c (? . 0) q unix-socket-connect)) q (42 . 3)) ((q def ((lib "racket/unix-socket-tcp-unit.rkt") make-unix-socket-tcp@)) q (759 . 3)) ((c def c (c (? . 0) q unix-socket-available?)) q (0 . 2))))
+((3) 0 () 1 ((q lib "racket/unix-socket.rkt")) () (h ! (equal) ((c def c (c (? . 0) q unix-socket-listen)) q (219 . 4)) ((c def c (c (? . 0) q unix-socket-close-listener)) q (455 . 3)) ((q def ((lib "racket/unix-socket-tcp-unit.rkt") make-unix-socket-tcp@)) q (759 . 3)) ((c def c (c (? . 0) q unix-socket-accept-evt)) q (665 . 3)) ((c def c (c (? . 0) q unix-socket-available?)) q (0 . 2)) ((c def c (c (? . 0) q unix-socket-connect)) q (42 . 3)) ((c def c (c (? . 0) q unix-socket-accept)) q (554 . 3)) ((c def c (c (? . 0) q unix-socket-path?)) q (156 . 3)) ((c def c (c (? . 0) q unix-socket-listener?)) q (388 . 3))))
 value
 unix-socket-available? : boolean?
 procedure

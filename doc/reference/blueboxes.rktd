@@ -1,5 +1,5 @@
-187614
-((3) 0 () 144 ((q quote #%kernel) (q lib "racket/private/misc.rkt") (q lib "racket/private/base.rkt") (q lib "racket/unit.rkt") (q lib "racket/contract/private/guts.rkt") (q lib "racket/unsafe/ops.rkt") (q lib "racket/file.rkt") (q lib "racket/set.rkt") (q lib "racket/list.rkt") (q lib "racket/stream.rkt") (q lib "racket/contract/private/misc.rkt") (q lib "racket/private/class-internal.rkt") (q lib "racket/extflonum.rkt") (q lib "racket/dict.rkt") (q lib "racket/pretty.rkt") (q lib "racket/flonum.rkt") (q lib "racket/sandbox.rkt") (q lib "racket/fixnum.rkt") (q 245374 . 4) (q lib "racket/sequence.rkt") (q lib "racket/contract/private/blame.rkt") (q lib "racket/port.rkt") (q lib "racket/tcp.rkt") (q lib "racket/generic.rkt") (q lib "racket/private/more-scheme.rkt") (q lib "racket/udp.rkt") (q lib "racket/syntax.rkt") (q lib "racket/contract/collapsible.rkt") (q lib "racket/class.rkt") (q lib "racket/private/list.rkt") (q lib "racket/path.rkt") (q lib "racket/private/stxcase-scheme.rkt") (q lib "racket/vector.rkt") (q lib "racket/serialize.rkt") (q lib "racket/trace.rkt") (q lib "racket/control.rkt") (q 461730 . 5) (q lib "racket/include.rkt") (q lib "racket/linklet.rkt") (q 246828 . 7) (q lib "racket/private/letstx-scheme.rkt") (q 461070 . 23) (q lib "racket/contract/base.rkt") (q lib "racket/async-channel.rkt") (q 246438 . 4) (q lib "racket/trait.rkt") (q lib "racket/math.rkt") (q lib "racket/contract.rkt") (q 245037 . 5) (q lib "racket/future.rkt") (q lib "racket/match.rkt") (q lib "racket/require-transform.rkt") (q lib "racket/contract/private/prop.rkt") (q lib "racket/struct-info.rkt") (q 216711 . 4) (q lib "racket/contract/private/base.rkt") (q lib "racket/bool.rkt") (q lib "racket/generator.rkt") (q lib "racket/provide-transform.rkt") (q lib "racket/function.rkt") (q lib "racket/place.rkt") (q lib "racket/splicing.rkt") (q 162063 . 3) (q lib "racket/contract/combinator.rkt") (q lib "racket/private/map.rkt") (q 248416 . 9) (q lib "racket/promise.rkt") (q 246006 . 4) (q 232422 . 5) (q lib "racket/string.rkt") (q 293602 . 17) (q 247533 . 4) (q 411161 . 6) (q 247173 . 5) (q lib "racket/date.rkt") (q 247047 . 4) (q 295937 . 8) (q 232575 . 5) (q lib "racket/require.rkt") (q lib "racket/private/serialize.rkt") (q 245213 . 5) (q 231665 . 5) (q 244694 . 5) (q lib "racket/system.rkt") (q lib "racket/phase+space.rkt") (q 247787 . 5) (q 245873 . 4) (q 231823 . 9) (q 232803 . 4) (q lib "racket/format.rkt") (q 244371 . 4) (q 245521 . 5) (q 244243 . 4) (q 243948 . 6) (q lib "racket/contract/private/ds.rkt") (q 154302 . 4) (q lib "racket/private/qqstx.rkt") (q lib "racket/lazy-require.rkt") (q 248070 . 4) (q lib "racket/runtime-path.rkt") (q 294125 . 5) (q 400457 . 40) (q 246149 . 4) (q lib "racket/unit-exptime.rkt") (q lib "racket/cmdline.rkt") (q 244874 . 4) (q lib "racket/keyword-transform.rkt") (q 245712 . 5) (q lib "racket/contract/parametric.rkt") (q 244138 . 4) (q 247395 . 4) (q 244520 . 5) (q 182398 . 3) (q lib "racket/random.rkt") (q lib "racket/stxparam-exptime.rkt") (q lib "racket/contract/private/provide.rkt") (q 247667 . 4) (q lib "racket/unsafe/undefined.rkt") (q lib "racket/contract/private/hash.rkt") (q 246597 . 5) (q lib "racket/contract/private/vector.rkt") (q lib "racket/provide.rkt") (q 247941 . 4) (q lib "racket/os.rkt") (q lib "racket/stxparam.rkt") (q 246281 . 4) (q lib "racket/hash.rkt") (q lib "racket/logging.rkt") (q lib "racket/require-syntax.rkt") (q lib "racket/performance-hint.rkt") (q 331218 . 29) (q 402972 . 5) (q lib "racket/enter.rkt") (q lib "racket/engine.rkt") (q lib "racket/contract/region.rkt") (q lib "racket/fasl.rkt") (q 409955 . 6) (q lib "racket/contract/private/box.rkt") (q 409589 . 5) (q lib "racket/contract/private/opt.rkt") (q lib "racket/struct.rkt") (q lib "racket/contract/private/struct-dc.rkt") (q lib "racket/bytes.rkt") (q lib "racket/provide-syntax.rkt")) () (h ! (equal) ((c form c (c (? . 3) q unit-from-context)) q (187833 . 2)) ((c def c (c (? . 0) q modulo)) q (22957 . 4)) ((c def c (c (? . 5) q unsafe-struct-ref)) q (480953 . 4)) ((q form ((lib "racket/help.rkt") help)) q (497471 . 6)) ((c def c (c (? . 19) q sequence-count)) q (129065 . 4)) ((c form c (c (? . 33) q define-serializable-struct/versions)) q (360864 . 4)) ((c def c (c (? . 13) q dict-set!)) q (133301 . 5)) ((c def c (c (? . 1) q call-with-default-reading-parameterization)) q (347827 . 3)) ((q form ((lib "racket/local.rkt") local)) q (12523 . 2)) ((c def c (c (? . 0) q port-closed-evt)) q (304964 . 3)) ((c form c (c (? . 2) q file)) q (5158 . 2)) ((c def c (c (? . 16) q sandbox-run-submodules)) q (407908 . 4)) ((c def c (c (? . 0) q pipe-content-length)) q (312899 . 3)) ((c def c (c (? . 4) q coerce-chaperone-contracts)) q (213938 . 5)) ((c def c (c (? . 0) q hash-iterate-value)) q (116652 . 4)) ((c def c (c (? . 10) q >=/c)) q (192205 . 3)) ((c def c (c (? . 0) q make-interned-syntax-introducer)) q (291949 . 4)) ((c form c (c (? . 11) q private*)) q (170447 . 2)) ((c def c (c (? . 1) q string-environment-variable-name?)) q (465893 . 3)) ((c def c (c (? . 0) q find-library-collection-links)) q (495168 . 3)) ((c form c (c (? . 9) q for/stream)) q (131776 . 2)) ((c form c (c (? . 2) q for)) q (14322 . 16)) ((c form c (c (? . 3) q invoke-unit)) q (185626 . 3)) ((c def c (c (? . 0) q struct:exn:fail:syntax:unbound)) c (? . 18)) ((c def c (c (? . 4) q coerce-flat-contracts)) q (214162 . 4)) ((c form c (c (? . 61) q splicing-let-syntaxes)) q (297476 . 2)) ((c def c (c (? . 0) q thread-group?)) q (397974 . 3)) ((c def c (c (? . 0) q procedure-arity-includes?)) q (152472 . 5)) ((c def c (c (? . 6) q file->value)) q (431102 . 4)) ((c def c (c (? . 0) q error-value->string-handler)) q (243222 . 9)) ((c def c (c (? . 0) q read-accept-bar-quote)) q (346686 . 4)) ((c def c (c (? . 2) q stop-after)) q (126600 . 4)) ((c def c (c (? . 5) q unsafe-extfl-)) q (490381 . 4)) ((c def c (c (? . 32) q vector-split-at)) q (107448 . 4)) ((c def c (c (? . 0) q path->string)) q (420138 . 3)) ((c def c (c (? . 4) q impersonator-prop:blame)) q (217339 . 2)) ((c def c (c (? . 6) q write-to-file)) q (432634 . 11)) ((c def c (c (? . 7) q in-set)) q (147588 . 3)) ((c def c (c (? . 74) q julian/scaliger->string)) q (464053 . 3)) ((c def c (c (? . 2) q make-exn:fail:contract:non-fixnum-result)) c (? . 82)) ((c def c (c (? . 0) q make-set!-transformer)) q (282872 . 3)) ((c def c (c (? . 69) q non-empty-string?)) q (51457 . 3)) ((c def c (c (? . 0) q raise-range-error)) q (239427 . 17)) ((c def c (c (? . 23) q exn:fail:support)) c (? . 62)) ((c def c (c (? . 4) q impersonator-contract?)) q (227545 . 3)) ((c def c (c (? . 0) q impersonate-channel)) q (386482 . 13)) ((c def c (c (? . 8) q drop-common-prefix)) q (99349 . 5)) ((c def c (c (? . 0) q vector*-set!)) q (104995 . 5)) ((c def c (c (? . 0) q regexp-match/end)) q (82877 . 20)) ((c def c (c (? . 5) q unsafe-extflacos)) q (491903 . 3)) ((c def c (c (? . 7) q weak-set)) q (141822 . 3)) ((c def c (c (? . 28) q is-a?/c)) q (179778 . 3)) ((c def c (c (? . 0) q special-comment?)) q (358251 . 3)) ((c def c (c (? . 7) q list->weak-set)) q (142698 . 4)) ((c def c (c (? . 57) q generator-state)) q (132406 . 3)) ((c def c (c (? . 8) q indexes-of)) q (97609 . 6)) ((c def c (c (? . 9) q empty-stream)) q (130473 . 2)) ((c def c (c (? . 0) q current-evt-pseudo-random-generator)) q (260849 . 5)) ((c def c (c (? . 10) q make-none/c)) q (228393 . 3)) ((c def c (c (? . 21) q relocate-input-port)) q (325972 . 13)) ((c form c (c (? . 3) q init-depend)) q (185570 . 2)) ((c form c (c (? . 2) q for*/last)) q (17106 . 2)) ((c def c (c (? . 12) q extfl>)) q (41065 . 4)) ((c def c (c (? . 114) q syntax-parameter-value)) q (297158 . 3)) ((c def c (c (? . 0) q equal?)) q (19680 . 4)) ((c def c (c (? . 5) q unsafe-chaperone-procedure)) q (493187 . 11)) ((c form c (c (? . 11) q abstract)) q (169891 . 2)) ((c def c (c (? . 0) q memory-order-acquire)) q (269566 . 2)) ((c form c (c (? . 4) q with-contract-continuation-mark)) q (214481 . 3)) ((c def c (c (? . 0) q shell-execute)) q (452342 . 11)) ((c def c (c (? . 0) q current-drive)) q (429546 . 2)) ((c def c (c (? . 2) q regexp-match-positions*)) q (76747 . 17)) ((c def c (c (? . 15) q flsin)) q (34004 . 3)) ((c def c (c (? . 0) q file-or-directory-permissions)) q (428268 . 11)) ((c def c (c (? . 0) q read-cdot)) q (347300 . 4)) ((c def c (c (? . 0) q open-input-bytes)) q (311761 . 4)) ((c form c (c (? . 0) q #%top)) q (10810 . 2)) ((c def c (c (? . 9) q stream-first)) q (129853 . 3)) ((c def c (c (? . 8) q empty)) q (96121 . 2)) ((c def c (c (? . 12) q ->extfl)) q (42376 . 3)) ((c def c (c (? . 25) q udp-bind!)) q (442580 . 9)) ((c def c (c (? . 0) q current-locale)) q (304473 . 4)) ((c def c (c (? . 5) q unsafe-immutable-hash-iterate-key+value)) q (484899 . 5)) ((c def c (c (? . 14) q pretty-print-newline)) q (355308 . 4)) ((c def c (c (? . 0) q syntax-local-module-required-identifiers)) q (292650 . 8)) ((c def c (c (? . 11) q dynamic-send)) q (172833 . 9)) ((c def c (c (? . 0) q exn:fail:contract?)) c (? . 92)) ((c def c (c (? . 11) q object=-hash-code)) q (180837 . 3)) ((c def c (c (? . 24) q call-with-exception-handler)) q (242248 . 4)) ((c def c (c (? . 118) q hash/c)) q (196516 . 9)) ((c def c (c (? . 79) q deserialize-module-guard)) q (359951 . 7)) ((c def c (c (? . 22) q tcp-addresses)) q (441950 . 7)) ((c def c (c (? . 0) q chaperone-of?)) q (382020 . 4)) ((c def c (c (? . 20) q blame-negative)) q (215790 . 3)) ((c form c (c (? . 34) q trace)) q (498328 . 2)) ((c def c (c (? . 0) q path<?)) q (420981 . 4)) ((c def c (c (? . 0) q module-compiled-cross-phase-persistent?)) q (379817 . 4)) ((c def c (c (? . 0) q path->directory-path)) q (422540 . 3)) ((c def c (c (? . 13) q dict-has-key?)) q (134141 . 4)) ((c def c (c (? . 13) q make-weak-custom-hash)) q (139065 . 14)) ((c def c (c (? . 14) q pretty-print-style-table?)) q (354543 . 3)) ((c def c (c (? . 0) q read)) q (344729 . 3)) ((c def c (c (? . 0) q bytes-length)) q (62051 . 3)) ((c def c (c (? . 0) q chaperone-struct-type)) q (392567 . 15)) ((c def c (c (? . 0) q version)) q (466415 . 2)) ((c def c (c (? . 0) q syntax-position)) q (274732 . 3)) ((c def c (c (? . 0) q regexp-match?)) q (77784 . 13)) ((c def c (c (? . 1) q normal-case-path)) q (423093 . 3)) ((c def c (c (? . 0) q environment-variables-copy)) q (465558 . 3)) ((c def c (c (? . 13) q dict-ref)) q (133097 . 6)) ((c def c (c (? . 1) q read-eval-print-loop)) q (372704 . 2)) ((c def c (c (? . 2) q procedure-rename)) q (151484 . 4)) ((c def c (c (? . 0) q current-get-interaction-input-port)) q (372855 . 4)) ((c def c (c (? . 0) q inspector?)) q (398154 . 3)) ((c def c (c (? . 0) q read-accept-reader)) q (347490 . 4)) ((c def c (c (? . 0) q integer-sqrt/remainder)) q (24446 . 3)) ((c def c (c (? . 15) q flvector-ref)) q (35709 . 4)) ((c def c (c (? . 0) q simplify-path)) q (422918 . 4)) ((c def c (c (? . 14) q tentative-pretty-print-port-transfer)) q (357177 . 5)) ((c def c (c (? . 5) q unsafe-fx+)) q (471078 . 3)) ((c def c (c (? . 0) q print-as-expression)) q (350756 . 4)) ((c form c (c (? . 2) q for/lists)) q (15532 . 7)) ((c form c (c (? . 59) q thunk)) q (155555 . 2)) ((c def c (c (? . 12) q extfl->exact-integer)) q (42440 . 3)) ((c def c (c (? . 0) q bytes-utf-8-index)) q (66438 . 12)) ((c def c (c (? . 27) q collapsible-ho/c-missing-party)) c (? . 81)) ((c def c (c (? . 16) q sandbox-exit-handler)) q (406938 . 4)) ((c def c (c (? . 0) q current-security-guard)) q (396332 . 4)) ((c def c (c (? . 0) q channel-put-evt?)) q (261413 . 3)) ((c def c (c (? . 17) q fxnot)) q (37545 . 3)) ((c def c (c (? . 0) q subprocess-pid)) q (451899 . 3)) ((c def c (c (? . 7) q set-implements?)) q (144237 . 4)) ((c def c (c (? . 43) q async-channel-get)) q (262949 . 3)) ((c def c (c (? . 58) q syntax-local-provide-certifier)) q (296177 . 4)) ((c def c (c (? . 2) q in-immutable-hash-pairs)) q (123542 . 3)) ((c def c (c (? . 0) q exn:fail:contract:divide-by-zero?)) c (? . 111)) ((c def c (c (? . 0) q expand-syntax-once)) q (299501 . 4)) ((c def c (c (? . 12) q extflvector-ref)) q (43212 . 4)) ((c def c (c (? . 0) q print-hash-table)) q (350434 . 4)) ((c def c (c (? . 8) q partition)) q (101310 . 4)) ((c def c (c (? . 0) q cadar)) q (94029 . 3)) ((c def c (c (? . 17) q fixnum-for-every-system?)) q (38733 . 3)) ((c def c (c (? . 52) q build-contract-property)) q (223421 . 50)) ((c def c (c (? . 0) q call-with-semaphore)) q (262072 . 9)) ((c def c (c (? . 0) q pregexp)) q (72496 . 6)) ((c def c (c (? . 5) q unsafe-char<?)) q (475775 . 4)) ((c def c (c (? . 2) q in-producer)) q (125819 . 7)) ((c def c (c (? . 2) q make-exn:fail:syntax:unbound)) c (? . 18)) ((c def c (c (? . 19) q in-syntax)) q (129567 . 3)) ((c def c (c (? . 8) q split-common-prefix)) q (99500 . 5)) ((c def c (c (? . 0) q syntax-e)) q (275161 . 3)) ((c def c (c (? . 29) q assq)) q (93384 . 4)) ((c def c (c (? . 0) q struct?)) q (164127 . 3)) ((c def c (c (? . 19) q sequence-length)) q (128192 . 3)) ((c def c (c (? . 0) q pseudo-random-generator?)) q (27086 . 3)) ((c def c (c (? . 0) q current-input-port)) q (305027 . 4)) ((c def c (c (? . 0) q make-struct-type-property)) q (160348 . 13)) ((c def c (c (? . 0) q date-week-day)) c (? . 41)) ((c def c (c (? . 1) q port?)) q (304711 . 3)) ((c def c (c (? . 26) q current-recorded-disappeared-uses)) q (302538 . 5)) ((c def c (c (? . 30) q path-has-extension?)) q (424728 . 4)) ((c def c (c (? . 0) q port-closed?)) q (304900 . 3)) ((c def c (c (? . 0) q current-load-extension)) q (370554 . 15)) ((c def c (c (? . 17) q fxrshift)) q (37673 . 4)) ((c def c (c (? . 20) q exn:fail:contract:blame-object)) c (? . 54)) ((c def c (c (? . 4) q chaperone-contract?)) q (227480 . 3)) ((c def c (c (? . 0) q real->double-flonum)) q (22303 . 3)) ((c def c (c (? . 21) q port->list)) q (318025 . 4)) ((c def c (c (? . 7) q set-member?)) q (145056 . 4)) ((c def c (c (? . 22) q tcp-listener?)) q (441736 . 3)) ((c def c (c (? . 0) q prefab-key->struct-type)) q (164702 . 4)) ((c form c (c (? . 23) q redirect-generics)) q (162682 . 4)) ((c form c (c (? . 50) q match-let*)) q (236263 . 2)) ((c def c (c (? . 21) q call-with-output-bytes)) q (319517 . 3)) ((c def c (c (? . 22) q tcp-connect/enable-break)) q (440994 . 10)) ((c form c (c (? . 35) q cupto)) q (254212 . 2)) ((c def c (c (? . 0) q imag-part)) q (25328 . 3)) ((c def c (c (? . 0) q namespace-base-phase)) q (364082 . 3)) ((c def c (c (? . 8) q drop)) q (98017 . 4)) ((c def c (c (? . 5) q unsafe-s16vector-ref)) q (480463 . 4)) ((c def c (c (? . 5) q unsafe-bytes->immutable-bytes!)) q (479612 . 4)) ((c def c (c (? . 5) q unsafe-fl>)) q (473485 . 4)) ((c def c (c (? . 11) q object-interface)) q (181087 . 3)) ((c def c (c (? . 0) q struct:exn:fail:filesystem:missing-module)) c (? . 39)) ((c def c (c (? . 0) q cdaddr)) q (95621 . 3)) ((c def c (c (? . 2) q regexp-match*)) q (74159 . 20)) ((c def c (c (? . 4) q coerce-chaperone-contract)) q (213833 . 4)) ((c def c (c (? . 0) q exn:fail:user?)) c (? . 116)) ((c def c (c (? . 0) q path-element->bytes)) q (420904 . 3)) ((c def c (c (? . 0) q path-element->string)) q (420825 . 3)) ((c def c (c (? . 0) q load)) q (370368 . 3)) ((c def c (c (? . 0) q namespace-unprotect-module)) q (367050 . 7)) ((c form c (c (? . 3) q provide-signature-elements)) q (189092 . 2)) ((c def c (c (? . 24) q current-parameterization)) q (265655 . 2)) ((c def c (c (? . 6) q call-with-file-lock/timeout)) q (439010 . 15)) ((c def c (c (? . 0) q struct:exn:fail:read:eof)) c (? . 86)) ((c def c (c (? . 0) q executable-yield-handler)) q (257672 . 4)) ((c def c (c (? . 0) q string-normalize-nfkc)) q (48691 . 3)) ((c def c (c (? . 0) q mcdr)) q (103863 . 3)) ((c def c (c (? . 0) q integer?)) q (21139 . 3)) ((c def c (c (? . 2) q in-value)) q (126016 . 3)) ((c def c (c (? . 0) q hash-copy)) q (117566 . 3)) ((c def c (c (? . 12) q real->extfl)) q (42517 . 3)) ((c def c (c (? . 25) q udp-send-evt)) q (447748 . 9)) ((c def c (c (? . 2) q hash-copy-clear)) q (115304 . 3)) ((c def c (c (? . 0) q exn:fail:syntax?)) c (? . 80)) ((c def c (c (? . 0) q chaperone-vector)) q (389936 . 14)) ((c def c (c (? . 17) q shared-fxvector)) q (40123 . 3)) ((c def c (c (? . 4) q coerce-flat-contract)) q (214067 . 4)) ((c def c (c (? . 63) q skip-projection-wrapper?)) q (214354 . 5)) ((c form c (c (? . 11) q send/apply)) q (172579 . 2)) ((c def c (c (? . 5) q unsafe-flrandom)) q (475572 . 3)) ((c def c (c (? . 0) q string-copy!)) q (46217 . 11)) ((c def c (c (? . 5) q unsafe-flmin)) q (473739 . 4)) ((c def c (c (? . 26) q format-symbol)) q (302046 . 4)) ((c form c (c (? . 24) q parameterize-break)) q (257115 . 2)) ((c form c (c (? . 31) q quote-syntax/prune)) q (274027 . 2)) ((c def c (c (? . 25) q udp-send-ready-evt)) q (447124 . 3)) ((c def c (c (? . 0) q custodian-shutdown-all)) q (396665 . 3)) ((c def c (c (? . 0) q use-compiled-file-check)) q (372539 . 4)) ((c def c (c (? . 27) q collapsible-leaf/c-proj-list)) c (? . 87)) ((c form c (c (? . 28) q case->m)) q (176554 . 2)) ((c def c (c (? . 47) q contract-exercise)) q (234271 . 7)) ((c def c (c (? . 0) q error-display-handler)) q (242757 . 4)) ((c def c (c (? . 0) q current-subprocess-custodian-mode)) q (452052 . 5)) ((c def c (c (? . 2) q in-values*-sequence)) q (126420 . 3)) ((c def c (c (? . 0) q exn:fail:read?)) c (? . 107)) ((c def c (c (? . 29) q remv)) q (91806 . 4)) ((c form c (c (? . 0) q with-continuation-mark)) q (18757 . 2)) ((c def c (c (? . 0) q hash-eq?)) q (110799 . 3)) ((c def c (c (? . 0) q variable-reference->empty-namespace)) q (368342 . 3)) ((c def c (c (? . 0) q ephemeron-value)) q (469845 . 5)) ((c def c (c (? . 0) q char-utf-8-length)) q (69089 . 3)) ((c def c (c (? . 5) q unsafe-flreal-part)) q (475058 . 5)) ((c form c (c (? . 2) q define-for-syntax)) q (13579 . 3)) ((c def c (c (? . 0) q current-library-collection-paths)) q (496360 . 5)) ((c def c (c (? . 0) q namespace-require)) q (365497 . 5)) ((c def c (c (? . 0) q syntax-property-symbol-keys)) q (298194 . 3)) ((c form c (c (? . 7) q for/seteqv)) q (143098 . 2)) ((c def c (c (? . 29) q foldl)) q (91312 . 5)) ((c def c (c (? . 8) q splitf-at-right)) q (98965 . 4)) ((c def c (c (? . 21) q dup-input-port)) q (325749 . 4)) ((c form c (c (? . 11) q define/augride)) q (171068 . 3)) ((c def c (c (? . 27) q collapsible-count-property-count)) c (? . 77)) ((c def c (c (? . 0) q identifier-label-binding)) q (282124 . 12)) ((c form c (c (? . 3) q define-values/invoke-unit/infer)) q (187600 . 8)) ((c def c (c (? . 2) q hash-values)) q (115598 . 3)) ((c form c (c (? . 0) q letrec-syntaxes+values)) q (12355 . 4)) ((c def c (c (? . 13) q dict-empty?)) q (135531 . 3)) ((c def c (c (? . 0) q exn:fail:network:errno-errno)) c (? . 73)) ((c def c (c (? . 0) q syntax-local-lift-values-expression)) q (289707 . 5)) ((c def c (c (? . 13) q dict-iter-contract)) q (136467 . 3)) ((c def c (c (? . 6) q put-preferences)) q (437836 . 9)) ((c def c (c (? . 30) q path-only)) q (425824 . 3)) ((c def c (c (? . 0) q pair?)) q (89913 . 3)) ((c def c (c (? . 0) q string>?)) q (47502 . 4)) ((c form c (c (? . 4) q define/final-prop)) q (226755 . 6)) ((c def c (c (? . 0) q file-exists?)) q (426939 . 3)) ((c def c (c (? . 0) q security-guard?)) q (395603 . 3)) ((c def c (c (? . 0) q set-box*!)) q (110339 . 4)) ((c def c (c (? . 0) q make-struct-field-accessor)) q (159554 . 8)) ((c def c (c (? . 31) q generate-temporaries)) q (278330 . 3)) ((c form c (c (? . 11) q interface)) q (166208 . 5)) ((c def c (c (? . 0) q read-syntax)) q (344809 . 4)) ((c def c (c (? . 19) q sequence->list)) q (128131 . 3)) ((c def c (c (? . 56) q false)) q (20545 . 2)) ((c def c (c (? . 32) q vector-append)) q (106943 . 3)) ((c def c (c (? . 11) q field-names)) q (181960 . 3)) ((c def c (c (? . 25) q udp-multicast-set-ttl!)) q (449898 . 4)) ((c def c (c (? . 0) q current-readtable)) q (347686 . 4)) ((c def c (c (? . 2) q make-base-namespace)) q (363570 . 2)) ((c form c (c (? . 0) q #%stratified-body)) q (19017 . 2)) ((c def c (c (? . 38) q eval-linklet)) q (414213 . 3)) ((c def c (c (? . 0) q equal-hash-code)) q (20038 . 3)) ((c def c (c (? . 0) q impersonate-vector)) q (383757 . 15)) ((c form c (c (? . 45) q trait)) q (174230 . 18)) ((c def c (c (? . 0) q current-module-declare-name)) q (376099 . 5)) ((c form c (c (? . 40) q let*)) q (11813 . 2)) ((c def c (c (? . 6) q make-parent-directory*)) q (435776 . 3)) ((c def c (c (? . 46) q sinh)) q (31927 . 3)) ((c def c (c (? . 15) q shared-flvector)) q (36709 . 3)) ((c def c (c (? . 8) q add-between)) q (99659 . 13)) ((c def c (c (? . 15) q flvector)) q (35442 . 3)) ((c def c (c (? . 0) q never-evt)) q (260626 . 2)) ((c form c (c (? . 2) q #%app)) q (10955 . 2)) ((c form c (c (? . 0) q #%declare)) q (1921 . 6)) ((c def c (c (? . 0) q struct:date*)) c (? . 36)) ((c form c (c (? . 33) q serializable-struct/versions)) q (360497 . 7)) ((c def c (c (? . 21) q read-bytes-line-evt)) q (331044 . 5)) ((c def c (c (? . 0) q current-library-collection-links)) q (496567 . 11)) ((c def c (c (? . 7) q set-union)) q (146187 . 4)) ((c def c (c (? . 34) q current-prefix-out)) q (500007 . 4)) ((c def c (c (? . 13) q dict-keys)) q (135851 . 3)) ((c def c (c (? . 0) q kill-thread)) q (258465 . 3)) ((c form c (c (? . 96) q quasisyntax)) q (272300 . 2)) ((c def c (c (? . 13) q in-dict-keys)) q (136088 . 3)) ((c def c (c (? . 13) q dict-implements?)) q (132671 . 4)) ((c def c (c (? . 0) q make-input-port)) q (313095 . 50)) ((c form c (c (? . 35) q prompt)) q (253254 . 2)) ((c form c (c (? . 0) q quote-syntax)) q (18888 . 3)) ((c form c (c (? . 128) q define-require-syntax)) q (13713 . 3)) ((c def c (c (? . 0) q exn:fail:filesystem:version?)) c (? . 44)) ((c def c (c (? . 0) q continuation-mark-set->iterator)) q (255454 . 11)) ((c form c (c (? . 11) q overment*)) q (170258 . 2)) ((c form c (c (? . 37) q include-at/relative-to/reader)) q (301099 . 2)) ((c form c (c (? . 66) q delay/idle)) q (249751 . 8)) ((c def c (c (? . 1) q putenv)) q (465770 . 4)) ((c def c (c (? . 0) q vector->pseudo-random-generator!)) q (27585 . 5)) ((c def c (c (? . 0) q make-immutable-hash)) q (112486 . 4)) ((c def c (c (? . 0) q char-ci<=?)) q (69820 . 4)) ((c def c (c (? . 0) q date*?)) c (? . 36)) ((c form c (c (? . 37) q include/reader)) q (301051 . 2)) ((c def c (c (? . 0) q caddar)) q (95121 . 3)) ((c def c (c (? . 2) q double-flonum?)) q (21559 . 3)) ((c def c (c (? . 0) q identifier-binding-symbol)) q (282569 . 6)) ((c def c (c (? . 8) q list-set)) q (97157 . 5)) ((c def c (c (? . 34) q current-trace-notify)) q (498642 . 4)) ((c def c (c (? . 38) q correlated-line)) q (418017 . 3)) ((c def c (c (? . 17) q fxlshift/wraparound)) q (37995 . 4)) ((c def c (c (? . 2) q make-exn:fail:filesystem:missing-module)) c (? . 39)) ((c def c (c (? . 0) q string=?)) q (47219 . 4)) ((c def c (c (? . 7) q set-remove!)) q (145393 . 4)) ((c def c (c (? . 0) q sync)) q (259521 . 3)) ((c def c (c (? . 0) q path-convention-type)) q (421077 . 3)) ((c def c (c (? . 8) q filter-not)) q (101772 . 4)) ((c def c (c (? . 0) q vector-set-performance-stats!)) q (466860 . 5)) ((c form c (c (? . 2) q for-template)) q (7003 . 2)) ((c def c (c (? . 0) q bytes-ref)) q (62134 . 4)) ((c def c (c (? . 0) q syntax-local-lift-require)) q (290059 . 5)) ((c def c (c (? . 0) q make-impersonator-property)) q (395218 . 6)) ((c def c (c (? . 1) q path-replace-extension)) q (423587 . 4)) ((c def c (c (? . 0) q string->number)) q (28659 . 19)) ((c def c (c (? . 21) q transplant-output-port)) q (327781 . 19)) ((c def c (c (? . 84) q space?)) q (303793 . 3)) ((c def c (c (? . 0) q bytes-append)) q (63154 . 3)) ((c def c (c (? . 7) q set-add)) q (145141 . 4)) ((c def c (c (? . 0) q error-syntax->string-handler)) q (243512 . 9)) ((c def c (c (? . 7) q set-weak?)) q (141206 . 3)) ((c def c (c (? . 5) q unsafe-impersonate-procedure)) q (492764 . 11)) ((c def c (c (? . 5) q unsafe-fx>=)) q (472713 . 4)) ((c def c (c (? . 0) q sqrt)) q (24334 . 3)) ((c form c (c (? . 11) q inspect)) q (169304 . 2)) ((c def c (c (? . 0) q exact-nonnegative-integer?)) q (21253 . 3)) ((c def c (c (? . 0) q raise-mismatch-error)) q (240376 . 8)) ((c def c (c (? . 7) q set-symmetric-difference)) q (146801 . 4)) ((c form c (c (? . 40) q letrec-syntax)) q (12160 . 2)) ((c def c (c (? . 0) q chaperone-prompt-tag)) q (393928 . 18)) ((c form c (c (? . 2) q #%module-begin)) q (1801 . 2)) ((c def c (c (? . 0) q read-decimal-as-inexact)) q (346890 . 4)) ((c def c (c (? . 0) q date?)) c (? . 41)) ((c def c (c (? . 0) q gcd)) q (23288 . 3)) ((c def c (c (? . 0) q arithmetic-shift)) q (26144 . 4)) ((c form c (c (? . 2) q prefix-in)) q (4596 . 2)) ((c form c (c (? . 2) q for/hasheqv)) q (15215 . 2)) ((c def c (c (? . 21) q call-with-output-string)) q (319421 . 3)) ((c def c (c (? . 0) q make-hash-placeholder)) q (103402 . 3)) ((c form c (c (? . 2) q for/first)) q (15706 . 2)) ((c form c (c (? . 7) q for/mutable-seteqv)) q (143415 . 2)) ((c def c (c (? . 7) q set-copy-clear)) q (145942 . 3)) ((c def c (c (? . 5) q unsafe-vector-ref)) q (477585 . 4)) ((c form c (c (? . 42) q case->)) q (202553 . 9)) ((c def c (c (? . 38) q compile-linklet)) q (411742 . 27)) ((c def c (c (? . 29) q sort)) q (92158 . 9)) ((c def c (c (? . 2) q in-mutable-hash)) q (121711 . 3)) ((c def c (c (? . 20) q blame-add-context)) q (215297 . 9)) ((c def c (c (? . 0) q append)) q (90783 . 6)) ((c def c (c (? . 0) q make-syntax-delta-introducer)) q (292113 . 9)) ((c form c (c (? . 2) q for*/product)) q (16974 . 2)) ((c form c (c (? . 11) q overment)) q (169666 . 2)) ((c def c (c (? . 42) q predicate/c)) q (203961 . 2)) ((c def c (c (? . 43) q impersonate-async-channel)) q (263352 . 13)) ((c form c (c (? . 55) q invariant-assertion)) q (206991 . 2)) ((c def c (c (? . 8) q take-right)) q (98475 . 4)) ((c def c (c (? . 0) q cdar)) q (93737 . 3)) ((c def c (c (? . 2) q make-exn:fail:filesystem:version)) c (? . 44)) ((c def c (c (? . 2) q make-keyword-procedure)) q (153213 . 5)) ((c form c (c (? . 2) q combine-in)) q (4698 . 2)) ((c def c (c (? . 6) q file->lines)) q (431448 . 8)) ((c def c (c (? . 35) q abort)) q (253000 . 3)) ((c def c (c (? . 2) q in-input-port-bytes)) q (120549 . 3)) ((c def c (c (? . 42) q one-of/c)) q (192800 . 3)) ((c def c (c (? . 0) q custom-print-quotable-accessor)) q (358776 . 2)) ((c def c (c (? . 9) q gen:stream)) q (131907 . 2)) ((c def c (c (? . 10) q printable/c)) q (192763 . 2)) ((c def c (c (? . 5) q unsafe-flvector-ref)) q (480055 . 4)) ((c def c (c (? . 30) q file-name-from-path)) q (424476 . 3)) ((c def c (c (? . 0) q make-continuation-prompt-tag)) q (250544 . 4)) ((c def c (c (? . 38) q hash->linklet-bundle)) q (415611 . 3)) ((c def c (c (? . 0) q bytes-utf-8-length)) q (65853 . 7)) ((c def c (c (? . 4) q coerce-contract)) q (213640 . 4)) ((c def c (c (? . 12) q extflvector?)) q (42861 . 3)) ((c def c (c (? . 0) q bytes->immutable-bytes)) q (61906 . 3)) ((c def c (c (? . 0) q current-thread)) q (258019 . 2)) ((c def c (c (? . 0) q raise-result-arity-error)) q (241134 . 9)) ((c def c (c (? . 21) q read-string!-evt)) q (330755 . 4)) ((c def c (c (? . 0) q string-locale>?)) q (48972 . 4)) ((c def c (c (? . 0) q lcm)) q (23347 . 3)) ((c def c (c (? . 0) q srcloc-position)) c (? . 65)) ((c def c (c (? . 21) q display-lines)) q (319153 . 7)) ((c def c (c (? . 0) q vector-copy!)) q (105718 . 11)) ((c form c (c (? . 45) q trait-rename)) q (175333 . 2)) ((c def c (c (? . 0) q identifier-template-binding)) q (281690 . 12)) ((c def c (c (? . 0) q compile-allow-set!-undefined)) q (373925 . 4)) ((c def c (c (? . 0) q cddar)) q (94357 . 3)) ((c def c (c (? . 0) q caadr)) q (93947 . 3)) ((c def c (c (? . 0) q system-idle-evt)) q (260651 . 2)) ((c def c (c (? . 0) q make-thread-cell)) q (264369 . 4)) ((c def c (c (? . 15) q flceiling)) q (33836 . 3)) ((c def c (c (? . 0) q set-box!)) q (110153 . 4)) ((c def c (c (? . 53) q struct-auto-info-lists)) q (165864 . 4)) ((c def c (c (? . 0) q acos)) q (24936 . 3)) ((c form c (c (? . 2) q for/and)) q (15281 . 2)) ((c def c (c (? . 51) q current-require-module-path)) q (294308 . 4)) ((c def c (c (? . 83) q string-no-nuls?)) q (457039 . 3)) ((c def c (c (? . 25) q udp-send-to*)) q (443801 . 13)) ((c def c (c (? . 49) q fsemaphore-try-wait?)) q (266747 . 3)) ((c def c (c (? . 25) q udp-open-socket)) q (442372 . 5)) ((c def c (c (? . 15) q fl=)) q (33185 . 4)) ((c def c (c (? . 17) q fxquotient)) q (37089 . 4)) ((c form c (c (? . 2) q for/foldr/derived)) q (17688 . 4)) ((c def c (c (? . 46) q infinite?)) q (32504 . 3)) ((c def c (c (? . 0) q datum-intern-literal)) q (278144 . 3)) ((c def c (c (? . 47) q contract-random-generate-fail)) q (234674 . 2)) ((c def c (c (? . 0) q not)) q (20416 . 3)) ((c form c (c (? . 134) q define/contract)) q (206175 . 3)) ((c def c (c (? . 0) q alarm-evt)) q (260689 . 3)) ((c def c (c (? . 38) q instance?)) q (415987 . 3)) ((c def c (c (? . 0) q byte-pregexp?)) q (72281 . 3)) ((c def c (c (? . 11) q dynamic-get-field)) q (173444 . 4)) ((c def c (c (? . 0) q /)) q (22586 . 6)) ((c def c (c (? . 6) q preferences-lock-file-mode)) q (438171 . 2)) ((c def c (c (? . 38) q hash->linklet-directory)) q (415237 . 3)) ((c def c (c (? . 0) q symbol<?)) q (71922 . 4)) ((c def c (c (? . 0) q procedure-closure-contents-eq?)) q (151662 . 5)) ((c def c (c (? . 38) q linklet-bundle?)) q (415550 . 3)) ((c def c (c (? . 0) q angle)) q (25465 . 3)) ((c def c (c (? . 0) q module-path-index?)) q (376954 . 3)) ((c def c (c (? . 0) q denominator)) q (23802 . 3)) ((c def c (c (? . 0) q rename-file-or-directory)) q (427323 . 7)) ((c def c (c (? . 0) q namespace-module-registry)) q (367328 . 3)) ((c def c (c (? . 30) q string->some-system-path)) q (426111 . 4)) ((c def c (c (? . 0) q struct:exn:fail:contract:variable)) c (? . 48)) ((c def c (c (? . 0) q syntax-local-value)) q (288810 . 9)) ((c def c (c (? . 2) q make-exn:fail:read:non-char)) c (? . 67)) ((c def c (c (? . 0) q continuation-prompt-tag?)) q (252185 . 3)) ((c def c (c (? . 0) q make-weak-hasheq)) q (111966 . 3)) ((c def c (c (? . 16) q make-evaluator)) c (? . 101)) ((c def c (c (? . 21) q copy-port)) q (332833 . 4)) ((c def c (c (? . 0) q filesystem-root-list)) q (429953 . 2)) ((c def c (c (? . 0) q vector-cas!)) q (105175 . 6)) ((c def c (c (? . 60) q place-channel-put/get)) q (268590 . 4)) ((c def c (c (? . 15) q in-flvector)) q (36140 . 6)) ((c def c (c (? . 0) q exn:fail:contract:variable-id)) c (? . 48)) ((c def c (c (? . 0) q hash-set)) q (113141 . 5)) ((c form c (c (? . 3) q rename)) q (185345 . 2)) ((c def c (c (? . 0) q hash-weak?)) q (110923 . 3)) ((c def c (c (? . 12) q extflabs)) q (40842 . 3)) ((c def c (c (? . 12) q extflexpt)) q (42290 . 4)) ((c def c (c (? . 13) q make-custom-hash-types)) q (137025 . 24)) ((c def c (c (? . 113) q random-sample)) q (28114 . 10)) ((c def c (c (? . 49) q futures-enabled?)) q (266077 . 2)) ((c def c (c (? . 14) q pretty-printing)) q (356773 . 4)) ((c def c (c (? . 21) q port->string)) q (318174 . 4)) ((c form c (c (? . 50) q match-lambda)) q (236103 . 2)) ((c def c (c (? . 29) q remove)) q (91621 . 5)) ((c def c (c (? . 2) q in-ephemeron-hash-pairs)) q (125368 . 3)) ((c def c (c (? . 0) q list*)) q (90297 . 4)) ((c def c (c (? . 47) q struct-type-property/c)) q (204534 . 3)) ((c def c (c (? . 0) q custodian-shut-down?)) q (396741 . 3)) ((c def c (c (? . 2) q syntax-serialize)) q (299918 . 12)) ((c def c (c (? . 12) q extflsin)) q (41737 . 3)) ((c def c (c (? . 10) q promise/c)) q (197699 . 3)) ((c def c (c (? . 15) q flvector?)) q (35387 . 3)) ((c def c (c (? . 0) q log)) q (24649 . 4)) ((c def c (c (? . 51) q import?)) c (? . 70)) ((c def c (c (? . 5) q unsafe-mutable-hash-iterate-next)) q (481664 . 4)) ((c def c (c (? . 0) q vector*-ref)) q (104858 . 4)) ((c def c (c (? . 10) q <=/c)) q (192149 . 3)) ((c def c (c (? . 38) q instantiate-linklet)) q (414286 . 17)) ((c def c (c (? . 52) q prop:flat-contract)) q (217135 . 2)) ((c def c (c (? . 13) q dict-set*!)) q (134229 . 5)) ((c def c (c (? . 0) q current-compile)) q (373280 . 5)) ((c def c (c (? . 0) q thread-rewind-receive)) q (259403 . 3)) ((c def c (c (? . 42) q or/c)) q (191665 . 3)) ((c def c (c (? . 0) q byte?)) q (62000 . 3)) ((c form c (c (? . 11) q define/override-final)) q (170894 . 3)) ((c def c (c (? . 6) q make-temporary-file)) q (435854 . 7)) ((c def c (c (? . 38) q linklet-bundle->hash)) q (415751 . 4)) ((c def c (c (? . 38) q linklet?)) q (411688 . 3)) ((c def c (c (? . 5) q unsafe-mutable-hash-iterate-value)) q (482260 . 5)) ((c def c (c (? . 5) q unsafe-struct*-set!)) q (481238 . 5)) ((c def c (c (? . 12) q extflvector-copy)) q (43473 . 5)) ((c def c (c (? . 53) q struct-field-info?)) q (166050 . 3)) ((c form c (c (? . 11) q mixin)) q (174147 . 3)) ((c def c (c (? . 20) q exn:fail:contract:blame)) c (? . 54)) ((c def c (c (? . 0) q list->string)) q (47007 . 3)) ((c def c (c (? . 0) q current-code-inspector)) q (399719 . 4)) ((c def c (c (? . 0) q syntax-disarm)) q (298774 . 4)) ((c def c (c (? . 0) q hash-strong?)) q (110859 . 3)) ((c def c (c (? . 12) q extflvector)) q (42919 . 3)) ((c form c (c (? . 124) q define-rename-transformer-parameter)) q (297103 . 2)) ((c form c (c (? . 55) q recursive-contract)) q (228467 . 10)) ((c def c (c (? . 0) q date-day)) c (? . 41)) ((c def c (c (? . 12) q extfl<=)) q (41146 . 4)) ((c def c (c (? . 29) q assv)) q (93277 . 4)) ((c def c (c (? . 0) q hash-clear)) q (115203 . 3)) ((c def c (c (? . 56) q xor)) q (20859 . 4)) ((c def c (c (? . 0) q make-thread-group)) q (397861 . 3)) ((c def c (c (? . 0) q namespace-set-variable-value!)) q (364729 . 11)) ((c def c (c (? . 0) q resolve-path)) q (422663 . 3)) ((c def c (c (? . 0) q impersonate-vector*)) q (384314 . 15)) ((c def c (c (? . 2) q make-exn:fail:out-of-memory)) c (? . 110)) ((c def c (c (? . 0) q string->bytes/latin-1)) q (65278 . 9)) ((c form c (c (? . 40) q letrec-syntaxes)) q (12286 . 2)) ((c def c (c (? . 17) q fl->fx)) q (38678 . 3)) ((c def c (c (? . 0) q current-milliseconds)) q (461931 . 2)) ((c form c (c (? . 50) q struct*)) q (237479 . 2)) ((c def c (c (? . 0) q make-placeholder)) q (103111 . 3)) ((c def c (c (? . 29) q findf)) q (93019 . 4)) ((c def c (c (? . 0) q exn:srclocs-accessor)) q (248310 . 4)) ((c form c (c (? . 11) q override-final)) q (169704 . 2)) ((c def c (c (? . 4) q contract-projection)) q (228183 . 3)) ((c def c (c (? . 0) q read-string!)) q (333886 . 7)) ((c form c (c (? . 94) q define-contract-struct)) q (204481 . 2)) ((c form c (c (? . 11) q define/public)) q (170482 . 3)) ((c def c (c (? . 0) q system-library-subpath)) q (466298 . 3)) ((c def c (c (? . 0) q current-custodian)) q (396818 . 4)) ((c def c (c (? . 5) q unsafe-extflfloor)) q (491415 . 3)) ((c def c (c (? . 0) q make-weak-hasheqv)) q (111843 . 3)) ((c form c (c (? . 11) q class-field-mutator)) q (173802 . 2)) ((c def c (c (? . 8) q cons?)) q (96143 . 3)) ((c def c (c (? . 5) q unsafe-fxand)) q (471598 . 3)) ((c def c (c (? . 0) q char-whitespace?)) q (70644 . 3)) ((c form c (c (? . 40) q let-syntax)) q (12103 . 2)) ((c def c (c (? . 0) q namespace-require/expansion-time)) q (366161 . 6)) ((c def c (c (? . 2) q with-input-from-file)) q (310507 . 7)) ((c form c (c (? . 11) q rename-super)) q (170041 . 2)) ((c def c (c (? . 0) q locale-string-encoding)) q (68536 . 2)) ((c def c (c (? . 24) q call-with-break-parameterization)) q (257241 . 5)) ((c def c (c (? . 2) q date*)) c (? . 36)) ((c def c (c (? . 6) q group-read-bit)) q (440108 . 2)) ((c def c (c (? . 64) q andmap)) q (91048 . 4)) ((c def c (c (? . 4) q build-compound-type-name)) q (213566 . 3)) ((c def c (c (? . 53) q struct-info?)) q (165337 . 3)) ((c form c (c (? . 11) q private)) q (169865 . 2)) ((c def c (c (? . 34) q current-trace-print-args)) q (498908 . 14)) ((c def c (c (? . 0) q print-box)) q (350250 . 4)) ((c def c (c (? . 0) q syntax-transforming-with-lifts?)) q (291367 . 2)) ((c def c (c (? . 35) q new-prompt)) q (254142 . 2)) ((c def c (c (? . 11) q member-name-key?)) q (171794 . 3)) ((c def c (c (? . 4) q get/build-collapsible-late-neg-projection)) q (229962 . 4)) ((c def c (c (? . 6) q display-to-file)) q (432171 . 11)) ((c def c (c (? . 0) q regexp-match-positions)) q (75768 . 19)) ((c def c (c (? . 15) q fllog)) q (34319 . 3)) ((c form c (c (? . 7) q for*/weak-set)) q (143814 . 2)) ((c def c (c (? . 0) q char=?)) q (69168 . 4)) ((c def c (c (? . 0) q log-all-levels)) q (458714 . 5)) ((c def c (c (? . 0) q atan)) q (24987 . 6)) ((c def c (c (? . 8) q append*)) q (100155 . 7)) ((c form c (c (? . 42) q cons/dc)) q (194481 . 8)) ((c def c (c (? . 5) q unsafe-char->integer)) q (476109 . 3)) ((c def c (c (? . 7) q set-clear)) q (146036 . 3)) ((c def c (c (? . 0) q print-syntax-width)) q (350858 . 5)) ((c form c (c (? . 35) q control0)) q (253637 . 2)) ((c def c (c (? . 17) q fxmin)) q (38469 . 4)) ((c form c (c (? . 2) q for*/lists)) q (16416 . 3)) ((c def c (c (? . 0) q current-load)) q (369789 . 15)) ((c def c (c (? . 5) q unsafe-extflcos)) q (491698 . 3)) ((c def c (c (? . 32) q vector-member)) q (108387 . 4)) ((c def c (c (? . 8) q tenth)) q (96754 . 3)) ((c def c (c (? . 57) q sequence->generator)) q (132471 . 3)) ((c def c (c (? . 0) q system-language+country)) q (466249 . 2)) ((c def c (c (? . 16) q sandbox-make-plumber)) q (408438 . 4)) ((c def c (c (? . 0) q prop:sealed)) q (160304 . 2)) ((c form c (c (? . 2) q for/sum)) q (15404 . 2)) ((c def c (c (? . 16) q sandbox-make-inspector)) q (408053 . 4)) ((c def c (c (? . 5) q unsafe-fl*)) q (473113 . 3)) ((c def c (c (? . 2) q in-parallel)) q (126276 . 3)) ((c def c (c (? . 13) q dict-map)) q (135306 . 4)) ((c def c (c (? . 25) q udp-send-to/enable-break)) q (444493 . 13)) ((c def c (c (? . 2) q make-exn:fail:contract:continuation)) c (? . 105)) ((c def c (c (? . 27) q collapsible-wrapper-property?)) c (? . 88)) ((c def c (c (? . 46) q cosh)) q (31978 . 3)) ((c def c (c (? . 14) q pretty-print-abbreviate-read-macros)) q (354401 . 4)) ((c def c (c (? . 0) q hash-map)) q (115368 . 5)) ((c def c (c (? . 127) q log-level/c)) q (459587 . 3)) ((c def c (c (? . 4) q get/build-late-neg-projection)) q (229851 . 4)) ((c form c (c (? . 34) q trace-lambda)) q (498512 . 2)) ((c def c (c (? . 32) q vector-take)) q (107012 . 4)) ((c def c (c (? . 27) q collapsible-property-neg-party)) c (? . 68)) ((c def c (c (? . 38) q instance-variable-names)) q (416641 . 3)) ((c def c (c (? . 0) q string->symbol)) q (71619 . 3)) ((c def c (c (? . 12) q extfllog)) q (42106 . 3)) ((c def c (c (? . 0) q string-append)) q (46767 . 3)) ((c def c (c (? . 0) q thread-resume)) q (258331 . 4)) ((c def c (c (? . 4) q coerce-contracts)) q (213725 . 4)) ((c def c (c (? . 0) q syntax-source-module)) q (274987 . 5)) ((c def c (c (? . 0) q syntax-local-make-delta-introducer)) q (291070 . 3)) ((c form c (c (? . 11) q field)) q (169403 . 2)) ((c def c (c (? . 14) q pretty-print-pre-print-hook)) q (356415 . 5)) ((c def c (c (? . 0) q min)) q (23236 . 3)) ((c def c (c (? . 0) q bytes=?)) q (63532 . 4)) ((c def c (c (? . 7) q set-subtract!)) q (146701 . 4)) ((q form ((lib "racket/private/define.rkt") define-values-for-syntax)) q (13662 . 2)) ((c def c (c (? . 20) q blame-swapped?)) q (216136 . 3)) ((c def c (c (? . 0) q impersonator-ephemeron)) q (382102 . 3)) ((c def c (c (? . 2) q make-do-sequence)) q (126705 . 15)) ((c form c (c (? . 45) q trait-exclude)) q (175204 . 2)) ((c def c (c (? . 0) q write-special-avail*)) q (343955 . 4)) ((c def c (c (? . 7) q generic-set?)) q (144179 . 3)) ((c def c (c (? . 0) q syntax-local-make-definition-context)) q (286580 . 6)) ((c def c (c (? . 6) q user-execute-bit)) q (440075 . 2)) ((c def c (c (? . 19) q sequence-for-each)) q (128843 . 4)) ((c def c (c (? . 0) q string->list)) q (46936 . 3)) ((c def c (c (? . 58) q export-local-id)) c (? . 76)) ((c def c (c (? . 0) q <)) q (24047 . 4)) ((c def c (c (? . 0) q string-upcase)) q (48178 . 3)) ((c def c (c (? . 59) q disjoin)) q (155761 . 4)) ((c def c (c (? . 25) q udp-set-ttl!)) q (448701 . 4)) ((c def c (c (? . 7) q set-clear!)) q (146125 . 3)) ((c def c (c (? . 0) q module-path?)) q (375440 . 3)) ((c def c (c (? . 60) q place-channel?)) q (267014 . 3)) ((c def c (c (? . 14) q make-tentative-pretty-print-output-port)) q (356867 . 8)) ((c def c (c (? . 2) q with-output-to-file)) q (310779 . 13)) ((c def c (c (? . 21) q filter-read-input-port)) q (328550 . 27)) ((c def c (c (? . 5) q unsafe-fl->fx)) q (475512 . 3)) ((c def c (c (? . 16) q exn:fail:resource-resource)) c (? . 72)) ((c form c (c (? . 61) q splicing-syntax-parameterize)) q (297627 . 2)) ((c def c (c (? . 0) q symbol-unreadable?)) q (71484 . 3)) ((c def c (c (? . 0) q log-level?)) q (458427 . 5)) ((c def c (c (? . 15) q fl*)) q (33002 . 3)) ((c def c (c (? . 11) q method-in-interface?)) q (181526 . 4)) ((c def c (c (? . 56) q symbol=?)) q (20570 . 4)) ((c def c (c (? . 0) q thread)) q (257904 . 3)) ((c def c (c (? . 14) q pretty-print-print-hook)) q (356223 . 5)) ((c def c (c (? . 0) q mcons)) q (103747 . 4)) ((c def c (c (? . 0) q port-write-handler)) q (351758 . 6)) ((c def c (c (? . 0) q syntax-taint)) q (299032 . 3)) ((c def c (c (? . 0) q free-label-identifier=?)) q (280143 . 4)) ((c def c (c (? . 8) q argmin)) q (102372 . 4)) ((c def c (c (? . 9) q stream-andmap)) q (131075 . 4)) ((c def c (c (? . 0) q thread-send)) q (259088 . 6)) ((c form c (c (? . 2) q except-in)) q (4554 . 2)) ((c form c (c (? . 11) q define-serializable-class*)) q (180060 . 4)) ((c def c (c (? . 2) q hash-set*)) q (113282 . 5)) ((c form c (c (? . 35) q reset)) q (253416 . 2)) ((c def c (c (? . 15) q fl->exact-integer)) q (34608 . 3)) ((c def c (c (? . 0) q nack-guard-evt)) q (260289 . 3)) ((c def c (c (? . 0) q module-compiled-language-info)) q (379637 . 4)) ((c def c (c (? . 38) q correlated?)) q (417890 . 3)) ((c def c (c (? . 6) q call-with-atomic-output-file)) q (436182 . 12)) ((c def c (c (? . 0) q vector-set!)) q (104588 . 5)) ((c def c (c (? . 2) q exn:fail:syntax:missing-module)) c (? . 91)) ((c def c (c (? . 21) q with-input-from-string)) q (319991 . 4)) ((c def c (c (? . 17) q fx=)) q (38082 . 4)) ((c def c (c (? . 2) q gen:custom-write)) q (358388 . 2)) ((c def c (c (? . 4) q coerce-contract/f)) q (214278 . 3)) ((c def c (c (? . 23) q exn:fail:support?)) c (? . 62)) ((c def c (c (? . 2) q make-exn:fail)) c (? . 109)) ((c form c (c (? . 7) q for*/mutable-seteq)) q (143531 . 2)) ((c def c (c (? . 34) q current-trace-print-results)) q (499484 . 10)) ((c def c (c (? . 7) q set-intersect)) q (146387 . 4)) ((c def c (c (? . 50) q prop:legacy-match-expander)) q (236885 . 2)) ((c def c (c (? . 63) q make-chaperone-contract)) q (209794 . 32)) ((c def c (c (? . 5) q unsafe-extfl>=)) q (491072 . 4)) ((c def c (c (? . 0) q port-print-handler)) q (352196 . 7)) ((c def c (c (? . 0) q string->unreadable-symbol)) q (71760 . 3)) ((c def c (c (? . 5) q unsafe-mcar)) q (476280 . 3)) ((c def c (c (? . 12) q extfl>=)) q (41228 . 4)) ((c def c (c (? . 11) q member-name-key-hash-code)) q (171976 . 3)) ((c def c (c (? . 2) q syntax-binding-set-extend)) q (276660 . 25)) ((c def c (c (? . 64) q for-each)) q (91221 . 4)) ((c def c (c (? . 5) q unsafe-set-box!)) q (477127 . 4)) ((c def c (c (? . 16) q get-output)) c (? . 136)) ((c form c (c (? . 24) q do)) q (18596 . 7)) ((c def c (c (? . 27) q prop:collapsible-contract)) q (230259 . 2)) ((c def c (c (? . 0) q read-bytes-avail!/enable-break)) q (335227 . 10)) ((c def c (c (? . 9) q stream-for-each)) q (131276 . 4)) ((c def c (c (? . 0) q read-single-flonum)) q (347000 . 4)) ((c def c (c (? . 11) q generate-member-key)) q (171740 . 2)) ((c def c (c (? . 6) q make-directory*)) q (435705 . 3)) ((c def c (c (? . 2) q exn:fail:unsupported)) c (? . 71)) ((c form c (c (? . 35) q reset0-at)) q (253752 . 2)) ((c def c (c (? . 11) q class?)) q (180488 . 3)) ((c def c (c (? . 0) q environment-variables-names)) q (465408 . 4)) ((c def c (c (? . 7) q proper-subset?)) q (147213 . 4)) ((c def c (c (? . 0) q caddr)) q (94111 . 3)) ((c def c (c (? . 51) q make-require-transformer)) q (293240 . 5)) ((c def c (c (? . 0) q string-titlecase)) q (48314 . 3)) ((c def c (c (? . 58) q provide-transformer?)) q (295801 . 3)) ((c def c (c (? . 0) q srcloc-span)) c (? . 65)) ((c def c (c (? . 42) q dynamic->*)) q (202739 . 19)) ((c def c (c (? . 0) q struct-predicate-procedure?)) q (164308 . 3)) ((c form c (c (? . 42) q struct-guard/c)) q (205671 . 2)) ((c def c (c (? . 32) q vector-filter)) q (107877 . 4)) ((c def c (c (? . 1) q rationalize)) q (23883 . 4)) ((c def c (c (? . 0) q struct:exn:fail:network)) c (? . 75)) ((c def c (c (? . 2) q in-ephemeron-hash-values)) q (125125 . 3)) ((q form ((lib "racket/shared.rkt") shared)) q (12569 . 2)) ((c def c (c (? . 0) q box-immutable)) q (110026 . 3)) ((c def c (c (? . 11) q implementation?)) q (181339 . 4)) ((c def c (c (? . 5) q unsafe-mcdr)) q (476335 . 3)) ((c def c (c (? . 11) q interface-extension?)) q (181430 . 4)) ((c def c (c (? . 7) q set-rest)) q (145713 . 3)) ((c def c (c (? . 0) q continuation-mark-set->list)) q (254659 . 8)) ((c def c (c (? . 2) q date)) c (? . 41)) ((c def c (c (? . 26) q generate-temporary)) q (303110 . 3)) ((c def c (c (? . 0) q cadaar)) q (94921 . 3)) ((c def c (c (? . 0) q caadar)) q (94721 . 3)) ((c def c (c (? . 21) q regexp-match-evt)) q (332415 . 4)) ((c def c (c (? . 13) q dict-remove!)) q (133572 . 4)) ((c form c (c (? . 66) q delay)) q (249221 . 2)) ((c def c (c (? . 0) q pseudo-random-generator-vector?)) q (27790 . 3)) ((c def c (c (? . 5) q unsafe-flceiling)) q (474031 . 3)) ((c def c (c (? . 2) q in-ephemeron-hash-keys)) q (124884 . 3)) ((c form c (c (? . 34) q untrace)) q (498616 . 2)) ((c def c (c (? . 0) q weak-box?)) q (469705 . 3)) ((c def c (c (? . 59) q arity=?)) q (156329 . 4)) ((c def c (c (? . 10) q if/c)) q (229522 . 5)) ((c def c (c (? . 20) q make-exn:fail:contract:blame)) c (? . 54)) ((c def c (c (? . 0) q prop:arity-string)) q (154661 . 2)) ((c def c (c (? . 21) q make-limited-input-port)) q (322978 . 7)) ((c def c (c (? . 0) q fixnum?)) q (21453 . 3)) ((c def c (c (? . 38) q instance-unset-variable!)) q (417317 . 4)) ((c def c (c (? . 8) q inclusive-range)) q (101557 . 5)) ((c def c (c (? . 1) q channel-get)) q (261124 . 3)) ((c def c (c (? . 8) q takef)) q (98218 . 4)) ((c def c (c (? . 2) q exn:fail:read:non-char)) c (? . 67)) ((c def c (c (? . 0) q ephemeron?)) q (470002 . 3)) ((c def c (c (? . 13) q make-custom-hash)) q (138352 . 14)) ((c def c (c (? . 25) q udp-bound?)) q (446974 . 3)) ((c def c (c (? . 0) q write-bytes-avail-evt)) q (344079 . 9)) ((c def c (c (? . 0) q syntax-local-apply-transformer)) q (285990 . 11)) ((c def c (c (? . 27) q struct:collapsible-property)) c (? . 68)) ((c def c (c (? . 14) q pretty-print-extend-style-table)) q (354795 . 8)) ((c def c (c (? . 12) q extfl-)) q (40593 . 4)) ((c def c (c (? . 0) q module-predefined?)) q (381675 . 4)) ((c def c (c (? . 0) q exact->inexact)) q (22170 . 3)) ((c def c (c (? . 17) q fxvector-ref)) q (39123 . 4)) ((c def c (c (? . 69) q string-replace)) q (50551 . 6)) ((c def c (c (? . 14) q pretty-print-columns)) q (353658 . 5)) ((c def c (c (? . 16) q sandbox-make-namespace)) q (405468 . 2)) ((c form c (c (? . 2) q for*/hash)) q (16589 . 2)) ((c def c (c (? . 51) q import)) c (? . 70)) ((c def c (c (? . 0) q mcar)) q (103815 . 3)) ((c def c (c (? . 2) q apply)) q (151195 . 6)) ((c def c (c (? . 0) q namespace-module-identifier)) q (364201 . 4)) ((c def c (c (? . 46) q nonpositive-integer?)) q (32685 . 3)) ((c def c (c (? . 0) q build-path)) q (421249 . 6)) ((c def c (c (? . 0) q prop:impersonator-of)) q (388313 . 2)) ((c form c (c (? . 11) q init)) q (169337 . 2)) ((c form c (c (? . 132) q enter!)) q (497575 . 9)) ((c def c (c (? . 0) q prop:input-port)) q (312998 . 2)) ((c def c (c (? . 4) q contract-name)) q (227733 . 3)) ((c def c (c (? . 0) q module-compiled-exports)) q (379143 . 7)) ((c form c (c (? . 0) q define-values)) q (13422 . 2)) ((c def c (c (? . 0) q current-read-interaction)) q (373010 . 4)) ((c def c (c (? . 0) q char->integer)) q (68829 . 3)) ((c def c (c (? . 51) q syntax-local-require-certifier)) q (294705 . 4)) ((c def c (c (? . 0) q syntax-local-lift-provide)) q (290233 . 3)) ((c def c (c (? . 2) q collection-path)) q (496060 . 8)) ((c def c (c (? . 2) q make-exn:fail:unsupported)) c (? . 71)) ((c form c (c (? . 35) q shift0)) q (253671 . 2)) ((c def c (c (? . 20) q blame-value)) q (215906 . 3)) ((c def c (c (? . 52) q prop:contract)) q (217033 . 2)) ((c def c (c (? . 0) q prop:expansion-contexts)) q (288754 . 2)) ((c def c (c (? . 5) q unsafe-struct*-cas!)) q (481361 . 6)) ((c def c (c (? . 0) q syntax-local-identifier-as-binding)) q (291490 . 5)) ((c def c (c (? . 49) q would-be-future)) q (266225 . 3)) ((c def c (c (? . 0) q arity-at-least-value)) c (? . 95)) ((c def c (c (? . 0) q thread-running?)) q (258713 . 3)) ((c def c (c (? . 1) q channel-put)) q (261242 . 4)) ((c form c (c (? . 2) q combine-out)) q (6629 . 2)) ((c def c (c (? . 25) q udp-send-to)) q (443122 . 13)) ((c def c (c (? . 28) q dynamic-object/c)) q (177143 . 9)) ((c def c (c (? . 0) q read-language)) q (345720 . 5)) ((c def c (c (? . 0) q make-bytes)) q (61750 . 4)) ((c def c (c (? . 0) q time-apply)) q (462166 . 7)) ((c def c (c (? . 0) q evt?)) q (259471 . 3)) ((c def c (c (? . 0) q close-input-port)) q (304762 . 3)) ((c def c (c (? . 16) q exn:fail:resource?)) c (? . 72)) ((c def c (c (? . 46) q radians->degrees)) q (31668 . 3)) ((c def c (c (? . 0) q string)) q (45481 . 3)) ((c def c (c (? . 12) q extflonum?)) q (40407 . 3)) ((c form c (c (? . 37) q include-at/relative-to)) q (300991 . 2)) ((c def c (c (? . 2) q hash-keys)) q (115530 . 3)) ((c def c (c (? . 2) q make-exn:fail:network:errno)) c (? . 73)) ((c def c (c (? . 5) q unsafe-extfllog)) q (492041 . 3)) ((c def c (c (? . 0) q procedure-arity)) q (152246 . 3)) ((c def c (c (? . 0) q rational?)) q (21084 . 3)) ((c def c (c (? . 0) q call-with-current-continuation)) q (250777 . 6)) ((c def c (c (? . 60) q processor-count)) q (269129 . 2)) ((c form c (c (? . 2) q for/product)) q (15466 . 2)) ((c def c (c (? . 103) q signature-members)) q (190398 . 8)) ((c def c (c (? . 10) q flat-contract-with-explanation)) q (191024 . 6)) ((c def c (c (? . 7) q list->seteq)) q (142288 . 3)) ((c def c (c (? . 0) q exn:fail:contract:arity?)) c (? . 90)) ((c form c (c (? . 2) q define-struct)) q (157826 . 6)) ((c def c (c (? . 0) q procedure-arity?)) q (152327 . 3)) ((c def c (c (? . 0) q syntax-local-expand-expression)) q (283968 . 6)) ((c def c (c (? . 0) q hash-iterate-pair)) q (116909 . 4)) ((c def c (c (? . 0) q eqv-hash-code)) q (20225 . 3)) ((c def c (c (? . 5) q unsafe-extflexpt)) q (492246 . 4)) ((c def c (c (? . 0) q string-set!)) q (45821 . 5)) ((c def c (c (? . 26) q wrong-syntax)) q (302410 . 5)) ((c def c (c (? . 0) q read-char-or-special)) q (339076 . 8)) ((c def c (c (? . 7) q in-weak-set)) q (144115 . 3)) ((c def c (c (? . 21) q reencode-output-port)) q (325072 . 16)) ((c def c (c (? . 0) q procedure-extract-target)) q (154566 . 3)) ((c def c (c (? . 42) q failure-result/c)) q (229696 . 2)) ((c def c (c (? . 0) q collect-garbage)) q (470482 . 3)) ((c def c (c (? . 0) q remainder)) q (22778 . 4)) ((c def c (c (? . 0) q file-position)) q (305937 . 6)) ((c def c (c (? . 21) q merge-input)) q (323646 . 5)) ((c def c (c (? . 74) q date->string)) q (462436 . 4)) ((c form c (c (? . 4) q contract-pos/neg-doubling)) q (214602 . 2)) ((c def c (c (? . 0) q tan)) q (24835 . 3)) ((c def c (c (? . 0) q read-syntax/recursive)) q (345248 . 11)) ((c form c (c (? . 57) q in-generator)) q (132305 . 5)) ((c def c (c (? . 7) q list->set)) q (142107 . 3)) ((c def c (c (? . 0) q prop:checked-procedure)) q (154711 . 2)) ((c def c (c (? . 0) q prop:rename-transformer)) q (283417 . 2)) ((c def c (c (? . 15) q make-flvector)) q (35504 . 4)) ((c def c (c (? . 5) q unsafe-char>=?)) q (476025 . 4)) ((c def c (c (? . 0) q vector->pseudo-random-generator)) q (27461 . 4)) ((c def c (c (? . 2) q make-exn:fail:network)) c (? . 75)) ((c def c (c (? . 58) q export-orig-stx)) c (? . 76)) ((c def c (c (? . 51) q import-orig-stx)) c (? . 70)) ((c def c (c (? . 35) q fcontrol)) q (253133 . 4)) ((c def c (c (? . 5) q unsafe-flsqrt)) q (474695 . 3)) ((c def c (c (? . 7) q set->stream)) q (145810 . 3)) ((c def c (c (? . 27) q collapsible-count-property-prev)) c (? . 77)) ((c def c (c (? . 0) q exn:fail:read:non-char?)) c (? . 67)) ((c def c (c (? . 0) q semaphore-post)) q (261628 . 3)) ((c def c (c (? . 14) q pretty-print)) q (352699 . 9)) ((c def c (c (? . 6) q display-lines-to-file)) q (433089 . 13)) ((c def c (c (? . 0) q syntax-original?)) q (274919 . 3)) ((c def c (c (? . 17) q make-shared-fxvector)) q (40192 . 4)) ((c def c (c (? . 53) q prop:struct-info)) q (165698 . 2)) ((c def c (c (? . 123) q getpid)) q (469493 . 2)) ((c form c (c (? . 78) q subtract-in)) q (10340 . 2)) ((c def c (c (? . 5) q unsafe-list-tail)) q (476772 . 4)) ((c def c (c (? . 74) q find-seconds)) q (463432 . 15)) ((c def c (c (? . 4) q contract?)) q (227425 . 3)) ((c def c (c (? . 0) q eqv?)) q (19755 . 4)) ((c def c (c (? . 0) q prop:exn:missing-module)) q (248856 . 2)) ((c form c (c (? . 2) q lambda)) q (11081 . 2)) ((c def c (c (? . 5) q unsafe-vector*->immutable-vector!)) q (478317 . 4)) ((c def c (c (? . 0) q peek-char-or-special)) q (340060 . 10)) ((c form c (c (? . 0) q begin0)) q (14119 . 2)) ((c def c (c (? . 0) q parameter-procedure=?)) q (265559 . 4)) ((c def c (c (? . 32) q vector-filter-not)) q (107971 . 4)) ((c def c (c (? . 32) q vector-split-at-right)) q (107567 . 4)) ((c def c (c (? . 38) q correlated-position)) q (418222 . 3)) ((c def c (c (? . 29) q remv*)) q (92079 . 4)) ((c def c (c (? . 0) q path?)) q (419761 . 3)) ((c def c (c (? . 4) q list-contract?)) q (227673 . 3)) ((c def c (c (? . 7) q subset?)) q (147121 . 4)) ((c def c (c (? . 0) q port-count-lines!)) q (306376 . 3)) ((c def c (c (? . 0) q flonum?)) q (21506 . 3)) ((c def c (c (? . 0) q port-progress-evt)) q (340998 . 4)) ((c def c (c (? . 5) q unsafe-immutable-hash-iterate-value)) q (484446 . 5)) ((c def c (c (? . 22) q tcp-abandon-port)) q (441873 . 3)) ((c form c (c (? . 78) q multi-in)) q (10477 . 8)) ((c def c (c (? . 46) q degrees->radians)) q (31609 . 3)) ((c def c (c (? . 0) q list?)) q (90194 . 3)) ((c def c (c (? . 0) q complex?)) q (20979 . 3)) ((c def c (c (? . 5) q unsafe-fx-/wraparound)) q (472104 . 4)) ((c def c (c (? . 2) q regexp-match-peek-positions*)) q (81842 . 17)) ((c def c (c (? . 0) q variable-reference->resolved-module-path)) q (368550 . 4)) ((c def c (c (? . 0) q custom-write-accessor)) q (358530 . 4)) ((c form c (c (? . 9) q stream-lazy)) q (130223 . 3)) ((c def c (c (? . 29) q compose1)) q (151412 . 3)) ((c def c (c (? . 0) q char-numeric?)) q (70379 . 3)) ((c def c (c (? . 7) q set-subtract)) q (146595 . 4)) ((c def c (c (? . 0) q impersonator-of?)) q (381935 . 4)) ((c def c (c (? . 51) q import-req-mode)) c (? . 70)) ((c def c (c (? . 0) q struct:exn:fail:unsupported)) c (? . 71)) ((c def c (c (? . 25) q udp-receive!*)) q (445823 . 12)) ((c def c (c (? . 21) q read-bytes-evt)) q (330298 . 4)) ((c def c (c (? . 0) q bitwise-xor)) q (25669 . 3)) ((c def c (c (? . 6) q user-write-bit)) q (440044 . 2)) ((c def c (c (? . 0) q string-utf-8-length)) q (65639 . 5)) ((c def c (c (? . 0) q port-display-handler)) q (351975 . 6)) ((c def c (c (? . 51) q import-src-mod-path)) c (? . 70)) ((c def c (c (? . 0) q sleep)) q (258647 . 3)) ((c def c (c (? . 29) q remq)) q (91736 . 4)) ((c def c (c (? . 79) q make-deserialize-info)) q (361140 . 4)) ((c def c (c (? . 0) q exn:fail:syntax-exprs)) c (? . 80)) ((c def c (c (? . 21) q eof-evt)) q (330241 . 3)) ((c form c (c (? . 2) q for/fold/derived)) q (17421 . 4)) ((c def c (c (? . 7) q set-remove)) q (145305 . 4)) ((c def c (c (? . 13) q dict-value-contract)) q (136401 . 3)) ((c def c (c (? . 0) q prop:output-port)) q (313046 . 2)) ((c def c (c (? . 0) q pregexp?)) q (72169 . 3)) ((c def c (c (? . 0) q error-print-source-location)) q (243820 . 4)) ((c form c (c (? . 26) q with-disappeared-uses)) q (302732 . 4)) ((c def c (c (? . 12) q extfl=)) q (40903 . 4)) ((c def c (c (? . 0) q call-in-continuation)) q (251671 . 4)) ((c def c (c (? . 0) q display)) q (348716 . 4)) ((c def c (c (? . 1) q channel-try-get)) q (261181 . 3)) ((c def c (c (? . 60) q place-channel-put)) q (268392 . 4)) ((c def c (c (? . 0) q print-pair-curly-braces)) q (349758 . 4)) ((c def c (c (? . 8) q combinations)) q (101925 . 6)) ((c def c (c (? . 5) q unsafe-fx+/wraparound)) q (472015 . 4)) ((c def c (c (? . 27) q collapsible-ho/c-latest-blame)) c (? . 81)) ((c def c (c (? . 0) q read-accept-box)) q (346488 . 4)) ((c form c (c (? . 129) q define-inline)) q (19106 . 14)) ((c def c (c (? . 5) q unsafe-vector*-cas!)) q (478134 . 6)) ((c def c (c (? . 0) q numerator)) q (23743 . 3)) ((c def c (c (? . 0) q set-phantom-bytes!)) q (470937 . 4)) ((c def c (c (? . 0) q syntax-rearm)) q (298890 . 5)) ((c def c (c (? . 0) q print-boolean-long-form)) q (350530 . 4)) ((c form c (c (? . 7) q gen:set)) q (145041 . 2)) ((c def c (c (? . 7) q list->mutable-set)) q (142377 . 4)) ((c def c (c (? . 7) q impersonate-hash-set)) q (147650 . 21)) ((c def c (c (? . 0) q exn:fail:filesystem:errno?)) c (? . 119)) ((c def c (c (? . 13) q make-immutable-custom-hash)) q (139798 . 14)) ((c form c (c (? . 31) q syntax-rules)) q (274059 . 3)) ((c def c (c (? . 2) q in-hash-keys)) q (121228 . 6)) ((c def c (c (? . 0) q port-counts-lines?)) q (306442 . 3)) ((c def c (c (? . 0) q integer->integer-bytes)) q (30012 . 14)) ((c def c (c (? . 29) q remove*)) q (91876 . 5)) ((c form c (c (? . 3) q define-compound-unit)) q (187068 . 5)) ((c def c (c (? . 35) q abort/cc)) q (252719 . 4)) ((c def c (c (? . 2) q call-with-output-file*)) q (309855 . 13)) ((c def c (c (? . 20) q blame-contract)) q (215848 . 3)) ((c def c (c (? . 25) q udp-multicast-set-interface!)) q (449475 . 5)) ((c def c (c (? . 7) q list->weak-seteq)) q (142901 . 3)) ((c form c (c (? . 11) q public)) q (169513 . 2)) ((c def c (c (? . 16) q sandbox-path-permissions)) q (405988 . 9)) ((c def c (c (? . 0) q call-with-continuation-barrier)) q (251831 . 3)) ((c def c (c (? . 11) q exn:fail:object?)) c (? . 112)) ((c def c (c (? . 5) q unsafe-fx<)) q (472460 . 4)) ((c def c (c (? . 5) q unsafe-ephemeron-hash-iterate-next)) q (487799 . 5)) ((c def c (c (? . 13) q dict-for-each)) q (135422 . 4)) ((c def c (c (? . 2) q in-indexed)) q (126071 . 3)) ((c def c (c (? . 0) q exn:fail:contract:non-fixnum-result?)) c (? . 82)) ((c def c (c (? . 5) q unsafe-extfltan)) q (491766 . 3)) ((c def c (c (? . 79) q serialize)) q (358898 . 16)) ((c def c (c (? . 0) q file-stream-buffer-mode)) q (305728 . 6)) ((c def c (c (? . 10) q </c)) q (192039 . 3)) ((c def c (c (? . 58) q make-export)) c (? . 76)) ((c def c (c (? . 89) q ~a)) q (51807 . 25)) ((c def c (c (? . 0) q environment-variables?)) q (464328 . 3)) ((c form c (c (? . 42) q contract-out)) q (204633 . 23)) ((c def c (c (? . 20) q blame-original?)) q (216074 . 3)) ((c def c (c (? . 0) q date-time-zone-offset)) c (? . 41)) ((c def c (c (? . 0) q module-compiled-name)) q (377897 . 9)) ((c def c (c (? . 42) q list*of)) q (194274 . 4)) ((c form c (c (? . 40) q else)) q (12926 . 2)) ((c def c (c (? . 10) q real-in)) q (192341 . 4)) ((c def c (c (? . 0) q terminal-port?)) q (305421 . 3)) ((c form c (c (? . 61) q splicing-letrec)) q (297339 . 2)) ((c def c (c (? . 0) q box)) q (109981 . 3)) ((c def c (c (? . 140) q make-constructor-style-printer)) q (164898 . 6)) ((c def c (c (? . 69) q string-join)) q (49648 . 11)) ((c def c (c (? . 0) q struct-type-property-accessor-procedure?)) q (160940 . 3)) ((c form c (c (? . 11) q define-serializable-class)) q (180241 . 3)) ((c def c (c (? . 5) q unsafe-ephemeron-hash-iterate-key+value)) q (488905 . 5)) ((c def c (c (? . 5) q unsafe-fxquotient)) q (471285 . 4)) ((c form c (c (? . 11) q define/augment-final)) q (171148 . 3)) ((c def c (c (? . 22) q tcp-connect)) q (440641 . 9)) ((c def c (c (? . 0) q prefab-struct-key)) q (164524 . 3)) ((q form ((lib "racket/surrogate.rkt") surrogate)) q (183199 . 11)) ((c def c (c (? . 0) q regexp-match-peek-positions/end)) q (84546 . 22)) ((c form c (c (? . 28) q object-contract)) q (177508 . 51)) ((c def c (c (? . 58) q export-mode)) c (? . 76)) ((c def c (c (? . 0) q keyword->string)) q (89556 . 3)) ((c def c (c (? . 0) q syntax-arm)) q (298545 . 5)) ((c form c (c (? . 2) q define-syntax)) q (13462 . 3)) ((c form c (c (? . 11) q define/override)) q (170730 . 3)) ((c def c (c (? . 0) q delete-file)) q (427256 . 3)) ((c def c (c (? . 0) q chaperone-vector*)) q (390480 . 14)) ((c def c (c (? . 0) q progress-evt?)) q (341618 . 6)) ((c def c (c (? . 11) q generic?)) q (180596 . 3)) ((c def c (c (? . 83) q process/ports)) q (455320 . 11)) ((c def c (c (? . 7) q set-map)) q (147373 . 4)) ((c def c (c (? . 0) q eq?)) q (19828 . 4)) ((c form c (c (? . 35) q prompt-at)) q (253315 . 2)) ((c def c (c (? . 0) q readtable-mapping)) q (357934 . 9)) ((c def c (c (? . 84) q phase+space-phase)) q (304001 . 3)) ((c def c (c (? . 0) q prop:equal+hash)) q (20314 . 2)) ((c def c (c (? . 0) q will-register)) q (470169 . 5)) ((c def c (c (? . 117) q check-not-unsafe-undefined)) q (494497 . 5)) ((c def c (c (? . 5) q unsafe-f64vector-set!)) q (480348 . 5)) ((c def c (c (? . 17) q make-fxvector)) q (38920 . 4)) ((c def c (c (? . 22) q tcp-listen)) q (440302 . 9)) ((c def c (c (? . 32) q vector-drop-right)) q (107336 . 4)) ((c def c (c (? . 5) q unsafe-fxmax)) q (472883 . 4)) ((c def c (c (? . 59) q const)) q (155504 . 3)) ((c def c (c (? . 0) q char-upper-case?)) q (70243 . 3)) ((c def c (c (? . 79) q serialized=?)) q (359870 . 4)) ((c def c (c (? . 60) q place-kill)) q (268160 . 3)) ((c form c (c (? . 0) q unquote)) q (18849 . 2)) ((c def c (c (? . 0) q syntax-span)) q (274826 . 3)) ((c def c (c (? . 23) q struct:exn:fail:support)) c (? . 62)) ((c form c (c (? . 3) q export)) q (185454 . 2)) ((c def c (c (? . 0) q srcloc?)) c (? . 65)) ((c form c (c (? . 2) q define-struct/derived)) q (158151 . 3)) ((c def c (c (? . 15) q flvector-length)) q (35622 . 3)) ((c def c (c (? . 20) q blame-missing-party?)) q (216461 . 3)) ((c def c (c (? . 0) q write-char)) q (341765 . 4)) ((c def c (c (? . 0) q bitwise-and)) q (25592 . 3)) ((c def c (c (? . 0) q raise)) q (237695 . 4)) ((c def c (c (? . 5) q unsafe-box*-cas!)) q (477407 . 5)) ((c form c (c (? . 3) q struct/ctc)) q (188736 . 10)) ((c def c (c (? . 5) q unsafe-extfl<)) q (490807 . 4)) ((c def c (c (? . 12) q extfltruncate)) q (41671 . 3)) ((c def c (c (? . 0) q hasheqv)) q (111287 . 4)) ((c def c (c (? . 2) q in-directory)) q (125611 . 5)) ((c def c (c (? . 0) q exit)) q (257501 . 3)) ((c def c (c (? . 74) q date*->seconds)) q (463321 . 4)) ((c def c (c (? . 16) q get-user-custodian)) q (409144 . 3)) ((c def c (c (? . 0) q filesystem-change-evt-cancel)) q (430251 . 3)) ((c def c (c (? . 0) q make-phantom-bytes)) q (470846 . 3)) ((c def c (c (? . 8) q argmax)) q (102479 . 4)) ((c def c (c (? . 60) q dynamic-place*)) q (267414 . 14)) ((c def c (c (? . 0) q write-string)) q (342088 . 7)) ((c def c (c (? . 21) q peek-string!-evt)) c (? . 130)) ((c def c (c (? . 0) q real->single-flonum)) q (22232 . 3)) ((c form c (c (? . 11) q define-local-member-name)) q (171618 . 2)) ((c form c (c (? . 42) q ->*)) q (198515 . 26)) ((c def c (c (? . 2) q make-exn:break)) c (? . 85)) ((c def c (c (? . 0) q cons)) q (90015 . 4)) ((c def c (c (? . 0) q values)) q (237528 . 3)) ((c def c (c (? . 0) q string-downcase)) q (48242 . 3)) ((c def c (c (? . 0) q *)) q (22533 . 3)) ((c def c (c (? . 0) q current-inexact-monotonic-milliseconds)) q (460893 . 2)) ((c def c (c (? . 0) q exn:break?)) c (? . 85)) ((c def c (c (? . 5) q unsafe-fxvector-ref)) q (479786 . 4)) ((c def c (c (? . 7) q set-for-each)) q (147484 . 4)) ((c def c (c (? . 7) q mutable-seteqv)) q (141618 . 4)) ((c def c (c (? . 27) q collapsible-count-property)) c (? . 77)) ((c def c (c (? . 0) q string->keyword)) q (89631 . 3)) ((c def c (c (? . 0) q rename-transformer?)) q (283152 . 3)) ((c form c (c (? . 61) q splicing-let-values)) q (297362 . 2)) ((c def c (c (? . 0) q set-mcdr!)) q (103983 . 4)) ((c def c (c (? . 0) q add1)) q (23034 . 3)) ((c def c (c (? . 11) q class->interface)) q (181014 . 3)) ((c def c (c (? . 2) q make-exn:fail:read:eof)) c (? . 86)) ((c def c (c (? . 0) q write-special)) q (343838 . 4)) ((c def c (c (? . 0) q vector->values)) q (106150 . 5)) ((c def c (c (? . 0) q current-continuation-marks)) q (254480 . 5)) ((c def c (c (? . 27) q collapsible-leaf/c-missing-party-list)) c (? . 87)) ((c def c (c (? . 0) q write-bytes-avail)) q (342648 . 9)) ((c def c (c (? . 58) q pre-expand-export)) q (294965 . 4)) ((c def c (c (? . 16) q evaluator-alive?)) q (408874 . 3)) ((c def c (c (? . 0) q exn?)) c (? . 93)) ((c def c (c (? . 5) q unsafe-fxior)) q (471662 . 3)) ((c def c (c (? . 0) q char-ready?)) q (341526 . 3)) ((c def c (c (? . 5) q unsafe-fxlshift/wraparound)) q (472282 . 4)) ((c def c (c (? . 0) q thread-cell-values?)) q (264826 . 3)) ((c def c (c (? . 38) q correlated-span)) q (418326 . 3)) ((c def c (c (? . 0) q will-executor?)) q (470109 . 3)) ((c form c (c (? . 40) q letrec)) q (11862 . 2)) ((c def c (c (? . 12) q extflacos)) q (41982 . 3)) ((c form c (c (? . 66) q delay/strict)) q (249576 . 2)) ((c def c (c (? . 1) q path-add-suffix)) q (424130 . 4)) ((c def c (c (? . 27) q collapsible-property)) c (? . 68)) ((c def c (c (? . 2) q procedure-keywords)) q (152969 . 4)) ((c def c (c (? . 0) q chaperone-hash)) q (391514 . 22)) ((c def c (c (? . 0) q module-compiled-submodules)) q (378340 . 13)) ((c def c (c (? . 2) q regexp-try-match)) q (75176 . 14)) ((c def c (c (? . 0) q custodian-managed-list)) q (396925 . 4)) ((c def c (c (? . 0) q make-resolved-module-path)) q (374757 . 7)) ((c def c (c (? . 0) q syntax?)) q (274375 . 3)) ((c def c (c (? . 15) q fl>=)) q (33494 . 4)) ((c def c (c (? . 1) q displayln)) q (349114 . 4)) ((c def c (c (? . 42) q listof)) q (194140 . 3)) ((c form c (c (? . 7) q for/set)) q (143000 . 2)) ((c def c (c (? . 11) q make-object)) q (172066 . 4)) ((c def c (c (? . 0) q hash-remove)) q (114988 . 4)) ((c def c (c (? . 0) q vector-fill!)) q (105608 . 4)) ((c def c (c (? . 15) q flmin)) q (33572 . 4)) ((c form c (c (? . 24) q with-handlers*)) q (242573 . 3)) ((c def c (c (? . 0) q local-expand)) q (283473 . 11)) ((c def c (c (? . 0) q find-compiled-file-roots)) q (372466 . 2)) ((c def c (c (? . 79) q prop:serializable)) q (361278 . 2)) ((c def c (c (? . 21) q read-bytes!-evt)) q (330402 . 4)) ((c def c (c (? . 4) q contract-late-neg-projection)) q (228061 . 4)) ((c def c (c (? . 21) q special-filter-input-port)) q (329790 . 8)) ((c def c (c (? . 13) q prop:dict/contract)) q (136286 . 2)) ((c def c (c (? . 0) q box?)) q (109931 . 3)) ((c def c (c (? . 19) q sequence-map)) q (128547 . 4)) ((c form c (c (? . 50) q match-define-values)) q (236601 . 2)) ((c def c (c (? . 0) q struct-type-property-predicate-procedure?)) q (161026 . 5)) ((c def c (c (? . 16) q sandbox-propagate-breaks)) q (404941 . 4)) ((c def c (c (? . 0) q system-path-convention-type)) q (421180 . 2)) ((c def c (c (? . 0) q box-cas!)) q (110467 . 5)) ((c def c (c (? . 0) q raise-arity-error)) q (240611 . 9)) ((c def c (c (? . 0) q read/recursive)) q (345000 . 6)) ((c def c (c (? . 5) q unsafe-fxxor)) q (471726 . 3)) ((c def c (c (? . 19) q sequence-add-between)) q (129277 . 4)) ((c def c (c (? . 27) q collapsible-wrapper-property)) c (? . 88)) ((c def c (c (? . 0) q plumber-flush-handle?)) q (400109 . 3)) ((c def c (c (? . 58) q expand-export)) q (294829 . 4)) ((c def c (c (? . 0) q string-ci>?)) q (47983 . 4)) ((c def c (c (? . 20) q blame-update)) q (216358 . 5)) ((c def c (c (? . 0) q char-blank?)) q (70712 . 3)) ((c def c (c (? . 49) q fsemaphore?)) q (266546 . 3)) ((c def c (c (? . 19) q sequence-append)) q (128476 . 3)) ((c form c (c (? . 2) q #%printing-module-begin)) q (1836 . 2)) ((c def c (c (? . 0) q thread-cell-set!)) q (264550 . 4)) ((c def c (c (? . 2) q exn:break)) c (? . 85)) ((c def c (c (? . 5) q unsafe-char<=?)) q (475941 . 4)) ((c def c (c (? . 0) q file-size)) q (428797 . 3)) ((c def c (c (? . 13) q prop:dict)) q (133055 . 2)) ((c def c (c (? . 0) q write-special-evt)) q (344459 . 4)) ((c def c (c (? . 46) q exact-truncate)) q (32283 . 3)) ((c def c (c (? . 5) q unsafe-string-set!)) q (478671 . 5)) ((c def c (c (? . 0) q module->exports)) q (381195 . 7)) ((c def c (c (? . 13) q dict-set)) q (133431 . 5)) ((c form c (c (? . 2) q planet)) q (5180 . 5)) ((c def c (c (? . 9) q stream-rest)) q (129941 . 3)) ((c def c (c (? . 32) q vector-argmin)) q (108187 . 4)) ((c def c (c (? . 0) q environment-variables-set!)) q (464973 . 10)) ((c def c (c (? . 3) q unit?)) q (189041 . 3)) ((c def c (c (? . 4) q impersonator-prop:contracted)) q (217234 . 2)) ((c def c (c (? . 21) q dup-output-port)) q (325858 . 4)) ((c def c (c (? . 0) q string->immutable-string)) q (45543 . 3)) ((c def c (c (? . 0) q syntax-transforming?)) q (291320 . 2)) ((c def c (c (? . 5) q unsafe-string-length)) q (478452 . 3)) ((c def c (c (? . 0) q raise-arity-mask-error)) q (240977 . 5)) ((c def c (c (? . 4) q contract-stronger?)) q (227039 . 4)) ((c def c (c (? . 0) q date-dst?)) c (? . 41)) ((c def c (c (? . 25) q udp-close)) q (446855 . 3)) ((c def c (c (? . 0) q read-accept-compiled)) q (346582 . 4)) ((c def c (c (? . 21) q read-bytes-avail!-evt)) q (330523 . 4)) ((c def c (c (? . 0) q max)) q (23184 . 3)) ((c def c (c (? . 10) q procedure-arity-includes/c)) q (196417 . 3)) ((c def c (c (? . 0) q cddadr)) q (95821 . 3)) ((c def c (c (? . 16) q sandbox-propagate-exceptions)) q (405067 . 4)) ((c form c (c (? . 55) q contract-first-order-okay-to-give-up?)) q (229428 . 2)) ((c def c (c (? . 4) q flat-contract?)) q (227613 . 3)) ((c def c (c (? . 74) q date->julian/scaliger)) q (463974 . 3)) ((c def c (c (? . 42) q *list/c)) q (194844 . 4)) ((c form c (c (? . 61) q splicing-letrec-syntax)) q (297446 . 2)) ((c def c (c (? . 9) q stream?)) q (129739 . 3)) ((c def c (c (? . 27) q collapsible-property-c-c)) c (? . 68)) ((c def c (c (? . 0) q split-path)) q (423212 . 5)) ((c def c (c (? . 0) q print-reader-abbreviations)) q (350640 . 4)) ((c def c (c (? . 0) q read-curly-brace-as-paren)) q (346140 . 4)) ((c def c (c (? . 27) q struct:collapsible-count-property)) c (? . 77)) ((c def c (c (? . 43) q chaperone-async-channel)) q (263839 . 13)) ((c def c (c (? . 0) q compile-context-preservation-enabled)) q (374051 . 4)) ((c def c (c (? . 8) q remf*)) q (102911 . 4)) ((c form c (c (? . 2) q for*/and)) q (16786 . 2)) ((c def c (c (? . 0) q cdaaar)) q (95321 . 3)) ((c def c (c (? . 0) q string-append-immutable)) q (46836 . 3)) ((c def c (c (? . 0) q placeholder-get)) q (103272 . 3)) ((c def c (c (? . 0) q printf)) q (349512 . 4)) ((c def c (c (? . 47) q contract-random-generate-env?)) q (234821 . 3)) ((c def c (c (? . 6) q file->bytes)) q (430960 . 4)) ((c def c (c (? . 50) q match-equality-test)) q (237152 . 4)) ((c form c (c (? . 99) q define-runtime-module-path-index)) q (430606 . 2)) ((c def c (c (? . 10) q flat-contract-predicate)) q (197853 . 3)) ((c def c (c (? . 0) q char>=?)) q (69537 . 4)) ((c form c (c (? . 2) q protect-out)) q (6669 . 2)) ((c def c (c (? . 11) q object->vector)) q (180901 . 4)) ((c def c (c (? . 0) q absolute-path?)) q (422002 . 3)) ((c form c (c (? . 40) q let-syntaxes)) q (12220 . 2)) ((c def c (c (? . 0) q module->imports)) q (380949 . 6)) ((c def c (c (? . 16) q sandbox-input)) q (403462 . 12)) ((c def c (c (? . 89) q ~e)) q (55511 . 25)) ((c def c (c (? . 1) q load-relative)) q (370426 . 3)) ((c def c (c (? . 0) q hash-set!)) q (112870 . 5)) ((c def c (c (? . 2) q exn:fail:contract:arity)) c (? . 90)) ((c form c (c (? . 11) q class*)) q (166544 . 59)) ((c form c (c (? . 11) q super)) q (171454 . 3)) ((c def c (c (? . 60) q place-enabled?)) q (266921 . 2)) ((c def c (c (? . 0) q namespace-call-with-registry-lock)) q (367415 . 5)) ((c def c (c (? . 2) q call-with-output-file)) q (308917 . 13)) ((c def c (c (? . 8) q list-prefix?)) q (99064 . 5)) ((c def c (c (? . 11) q interface->method-names)) q (181628 . 3)) ((c def c (c (? . 0) q port-try-file-lock?)) q (311399 . 4)) ((q def ((lib "racket/private/stx.rkt") identifier?)) q (274428 . 3)) ((c def c (c (? . 5) q unsafe-struct-set!)) q (481034 . 5)) ((c def c (c (? . 21) q make-pipe-with-specials)) q (323245 . 7)) ((c form c (c (? . 108) q parametric->/c)) q (204099 . 2)) ((c form c (c (? . 2) q for-meta)) q (6914 . 2)) ((c form c (c (? . 24) q set!-values)) q (14284 . 2)) ((c def c (c (? . 79) q make-serialize-info)) q (361316 . 13)) ((c def c (c (? . 8) q ninth)) q (96704 . 3)) ((c def c (c (? . 0) q struct:exn:fail:syntax)) c (? . 80)) ((c def c (c (? . 0) q cleanse-path)) q (422731 . 3)) ((c def c (c (? . 15) q fltruncate)) q (33892 . 3)) ((c def c (c (? . 0) q sha1-bytes)) q (362816 . 5)) ((c def c (c (? . 0) q thread/suspend-to-kill)) q (258059 . 3)) ((c def c (c (? . 2) q exn:break:terminate)) c (? . 98)) ((c form c (c (? . 45) q trait-rename-field)) q (175379 . 2)) ((c def c (c (? . 69) q string-normalize-spaces)) q (50094 . 11)) ((c def c (c (? . 14) q pretty-print-handler)) q (353595 . 3)) ((c def c (c (? . 0) q local-transformer-expand)) q (284180 . 11)) ((c def c (c (? . 22) q tcp-accept-evt)) q (441795 . 3)) ((c def c (c (? . 27) q impersonator-prop:collapsible)) q (232187 . 2)) ((c def c (c (? . 120) q vector/c)) q (193374 . 8)) ((c def c (c (? . 0) q string-ci<?)) q (47788 . 4)) ((c def c (c (? . 2) q procedure-reduce-keyword-arity)) q (153457 . 10)) ((c form c (c (? . 23) q define-generics)) q (161234 . 21)) ((c form c (c (? . 50) q match-let)) q (236212 . 2)) ((c def c (c (? . 0) q syntax-column)) q (274637 . 3)) ((c def c (c (? . 5) q unsafe-set-immutable-car!)) q (476897 . 4)) ((c def c (c (? . 0) q string-port?)) q (311703 . 3)) ((c def c (c (? . 14) q tentative-pretty-print-port-cancel)) q (357379 . 3)) ((c def c (c (? . 0) q exn:fail:syntax:missing-module?)) c (? . 91)) ((c def c (c (? . 0) q exn:break:hang-up?)) c (? . 122)) ((c def c (c (? . 0) q seconds->date)) q (460955 . 4)) ((c def c (c (? . 0) q read-line)) q (333145 . 5)) ((c def c (c (? . 0) q string-ci=?)) q (47691 . 4)) ((c def c (c (? . 16) q sandbox-override-collection-paths)) q (405631 . 4)) ((c def c (c (? . 0) q module-path-index-join)) q (377576 . 5)) ((c def c (c (? . 38) q make-instance)) q (416042 . 12)) ((c def c (c (? . 0) q char-ci<?)) q (69725 . 4)) ((c form c (c (? . 2) q for*/hasheq)) q (16653 . 2)) ((c def c (c (? . 0) q read-on-demand-source)) q (348055 . 5)) ((c def c (c (? . 0) q struct-type?)) q (164175 . 3)) ((c def c (c (? . 32) q vector-memq)) q (108593 . 4)) ((c def c (c (? . 0) q exact-integer?)) q (21193 . 3)) ((c form c (c (? . 0) q unquote-splicing)) q (18864 . 2)) ((c def c (c (? . 0) q logger-name)) q (457638 . 3)) ((c def c (c (? . 2) q make-exn:fail:contract)) c (? . 92)) ((c form c (c (? . 0) q set!)) q (14260 . 2)) ((c def c (c (? . 15) q fl<)) q (33262 . 4)) ((c def c (c (? . 2) q make-exn)) c (? . 93)) ((c def c (c (? . 0) q variable-reference->namespace)) q (368449 . 3)) ((c def c (c (? . 42) q list/c)) q (194777 . 3)) ((c def c (c (? . 43) q async-channel/c)) q (263286 . 3)) ((c def c (c (? . 0) q expand-once)) q (299358 . 4)) ((c def c (c (? . 16) q sandbox-security-guard)) q (405796 . 5)) ((c form c (c (? . 94) q contract-struct)) q (204306 . 2)) ((c def c (c (? . 0) q port-read-handler)) q (348243 . 10)) ((c def c (c (? . 51) q struct:import)) c (? . 70)) ((c def c (c (? . 0) q make-hasheq-placeholder)) q (103498 . 3)) ((c def c (c (? . 16) q call-with-trusted-sandbox-configuration)) q (403142 . 3)) ((c def c (c (? . 0) q read-square-bracket-as-paren)) q (346020 . 4)) ((c def c (c (? . 32) q vector-set*!)) q (106554 . 5)) ((c form c (c (? . 11) q define/augment)) q (170988 . 3)) ((c def c (c (? . 0) q make-channel)) q (261085 . 2)) ((c def c (c (? . 0) q zero?)) q (21730 . 3)) ((c form c (c (? . 23) q make-struct-type-property/generic)) q (162797 . 29)) ((c form c (c (? . 50) q match-let*-values)) q (236380 . 2)) ((c def c (c (? . 16) q sandbox-reader)) q (403341 . 4)) ((c def c (c (? . 58) q provide-pre-transformer?)) q (295867 . 3)) ((c def c (c (? . 7) q set?)) q (141098 . 3)) ((c def c (c (? . 0) q semaphore-peek-evt)) q (261921 . 3)) ((c def c (c (? . 0) q identifier-prune-lexical-context)) q (278438 . 5)) ((c def c (c (? . 1) q bytes-environment-variable-name?)) q (464549 . 3)) ((c def c (c (? . 0) q make-environment-variables)) q (464627 . 5)) ((c form c (c (? . 0) q #%variable-reference)) q (10831 . 4)) ((c def c (c (? . 8) q list-update)) q (96997 . 5)) ((c form c (c (? . 2) q #%plain-module-begin)) q (1880 . 2)) ((c def c (c (? . 60) q dynamic-place)) q (267074 . 9)) ((c def c (c (? . 17) q fxremainder)) q (37167 . 4)) ((c def c (c (? . 6) q make-handle-get-preference-locked)) q (438243 . 16)) ((c form c (c (? . 35) q control-at)) q (253363 . 2)) ((c def c (c (? . 74) q date->seconds)) q (463202 . 4)) ((c def c (c (? . 2) q in-mutable-hash-pairs)) q (122566 . 3)) ((c def c (c (? . 20) q blame-positive)) q (215732 . 3)) ((c form c (c (? . 11) q public*)) q (170113 . 2)) ((c def c (c (? . 0) q struct-accessor-procedure?)) q (164381 . 3)) ((c def c (c (? . 0) q free-transformer-identifier=?)) q (279910 . 4)) ((c def c (c (? . 46) q sqr)) q (31727 . 3)) ((c form c (c (? . 40) q =>)) q (12938 . 2)) ((c def c (c (? . 0) q weak-box-value)) q (469592 . 4)) ((c def c (c (? . 51) q import-source-mod-path-stx)) c (? . 100)) ((c form c (c (? . 11) q pubment)) q (169549 . 2)) ((c def c (c (? . 6) q pathlist-closure)) q (434868 . 8)) ((c def c (c (? . 8) q group-by)) q (102586 . 5)) ((c def c (c (? . 58) q make-provide-pre-transformer)) q (295519 . 5)) ((c def c (c (? . 5) q unsafe-set-box*!)) q (477293 . 4)) ((c def c (c (? . 7) q in-mutable-set)) q (144045 . 3)) ((c def c (c (? . 0) q current-thread-group)) q (398033 . 4)) ((c def c (c (? . 0) q boolean?)) q (20362 . 3)) ((c def c (c (? . 17) q fx<=)) q (38313 . 4)) ((c def c (c (? . 60) q place?)) q (266962 . 3)) ((c def c (c (? . 2) q make-exn:fail:filesystem)) c (? . 102)) ((c def c (c (? . 0) q path->complete-path)) q (422320 . 5)) ((c def c (c (? . 69) q string-suffix?)) q (51714 . 4)) ((c def c (c (? . 2) q procedure-reduce-keyword-arity-mask)) q (153870 . 10)) ((c def c (c (? . 0) q syntax-source)) q (274485 . 3)) ((q form ((lib "racket/block.rkt") block)) q (18983 . 2)) ((c def c (c (? . 0) q exn:fail:read:eof?)) c (? . 86)) ((c def c (c (? . 13) q dict-mutable?)) q (132843 . 3)) ((c def c (c (? . 2) q call-with-input-file)) q (308629 . 7)) ((c def c (c (? . 0) q hasheq)) q (111170 . 4)) ((c def c (c (? . 0) q regexp-max-lookbehind)) q (73230 . 3)) ((c def c (c (? . 2) q procedure-reduce-arity)) q (152634 . 5)) ((c def c (c (? . 20) q current-blame-format)) q (216866 . 4)) ((c form c (c (? . 60) q place*)) q (268898 . 9)) ((c def c (c (? . 0) q log-level-evt)) q (458926 . 3)) ((c form c (c (? . 23) q impersonate-generics)) q (162276 . 10)) ((c def c (c (? . 60) q prop:place-location)) q (268754 . 2)) ((c def c (c (? . 27) q collapsible-leaf/c-blame-list)) c (? . 87)) ((c def c (c (? . 7) q set-empty?)) q (145475 . 3)) ((c form c (c (? . 50) q match-letrec)) q (236446 . 2)) ((c def c (c (? . 1) q path-add-extension)) q (423753 . 5)) ((c def c (c (? . 0) q continuation-marks)) q (254256 . 5)) ((c def c (c (? . 11) q equal<%>)) q (180026 . 2)) ((c def c (c (? . 0) q read-byte)) q (333037 . 3)) ((c form c (c (? . 40) q let*-values)) q (11975 . 2)) ((c def c (c (? . 7) q make-custom-set-types)) q (150028 . 25)) ((c def c (c (? . 34) q trace-call)) q (498779 . 5)) ((c def c (c (? . 6) q other-execute-bit)) q (440268 . 2)) ((q def ((lib "racket/syntax-srcloc.rkt") syntax-srcloc)) q (279209 . 3)) ((c def c (c (? . 9) q stream->list)) q (130504 . 3)) ((c def c (c (? . 46) q positive-integer?)) q (32559 . 3)) ((c def c (c (? . 15) q flabs)) q (33133 . 3)) ((c form c (c (? . 31) q ...)) q (274265 . 2)) ((c def c (c (? . 0) q bytes)) q (61852 . 3)) ((c form c (c (? . 115) q provide/contract)) q (205598 . 2)) ((c def c (c (? . 0) q channel-put-evt)) q (261320 . 4)) ((c def c (c (? . 5) q unsafe-mutable-hash-iterate-first)) q (481526 . 3)) ((c def c (c (? . 1) q println)) q (349232 . 5)) ((c def c (c (? . 0) q read-bytes)) q (333732 . 4)) ((c form c (c (? . 37) q include)) q (300874 . 6)) ((c form c (c (? . 2) q struct/derived)) q (157988 . 5)) ((c def c (c (? . 0) q make-output-port)) q (315287 . 59)) ((c def c (c (? . 11) q object-or-false=?)) q (180727 . 4)) ((c def c (c (? . 28) q subclass?/c)) q (179954 . 3)) ((c def c (c (? . 8) q count)) q (101201 . 4)) ((c def c (c (? . 19) q sequence-fold)) q (128942 . 5)) ((c def c (c (? . 60) q place-dead-evt)) q (268103 . 3)) ((c form c (c (? . 104) q command-line)) q (467047 . 43)) ((c def c (c (? . 0) q current-plumber)) q (399929 . 4)) ((c def c (c (? . 9) q stream-length)) q (130561 . 3)) ((c def c (c (? . 74) q date-display-format)) q (462535 . 18)) ((c def c (c (? . 0) q make-ephemeron-hash)) q (112087 . 4)) ((c def c (c (? . 14) q pretty-display)) q (353213 . 5)) ((c def c (c (? . 0) q print)) q (348832 . 5)) ((c def c (c (? . 0) q path-for-some-system?)) q (419870 . 3)) ((c def c (c (? . 0) q date-hour)) c (? . 41)) ((c def c (c (? . 0) q date-year)) c (? . 41)) ((c def c (c (? . 0) q bytes->path)) q (419998 . 4)) ((c form c (c (? . 97) q lazy-require)) q (19413 . 5)) ((c form c (c (? . 2) q for*/foldr)) q (17281 . 4)) ((c def c (c (? . 0) q real->floating-point-bytes)) q (30988 . 12)) ((c def c (c (? . 0) q procedure?)) q (151139 . 3)) ((c form c (c (? . 11) q super-new)) q (172390 . 2)) ((c def c (c (? . 29) q remq*)) q (92000 . 4)) ((c def c (c (? . 0) q prop:exn:srclocs)) q (248203 . 2)) ((c def c (c (? . 5) q unsafe-bytes-copy!)) q (479210 . 11)) ((c def c (c (? . 38) q instance-name)) q (416493 . 3)) ((c def c (c (? . 0) q char-foldcase)) q (71301 . 3)) ((c form c (c (? . 11) q generic)) q (173853 . 2)) ((c def c (c (? . 11) q printable<%>)) q (180368 . 2)) ((c def c (c (? . 10) q string-len/c)) q (192662 . 3)) ((c def c (c (? . 83) q process*/ports)) q (455832 . 27)) ((c def c (c (? . 17) q fx-)) q (36958 . 4)) ((c def c (c (? . 12) q extflmax)) q (41395 . 4)) ((c def c (c (? . 0) q struct:exn:fail:contract:non-fixnum-result)) c (? . 82)) ((c def c (c (? . 46) q nan?)) q (32454 . 3)) ((c def c (c (? . 0) q thread-suspend-evt)) q (259022 . 3)) ((c form c (c (? . 2) q for-label)) q (7044 . 2)) ((c def c (c (? . 0) q semaphore-wait)) q (261696 . 3)) ((c def c (c (? . 2) q directory-list)) q (429801 . 4)) ((c def c (c (? . 0) q null?)) q (89964 . 3)) ((c def c (c (? . 0) q hash-iterate-next)) q (116251 . 5)) ((c def c (c (? . 0) q arity-at-least?)) c (? . 95)) ((c def c (c (? . 0) q subprocess-wait)) q (451559 . 3)) ((c def c (c (? . 0) q bytes-copy!)) q (62620 . 11)) ((c def c (c (? . 10) q >/c)) q (192094 . 3)) ((c def c (c (? . 10) q rename-contract)) q (229323 . 4)) ((c form c (c (? . 96) q quasisyntax/loc)) q (273205 . 14)) ((c def c (c (? . 1) q getenv)) q (465665 . 3)) ((c def c (c (? . 21) q port->bytes-lines)) q (318792 . 8)) ((c form c (c (? . 31) q ~?)) q (274285 . 2)) ((c def c (c (? . 2) q in-inclusive-range)) q (119363 . 5)) ((c form c (c (? . 2) q for*/fold/derived)) q (17554 . 4)) ((c def c (c (? . 0) q datum->syntax)) q (275353 . 20)) ((c def c (c (? . 0) q expand-syntax)) q (299233 . 4)) ((c def c (c (? . 0) q caaaar)) q (94521 . 3)) ((c def c (c (? . 0) q regexp-match-peek-positions-immediate)) q (80793 . 19)) ((c def c (c (? . 17) q fxvector-copy)) q (39363 . 5)) ((c def c (c (? . 12) q shared-extflvector)) q (44257 . 3)) ((c def c (c (? . 23) q raise-support-error)) q (161973 . 4)) ((c form c (c (? . 3) q unit/new-import-export)) q (187932 . 6)) ((c def c (c (? . 4) q get/build-val-first-projection)) q (229733 . 4)) ((c def c (c (? . 42) q first-or/c)) q (191739 . 3)) ((c def c (c (? . 0) q exn-message)) c (? . 93)) ((c def c (c (? . 0) q string-locale<?)) q (48870 . 4)) ((c def c (c (? . 69) q string-prefix?)) q (51621 . 4)) ((c def c (c (? . 0) q write-bytes)) q (342368 . 7)) ((c def c (c (? . 0) q integer-length)) q (26249 . 3)) ((c def c (c (? . 0) q current-force-delete-permissions)) q (429135 . 4)) ((c def c (c (? . 13) q in-dict)) q (136028 . 3)) ((c form c (c (? . 56) q nand)) q (20779 . 2)) ((c def c (c (? . 2) q in-mutable-hash-keys)) q (121988 . 3)) ((c def c (c (? . 59) q curry)) q (155845 . 6)) ((c def c (c (? . 0) q compile)) q (373458 . 3)) ((c form c (c (? . 34) q trace-define)) q (498352 . 3)) ((c def c (c (? . 0) q substring)) q (45976 . 5)) ((c def c (c (? . 15) q fl-)) q (32926 . 4)) ((c def c (c (? . 60) q place-channel-get)) q (268500 . 3)) ((c def c (c (? . 16) q get-uncovered-expressions)) q (410190 . 7)) ((c form c (c (? . 57) q generator)) q (132093 . 6)) ((c def c (c (? . 0) q custodian-box?)) q (397730 . 3)) ((c form c (c (? . 11) q define-member-name)) q (171661 . 2)) ((c def c (c (? . 38) q variable-reference->instance)) q (417656 . 6)) ((c def c (c (? . 0) q string->bytes/locale)) q (65031 . 6)) ((c form c (c (? . 13) q gen:dict)) q (133039 . 2)) ((c form c (c (? . 2) q require)) q (2095 . 56)) ((c def c (c (? . 0) q truncate)) q (23657 . 3)) ((c def c (c (? . 0) q sub1)) q (23085 . 3)) ((c form c (c (? . 2) q for/fold)) q (15833 . 6)) ((c def c (c (? . 0) q call-with-composable-continuation)) q (251227 . 6)) ((c def c (c (? . 20) q blame-add-missing-party)) q (216528 . 5)) ((c def c (c (? . 0) q continuation-mark-set->context)) q (256921 . 3)) ((c def c (c (? . 12) q extflonum-available?)) q (40463 . 2)) ((c def c (c (? . 2) q srcloc)) c (? . 65)) ((c def c (c (? . 19) q in-slice)) q (129629 . 4)) ((c def c (c (? . 5) q unsafe-cdr)) q (476227 . 3)) ((c form c (c (? . 3) q extends)) q (185611 . 2)) ((c def c (c (? . 5) q unsafe-extflasin)) q (491834 . 3)) ((c def c (c (? . 7) q list->weak-seteqv)) q (142799 . 4)) ((c def c (c (? . 16) q default-language-readers)) q (408777 . 3)) ((c def c (c (? . 0) q vector?)) q (104055 . 3)) ((c def c (c (? . 0) q read-bytes!)) q (334213 . 7)) ((c def c (c (? . 0) q open-input-string)) q (311895 . 4)) ((c def c (c (? . 0) q struct:exn:break)) c (? . 85)) ((c form c (c (? . 1) q define-syntax-rule)) q (274210 . 2)) ((c form c (c (? . 97) q lazy-require-syntax)) q (19537 . 5)) ((c def c (c (? . 5) q unsafe-extflmin)) q (491161 . 4)) ((c def c (c (? . 2) q sequence?)) q (119144 . 3)) ((c def c (c (? . 0) q port-commit-peeked)) q (341228 . 6)) ((c def c (c (? . 43) q async-channel-try-get)) q (263022 . 3)) ((c def c (c (? . 26) q syntax-local-value/record)) q (302817 . 4)) ((c def c (c (? . 5) q unsafe-fxvector-length)) q (479715 . 3)) ((c def c (c (? . 4) q contract-first-order-passes?)) q (227231 . 4)) ((c def c (c (? . 5) q unsafe-fl+)) q (472968 . 3)) ((c def c (c (? . 0) q use-compiled-file-paths)) q (372101 . 5)) ((c def c (c (? . 9) q in-stream)) q (130415 . 3)) ((c def c (c (? . 2) q make-exn:break:terminate)) c (? . 98)) ((c def c (c (? . 13) q dict-iterate-first)) q (133811 . 3)) ((c def c (c (? . 13) q dict-can-remove-keys?)) q (132902 . 3)) ((c form c (c (? . 31) q syntax/loc)) q (272388 . 14)) ((c form c (c (? . 31) q with-syntax)) q (271188 . 3)) ((c def c (c (? . 83) q system*/exit-code)) q (453647 . 15)) ((c def c (c (? . 0) q assert-unreachable)) q (257813 . 2)) ((c form c (c (? . 42) q recontract-out)) q (205565 . 2)) ((c def c (c (? . 106) q syntax-procedure-converted-arguments-property)) q (296641 . 8)) ((c def c (c (? . 16) q break-evaluator)) q (409055 . 3)) ((c form c (c (? . 42) q ->)) q (198247 . 12)) ((c def c (c (? . 0) q placeholder-set!)) q (103177 . 4)) ((c def c (c (? . 42) q the-unsupplied-arg)) q (203993 . 2)) ((c def c (c (? . 0) q make-derived-parameter)) q (265254 . 7)) ((c form c (c (? . 31) q _)) q (274276 . 2)) ((c def c (c (? . 0) q make-immutable-hasheq)) q (112743 . 4)) ((c def c (c (? . 0) q current-thread-initial-stack-size)) q (466695 . 4)) ((c form c (c (? . 99) q runtime-require)) q (430689 . 2)) ((c def c (c (? . 21) q convert-stream)) q (332552 . 9)) ((c def c (c (? . 8) q seventh)) q (96601 . 3)) ((c def c (c (? . 5) q unsafe-fx->extfl)) q (492339 . 3)) ((q def ((lib "racket/rerequire.rkt") dynamic-rerequire)) q (498104 . 5)) ((c def c (c (? . 43) q async-channel-put-evt)) q (263191 . 4)) ((c def c (c (? . 0) q thread-wait)) q (258834 . 3)) ((c def c (c (? . 0) q make-plumber)) q (399890 . 2)) ((c def c (c (? . 51) q import-source)) c (? . 100)) ((c form c (c (? . 50) q match-letrec-values)) q (236500 . 2)) ((c def c (c (? . 38) q linklet-export-variables)) q (415079 . 3)) ((c def c (c (? . 0) q struct-type-sealed?)) q (399106 . 3)) ((c form c (c (? . 24) q let/cc)) q (251769 . 2)) ((c def c (c (? . 15) q make-shared-flvector)) q (36778 . 4)) ((c def c (c (? . 10) q channel/c)) q (197109 . 3)) ((c def c (c (? . 27) q collapsible-count-property?)) c (? . 77)) ((c def c (c (? . 16) q sandbox-make-code-inspector)) q (408182 . 4)) ((c def c (c (? . 16) q make-module-evaluator)) c (? . 101)) ((c def c (c (? . 2) q in-input-port-chars)) q (120623 . 3)) ((c def c (c (? . 0) q bitwise-not)) q (25746 . 3)) ((c def c (c (? . 7) q set-implements/c)) q (144337 . 3)) ((c form c (c (? . 11) q inherit)) q (169918 . 2)) ((c def c (c (? . 9) q stream-fold)) q (131371 . 5)) ((c def c (c (? . 12) q extfl->inexact)) q (42771 . 3)) ((c def c (c (? . 0) q namespace-attach-module-declaration)) q (366721 . 7)) ((c def c (c (? . 0) q exn:fail:filesystem?)) c (? . 102)) ((c form c (c (? . 2) q lib)) q (5123 . 2)) ((c def c (c (? . 17) q fx<)) q (38159 . 4)) ((c form c (c (? . 121) q matching-identifiers-out)) q (10621 . 2)) ((c def c (c (? . 25) q udp-receive!-evt)) q (448069 . 9)) ((c def c (c (? . 0) q cadadr)) q (95021 . 3)) ((c def c (c (? . 0) q cdddr)) q (94439 . 3)) ((c form c (c (? . 3) q define-signature-form)) q (188566 . 4)) ((c def c (c (? . 0) q current-gc-milliseconds)) q (462110 . 2)) ((c def c (c (? . 0) q make-vector)) q (104108 . 4)) ((c def c (c (? . 12) q extflcos)) q (41798 . 3)) ((c def c (c (? . 40) q call/ec)) q (251594 . 3)) ((c def c (c (? . 0) q namespace-mapped-symbols)) q (365371 . 3)) ((c def c (c (? . 0) q list->bytes)) q (63293 . 3)) ((c def c (c (? . 4) q contract-val-first-projection)) q (228276 . 4)) ((c def c (c (? . 16) q sandbox-memory-limit)) q (407077 . 4)) ((c def c (c (? . 17) q fxmodulo)) q (37246 . 4)) ((c form c (c (? . 24) q log-info)) q (459213 . 3)) ((c def c (c (? . 0) q exn:fail:filesystem:missing-module-path)) c (? . 39)) ((q def ((lib "racket/exn.rkt") exn->string)) q (249093 . 3)) ((c def c (c (? . 0) q default-continuation-prompt-tag)) q (250703 . 2)) ((c def c (c (? . 0) q internal-definition-context-seal)) q (288344 . 3)) ((c def c (c (? . 0) q file-or-directory-modify-seconds)) q (427569 . 16)) ((c def c (c (? . 21) q reencode-input-port)) q (324388 . 16)) ((c def c (c (? . 0) q delete-directory)) q (429729 . 3)) ((c def c (c (? . 16) q exn:fail:sandbox-terminated?)) c (? . 131)) ((c def c (c (? . 0) q caaddr)) q (94821 . 3)) ((c form c (c (? . 3) q open)) q (185161 . 2)) ((c def c (c (? . 103) q unit-static-signatures)) q (190052 . 9)) ((c def c (c (? . 38) q linklet-body-reserved-symbol?)) q (415906 . 3)) ((c def c (c (? . 0) q regexp-match)) q (73351 . 17)) ((c def c (c (? . 27) q has-impersonator-prop:collapsible?)) q (232250 . 3)) ((c form c (c (? . 16) q with-limits)) q (410934 . 2)) ((c def c (c (? . 25) q udp-set-receive-buffer-size!)) q (446679 . 5)) ((c def c (c (? . 30) q some-system-path->string)) q (426020 . 3)) ((c def c (c (? . 1) q load/cd)) q (370493 . 3)) ((c def c (c (? . 0) q sha224-bytes)) q (363013 . 5)) ((c def c (c (? . 0) q hash-ref)) q (113434 . 7)) ((c def c (c (? . 0) q char-ci>=?)) q (70011 . 4)) ((c def c (c (? . 16) q set-eval-handler)) q (409437 . 4)) ((c def c (c (? . 2) q in-vector)) q (119701 . 6)) ((c def c (c (? . 7) q set-add!)) q (145226 . 4)) ((c def c (c (? . 104) q parse-command-line)) q (468734 . 15)) ((c def c (c (? . 21) q read-string-evt)) q (330650 . 4)) ((c def c (c (? . 0) q read-accept-infix-dot)) q (347194 . 4)) ((c def c (c (? . 0) q srcloc->string)) q (248773 . 3)) ((c def c (c (? . 2) q print-value-columns)) q (351054 . 5)) ((c def c (c (? . 0) q hash-equal?)) q (110675 . 3)) ((c def c (c (? . 137) q box-immutable/c)) q (194074 . 3)) ((c def c (c (? . 2) q impersonate-procedure*)) q (382620 . 11)) ((c def c (c (? . 8) q dropf)) q (98300 . 4)) ((c form c (c (? . 11) q send*)) q (173106 . 5)) ((c form c (c (? . 3) q define-unit/s)) q (188430 . 6)) ((c def c (c (? . 0) q use-collection-link-paths)) q (497357 . 4)) ((c def c (c (? . 0) q make-polar)) q (25176 . 4)) ((c def c (c (? . 13) q dict-set*)) q (134370 . 5)) ((c def c (c (? . 0) q struct:exn:fail:contract:continuation)) c (? . 105)) ((c def c (c (? . 2) q exn:fail:contract:variable)) c (? . 48)) ((c def c (c (? . 0) q port-next-location)) q (306512 . 6)) ((c form c (c (? . 11) q send-generic)) q (173899 . 3)) ((c def c (c (? . 60) q place-break)) q (268214 . 4)) ((c def c (c (? . 20) q raise-blame-error)) q (214697 . 14)) ((c def c (c (? . 2) q in-bytes-lines)) q (120885 . 5)) ((c def c (c (? . 47) q contract-random-generate-get-current-environment)) q (235035 . 3)) ((c def c (c (? . 0) q free-identifier=?)) q (279493 . 10)) ((c def c (c (? . 10) q evt/c)) q (197458 . 3)) ((c def c (c (? . 4) q prop:blame)) q (217296 . 2)) ((c def c (c (? . 4) q value-blame)) q (227933 . 3)) ((c def c (c (? . 0) q print-mpair-curly-braces)) q (349868 . 4)) ((c form c (c (? . 59) q thunk*)) q (155584 . 2)) ((c def c (c (? . 15) q flmax)) q (33650 . 4)) ((c def c (c (? . 0) q custom-print-quotable?)) q (358721 . 2)) ((c def c (c (? . 0) q cos)) q (24785 . 3)) ((c def c (c (? . 56) q boolean=?)) q (20647 . 4)) ((c def c (c (? . 0) q read-accept-lang)) q (347590 . 4)) ((c def c (c (? . 38) q correlated-property-symbol-keys)) q (419675 . 3)) ((c def c (c (? . 0) q hash-for-each)) q (115852 . 5)) ((q def ((lib "racket/symbol.rkt") symbol->immutable-string)) q (72020 . 3)) ((c def c (c (? . 0) q string-copy)) q (46155 . 3)) ((c form c (c (? . 99) q define-runtime-path)) q (430343 . 5)) ((c def c (c (? . 16) q put-input)) q (409738 . 6)) ((c def c (c (? . 11) q object-method-arity-includes?)) q (181717 . 7)) ((c def c (c (? . 0) q string-ci>=?)) q (48080 . 4)) ((c def c (c (? . 2) q stop-before)) q (126494 . 4)) ((c def c (c (? . 46) q pi.f)) q (31562 . 2)) ((c form c (c (? . 33) q serializable-struct)) q (360233 . 3)) ((c def c (c (? . 29) q assf)) q (93491 . 4)) ((c def c (c (? . 0) q print-struct)) q (350162 . 4)) ((c def c (c (? . 0) q quotient/remainder)) q (22858 . 4)) ((c def c (c (? . 0) q procedure-arity-mask)) q (152389 . 3)) ((c def c (c (? . 0) q resolved-module-path?)) q (374690 . 3)) ((c def c (c (? . 0) q string->path)) q (419937 . 3)) ((c def c (c (? . 5) q unsafe-char>?)) q (475858 . 4)) ((c def c (c (? . 16) q sandbox-output)) q (403861 . 14)) ((c form c (c (? . 2) q rename-out)) q (6460 . 2)) ((c def c (c (? . 0) q module-provide-protected?)) q (367971 . 5)) ((c def c (c (? . 60) q place-message-allowed?)) q (268686 . 3)) ((c def c (c (? . 29) q memf)) q (92904 . 4)) ((c def c (c (? . 9) q stream/c)) q (131978 . 3)) ((c form c (c (? . 40) q and)) q (12948 . 2)) ((c def c (c (? . 0) q continuation?)) q (252126 . 3)) ((c def c (c (? . 106) q syntax-procedure-alias-property)) q (296301 . 8)) ((c def c (c (? . 5) q unsafe-flsingle)) q (474158 . 3)) ((c def c (c (? . 2) q regexp-match-exact?)) q (78372 . 4)) ((c def c (c (? . 0) q hash-clear!)) q (115113 . 3)) ((c def c (c (? . 0) q read-bytes-line)) q (333358 . 5)) ((c def c (c (? . 10) q natural-number/c)) q (192620 . 2)) ((c form c (c (? . 7) q for/weak-seteqv)) q (143758 . 2)) ((c def c (c (? . 2) q exn:fail:read)) c (? . 107)) ((c def c (c (? . 0) q syntax-transforming-module-expression?)) q (291425 . 2)) ((c def c (c (? . 0) q peek-string!)) q (336119 . 12)) ((c def c (c (? . 0) q memq)) q (92800 . 4)) ((c def c (c (? . 5) q unsafe-weak-hash-iterate-key)) q (486069 . 4)) ((c def c (c (? . 0) q struct-info)) q (398728 . 3)) ((c def c (c (? . 0) q module->namespace)) q (367589 . 6)) ((c def c (c (? . 0) q date-second)) c (? . 41)) ((c def c (c (? . 2) q in-weak-hash)) q (123775 . 3)) ((c form c (c (? . 24) q log-error)) q (459065 . 3)) ((c def c (c (? . 0) q handle-evt)) q (260099 . 4)) ((c def c (c (? . 32) q vector-map)) q (106718 . 4)) ((c form c (c (? . 42) q ->i)) q (199281 . 54)) ((c def c (c (? . 0) q current-load-relative-directory)) q (371887 . 5)) ((c def c (c (? . 20) q blame?)) q (214645 . 3)) ((c def c (c (? . 0) q make-logger)) q (457213 . 10)) ((c def c (c (? . 0) q exit-handler)) q (257555 . 4)) ((c def c (c (? . 0) q hash-keys-subset?)) q (115754 . 4)) ((c def c (c (? . 2) q exn:fail:read:eof)) c (? . 86)) ((c def c (c (? . 27) q collapsible-leaf/c?)) c (? . 87)) ((c def c (c (? . 58) q export)) c (? . 76)) ((c form c (c (? . 3) q contracted)) q (185236 . 2)) ((c def c (c (? . 0) q procedure-struct-type?)) q (154485 . 3)) ((c def c (c (? . 0) q char>?)) q (69445 . 4)) ((c def c (c (? . 108) q new-∀/c)) q (204136 . 3)) ((c def c (c (? . 0) q srcloc-source)) c (? . 65)) ((c def c (c (? . 5) q unsafe-weak-hash-iterate-next)) q (485935 . 4)) ((c def c (c (? . 0) q quotient)) q (22699 . 4)) ((c def c (c (? . 0) q bytes-copy)) q (62559 . 3)) ((c def c (c (? . 59) q normalized-arity?)) q (156123 . 3)) ((c def c (c (? . 0) q exn:fail?)) c (? . 109)) ((c def c (c (? . 0) q void?)) q (156525 . 3)) ((c def c (c (? . 5) q unsafe-flfloor)) q (473970 . 3)) ((c def c (c (? . 30) q normalize-path)) q (425600 . 5)) ((c def c (c (? . 15) q flrandom)) q (35274 . 3)) ((c form c (c (? . 11) q augment*)) q (170336 . 2)) ((c def c (c (? . 0) q error-escape-handler)) q (242646 . 4)) ((c def c (c (? . 0) q close-output-port)) q (304829 . 3)) ((c form c (c (? . 0) q begin)) q (14073 . 3)) ((c form c (c (? . 12) q for/extflvector)) q (43919 . 2)) ((c def c (c (? . 17) q fxmax)) q (38547 . 4)) ((c def c (c (? . 14) q pretty-print-current-style-table)) q (354614 . 4)) ((c def c (c (? . 0) q bound-identifier=?)) q (279285 . 6)) ((c def c (c (? . 25) q udp-connect!)) q (442879 . 7)) ((c def c (c (? . 2) q chaperone-procedure)) q (388413 . 11)) ((c def c (c (? . 0) q regexp)) q (72340 . 6)) ((c def c (c (? . 0) q module->language-info)) q (380720 . 6)) ((c def c (c (? . 2) q exn:fail:network:errno)) c (? . 73)) ((c def c (c (? . 0) q make-continuation-mark-key)) q (256636 . 4)) ((c def c (c (? . 0) q struct:arity-at-least)) c (? . 95)) ((c def c (c (? . 0) q exn:fail:out-of-memory?)) c (? . 110)) ((c def c (c (? . 5) q unsafe-fl/)) q (473175 . 4)) ((c def c (c (? . 29) q filter)) q (91538 . 4)) ((c def c (c (? . 6) q other-read-bit)) q (440205 . 2)) ((c def c (c (? . 9) q prop:stream)) q (131934 . 2)) ((c def c (c (? . 5) q unsafe-ephemeron-hash-iterate-pair)) q (489391 . 5)) ((c def c (c (? . 0) q current-command-line-arguments)) q (466522 . 5)) ((c def c (c (? . 0) q date-minute)) c (? . 41)) ((c def c (c (? . 2) q make-base-empty-namespace)) q (363516 . 2)) ((c def c (c (? . 20) q blame-context)) q (215655 . 3)) ((c form c (c (? . 24) q with-handlers)) q (242501 . 3)) ((c def c (c (? . 0) q path->bytes)) q (420201 . 3)) ((c def c (c (? . 17) q fxvector)) q (38858 . 3)) ((c def c (c (? . 27) q collapsible-guard)) q (230581 . 5)) ((c def c (c (? . 0) q byte-regexp?)) q (72223 . 3)) ((c def c (c (? . 0) q equal?/recur)) q (19900 . 5)) ((c def c (c (? . 0) q char-ci=?)) q (69630 . 4)) ((c form c (c (? . 7) q for/weak-seteq)) q (143703 . 2)) ((c def c (c (? . 0) q bitwise-bit-set?)) q (25818 . 4)) ((c def c (c (? . 2) q exn:fail:syntax)) c (? . 80)) ((c def c (c (? . 5) q unsafe-extfl=)) q (490719 . 4)) ((c def c (c (? . 0) q string-locale=?)) q (48769 . 4)) ((c def c (c (? . 0) q expand-user-path)) q (422846 . 3)) ((c def c (c (? . 0) q custodian-require-memory)) q (397098 . 7)) ((c def c (c (? . 13) q keyword-apply/dict)) q (140551 . 11)) ((c def c (c (? . 0) q +)) q (22367 . 3)) ((c def c (c (? . 83) q system/exit-code)) q (453407 . 5)) ((c form c (c (? . 2) q relative-in)) q (4737 . 2)) ((c def c (c (? . 20) q exn:fail:contract:blame?)) c (? . 54)) ((c def c (c (? . 0) q exn:fail:contract:continuation?)) c (? . 105)) ((c form c (c (? . 139) q opt/c)) q (228872 . 5)) ((c form c (c (? . 96) q unsyntax)) q (272331 . 2)) ((c def c (c (? . 0) q abs)) q (23136 . 3)) ((c def c (c (? . 0) q continuation-mark-set->list*)) q (255001 . 10)) ((c def c (c (? . 21) q peeking-input-port)) q (323970 . 10)) ((c def c (c (? . 10) q syntax/c)) q (194955 . 3)) ((c def c (c (? . 0) q make-semaphore)) q (261531 . 3)) ((c def c (c (? . 49) q fsemaphore-wait)) q (266675 . 3)) ((c def c (c (? . 2) q regexp-replace-quote)) q (89370 . 5)) ((c def c (c (? . 38) q instance-set-variable-value!)) q (416983 . 9)) ((c def c (c (? . 21) q with-output-to-bytes)) q (319687 . 3)) ((c form c (c (? . 11) q augment-final)) q (169822 . 2)) ((c def c (c (? . 0) q syntax-local-lift-context)) q (289848 . 2)) ((c def c (c (? . 16) q call-in-sandbox-context)) q (410460 . 7)) ((c form c (c (? . 42) q ->d)) q (201330 . 34)) ((c def c (c (? . 9) q stream-filter)) q (131592 . 4)) ((c form c (c (? . 40) q cond)) q (12661 . 7)) ((c form c (c (? . 35) q %)) q (253051 . 4)) ((c def c (c (? . 0) q struct-type-authentic?)) q (399198 . 3)) ((c def c (c (? . 58) q make-provide-transformer)) q (295095 . 10)) ((c def c (c (? . 21) q make-input-port/read-to-peek)) q (320438 . 50)) ((c def c (c (? . 24) q break-parameterization?)) q (257432 . 3)) ((c def c (c (? . 79) q serializable?)) q (358839 . 3)) ((c def c (c (? . 51) q make-import-source)) c (? . 100)) ((c def c (c (? . 2) q exn:fail:out-of-memory)) c (? . 110)) ((c def c (c (? . 15) q flatan)) q (34266 . 3)) ((c form c (c (? . 11) q get-field)) q (173411 . 2)) ((c def c (c (? . 0) q parameter?)) q (265503 . 3)) ((c def c (c (? . 0) q namespace-symbol->identifier)) q (363999 . 3)) ((c def c (c (? . 0) q even?)) q (21893 . 3)) ((c def c (c (? . 0) q exn:break-continuation)) c (? . 85)) ((c def c (c (? . 0) q variable-reference->module-declaration-inspector)) q (369189 . 4)) ((c form c (c (? . 11) q member-name-key)) q (171703 . 2)) ((c form c (c (? . 3) q only)) q (185277 . 2)) ((c def c (c (? . 5) q unsafe-chaperone-vector)) q (494000 . 11)) ((c def c (c (? . 2) q make-exn:fail:contract:divide-by-zero)) c (? . 111)) ((c def c (c (? . 0) q immutable?)) q (20465 . 3)) ((c def c (c (? . 10) q any/c)) q (191602 . 2)) ((c def c (c (? . 22) q tcp-port?)) q (442244 . 3)) ((c def c (c (? . 0) q fprintf)) q (349400 . 5)) ((c def c (c (? . 8) q remove-duplicates)) q (100806 . 7)) ((c def c (c (? . 8) q split-at-right)) q (98677 . 4)) ((c def c (c (? . 0) q current-module-declare-source)) q (376273 . 5)) ((c def c (c (? . 0) q variable-reference->module-path-index)) q (368686 . 4)) ((c def c (c (? . 0) q custodian-memory-accounting-available?)) q (397033 . 2)) ((c def c (c (? . 0) q void)) q (156576 . 3)) ((c def c (c (? . 0) q syntax-local-get-shadower)) q (290875 . 5)) ((c form c (c (? . 11) q define/private)) q (171240 . 3)) ((c def c (c (? . 0) q syntax-property-preserved?)) q (298064 . 4)) ((c def c (c (? . 0) q char-ci>?)) q (69916 . 4)) ((c def c (c (? . 1) q path-list-string->path-list)) q (426431 . 6)) ((c def c (c (? . 7) q set-eq?)) q (141045 . 3)) ((c form c (c (? . 11) q this%)) q (169291 . 2)) ((c def c (c (? . 0) q custodian?)) q (396461 . 3)) ((c def c (c (? . 2) q in-immutable-hash)) q (122855 . 3)) ((c def c (c (? . 7) q chaperone-hash-set)) q (148601 . 21)) ((c def c (c (? . 7) q in-immutable-set)) q (143981 . 3)) ((c def c (c (? . 0) q syntax-local-module-defined-identifiers)) q (292565 . 3)) ((c def c (c (? . 21) q call-with-input-bytes)) q (319876 . 4)) ((c def c (c (? . 12) q extfl->exact)) q (42576 . 3)) ((q form ((lib "racket/unreachable.rkt") with-assert-unreachable)) q (257856 . 3)) ((c def c (c (? . 42) q non-empty-listof)) q (194202 . 3)) ((c def c (c (? . 15) q flasin)) q (34160 . 3)) ((c form c (c (? . 0) q define-syntaxes)) q (13537 . 2)) ((c def c (c (? . 0) q inexact->exact)) q (22110 . 3)) ((c def c (c (? . 24) q current-break-parameterization)) q (257169 . 2)) ((c def c (c (? . 0) q current-preserved-thread-cell-values)) q (264639 . 4)) ((c def c (c (? . 35) q splitter)) q (253988 . 5)) ((c def c (c (? . 6) q make-lock-file-name)) q (439785 . 6)) ((c def c (c (? . 0) q syntax-binding-set)) q (276429 . 2)) ((c def c (c (? . 21) q with-output-to-string)) q (319611 . 3)) ((c def c (c (? . 42) q cons/c)) q (194385 . 4)) ((c def c (c (? . 52) q chaperone-contract-property?)) q (226612 . 3)) ((c form c (c (? . 34) q trace-let)) q (498560 . 2)) ((c def c (c (? . 5) q unsafe-bytes-ref)) q (478986 . 4)) ((c def c (c (? . 13) q dict-clear!)) q (135791 . 3)) ((c def c (c (? . 8) q make-list)) q (96905 . 4)) ((c def c (c (? . 7) q set-symmetric-difference!)) q (146919 . 4)) ((c def c (c (? . 11) q exn:fail:object)) c (? . 112)) ((c def c (c (? . 8) q shuffle)) q (101871 . 3)) ((c def c (c (? . 2) q exn:fail:contract)) c (? . 92)) ((c def c (c (? . 84) q phase+space-shift+)) q (304322 . 4)) ((c def c (c (? . 0) q syntax-local-name)) q (290341 . 2)) ((c form c (c (? . 50) q match-define)) q (236568 . 2)) ((c def c (c (? . 29) q assoc)) q (93101 . 5)) ((c def c (c (? . 0) q thread-cell?)) q (264311 . 3)) ((c def c (c (? . 10) q parameter/c)) q (196145 . 7)) ((c def c (c (? . 0) q build-path/convention-type)) q (421554 . 9)) ((c def c (c (? . 5) q unsafe-fx=)) q (472376 . 4)) ((c def c (c (? . 16) q sandbox-make-logger)) q (408321 . 4)) ((c form c (c (? . 96) q unsyntax-splicing)) q (272355 . 2)) ((c def c (c (? . 0) q string->uninterned-symbol)) q (71684 . 3)) ((c def c (c (? . 0) q read-byte-or-special)) q (339388 . 8)) ((c def c (c (? . 50) q match-expander?)) q (236944 . 3)) ((c form c (c (? . 11) q absent)) q (176420 . 2)) ((c def c (c (? . 11) q member-name-key=?)) q (171856 . 4)) ((c def c (c (? . 0) q cddddr)) q (96021 . 3)) ((c def c (c (? . 0) q current-error-port)) q (305247 . 4)) ((c def c (c (? . 0) q subprocess-group-enabled)) q (452230 . 4)) ((c def c (c (? . 32) q vector-copy)) q (107692 . 5)) ((c def c (c (? . 5) q unsafe-fx-)) q (471140 . 4)) ((c form c (c (? . 11) q augment)) q (169748 . 2)) ((c def c (c (? . 0) q identifier-remove-from-definition-context)) q (288460 . 7)) ((c def c (c (? . 2) q regexp-replaces)) q (88884 . 8)) ((c def c (c (? . 0) q make-rectangular)) q (25096 . 4)) ((c def c (c (? . 0) q >=)) q (24262 . 4)) ((c form c (c (? . 9) q for*/stream)) q (131841 . 2)) ((c def c (c (? . 2) q exn:fail:syntax:unbound)) c (? . 18)) ((c form c (c (? . 2) q #%top-interaction)) q (18948 . 2)) ((c def c (c (? . 83) q process)) q (454327 . 9)) ((c def c (c (? . 0) q internal-definition-context?)) q (286506 . 3)) ((c def c (c (? . 113) q crypto-random-bytes)) q (27867 . 3)) ((c def c (c (? . 0) q call-with-semaphore/enable-break)) q (262396 . 9)) ((c def c (c (? . 114) q make-parameter-rename-transformer)) q (297233 . 3)) ((c def c (c (? . 4) q value-contract)) q (227793 . 3)) ((c def c (c (? . 15) q flimag-part)) q (35084 . 5)) ((c form c (c (? . 115) q define-module-boundary-contract)) q (207073 . 20)) ((c def c (c (? . 2) q in-hash)) q (121079 . 6)) ((c def c (c (? . 0) q bytes-convert-end)) q (67940 . 13)) ((c def c (c (? . 0) q print-unreadable)) q (349980 . 4)) ((c def c (c (? . 20) q blame-replace-negative)) q (216197 . 4)) ((c def c (c (? . 2) q sequence-generate*)) q (127964 . 5)) ((c def c (c (? . 0) q make-reader-graph)) q (102993 . 3)) ((c def c (c (? . 2) q namespace-anchor?)) q (363655 . 3)) ((c def c (c (? . 7) q mutable-set)) q (141516 . 4)) ((c def c (c (? . 12) q extfl<)) q (40984 . 4)) ((c def c (c (? . 25) q udp-send*)) q (444254 . 6)) ((c def c (c (? . 2) q hash-empty?)) q (116087 . 3)) ((c form c (c (? . 15) q for/flvector)) q (36380 . 2)) ((c def c (c (? . 4) q contract-custom-write-property-proc)) q (229073 . 7)) ((c def c (c (? . 43) q async-channel?)) q (262772 . 3)) ((c def c (c (? . 21) q relocate-output-port)) q (326492 . 13)) ((c def c (c (? . 5) q unsafe-flvector-length)) q (479984 . 3)) ((c def c (c (? . 5) q unsafe-flsin)) q (474220 . 3)) ((c def c (c (? . 0) q expand-syntax-to-top-form)) q (299781 . 4)) ((c def c (c (? . 0) q syntax-local-introduce)) q (291723 . 3)) ((c def c (c (? . 12) q pi.t)) q (42835 . 2)) ((c def c (c (? . 15) q flexp)) q (34371 . 3)) ((c form c (c (? . 2) q for*/or)) q (16849 . 2)) ((c def c (c (? . 16) q sandbox-init-hook)) q (403234 . 4)) ((c def c (c (? . 0) q hash-placeholder?)) q (103339 . 3)) ((c def c (c (? . 0) q make-sibling-inspector)) q (398319 . 3)) ((c def c (c (? . 0) q special-comment-value)) q (358313 . 3)) ((c def c (c (? . 16) q sandbox-error-output)) q (404319 . 14)) ((c def c (c (? . 0) q readtable?)) q (357487 . 3)) ((c form c (c (? . 11) q public-final)) q (169586 . 2)) ((c def c (c (? . 0) q environment-variables-ref)) q (464789 . 5)) ((c def c (c (? . 5) q unsafe-u16vector-ref)) q (480713 . 4)) ((c def c (c (? . 2) q in-values-sequence)) q (126347 . 3)) ((c form c (c (? . 0) q module)) q (1651 . 2)) ((c def c (c (? . 9) q stream-map)) q (130994 . 4)) ((c def c (c (? . 38) q datum->correlated)) q (418579 . 16)) ((c def c (c (? . 0) q read-accept-dot)) q (347100 . 4)) ((c form c (c (? . 2) q for*/hasheqv)) q (16719 . 2)) ((c def c (c (? . 0) q current-compiled-file-roots)) q (372290 . 4)) ((c def c (c (? . 51) q import-source?)) c (? . 100)) ((c def c (c (? . 5) q unsafe-ephemeron-hash-iterate-value)) q (488442 . 5)) ((c def c (c (? . 51) q prop:require-transformer)) q (293479 . 2)) ((c def c (c (? . 0) q eval-jit-enabled)) q (374486 . 4)) ((c def c (c (? . 58) q prop:provide-transformer)) q (295683 . 2)) ((c def c (c (? . 0) q srcloc-line)) c (? . 65)) ((c def c (c (? . 0) q call-with-continuation-prompt)) q (249982 . 10)) ((c def c (c (? . 0) q vector)) q (104218 . 3)) ((c form c (c (? . 2) q for/or)) q (15343 . 2)) ((c def c (c (? . 26) q syntax-local-eval)) q (303397 . 7)) ((c form c (c (? . 16) q with-deep-time-limit)) q (411109 . 2)) ((c def c (c (? . 56) q true)) q (20521 . 2)) ((c def c (c (? . 6) q group-write-bit)) q (440139 . 2)) ((c def c (c (? . 17) q fxvector-set!)) q (39232 . 5)) ((c def c (c (? . 16) q call-with-deep-time-limit)) q (410985 . 4)) ((c form c (c (? . 11) q super-make-object)) q (172293 . 2)) ((c def c (c (? . 2) q exn:fail:user)) c (? . 116)) ((c def c (c (? . 0) q string-normalize-nfd)) q (48459 . 3)) ((c form c (c (? . 60) q place)) q (268867 . 2)) ((c def c (c (? . 58) q export?)) c (? . 76)) ((c def c (c (? . 0) q regexp-match-peek-positions-immediate/end)) q (85668 . 22)) ((c def c (c (? . 5) q unsafe-extfl+)) q (490291 . 4)) ((c def c (c (? . 0) q impersonate-continuation-mark-key)) q (387792 . 13)) ((c def c (c (? . 0) q read-accept-graph)) q (346792 . 4)) ((c def c (c (? . 25) q udp-send)) q (443566 . 6)) ((c def c (c (? . 0) q current-inspector)) q (398621 . 4)) ((c def c (c (? . 2) q namespace-anchor->namespace)) q (363811 . 3)) ((c def c (c (? . 42) q and/c)) q (191819 . 3)) ((c def c (c (? . 19) q sequence-filter)) q (129171 . 4)) ((c def c (c (? . 117) q chaperone-struct-unsafe-undefined)) q (494790 . 3)) ((c def c (c (? . 0) q struct->vector)) q (164024 . 4)) ((c def c (c (? . 0) q read-bytes-avail!*)) q (334825 . 10)) ((c def c (c (? . 31) q syntax-pattern-variable?)) q (274305 . 3)) ((c form c (c (? . 11) q augride)) q (169785 . 2)) ((c def c (c (? . 0) q syntax-property-remove)) q (297968 . 4)) ((c def c (c (? . 22) q listen-port-number?)) q (442332 . 2)) ((c def c (c (? . 8) q range)) q (101403 . 7)) ((c def c (c (? . 53) q extract-struct-info)) q (165564 . 3)) ((c def c (c (? . 0) q prefab-key?)) q (164841 . 3)) ((c def c (c (? . 0) q floating-point-bytes->real)) q (30585 . 9)) ((c form c (c (? . 118) q hash/dc)) q (196845 . 7)) ((c def c (c (? . 21) q call-with-input-string)) q (319761 . 4)) ((c def c (c (? . 0) q <=)) q (24118 . 4)) ((c def c (c (? . 0) q string-locale-downcase)) q (49462 . 3)) ((c def c (c (? . 0) q port-writes-atomic?)) q (344576 . 3)) ((c form c (c (? . 55) q contract-first-order-try-less-hard)) q (229475 . 2)) ((c def c (c (? . 0) q floor)) q (23489 . 3)) ((c def c (c (? . 26) q internal-definition-context-apply)) q (303202 . 5)) ((c def c (c (? . 29) q compose)) q (151341 . 3)) ((c def c (c (? . 5) q unsafe-struct*-ref)) q (481139 . 4)) ((c def c (c (? . 0) q -)) q (22420 . 6)) ((c def c (c (? . 126) q hash-union)) q (117654 . 12)) ((c form c (c (? . 0) q #%require)) q (7127 . 40)) ((c def c (c (? . 0) q module-compiled-indirect-exports)) q (379453 . 4)) ((c def c (c (? . 4) q collapsible-contract-continuation-mark-key)) q (230118 . 3)) ((c def c (c (? . 10) q char-in)) q (192542 . 4)) ((c def c (c (? . 28) q instanceof/c)) q (177054 . 3)) ((c def c (c (? . 12) q extfl->floating-point-bytes)) q (44881 . 10)) ((c def c (c (? . 2) q prop:sequence)) q (127761 . 2)) ((c def c (c (? . 2) q make-exn:fail:filesystem:errno)) c (? . 119)) ((c def c (c (? . 8) q index-of)) q (97297 . 5)) ((c form c (c (? . 35) q set)) q (254174 . 2)) ((c def c (c (? . 2) q in-lines)) q (120697 . 5)) ((c def c (c (? . 69) q string-split)) q (50725 . 9)) ((c def c (c (? . 0) q struct:exn:fail:network:errno)) c (? . 73)) ((c def c (c (? . 5) q unsafe-vector*-ref)) q (477876 . 4)) ((c def c (c (? . 0) q read-accept-quasiquote)) q (347382 . 4)) ((c def c (c (? . 0) q asin)) q (24885 . 3)) ((c def c (c (? . 0) q module-path-index-resolve)) q (377018 . 7)) ((c def c (c (? . 0) q syntax-line)) q (274547 . 3)) ((c def c (c (? . 120) q vector-immutableof)) q (193305 . 3)) ((c def c (c (? . 5) q unsafe-mutable-hash-iterate-key+value)) q (482749 . 5)) ((c def c (c (? . 0) q number->string)) q (28547 . 4)) ((c def c (c (? . 0) q struct:exn:fail:filesystem:exists)) c (? . 125)) ((c def c (c (? . 0) q symbol?)) q (71363 . 3)) ((c def c (c (? . 0) q eq-hash-code)) q (20168 . 3)) ((c def c (c (? . 51) q require-transformer?)) q (293536 . 3)) ((c def c (c (? . 0) q regexp-match-peek-immediate)) q (80132 . 15)) ((c def c (c (? . 74) q julian/scalinger->string)) q (464230 . 3)) ((c def c (c (? . 9) q stream-take)) q (130831 . 4)) ((c form c (c (? . 2) q for*/first)) q (17041 . 2)) ((c def c (c (? . 0) q module-path-index-submodule)) q (377454 . 4)) ((c def c (c (? . 26) q current-syntax-context)) q (302267 . 4)) ((c def c (c (? . 13) q dict->list)) q (135969 . 3)) ((c def c (c (? . 2) q regexp-replace*)) q (88137 . 15)) ((c def c (c (? . 0) q make-syntax-introducer)) q (291796 . 4)) ((c def c (c (? . 0) q dump-memory-stats)) q (470723 . 3)) ((c form c (c (? . 61) q splicing-parameterize)) q (297598 . 2)) ((c def c (c (? . 0) q hash-iterate-key)) q (116395 . 4)) ((c def c (c (? . 2) q in-immutable-hash-keys)) q (123076 . 3)) ((c def c (c (? . 0) q symbol->string)) q (71554 . 3)) ((c def c (c (? . 24) q hash-has-key?)) q (114027 . 4)) ((c def c (c (? . 52) q make-contract)) q (207998 . 32)) ((c def c (c (? . 0) q integer-sqrt)) q (24385 . 3)) ((c form c (c (? . 121) q filtered-out)) q (10677 . 2)) ((c form c (c (? . 56) q implies)) q (20828 . 2)) ((c def c (c (? . 59) q curryr)) q (155983 . 6)) ((c def c (c (? . 6) q file->bytes-lines)) q (431801 . 8)) ((c def c (c (? . 13) q in-dict-pairs)) q (136220 . 3)) ((c form c (c (? . 42) q flat-rec-contract)) q (197553 . 2)) ((c def c (c (? . 49) q future?)) q (266172 . 3)) ((c form c (c (? . 10) q prompt-tag/c)) q (197173 . 8)) ((c def c (c (? . 0) q current-reader-guard)) q (347922 . 4)) ((c def c (c (? . 0) q thread-dead?)) q (258775 . 3)) ((c def c (c (? . 27) q collapsible-ho/c)) c (? . 81)) ((c def c (c (? . 21) q port->lines)) q (318448 . 8)) ((c def c (c (? . 8) q rest)) q (96298 . 3)) ((c def c (c (? . 5) q unsafe-flatan)) q (474517 . 3)) ((c form c (c (? . 28) q ->dm)) q (176605 . 6)) ((c def c (c (? . 89) q ~s)) q (54275 . 25)) ((c form c (c (? . 2) q for/hasheq)) q (15150 . 2)) ((c def c (c (? . 0) q custodian-limit-memory)) q (397356 . 7)) ((c form c (c (? . 11) q new)) q (172165 . 2)) ((c def c (c (? . 74) q date->julian/scalinger)) q (464150 . 3)) ((c def c (c (? . 2) q in-bytes)) q (120173 . 6)) ((c def c (c (? . 15) q flvector-set!)) q (35818 . 5)) ((c def c (c (? . 0) q sync/timeout/enable-break)) q (259784 . 4)) ((c form c (c (? . 35) q control)) q (253282 . 2)) ((c def c (c (? . 0) q round)) q (23406 . 3)) ((c def c (c (? . 22) q tcp-accept/enable-break)) q (441469 . 3)) ((c form c (c (? . 11) q inherit/inner)) q (169998 . 2)) ((c def c (c (? . 0) q exn:fail:unsupported?)) c (? . 71)) ((c def c (c (? . 0) q identifier-transformer-binding)) q (281073 . 15)) ((c def c (c (? . 5) q unsafe-impersonate-vector)) q (493573 . 11)) ((c def c (c (? . 0) q struct:exn:fail:filesystem:version)) c (? . 44)) ((c def c (c (? . 2) q namespace-anchor->empty-namespace)) q (363718 . 3)) ((c def c (c (? . 13) q dict-key-contract)) q (136337 . 3)) ((c def c (c (? . 11) q make-generic)) q (174021 . 4)) ((c def c (c (? . 0) q link-exists?)) q (427010 . 3)) ((c def c (c (? . 21) q with-input-from-bytes)) q (320089 . 4)) ((c def c (c (? . 0) q pseudo-random-generator->vector)) q (27327 . 4)) ((c form c (c (? . 2) q submod)) q (5303 . 4)) ((c def c (c (? . 2) q exn:break:hang-up)) c (? . 122)) ((c def c (c (? . 27) q collapsible-contract?)) q (230317 . 3)) ((c def c (c (? . 0) q struct:exn:fail:syntax:missing-module)) c (? . 91)) ((c form c (c (? . 3) q tag)) q (185525 . 3)) ((c def c (c (? . 0) q syntax-binding-set->syntax)) q (276485 . 5)) ((c def c (c (? . 60) q place-channel)) q (268330 . 2)) ((c def c (c (? . 12) q extflexp)) q (42167 . 3)) ((c def c (c (? . 15) q fltan)) q (34108 . 3)) ((c def c (c (? . 0) q thread?)) q (257967 . 3)) ((c def c (c (? . 32) q vector-memv)) q (108491 . 4)) ((c def c (c (? . 0) q regexp-match-peek-positions)) q (79143 . 19)) ((c def c (c (? . 0) q set-port-next-location!)) q (306693 . 9)) ((c def c (c (? . 7) q list->seteqv)) q (142197 . 3)) ((c def c (c (? . 0) q positive?)) q (21783 . 3)) ((c def c (c (? . 0) q copy-file)) q (428883 . 5)) ((c def c (c (? . 0) q string-locale-ci>?)) q (49281 . 4)) ((c form c (c (? . 11) q public-final*)) q (170182 . 2)) ((c def c (c (? . 0) q log-message)) q (457962 . 13)) ((c def c (c (? . 7) q set-copy)) q (145875 . 3)) ((c def c (c (? . 108) q new-∃/c)) q (204221 . 3)) ((c def c (c (? . 0) q unquoted-printing-string-value)) q (242149 . 3)) ((c def c (c (? . 5) q unsafe-vector*-length)) q (477775 . 3)) ((c def c (c (? . 0) q expand-to-top-form)) q (299631 . 4)) ((c def c (c (? . 16) q sandbox-make-environment-variables)) q (408599 . 5)) ((c def c (c (? . 0) q thread-receive-evt)) q (259362 . 2)) ((c form c (c (? . 99) q define-runtime-module-path)) q (430727 . 2)) ((c def c (c (? . 0) q print-graph)) q (350076 . 4)) ((c def c (c (? . 133) q engine-kill)) q (269500 . 3)) ((c def c (c (? . 52) q prop:chaperone-contract)) q (217079 . 2)) ((c def c (c (? . 0) q memory-order-release)) q (269610 . 2)) ((c def c (c (? . 7) q set-eqv?)) q (140991 . 3)) ((c def c (c (? . 0) q system-big-endian?)) q (31496 . 2)) ((c def c (c (? . 0) q semaphore?)) q (261475 . 3)) ((c def c (c (? . 22) q port-number?)) q (442299 . 2)) ((c def c (c (? . 0) q struct:exn:fail:contract:divide-by-zero)) c (? . 111)) ((c def c (c (? . 59) q arity-includes?)) q (156423 . 4)) ((c def c (c (? . 2) q arity-at-least)) c (? . 95)) ((c def c (c (? . 0) q poll-guard-evt)) q (260383 . 3)) ((c def c (c (? . 79) q deserialize)) q (359818 . 3)) ((c form c (c (? . 11) q interface*)) q (166333 . 7)) ((c def c (c (? . 27) q collapsible-property?)) c (? . 68)) ((c def c (c (? . 29) q foldr)) q (91425 . 5)) ((c def c (c (? . 0) q list-tail)) q (90683 . 4)) ((c form c (c (? . 40) q quasiquote)) q (18822 . 2)) ((c def c (c (? . 123) q gethostname)) q (469456 . 2)) ((c def c (c (? . 0) q call-in-nested-thread)) q (258138 . 4)) ((c def c (c (? . 27) q collapsible-ho/c-latest-ctc)) c (? . 81)) ((c def c (c (? . 5) q unsafe-extfl/)) q (490561 . 4)) ((c def c (c (? . 0) q impersonate-struct)) q (383003 . 17)) ((c def c (c (? . 7) q list->mutable-seteqv)) q (142484 . 4)) ((c form c (c (? . 2) q prefix-out)) q (6560 . 2)) ((c def c (c (? . 2) q syntax-recertify)) q (278748 . 9)) ((c def c (c (? . 8) q take)) q (97922 . 4)) ((c def c (c (? . 0) q current-directory)) q (429270 . 4)) ((c def c (c (? . 0) q input-port?)) q (304596 . 3)) ((c def c (c (? . 5) q unsafe-flabs)) q (473258 . 3)) ((c def c (c (? . 0) q make-parameter)) q (264891 . 5)) ((c def c (c (? . 69) q string-contains?)) q (51520 . 4)) ((c def c (c (? . 2) q prop:procedure)) q (154438 . 2)) ((c def c (c (? . 0) q continuation-mark-set-first)) q (255931 . 10)) ((c def c (c (? . 0) q current-environment-variables)) q (464396 . 4)) ((c def c (c (? . 5) q unsafe-weak-hash-iterate-key+value)) q (486833 . 5)) ((c def c (c (? . 0) q custom-write?)) q (358471 . 3)) ((c def c (c (? . 0) q semaphore-wait/enable-break)) q (261840 . 3)) ((c def c (c (? . 2) q exn:fail:filesystem)) c (? . 102)) ((c def c (c (? . 20) q struct:exn:fail:contract:blame)) c (? . 54)) ((c def c (c (? . 5) q unsafe-ephemeron-hash-iterate-first)) q (487677 . 3)) ((c def c (c (? . 0) q impersonator-property-accessor-procedure?)) q (395448 . 3)) ((c def c (c (? . 27) q merge)) q (230384 . 6)) ((c def c (c (? . 25) q udp-multicast-join-group!)) q (448863 . 7)) ((c def c (c (? . 0) q primitive-result-arity)) q (155366 . 3)) ((c def c (c (? . 0) q compile-enforce-module-constants)) q (373797 . 4)) ((c def c (c (? . 46) q sgn)) q (31777 . 3)) ((c def c (c (? . 0) q char-titlecase)) q (71238 . 3)) ((c form c (c (? . 0) q module*)) q (1695 . 3)) ((c form c (c (? . 9) q stream)) q (130360 . 2)) ((c def c (c (? . 0) q date-month)) c (? . 41)) ((c def c (c (? . 0) q variable-reference->module-base-phase)) q (369076 . 3)) ((c def c (c (? . 0) q syntax-local-transforming-module-provides?)) q (292496 . 2)) ((c form c (c (? . 11) q override*)) q (170222 . 2)) ((c def c (c (? . 0) q variable-reference-from-unsafe?)) q (369310 . 3)) ((c def c (c (? . 2) q in-weak-hash-pairs)) q (124430 . 3)) ((c def c (c (? . 0) q handle-evt?)) q (260748 . 3)) ((c form c (c (? . 31) q syntax)) q (271252 . 22)) ((c def c (c (? . 117) q prop:chaperone-unsafe-undefined)) q (494866 . 2)) ((c def c (c (? . 0) q bytes-convert)) q (67098 . 21)) ((c def c (c (? . 84) q phase+space+)) q (304209 . 4)) ((c def c (c (? . 0) q inspector-superior?)) q (398436 . 5)) ((c form c (c (? . 2) q provide)) q (5486 . 24)) ((c def c (c (? . 0) q random-seed)) q (26928 . 3)) ((c def c (c (? . 16) q set-eval-limits)) q (409236 . 5)) ((c def c (c (? . 30) q find-relative-path)) q (425006 . 12)) ((c form c (c (? . 49) q for*/async)) q (266404 . 2)) ((c def c (c (? . 0) q thread-try-receive)) q (259320 . 2)) ((c def c (c (? . 0) q flush-output)) q (305634 . 3)) ((c def c (c (? . 5) q unsafe-fllog)) q (474577 . 3)) ((c def c (c (? . 0) q file-truncate)) q (306233 . 4)) ((c def c (c (? . 0) q write-bytes-avail*)) q (343034 . 10)) ((c def c (c (? . 0) q make-custodian)) q (396517 . 4)) ((c def c (c (? . 6) q delete-directory/files)) q (434153 . 5)) ((c def c (c (? . 30) q shrink-path-wrt)) q (426243 . 4)) ((c form c (c (? . 4) q define/subexpression-pos-prop)) q (226891 . 6)) ((c form c (c (? . 11) q class/derived)) q (171320 . 5)) ((c def c (c (? . 0) q struct-type-make-predicate)) q (399531 . 3)) ((c def c (c (? . 84) q phase+space)) q (303903 . 4)) ((c form c (c (? . 24) q define-logger)) q (457817 . 7)) ((c def c (c (? . 0) q port-count-lines-enabled)) q (307063 . 4)) ((c form c (c (? . 124) q syntax-parameterize)) q (297038 . 2)) ((c def c (c (? . 0) q vector-length)) q (104402 . 3)) ((c form c (c (? . 11) q class)) q (169228 . 2)) ((c form c (c (? . 28) q ->m)) q (176454 . 2)) ((c form c (c (? . 143) q define-provide-syntax)) q (13893 . 3)) ((c def c (c (? . 14) q pretty-write)) q (353043 . 5)) ((c def c (c (? . 53) q struct-field-info-list)) q (166114 . 3)) ((c def c (c (? . 38) q correlated->datum)) q (418494 . 3)) ((c def c (c (? . 66) q promise/name?)) q (249505 . 3)) ((c form c (c (? . 50) q match*)) q (235291 . 6)) ((c def c (c (? . 0) q identifier-binding)) q (280362 . 18)) ((c def c (c (? . 2) q random)) q (26324 . 13)) ((c def c (c (? . 7) q set=?)) q (147031 . 4)) ((c def c (c (? . 5) q unsafe-bytes-set!)) q (479073 . 5)) ((c form c (c (? . 11) q augride*)) q (170371 . 2)) ((c form c (c (? . 26) q define/with-syntax)) q (302192 . 4)) ((c def c (c (? . 0) q syntax-local-lift-expression)) q (289624 . 3)) ((c def c (c (? . 15) q flreal-part)) q (34894 . 5)) ((c form c (c (? . 3) q define-unit/contract)) q (189596 . 15)) ((c def c (c (? . 25) q udp-send-to-evt)) q (447281 . 13)) ((c def c (c (? . 8) q permutations)) q (102247 . 3)) ((c def c (c (? . 5) q unsafe-make-srcloc)) q (489849 . 11)) ((c def c (c (? . 12) q extflasin)) q (41920 . 3)) ((c def c (c (? . 0) q make-struct-type)) q (158254 . 31)) ((c def c (c (? . 38) q instance-data)) q (416567 . 3)) ((c def c (c (? . 7) q set-equal?)) q (140935 . 3)) ((c def c (c (? . 0) q unbox)) q (110102 . 3)) ((c def c (c (? . 2) q exn:fail:filesystem:exists)) c (? . 125)) ((c def c (c (? . 0) q cddaar)) q (95721 . 3)) ((c def c (c (? . 0) q string-ref)) q (45722 . 4)) ((c def c (c (? . 25) q udp-multicast-leave-group!)) q (449125 . 7)) ((c form c (c (? . 61) q splicing-letrec-values)) q (297389 . 2)) ((c def c (c (? . 126) q hash-union!)) q (118141 . 11)) ((c def c (c (? . 2) q in-list)) q (119583 . 3)) ((c def c (c (? . 9) q stream-ormap)) q (131176 . 4)) ((c def c (c (? . 5) q unsafe-bytes-length)) q (478915 . 3)) ((c def c (c (? . 0) q thread-dead-evt)) q (258894 . 3)) ((c def c (c (? . 0) q number?)) q (20926 . 3)) ((c def c (c (? . 127) q with-logging-to-port)) q (460330 . 12)) ((c def c (c (? . 19) q empty-sequence)) q (128096 . 2)) ((c def c (c (? . 0) q syntax-local-submodules)) q (290737 . 2)) ((c def c (c (? . 13) q dict-ref!)) q (134522 . 5)) ((c def c (c (? . 0) q module-path-index-split)) q (377293 . 5)) ((c form c (c (? . 45) q trait-exclude-field)) q (175243 . 2)) ((c form c (c (? . 2) q only-meta-in)) q (4790 . 2)) ((c def c (c (? . 30) q filename-extension)) q (424888 . 3)) ((c def c (c (? . 17) q fx*)) q (37034 . 3)) ((c def c (c (? . 0) q string-locale-ci=?)) q (49073 . 4)) ((c def c (c (? . 0) q syntax-local-value/immediate)) q (289204 . 9)) ((c def c (c (? . 42) q integer-in)) q (192419 . 4)) ((c def c (c (? . 2) q make-exn:fail:user)) c (? . 116)) ((c def c (c (? . 5) q unsafe-flimag-part)) q (475255 . 5)) ((c def c (c (? . 16) q sandbox-gui-available)) q (405519 . 4)) ((c def c (c (? . 0) q expand)) q (299095 . 4)) ((c def c (c (? . 128) q syntax-local-require-introduce)) q (13812 . 3)) ((c def c (c (? . 53) q checked-struct-info?)) q (165395 . 3)) ((c def c (c (? . 0) q make-immutable-hasheqv)) q (112614 . 4)) ((c form c (c (? . 50) q define/match)) q (235536 . 18)) ((c def c (c (? . 0) q prop:custom-print-quotable)) q (358662 . 2)) ((c def c (c (? . 53) q prop:struct-auto-info)) q (165747 . 2)) ((c form c (c (? . 50) q match-lambda**)) q (236174 . 2)) ((c def c (c (? . 0) q memv)) q (92696 . 4)) ((c def c (c (? . 0) q impersonate-hash)) q (385376 . 22)) ((c def c (c (? . 0) q bitwise-bit-field)) q (25929 . 6)) ((c def c (c (? . 51) q import-local-id)) c (? . 70)) ((c def c (c (? . 2) q in-sequences)) q (126136 . 3)) ((c form c (c (? . 24) q log-fatal)) q (458993 . 3)) ((c def c (c (? . 14) q pretty-print-print-line)) q (355432 . 15)) ((c def c (c (? . 14) q pretty-print-exact-as-decimal)) q (354005 . 4)) ((c form c (c (? . 24) q log-warning)) q (459137 . 3)) ((c def c (c (? . 5) q unsafe-immutable-hash-iterate-first)) q (483701 . 3)) ((c form c (c (? . 11) q send)) q (172479 . 3)) ((c def c (c (? . 0) q exn:missing-module?)) q (248912 . 3)) ((c def c (c (? . 0) q internal-definition-context-introduce)) q (288025 . 7)) ((c def c (c (? . 0) q char-upcase)) q (71116 . 3)) ((c def c (c (? . 0) q struct:date)) c (? . 41)) ((c def c (c (? . 1) q path-replace-suffix)) q (423967 . 4)) ((c form c (c (? . 61) q splicing-letrec-syntaxes)) q (297505 . 2)) ((c def c (c (? . 0) q string-fill!)) q (46649 . 4)) ((c def c (c (? . 0) q make-custodian-box)) q (397630 . 4)) ((c def c (c (? . 6) q find-files)) q (434338 . 11)) ((c def c (c (? . 0) q make-inspector)) q (398210 . 3)) ((c def c (c (? . 27) q struct:collapsible-ho/c)) c (? . 81)) ((c def c (c (? . 0) q log-receiver?)) q (459355 . 3)) ((c form c (c (? . 0) q begin-for-syntax)) q (14147 . 2)) ((c def c (c (? . 13) q dict-clear)) q (135732 . 3)) ((c def c (c (? . 0) q struct-type-make-constructor)) q (399293 . 6)) ((c def c (c (? . 0) q write-byte)) q (341882 . 4)) ((c def c (c (? . 0) q byte-pregexp)) q (72827 . 6)) ((c def c (c (? . 0) q single-flonum-available?)) q (21679 . 2)) ((c def c (c (? . 84) q phase+space-shift?)) q (304145 . 3)) ((c def c (c (? . 0) q exn:break:terminate?)) c (? . 98)) ((c def c (c (? . 0) q exn:fail:filesystem:exists?)) c (? . 125)) ((c def c (c (? . 0) q error-print-width)) q (242910 . 4)) ((c def c (c (? . 27) q collapsible-ho/c?)) c (? . 81)) ((c def c (c (? . 46) q exact-ceiling)) q (32214 . 3)) ((c form c (c (? . 2) q for*/vector)) q (16509 . 2)) ((c def c (c (? . 2) q in-hash-pairs)) q (121550 . 6)) ((c def c (c (? . 5) q unsafe-fltan)) q (474338 . 3)) ((c def c (c (? . 0) q primitive-closure?)) q (155303 . 3)) ((c def c (c (? . 0) q file-or-directory-identity)) q (428654 . 5)) ((c def c (c (? . 9) q stream-add-between)) q (131692 . 4)) ((c def c (c (? . 11) q class-seal)) q (182500 . 15)) ((c def c (c (? . 0) q syntax-local-bind-syntaxes)) q (287343 . 12)) ((c def c (c (? . 0) q load/use-compiled)) q (371816 . 3)) ((c def c (c (? . 49) q touch)) q (266029 . 3)) ((c form c (c (? . 31) q ~@)) q (274295 . 2)) ((c def c (c (? . 0) q bytes-utf-8-ref)) q (66132 . 7)) ((c def c (c (? . 5) q unsafe-extflsin)) q (491630 . 3)) ((c def c (c (? . 0) q exn:fail:network?)) c (? . 75)) ((c def c (c (? . 11) q object?)) q (180435 . 3)) ((c def c (c (? . 0) q current-logger)) q (457718 . 4)) ((c form c (c (? . 3) q define-unit)) q (186187 . 7)) ((c def c (c (? . 8) q filter-map)) q (101108 . 4)) ((c form c (c (? . 129) q begin-encourage-inline)) q (19063 . 2)) ((c def c (c (? . 1) q guard-evt)) q (260210 . 3)) ((c def c (c (? . 0) q current-eval)) q (369411 . 4)) ((c def c (c (? . 14) q pretty-print-post-print-hook)) q (356593 . 5)) ((c def c (c (? . 0) q expt)) q (24527 . 4)) ((c def c (c (? . 0) q bytes-open-converter)) q (66870 . 5)) ((c def c (c (? . 0) q vector->list)) q (105390 . 3)) ((c def c (c (? . 0) q exn:fail:filesystem:errno-errno)) c (? . 119)) ((c def c (c (? . 0) q string->path-element)) q (420278 . 6)) ((c def c (c (? . 24) q hash-update!)) q (114115 . 11)) ((c def c (c (? . 0) q char?)) q (68778 . 3)) ((c def c (c (? . 15) q flvector-copy)) q (35949 . 5)) ((c def c (c (? . 0) q break-thread)) q (258525 . 4)) ((c def c (c (? . 0) q namespace-require/constant)) q (365931 . 5)) ((c def c (c (? . 5) q unsafe-mutable-hash-iterate-pair)) q (483261 . 4)) ((c def c (c (? . 2) q in-mlist)) q (119639 . 3)) ((c def c (c (? . 29) q build-list)) q (90375 . 4)) ((c def c (c (? . 0) q make-special-comment)) q (358177 . 3)) ((c def c (c (? . 0) q subprocess?)) q (451995 . 3)) ((c def c (c (? . 0) q srcloc-column)) c (? . 65)) ((c def c (c (? . 58) q struct:export)) c (? . 76)) ((c def c (c (? . 0) q >)) q (24190 . 4)) ((c def c (c (? . 51) q import-src-sym)) c (? . 70)) ((c form c (c (? . 2) q struct)) q (156654 . 33)) ((c def c (c (? . 5) q unsafe-car)) q (476174 . 3)) ((c def c (c (? . 2) q make-date)) c (? . 41)) ((c def c (c (? . 12) q extflsqrt)) q (42228 . 3)) ((c def c (c (? . 5) q unsafe-cons-list)) q (476548 . 4)) ((c def c (c (? . 16) q call-with-killing-threads)) c (? . 138)) ((c def c (c (? . 35) q call/comp)) q (252810 . 5)) ((c def c (c (? . 16) q sandbox-eval-handlers)) q (407589 . 7)) ((c form c (c (? . 35) q prompt0-at)) q (253703 . 2)) ((c def c (c (? . 9) q stream-append)) q (130929 . 3)) ((c def c (c (? . 4) q prop:contracted)) q (217186 . 2)) ((c def c (c (? . 0) q current-prompt-read)) q (372746 . 4)) ((c def c (c (? . 0) q make-ephemeron)) q (469760 . 4)) ((c def c (c (? . 49) q current-future)) q (266120 . 2)) ((c def c (c (? . 11) q class-unseal)) q (183052 . 5)) ((c def c (c (? . 117) q unsafe-undefined)) q (494464 . 2)) ((c def c (c (? . 5) q unsafe-fxabs)) q (471539 . 3)) ((c def c (c (? . 0) q syntax-tainted?)) q (298478 . 3)) ((c def c (c (? . 0) q length)) q (90510 . 3)) ((c def c (c (? . 0) q read-curly-brace-with-tag)) q (346374 . 4)) ((c def c (c (? . 15) q flround)) q (33728 . 3)) ((c def c (c (? . 5) q unsafe-list-ref)) q (476648 . 4)) ((c def c (c (? . 0) q make-hasheq)) q (111617 . 3)) ((c def c (c (? . 46) q pi)) q (31541 . 2)) ((c def c (c (? . 5) q unsafe-extflvector-length)) q (492471 . 3)) ((c def c (c (? . 8) q flatten)) q (100323 . 3)) ((c form c (c (? . 23) q generic-instance/c)) q (162178 . 4)) ((c def c (c (? . 0) q load-on-demand-enabled)) q (374582 . 4)) ((c def c (c (? . 13) q in-dict-values)) q (136153 . 3)) ((c def c (c (? . 47) q contract-proc)) q (233895 . 6)) ((c def c (c (? . 5) q unsafe-fxmodulo)) q (471456 . 4)) ((c form c (c (? . 40) q or)) q (12972 . 2)) ((c def c (c (? . 0) q current-write-relative-directory)) q (351250 . 11)) ((c def c (c (? . 27) q collapsible-leaf/c-contract-list)) c (? . 87)) ((c def c (c (? . 8) q third)) q (96400 . 3)) ((c def c (c (? . 4) q has-blame?)) q (228005 . 3)) ((c def c (c (? . 5) q unsafe-extflsqrt)) q (492177 . 3)) ((c def c (c (? . 0) q char<=?)) q (69352 . 4)) ((c def c (c (? . 0) q string-locale-upcase)) q (49385 . 3)) ((c def c (c (? . 0) q peek-byte-or-special)) q (340483 . 12)) ((c def c (c (? . 0) q compile-target-machine?)) q (374411 . 3)) ((c def c (c (? . 8) q fourth)) q (96450 . 3)) ((c def c (c (? . 6) q group-execute-bit)) q (440171 . 2)) ((c def c (c (? . 1) q reroot-path)) q (424289 . 4)) ((c def c (c (? . 7) q set-intersect!)) q (146494 . 4)) ((c def c (c (? . 27) q collapsible-wrapper-property-checking-wrapper)) c (? . 88)) ((c def c (c (? . 30) q simple-form-path)) q (425948 . 3)) ((c def c (c (? . 0) q char-downcase)) q (71176 . 3)) ((c def c (c (? . 2) q in-mutable-hash-values)) q (122275 . 3)) ((c def c (c (? . 0) q chaperone-struct)) q (389148 . 18)) ((c def c (c (? . 2) q syntax-deserialize)) q (300541 . 7)) ((c def c (c (? . 0) q date*-time-zone-name)) c (? . 36)) ((c form c (c (? . 61) q splicing-let-syntax)) q (297419 . 2)) ((c form c (c (? . 17) q for/fxvector)) q (39794 . 2)) ((c def c (c (? . 35) q call/prompt)) q (252462 . 7)) ((c def c (c (? . 5) q unsafe-flasin)) q (474397 . 3)) ((c def c (c (? . 25) q udp-multicast-set-loopback!)) q (449651 . 5)) ((c def c (c (? . 17) q fx>=)) q (38391 . 4)) ((c def c (c (? . 0) q will-try-execute)) q (470383 . 4)) ((c def c (c (? . 2) q in-range)) q (119199 . 7)) ((q def ((lib "racket/keyword.rkt") keyword->immutable-string)) q (89815 . 3)) ((c def c (c (? . 0) q exact-positive-integer?)) q (21325 . 3)) ((c def c (c (? . 30) q path-element?)) q (425759 . 3)) ((c def c (c (? . 0) q make-directory)) q (429659 . 3)) ((c def c (c (? . 0) q sin)) q (24735 . 3)) ((c def c (c (? . 6) q file->list)) q (431241 . 5)) ((c def c (c (? . 0) q make-ephemeron-hasheq)) q (112354 . 4)) ((c def c (c (? . 0) q syntax-shift-phase-level)) q (278207 . 4)) ((c def c (c (? . 0) q struct-type-info)) q (398811 . 11)) ((c form c (c (? . 17) q for*/fxvector)) q (39860 . 9)) ((c def c (c (? . 0) q syntax-local-module-exports)) q (290541 . 5)) ((c def c (c (? . 11) q subclass?)) q (181260 . 4)) ((c def c (c (? . 5) q unsafe-string-ref)) q (478523 . 5)) ((c def c (c (? . 5) q unsafe-fxremainder)) q (471370 . 4)) ((c def c (c (? . 0) q eval-syntax)) q (369665 . 4)) ((c def c (c (? . 142) q bytes-append*)) q (68580 . 4)) ((c def c (c (? . 19) q sequence-andmap)) q (128634 . 4)) ((c form c (c (? . 3) q define-values/invoke-unit)) q (185715 . 4)) ((c def c (c (? . 0) q mpair?)) q (103695 . 3)) ((c def c (c (? . 0) q semaphore-try-wait?)) q (261764 . 3)) ((c def c (c (? . 49) q fsemaphore-count)) q (266827 . 3)) ((c def c (c (? . 11) q is-a?)) q (181163 . 4)) ((c def c (c (? . 135) q s-exp->fasl)) q (361828 . 14)) ((c def c (c (? . 0) q regexp-match-positions/end)) q (83805 . 16)) ((c def c (c (? . 17) q fxior)) q (37431 . 3)) ((c form c (c (? . 3) q define-unit-from-context)) q (187877 . 2)) ((c def c (c (? . 120) q vectorof)) q (192937 . 9)) ((c def c (c (? . 0) q eof-object?)) q (305577 . 3)) ((c form c (c (? . 11) q set-field!)) q (173549 . 2)) ((c def c (c (? . 27) q get-impersonator-prop:collapsible)) q (232330 . 3)) ((c def c (c (? . 24) q call/cc)) q (251039 . 5)) ((c def c (c (? . 0) q list->vector)) q (105451 . 3)) ((c def c (c (? . 0) q hash-count)) q (116007 . 3)) ((c form c (c (? . 2) q for*/list)) q (16352 . 2)) ((c form c (c (? . 11) q send/keyword-apply)) q (172645 . 4)) ((c def c (c (? . 0) q plumber?)) q (399836 . 3)) ((c def c (c (? . 2) q gen:equal+hash)) q (20283 . 2)) ((c def c (c (? . 0) q find-system-path)) q (426364 . 3)) ((c def c (c (? . 2) q hash-set*!)) q (113000 . 5)) ((c def c (c (? . 0) q cdaadr)) q (95421 . 3)) ((c def c (c (? . 22) q tcp-close)) q (441662 . 3)) ((c def c (c (? . 0) q car)) q (90081 . 3)) ((c def c (c (? . 0) q module-declared?)) q (380541 . 5)) ((c form c (c (? . 0) q case-lambda)) q (11539 . 6)) ((c def c (c (? . 59) q negate)) q (155612 . 3)) ((c form c (c (? . 11) q inner)) q (171522 . 3)) ((c def c (c (? . 83) q process*)) q (454703 . 15)) ((c def c (c (? . 8) q fifth)) q (96501 . 3)) ((c def c (c (? . 0) q prop:object-name)) q (399670 . 2)) ((c def c (c (? . 16) q sandbox-coverage-enabled)) q (404819 . 4)) ((c def c (c (? . 8) q append-map)) q (101679 . 4)) ((c def c (c (? . 11) q dynamic-set-field!)) q (173589 . 5)) ((c def c (c (? . 5) q unsafe-set-immutable-cdr!)) q (476984 . 4)) ((c def c (c (? . 113) q random-ref)) q (27948 . 5)) ((c def c (c (? . 0) q vector-immutable)) q (104274 . 4)) ((c form c (c (? . 11) q send+)) q (173223 . 5)) ((c def c (c (? . 2) q in-hash-values)) q (121387 . 6)) ((c def c (c (? . 0) q struct-mutator-procedure?)) q (164453 . 3)) ((c def c (c (? . 0) q thread-suspend)) q (258268 . 3)) ((c def c (c (? . 0) q peek-char)) q (339700 . 4)) ((c def c (c (? . 0) q raise-user-error)) q (238046 . 10)) ((c def c (c (? . 69) q string-append*)) q (49541 . 4)) ((c def c (c (? . 21) q peek-string-evt)) c (? . 130)) ((c form c (c (? . 0) q #%provide)) q (8988 . 31)) ((c def c (c (? . 0) q cadddr)) q (95221 . 3)) ((c form c (c (? . 23) q chaperone-generics)) q (162576 . 4)) ((c def c (c (? . 0) q read-char)) q (332929 . 3)) ((c def c (c (? . 0) q struct:exn:fail:contract)) c (? . 92)) ((c form c (c (? . 24) q parameterize*)) q (265179 . 3)) ((c def c (c (? . 117) q check-not-unsafe-undefined/assign)) q (494640 . 5)) ((c form c (c (? . 3) q define-compound-unit/infer)) q (187198 . 5)) ((c def c (c (? . 0) q make-security-guard)) q (395664 . 16)) ((c def c (c (? . 0) q subbytes)) q (62382 . 5)) ((c form c (c (? . 35) q shift0-at)) q (253854 . 2)) ((c def c (c (? . 9) q stream-ref)) q (130640 . 4)) ((c def c (c (? . 12) q extflvector-length)) q (43119 . 3)) ((c def c (c (? . 8) q first)) q (96246 . 3)) ((c def c (c (? . 2) q in-immutable-hash-values)) q (123307 . 3)) ((c def c (c (? . 12) q extfl+)) q (40510 . 4)) ((c def c (c (? . 19) q sequence-tail)) q (128372 . 4)) ((c form c (c (? . 11) q inherit-field)) q (169435 . 2)) ((c def c (c (? . 5) q unsafe-fx<=)) q (472628 . 4)) ((c def c (c (? . 16) q sandbox-eval-limits)) q (407214 . 8)) ((c def c (c (? . 32) q vector-count)) q (108069 . 4)) ((c def c (c (? . 0) q current-seconds)) q (460793 . 2)) ((c def c (c (? . 17) q fx-/wraparound)) q (37831 . 4)) ((c def c (c (? . 0) q prop:set!-transformer)) q (283098 . 2)) ((c def c (c (? . 21) q read-line-evt)) q (330876 . 5)) ((c def c (c (? . 58) q export-protect?)) c (? . 76)) ((c def c (c (? . 5) q unsafe-string->immutable-string!)) q (478810 . 4)) ((c def c (c (? . 0) q break-enabled)) q (257025 . 4)) ((c def c (c (? . 0) q cddr)) q (93801 . 3)) ((c def c (c (? . 46) q negative-integer?)) q (32622 . 3)) ((c def c (c (? . 7) q set->list)) q (147312 . 3)) ((c def c (c (? . 12) q extfl/)) q (40759 . 4)) ((c def c (c (? . 5) q unsafe-mutable-hash-iterate-key)) q (481824 . 4)) ((c def c (c (? . 15) q fl<=)) q (33416 . 4)) ((c def c (c (? . 51) q import-mode)) c (? . 70)) ((c def c (c (? . 8) q split-at)) q (98112 . 4)) ((c form c (c (? . 3) q prefix)) q (185386 . 2)) ((c def c (c (? . 2) q member)) q (92522 . 5)) ((c def c (c (? . 0) q compile-syntax)) q (373549 . 3)) ((c def c (c (? . 0) q syntax-local-phase-level)) q (290484 . 2)) ((c def c (c (? . 0) q primitive?)) q (155247 . 3)) ((c def c (c (? . 5) q unsafe-flmax)) q (473824 . 4)) ((c def c (c (? . 7) q set-mutable?)) q (141148 . 3)) ((c def c (c (? . 8) q remf)) q (102830 . 4)) ((c def c (c (? . 0) q internal-definition-context-binding-identifiers)) q (287877 . 4)) ((c def c (c (? . 4) q has-contract?)) q (227874 . 3)) ((c def c (c (? . 0) q eof)) q (305551 . 2)) ((c def c (c (? . 12) q in-extflvector)) q (43673 . 6)) ((c def c (c (? . 0) q struct:exn:fail:read:non-char)) c (? . 67)) ((c def c (c (? . 0) q bytes<?)) q (63627 . 4)) ((c def c (c (? . 5) q unsafe-vector*-set!)) q (477993 . 5)) ((c def c (c (? . 0) q chaperone-box)) q (391078 . 12)) ((c def c (c (? . 2) q chaperone-procedure*)) q (388778 . 11)) ((c def c (c (? . 74) q current-date)) q (462399 . 2)) ((c def c (c (? . 4) q contract-equivalent?)) q (227134 . 4)) ((c def c (c (? . 0) q impersonate-box)) q (384895 . 12)) ((c def c (c (? . 0) q syntax-binding-set?)) q (276364 . 3)) ((c def c (c (? . 0) q continuation-mark-key?)) q (256785 . 3)) ((c def c (c (? . 0) q peek-byte)) q (339880 . 4)) ((c form c (c (? . 7) q for*/seteqv)) q (143249 . 2)) ((c def c (c (? . 66) q promise?)) q (249167 . 3)) ((c def c (c (? . 0) q uncaught-exception-handler)) q (242362 . 4)) ((c def c (c (? . 0) q list)) q (90245 . 3)) ((c form c (c (? . 10) q any)) q (197688 . 2)) ((c def c (c (? . 34) q current-prefix-in)) q (499902 . 4)) ((c def c (c (? . 51) q import-source-mode)) c (? . 100)) ((c def c (c (? . 0) q syntax-local-lift-module-end-declaration)) q (289970 . 3)) ((c form c (c (? . 40) q let)) q (11714 . 3)) ((c def c (c (? . 29) q build-vector)) q (106352 . 4)) ((c def c (c (? . 0) q cdddar)) q (95921 . 3)) ((c def c (c (? . 0) q exn:fail:syntax:missing-module-path)) c (? . 91)) ((c def c (c (? . 0) q parameterization?)) q (265903 . 3)) ((c def c (c (? . 0) q namespace-undefine-variable!)) q (365179 . 5)) ((c def c (c (? . 89) q ~.s)) q (60450 . 25)) ((c form c (c (? . 35) q prompt0)) q (253580 . 2)) ((c form c (c (? . 11) q override-final*)) q (170294 . 2)) ((c def c (c (? . 49) q future)) q (265966 . 3)) ((c def c (c (? . 0) q port-file-identity)) q (311606 . 3)) ((c def c (c (? . 8) q splitf-at)) q (98382 . 4)) ((c form c (c (? . 40) q unless)) q (14221 . 2)) ((c def c (c (? . 2) q for-clause-syntax-protect)) q (18520 . 3)) ((c def c (c (? . 16) q exn:fail:sandbox-terminated-reason)) c (? . 131)) ((c def c (c (? . 0) q struct:exn:break:hang-up)) c (? . 122)) ((c def c (c (? . 0) q syntax-track-origin)) q (298270 . 7)) ((c def c (c (? . 5) q unsafe-unbox*)) q (477205 . 3)) ((c def c (c (? . 8) q sixth)) q (96551 . 3)) ((c def c (c (? . 43) q async-channel-put)) q (263099 . 4)) ((c def c (c (? . 5) q unsafe-weak-hash-iterate-value)) q (486447 . 4)) ((c def c (c (? . 11) q struct:exn:fail:object)) c (? . 112)) ((c form c (c (? . 40) q let/ec)) q (251800 . 2)) ((c def c (c (? . 0) q port-writes-special?)) q (344652 . 3)) ((c def c (c (? . 13) q dict-count)) q (135594 . 3)) ((c form c (c (? . 42) q flat-murec-contract)) q (197609 . 2)) ((c def c (c (? . 16) q call-with-limits)) q (410753 . 5)) ((c def c (c (? . 5) q unsafe-fxrshift)) q (471932 . 4)) ((c def c (c (? . 25) q udp-multicast-loopback?)) q (449812 . 3)) ((c def c (c (? . 0) q impersonator?)) q (381820 . 3)) ((q def ((lib "racket/undefined.rkt") undefined)) q (156628 . 2)) ((c def c (c (? . 0) q read-case-sensitive)) q (345918 . 4)) ((c def c (c (? . 59) q identity)) q (155453 . 3)) ((c def c (c (? . 0) q regexp-match-peek)) q (78542 . 15)) ((c form c (c (? . 50) q match)) q (235132 . 6)) ((c def c (c (? . 19) q sequence-ref)) q (128275 . 4)) ((c form c (c (? . 2) q struct-field-index)) q (157788 . 2)) ((c def c (c (? . 9) q stream-empty?)) q (129792 . 3)) ((c def c (c (? . 25) q udp-multicast-interface)) q (449390 . 3)) ((c def c (c (? . 0) q cdadr)) q (94275 . 3)) ((c def c (c (? . 38) q linklet-import-variables)) q (414975 . 3)) ((c def c (c (? . 0) q banner)) q (466469 . 2)) ((c form c (c (? . 60) q place/context)) q (269090 . 2)) ((c def c (c (? . 2) q hash->list)) q (115668 . 3)) ((c form c (c (? . 7) q for*/mutable-seteqv)) q (143590 . 2)) ((c def c (c (? . 14) q pretty-print-show-inexactness)) q (354275 . 4)) ((c def c (c (? . 46) q exact-floor)) q (32147 . 3)) ((c form c (c (? . 2) q for-syntax)) q (6964 . 2)) ((c def c (c (? . 12) q make-shared-extflvector)) q (44335 . 4)) ((c def c (c (? . 2) q in-naturals)) q (119490 . 3)) ((c form c (c (? . 7) q for*/weak-seteq)) q (143868 . 2)) ((c def c (c (? . 38) q linklet-directory?)) q (415173 . 3)) ((c def c (c (? . 0) q struct-constructor-procedure?)) q (164233 . 3)) ((c def c (c (? . 2) q open-input-output-file)) q (308065 . 12)) ((c def c (c (? . 0) q peek-bytes-avail!*)) q (337740 . 14)) ((c def c (c (? . 64) q ormap)) q (91135 . 4)) ((c def c (c (? . 0) q exp)) q (24599 . 3)) ((c def c (c (? . 0) q write)) q (348602 . 4)) ((c def c (c (? . 8) q empty?)) q (96194 . 3)) ((c def c (c (? . 0) q raise-type-error)) q (240091 . 10)) ((c def c (c (? . 5) q unsafe-extflexp)) q (492109 . 3)) ((c def c (c (? . 0) q vector->immutable-vector)) q (105512 . 3)) ((c def c (c (? . 0) q open-output-string)) q (312139 . 3)) ((c def c (c (? . 0) q liberal-define-context?)) q (293052 . 3)) ((c def c (c (? . 11) q object=?)) q (180650 . 4)) ((c def c (c (? . 0) q semaphore-peek-evt?)) q (262007 . 3)) ((c def c (c (? . 84) q phase+space?)) q (303845 . 3)) ((c def c (c (? . 2) q make-srcloc)) c (? . 65)) ((c def c (c (? . 0) q char-graphic?)) q (70579 . 3)) ((c def c (c (? . 2) q make-arity-at-least)) c (? . 95)) ((c def c (c (? . 0) q open-output-bytes)) q (312029 . 3)) ((c def c (c (? . 13) q dict-implements/c)) q (132763 . 3)) ((c def c (c (? . 69) q string-trim)) q (51061 . 11)) ((c def c (c (? . 16) q gui?)) q (410729 . 2)) ((c def c (c (? . 13) q dict-copy)) q (135674 . 3)) ((c def c (c (? . 5) q unsafe-extfl>)) q (490895 . 4)) ((c def c (c (? . 7) q weak-seteqv)) q (141917 . 3)) ((c form c (c (? . 15) q for*/flvector)) q (36446 . 9)) ((c def c (c (? . 0) q current-inexact-milliseconds)) q (460841 . 2)) ((c def c (c (? . 5) q unsafe-make-flrectangular)) q (474836 . 7)) ((c def c (c (? . 132) q dynamic-enter!)) q (497752 . 7)) ((c def c (c (? . 84) q phase+space-space)) q (304073 . 3)) ((c def c (c (? . 2) q syntax-local-certifier)) q (291168 . 5)) ((c def c (c (? . 5) q unsafe-extfl->fx)) q (492405 . 3)) ((c def c (c (? . 0) q rename-transformer-target)) q (283309 . 3)) ((c form c (c (? . 2) q only-space-in)) q (4844 . 2)) ((c def c (c (? . 0) q namespace-variable-value)) q (364354 . 9)) ((c def c (c (? . 5) q unsafe-fl>=)) q (473654 . 4)) ((c def c (c (? . 0) q char-symbolic?)) q (70444 . 3)) ((c def c (c (? . 0) q relative-path?)) q (422108 . 3)) ((c def c (c (? . 0) q string-ci<=?)) q (47885 . 4)) ((c def c (c (? . 0) q hash-remove!)) q (114874 . 4)) ((c def c (c (? . 15) q flcos)) q (34056 . 3)) ((c def c (c (? . 0) q equal-secondary-hash-code)) q (20098 . 3)) ((c def c (c (? . 0) q current-directory-for-user)) q (429399 . 4)) ((c def c (c (? . 32) q vector-drop)) q (107230 . 4)) ((c def c (c (? . 49) q fsemaphore-post)) q (266603 . 3)) ((c def c (c (? . 0) q file-stream-port?)) q (305358 . 3)) ((c def c (c (? . 8) q indexes-where)) q (97789 . 4)) ((c def c (c (? . 58) q export-out-sym)) c (? . 76)) ((c def c (c (? . 0) q abort-current-continuation)) q (250393 . 5)) ((c def c (c (? . 5) q unsafe-fx*)) q (471223 . 3)) ((c def c (c (? . 50) q prop:match-expander)) q (236833 . 2)) ((c def c (c (? . 10) q between/c)) q (192261 . 4)) ((c def c (c (? . 11) q externalizable<%>)) q (180325 . 2)) ((c def c (c (? . 20) q blame-swap)) q (216019 . 3)) ((c form c (c (? . 31) q syntax-case)) q (269654 . 31)) ((c form c (c (? . 3) q define-values-for-export)) q (185185 . 2)) ((c def c (c (? . 0) q namespace?)) q (363411 . 3)) ((c def c (c (? . 0) q bytes->list)) q (63222 . 3)) ((c def c (c (? . 0) q subprocess-status)) q (451635 . 4)) ((c def c (c (? . 45) q trait-sum)) q (175142 . 3)) ((c form c (c (? . 50) q match*/derived)) q (237369 . 2)) ((c def c (c (? . 28) q implementation?/c)) q (179864 . 3)) ((c def c (c (? . 0) q get-output-string)) q (312599 . 3)) ((c def c (c (? . 0) q unbox*)) q (110256 . 3)) ((c def c (c (? . 0) q string-length)) q (45639 . 3)) ((c form c (c (? . 23) q make-generic-struct-type-property)) q (163804 . 5)) ((c form c (c (? . 35) q shift-at)) q (253521 . 2)) ((c def c (c (? . 0) q choice-evt)) q (259941 . 3)) ((c def c (c (? . 133) q engine?)) q (269277 . 3)) ((c def c (c (? . 17) q fxvector-length)) q (39036 . 3)) ((c def c (c (? . 0) q ceiling)) q (23572 . 3)) ((c def c (c (? . 9) q stream-count)) q (131490 . 4)) ((c form c (c (? . 2) q for*/fold)) q (17170 . 3)) ((c def c (c (? . 50) q exn:misc:match?)) q (236654 . 3)) ((c form c (c (? . 2) q define-sequence-syntax)) q (17967 . 8)) ((c def c (c (? . 2) q procedure-reduce-arity-mask)) q (152801 . 5)) ((c form c (c (? . 33) q define-serializable-struct)) q (360354 . 3)) ((c def c (c (? . 0) q unquoted-printing-string)) q (242060 . 3)) ((c def c (c (? . 126) q hash-intersect)) q (118638 . 12)) ((c def c (c (? . 12) q extflmin)) q (41310 . 4)) ((c def c (c (? . 38) q linklet-directory->hash)) q (415383 . 4)) ((c def c (c (? . 0) q prop:authentic)) q (388366 . 2)) ((c def c (c (? . 0) q call-with-immediate-continuation-mark)) q (256353 . 7)) ((c def c (c (? . 0) q variable-reference?)) q (368179 . 3)) ((c def c (c (? . 45) q trait?)) q (175013 . 3)) ((c form c (c (? . 24) q parameterize)) q (265068 . 5)) ((c def c (c (? . 0) q current-pseudo-random-generator)) q (27156 . 4)) ((c form c (c (? . 2) q for/last)) q (15770 . 2)) ((c form c (c (? . 3) q define-unit/new-import-export)) q (188113 . 6)) ((c def c (c (? . 0) q current-module-path-for-load)) q (376485 . 11)) ((c form c (c (? . 61) q splicing-local)) q (297576 . 2)) ((c def c (c (? . 0) q vector*-length)) q (104741 . 3)) ((c def c (c (? . 11) q object%)) q (166519 . 2)) ((c def c (c (? . 0) q single-flonum?)) q (21619 . 3)) ((c form c (c (? . 2) q for*)) q (16293 . 2)) ((c def c (c (? . 46) q order-of-magnitude)) q (32353 . 3)) ((c form c (c (? . 134) q define-struct/contract)) q (206650 . 6)) ((c def c (c (? . 21) q port->bytes)) q (318312 . 4)) ((c def c (c (? . 0) q negative?)) q (21838 . 3)) ((c def c (c (? . 5) q unsafe-char=?)) q (475692 . 4)) ((c def c (c (? . 133) q engine)) q (269186 . 3)) ((c def c (c (? . 49) q make-fsemaphore)) q (266455 . 3)) ((c form c (c (? . 11) q init-field)) q (169367 . 2)) ((c def c (c (? . 60) q place-wait)) q (268040 . 3)) ((c def c (c (? . 0) q bitwise-ior)) q (25515 . 3)) ((c def c (c (? . 2) q exn:fail:filesystem:errno)) c (? . 119)) ((c def c (c (? . 8) q last)) q (96804 . 3)) ((c form c (c (? . 11) q inherit/super)) q (169955 . 2)) ((c def c (c (? . 0) q thread-receive)) q (259282 . 2)) ((c def c (c (? . 0) q local-transformer-expand/capture-lifts)) q (285323 . 13)) ((c def c (c (? . 15) q flacos)) q (34213 . 3)) ((c def c (c (? . 0) q cadr)) q (93673 . 3)) ((c form c (c (? . 3) q unit/s)) q (188310 . 6)) ((c def c (c (? . 13) q dict-can-functional-set?)) q (132969 . 3)) ((c def c (c (? . 0) q cdaar)) q (94193 . 3)) ((c def c (c (? . 133) q engine-run)) q (269325 . 4)) ((c def c (c (? . 21) q transplant-input-port)) q (327022 . 19)) ((c def c (c (? . 0) q bytes->string/latin-1)) q (64423 . 9)) ((c form c (c (? . 11) q define/public-final)) q (170640 . 3)) ((c def c (c (? . 0) q raise-result-error)) q (238738 . 13)) ((c def c (c (? . 5) q unsafe-extfltruncate)) q (491557 . 3)) ((c def c (c (? . 0) q null)) q (90173 . 2)) ((c def c (c (? . 11) q interface?)) q (180540 . 3)) ((c form c (c (? . 0) q quote)) q (10724 . 2)) ((c def c (c (? . 21) q combine-output)) q (323533 . 4)) ((c def c (c (? . 0) q make-prefab-struct)) q (164605 . 4)) ((c def c (c (? . 17) q fx->fl)) q (38625 . 3)) ((c def c (c (? . 28) q make-mixin-contract)) q (179680 . 3)) ((c form c (c (? . 31) q syntax-case*)) q (271104 . 3)) ((c form c (c (? . 61) q splicing-letrec-syntaxes+values)) q (297537 . 2)) ((c def c (c (? . 5) q unsafe-fl=)) q (473317 . 4)) ((c def c (c (? . 135) q fasl->s-exp)) q (362426 . 9)) ((c def c (c (? . 0) q byte-ready?)) q (341434 . 3)) ((c def c (c (? . 57) q generator?)) q (132037 . 3)) ((c def c (c (? . 0) q string-locale-ci<?)) q (49177 . 4)) ((c def c (c (? . 0) q string-normalize-nfkd)) q (48536 . 3)) ((c def c (c (? . 1) q path-string?)) q (419812 . 3)) ((c def c (c (? . 6) q user-read-bit)) q (440014 . 2)) ((c def c (c (? . 0) q cdadar)) q (95521 . 3)) ((c def c (c (? . 47) q contract-random-generate-stash)) q (234896 . 5)) ((c form c (c (? . 2) q for/list)) q (14775 . 2)) ((c def c (c (? . 16) q get-error-output)) c (? . 136)) ((c def c (c (? . 16) q sandbox-network-guard)) q (406530 . 13)) ((c form c (c (? . 3) q define-signature)) q (184239 . 25)) ((c def c (c (? . 0) q wrap-evt)) q (260001 . 4)) ((c def c (c (? . 0) q resolved-module-path-name)) q (375101 . 8)) ((c def c (c (? . 15) q ->fl)) q (34550 . 3)) ((c def c (c (? . 0) q explode-path)) q (423441 . 4)) ((c def c (c (? . 0) q set!-transformer?)) q (282809 . 3)) ((c def c (c (? . 2) q exn)) c (? . 93)) ((c def c (c (? . 0) q symbol-interned?)) q (71416 . 3)) ((c form c (c (? . 11) q augment-final*)) q (170406 . 2)) ((c def c (c (? . 2) q exn:fail:network)) c (? . 75)) ((c def c (c (? . 103) q unit-static-init-dependencies)) q (190756 . 7)) ((c def c (c (? . 0) q bytes-set!)) q (62233 . 5)) ((c def c (c (? . 16) q kill-evaluator)) q (408967 . 3)) ((c form c (c (? . 35) q shift)) q (253443 . 2)) ((c form c (c (? . 2) q define)) q (13129 . 14)) ((c def c (c (? . 46) q tanh)) q (32029 . 3)) ((c def c (c (? . 5) q unsafe-set-mcar!)) q (476390 . 4)) ((c def c (c (? . 6) q copy-directory/files)) q (433671 . 11)) ((c def c (c (? . 0) q caar)) q (93609 . 3)) ((c form c (c (? . 134) q with-contract)) q (205715 . 12)) ((c def c (c (? . 0) q plumber-flush-handle-remove!)) q (400360 . 3)) ((c def c (c (? . 5) q unsafe-s16vector-set!)) q (480578 . 5)) ((c def c (c (? . 32) q vector-take-right)) q (107118 . 4)) ((c def c (c (? . 5) q unsafe-weak-hash-iterate-pair)) q (487295 . 4)) ((c def c (c (? . 12) q extfl->fx)) q (42653 . 3)) ((c def c (c (? . 63) q make-flat-contract)) q (211710 . 32)) ((c form c (c (? . 13) q define-custom-hash-types)) q (136532 . 12)) ((c def c (c (? . 8) q takef-right)) q (98789 . 4)) ((c def c (c (? . 8) q last-pair)) q (96853 . 3)) ((c def c (c (? . 0) q object-name)) q (399618 . 3)) ((c def c (c (? . 0) q peek-string)) q (335677 . 5)) ((c form c (c (? . 2) q struct-copy)) q (163892 . 5)) ((c def c (c (? . 2) q in-port)) q (120409 . 4)) ((c def c (c (? . 35) q spawn)) q (253906 . 3)) ((c def c (c (? . 89) q ~v)) q (53039 . 25)) ((c def c (c (? . 0) q bytes?)) q (61698 . 3)) ((c def c (c (? . 0) q placeholder?)) q (103053 . 3)) ((c def c (c (? . 2) q exn:fail:contract:non-fixnum-result)) c (? . 82)) ((c def c (c (? . 5) q unsafe-u16vector-set!)) q (480823 . 5)) ((c form c (c (? . 11) q define/pubment)) q (170560 . 3)) ((c def c (c (? . 0) q file-position*)) q (306137 . 3)) ((c def c (c (? . 59) q conjoin)) q (155677 . 4)) ((c def c (c (? . 5) q unsafe-unbox)) q (477071 . 3)) ((c def c (c (? . 0) q read-square-bracket-with-tag)) q (346254 . 4)) ((c def c (c (? . 0) q set-mcar!)) q (103911 . 4)) ((c def c (c (? . 83) q bytes-no-nuls?)) q (457100 . 3)) ((c def c (c (? . 0) q thread-cell-ref)) q (264481 . 3)) ((c def c (c (? . 0) q write-bytes-avail/enable-break)) q (343418 . 10)) ((c def c (c (? . 17) q fx+/wraparound)) q (37749 . 4)) ((c def c (c (? . 0) q sync/timeout)) q (259574 . 4)) ((c def c (c (? . 32) q vector-map!)) q (106815 . 4)) ((c def c (c (? . 11) q make-exn:fail:object)) c (? . 112)) ((c def c (c (? . 0) q syntax-local-context)) q (290382 . 3)) ((c def c (c (? . 15) q fl>)) q (33339 . 4)) ((c def c (c (? . 17) q fxlshift)) q (37597 . 4)) ((c def c (c (? . 51) q expand-import)) q (293121 . 4)) ((c def c (c (? . 52) q contract-property?)) q (226548 . 3)) ((c def c (c (? . 89) q ~r)) q (56747 . 25)) ((c def c (c (? . 38) q correlated-e)) q (418429 . 3)) ((c def c (c (? . 0) q char-alphabetic?)) q (70107 . 3)) ((c form c (c (? . 3) q import)) q (185416 . 2)) ((c form c (c (? . 50) q failure-cont)) q (236715 . 2)) ((c form c (c (? . 3) q define-unit-binding)) q (187350 . 6)) ((c def c (c (? . 56) q false?)) q (20727 . 3)) ((c def c (c (? . 53) q prop:struct-field-info)) q (165995 . 2)) ((c form c (c (? . 7) q for*/set)) q (143149 . 2)) ((c def c (c (? . 51) q struct:import-source)) c (? . 100)) ((c def c (c (? . 6) q file->string)) q (430816 . 4)) ((c def c (c (? . 0) q compiled-module-expression?)) q (377824 . 3)) ((c form c (c (? . 124) q define-syntax-parameter)) q (296995 . 2)) ((c def c (c (? . 25) q udp-addresses)) q (448434 . 7)) ((c def c (c (? . 12) q floating-point-bytes->extfl)) q (44471 . 9)) ((c def c (c (? . 5) q unsafe-extflmax)) q (491253 . 4)) ((c form c (c (? . 40) q when)) q (14184 . 2)) ((c def c (c (? . 0) q file-or-directory-type)) q (427081 . 5)) ((c def c (c (? . 0) q hash-ref-key)) q (113669 . 7)) ((c def c (c (? . 0) q char-iso-control?)) q (70775 . 3)) ((c def c (c (? . 0) q current-module-name-resolver)) q (375498 . 19)) ((c def c (c (? . 57) q sequence->repeated-generator)) q (132541 . 3)) ((c def c (c (? . 7) q set/c)) q (144416 . 13)) ((c def c (c (? . 32) q vector-sort!)) q (109296 . 13)) ((c def c (c (? . 0) q error-print-context-length)) q (243067 . 4)) ((c def c (c (? . 17) q fxabs)) q (37322 . 3)) ((c def c (c (? . 0) q thread-resume-evt)) q (258957 . 3)) ((c def c (c (? . 5) q unsafe-vector-length)) q (477518 . 3)) ((c def c (c (? . 0) q prop:liberal-define-context)) q (292992 . 2)) ((c def c (c (? . 0) q bytes-fill!)) q (63044 . 4)) ((c def c (c (? . 0) q syntax-debug-info)) q (279012 . 5)) ((c def c (c (? . 0) q peek-bytes)) q (335899 . 5)) ((c def c (c (? . 0) q syntax-local-module-interned-scope-symbols)) q (290796 . 3)) ((c def c (c (? . 0) q regexp?)) q (72116 . 3)) ((c def c (c (? . 5) q unsafe-fxlshift)) q (471849 . 4)) ((c def c (c (? . 0) q hash-iterate-key+value)) q (117198 . 4)) ((c def c (c (? . 5) q unsafe-extfl*)) q (490471 . 4)) ((c def c (c (? . 7) q set-first)) q (145622 . 3)) ((c def c (c (? . 27) q collapsible-contract-property?)) q (230717 . 3)) ((c def c (c (? . 0) q real?)) q (21033 . 3)) ((c def c (c (? . 0) q struct:exn:fail:user)) c (? . 116)) ((c form c (c (? . 0) q let-values)) q (11913 . 2)) ((c form c (c (? . 0) q #%datum)) q (10746 . 2)) ((c form c (c (? . 57) q infinite-generator)) q (132265 . 2)) ((c def c (c (? . 0) q struct:exn:fail:filesystem)) c (? . 102)) ((c def c (c (? . 12) q extflvector-set!)) q (43330 . 5)) ((c def c (c (? . 0) q gensym)) q (71836 . 3)) ((c def c (c (? . 13) q dict-iterate-next)) q (133878 . 4)) ((c def c (c (? . 0) q char-lower-case?)) q (70175 . 3)) ((c def c (c (? . 0) q magnitude)) q (25382 . 3)) ((c def c (c (? . 5) q unsafe-immutable-hash-iterate-next)) q (483818 . 5)) ((c def c (c (? . 5) q unsafe-fx>)) q (472544 . 4)) ((c def c (c (? . 16) q sandbox-namespace-specs)) q (405201 . 6)) ((c def c (c (? . 2) q exn:fail:contract:divide-by-zero)) c (? . 111)) ((c def c (c (? . 0) q integer-bytes->integer)) q (29548 . 11)) ((c def c (c (? . 38) q instance-describe-variable!)) q (417429 . 7)) ((c def c (c (? . 19) q sequence-ormap)) q (128739 . 4)) ((c def c (c (? . 0) q port-file-unlock)) q (311529 . 3)) ((c def c (c (? . 10) q not/c)) q (191894 . 3)) ((c def c (c (? . 20) q blame-replaced-negative?)) q (216287 . 3)) ((c form c (c (? . 23) q define/generic)) q (162133 . 2)) ((c def c (c (? . 2) q make-exn:fail:syntax)) c (? . 80)) ((c def c (c (? . 25) q udp-multicast-ttl)) q (450003 . 3)) ((c def c (c (? . 0) q string-normalize-nfc)) q (48614 . 3)) ((c def c (c (? . 2) q in-weak-hash-keys)) q (123986 . 3)) ((c def c (c (? . 0) q namespace-attach-module)) q (366399 . 7)) ((c def c (c (? . 17) q fxand)) q (37374 . 3)) ((c form c (c (? . 50) q match-lambda*)) q (236138 . 2)) ((c form c (c (? . 7) q for*/seteq)) q (143198 . 2)) ((c def c (c (? . 12) q extflround)) q (41480 . 3)) ((c def c (c (? . 5) q unsafe-set-mcdr!)) q (476469 . 4)) ((c form c (c (? . 11) q rename-inner)) q (170077 . 2)) ((c def c (c (? . 6) q fold-files)) q (435204 . 12)) ((c def c (c (? . 0) q unquoted-printing-string?)) q (241989 . 3)) ((c def c (c (? . 0) q eval)) q (369528 . 4)) ((c def c (c (? . 7) q weak-seteq)) q (142013 . 3)) ((c def c (c (? . 0) q chaperone-evt)) q (393181 . 7)) ((c def c (c (? . 2) q keyword-apply)) q (151826 . 13)) ((c def c (c (? . 0) q dynamic-wind)) q (252255 . 7)) ((c def c (c (? . 0) q struct:srcloc)) c (? . 65)) ((c def c (c (? . 5) q unsafe-fxnot)) q (471790 . 3)) ((c def c (c (? . 5) q unsafe-flvector-set!)) q (480144 . 5)) ((c def c (c (? . 29) q reverse)) q (90908 . 3)) ((c def c (c (? . 0) q hash-eqv?)) q (110738 . 3)) ((c def c (c (? . 5) q unsafe-fltruncate)) q (474094 . 3)) ((c form c (c (? . 55) q contract)) q (207573 . 9)) ((c def c (c (? . 9) q stream-force)) q (130301 . 3)) ((c def c (c (? . 66) q force)) q (249274 . 3)) ((c form c (c (? . 49) q for/async)) q (266354 . 2)) ((c form c (c (? . 50) q ==)) q (237440 . 3)) ((c def c (c (? . 0) q make-will-executor)) q (470058 . 2)) ((c def c (c (? . 2) q exn:fail)) c (? . 109)) ((c form c (c (? . 26) q with-syntax*)) q (303648 . 5)) ((c def c (c (? . 19) q sequence/c)) q (129367 . 5)) ((c def c (c (? . 0) q struct:exn:fail)) c (? . 109)) ((c def c (c (? . 0) q inexact?)) q (22054 . 3)) ((c def c (c (? . 17) q in-fxvector)) q (39554 . 6)) ((c form c (c (? . 11) q define/overment)) q (170812 . 3)) ((c def c (c (? . 0) q load-extension)) q (371105 . 3)) ((c def c (c (? . 0) q exn:fail:syntax:unbound?)) c (? . 18)) ((c def c (c (? . 0) q cdr)) q (90127 . 3)) ((c def c (c (? . 5) q unsafe-assert-unreachable)) q (494414 . 2)) ((c form c (c (? . 7) q define-custom-set-types)) q (149541 . 12)) ((c def c (c (? . 46) q natural?)) q (32817 . 3)) ((c def c (c (? . 0) q hash-ephemeron?)) q (110985 . 3)) ((c form c (c (? . 2) q except-out)) q (6507 . 2)) ((c def c (c (? . 0) q char<?)) q (69260 . 4)) ((c def c (c (? . 0) q hash?)) q (110624 . 3)) ((c def c (c (? . 0) q subprocess)) q (450080 . 37)) ((c def c (c (? . 0) q hash-iterate-first)) q (116150 . 4)) ((c def c (c (? . 0) q port-waiting-peer?)) q (305481 . 3)) ((c def c (c (? . 0) q keyword?)) q (89502 . 3)) ((c def c (c (? . 6) q other-write-bit)) q (440236 . 2)) ((c def c (c (? . 7) q set)) q (141261 . 3)) ((c def c (c (? . 29) q build-string)) q (47078 . 4)) ((c def c (c (? . 24) q call-with-parameterization)) q (265715 . 5)) ((c def c (c (? . 27) q struct:collapsible-leaf/c)) c (? . 87)) ((c def c (c (? . 9) q stream-tail)) q (130733 . 4)) ((c def c (c (? . 0) q struct-type-property?)) q (160873 . 3)) ((c form c (c (? . 2) q all-defined-out)) q (6395 . 2)) ((c def c (c (? . 27) q struct:collapsible-wrapper-property)) c (? . 88)) ((c def c (c (? . 0) q call-with-escape-continuation)) q (251495 . 3)) ((c def c (c (? . 5) q unsafe-flexp)) q (474636 . 3)) ((c def c (c (? . 53) q struct:struct-info)) q (165656 . 2)) ((c def c (c (? . 66) q promise-running?)) q (249396 . 3)) ((c def c (c (? . 0) q syntax-property)) q (297663 . 9)) ((c def c (c (? . 2) q exn:fail:filesystem:version)) c (? . 44)) ((c def c (c (? . 0) q list-ref)) q (90584 . 4)) ((c form c (c (? . 78) q path-up)) q (10443 . 2)) ((c def c (c (? . 0) q exn-continuation-marks)) c (? . 93)) ((c def c (c (? . 0) q internal-definition-context-splice-binding-identifier)) q (287040 . 7)) ((c form c (c (? . 45) q trait-alias)) q (175288 . 2)) ((c form c (c (? . 11) q field-bound?)) q (173714 . 2)) ((c form c (c (? . 3) q unit/c)) q (189143 . 16)) ((c def c (c (? . 2) q open-input-file)) q (307175 . 7)) ((c def c (c (? . 0) q namespace-syntax-introduce)) q (367828 . 4)) ((c form c (c (? . 3) q invoke-unit/infer)) q (187496 . 5)) ((c def c (c (? . 0) q identifier-prune-to-source-module)) q (278650 . 3)) ((c def c (c (? . 0) q find-library-collection-paths)) q (494930 . 5)) ((c def c (c (? . 2) q call-with-input-file*)) q (309564 . 7)) ((c form c (c (? . 2) q for/foldr)) q (16004 . 9)) ((c def c (c (? . 42) q symbols)) q (192866 . 3)) ((c def c (c (? . 2) q make-exn:fail:filesystem:exists)) c (? . 125)) ((c def c (c (? . 0) q string->bytes/utf-8)) q (64785 . 6)) ((c def c (c (? . 21) q peek-bytes-evt)) c (? . 130)) ((c def c (c (? . 21) q input-port-append)) q (320187 . 7)) ((c def c (c (? . 0) q syntax->list)) q (275218 . 3)) ((c def c (c (? . 0) q get-output-bytes)) q (312250 . 9)) ((c def c (c (? . 50) q syntax-local-match-introduce)) q (237073 . 3)) ((c def c (c (? . 32) q vector-argmax)) q (108287 . 4)) ((c def c (c (? . 14) q pretty-print-depth)) q (353838 . 4)) ((c def c (c (? . 5) q unsafe-extflceiling)) q (491485 . 3)) ((c def c (c (? . 51) q convert-relative-module-path)) q (294489 . 6)) ((c def c (c (? . 11) q class-info)) q (182127 . 10)) ((c form c (c (? . 2) q only-in)) q (4500 . 2)) ((c def c (c (? . 51) q import-orig-mode)) c (? . 70)) ((c def c (c (? . 7) q list->mutable-seteq)) q (142592 . 4)) ((c def c (c (? . 2) q in-ephemeron-hash)) q (124653 . 3)) ((c def c (c (? . 0) q newline)) q (341999 . 3)) ((c def c (c (? . 2) q exn:fail:filesystem:missing-module)) c (? . 39)) ((c def c (c (? . 0) q make-pipe)) q (312695 . 6)) ((c def c (c (? . 47) q make-proj-contract)) q (232938 . 15)) ((c form c (c (? . 11) q this)) q (169279 . 2)) ((c form c (c (? . 99) q runtime-paths)) q (430780 . 2)) ((c def c (c (? . 0) q sync/enable-break)) q (259718 . 3)) ((c def c (c (? . 0) q current-compile-target-machine)) q (374187 . 5)) ((c def c (c (? . 1) q writeln)) q (348998 . 4)) ((c def c (c (? . 0) q shared-bytes)) q (63471 . 3)) ((c def c (c (? . 32) q vector-sort)) q (108695 . 13)) ((c def c (c (? . 5) q unsafe-f64vector-ref)) q (480253 . 4)) ((c form c (c (? . 12) q for*/extflvector)) q (43988 . 9)) ((c def c (c (? . 5) q unsafe-weak-hash-iterate-first)) q (485823 . 3)) ((c def c (c (? . 31) q syntax-protect)) q (298709 . 3)) ((c def c (c (? . 12) q make-extflvector)) q (42990 . 4)) ((c def c (c (? . 2) q exn:fail:contract:continuation)) c (? . 105)) ((c def c (c (? . 0) q current-memory-use)) q (470596 . 3)) ((c def c (c (? . 15) q make-flrectangular)) q (34679 . 7)) ((c form c (c (? . 34) q trace-define-syntax)) q (498425 . 3)) ((c def c (c (? . 5) q unsafe-flexpt)) q (474755 . 4)) ((c def c (c (? . 0) q string<?)) q (47313 . 4)) ((c def c (c (? . 46) q nonnegative-integer?)) q (32751 . 3)) ((c def c (c (? . 10) q flat-contract)) q (197759 . 3)) ((c def c (c (? . 0) q make-rename-transformer)) q (283217 . 3)) ((c def c (c (? . 8) q second)) q (96349 . 3)) ((c def c (c (? . 10) q false/c)) q (192730 . 2)) ((c form c (c (? . 35) q control0-at)) q (253800 . 2)) ((c def c (c (? . 8) q in-combinations)) q (102079 . 6)) ((c def c (c (? . 0) q struct:exn:fail:contract:arity)) c (? . 90)) ((c def c (c (? . 0) q chaperone?)) q (381879 . 3)) ((c form c (c (? . 78) q filtered-in)) q (10397 . 2)) ((c def c (c (? . 8) q cartesian-product)) q (102751 . 3)) ((c def c (c (? . 60) q place-location?)) q (268806 . 3)) ((c def c (c (? . 7) q seteqv)) q (141346 . 3)) ((c form c (c (? . 2) q for/hash)) q (15087 . 2)) ((c def c (c (? . 0) q prop:custom-write)) q (358421 . 2)) ((c def c (c (? . 0) q char-title-case?)) q (70311 . 3)) ((c def c (c (? . 50) q legacy-match-expander?)) q (237005 . 3)) ((c def c (c (? . 0) q make-struct-field-mutator)) q (159933 . 8)) ((c def c (c (? . 17) q fx+)) q (36903 . 3)) ((c form c (c (? . 55) q current-contract-region)) q (207042 . 2)) ((c def c (c (? . 2) q make-exn:fail:contract:arity)) c (? . 90)) ((c def c (c (? . 0) q syntax->datum)) q (275291 . 3)) ((c form c (c (? . 2) q rename-in)) q (4640 . 2)) ((c def c (c (? . 27) q collapsible-property-ref)) c (? . 68)) ((c def c (c (? . 0) q always-evt)) q (260600 . 2)) ((c form c (c (? . 50) q match/derived)) q (237307 . 2)) ((c def c (c (? . 0) q make-weak-hash)) q (111721 . 3)) ((c def c (c (? . 8) q eighth)) q (96653 . 3)) ((c def c (c (? . 2) q procedure->method)) q (151586 . 3)) ((c def c (c (? . 38) q recompile-linklet)) q (412960 . 28)) ((c def c (c (? . 17) q fxxor)) q (37488 . 3)) ((c def c (c (? . 0) q procedure-specialize)) q (155168 . 3)) ((c def c (c (? . 43) q make-async-channel)) q (262832 . 3)) ((c def c (c (? . 22) q tcp-accept-ready?)) q (441577 . 3)) ((c def c (c (? . 52) q flat-contract-property?)) q (226686 . 3)) ((c def c (c (? . 38) q correlated-source)) q (417947 . 3)) ((c def c (c (? . 42) q property/c)) q (197941 . 5)) ((c def c (c (? . 12) q extflatan)) q (42044 . 3)) ((c def c (c (? . 5) q unsafe-extflabs)) q (490651 . 3)) ((c def c (c (? . 45) q trait->mixin)) q (175065 . 3)) ((c def c (c (? . 0) q current-process-milliseconds)) q (461984 . 3)) ((c def c (c (? . 0) q variable-reference->module-source)) q (368816 . 4)) ((c def c (c (? . 0) q keyword<?)) q (89698 . 4)) ((c form c (c (? . 7) q for/weak-set)) q (143650 . 2)) ((c def c (c (? . 137) q box/c)) q (193751 . 9)) ((c form c (c (? . 7) q for*/mutable-set)) q (143474 . 2)) ((c form c (c (? . 11) q class-field-accessor)) q (173750 . 2)) ((c def c (c (? . 14) q pretty-format)) q (353385 . 5)) ((c def c (c (? . 0) q eprintf)) q (349593 . 4)) ((c def c (c (? . 0) q bytes->string/utf-8)) q (63817 . 6)) ((c def c (c (? . 0) q char-general-category)) q (70844 . 3)) ((c def c (c (? . 47) q raise-contract-error)) q (233520 . 13)) ((c form c (c (? . 2) q module+)) q (1769 . 2)) ((c def c (c (? . 0) q char-punctuation?)) q (70510 . 3)) ((c def c (c (? . 0) q use-user-specific-search-paths)) q (497233 . 4)) ((c def c (c (? . 12) q extfltan)) q (41859 . 3)) ((c form c (c (? . 3) q compound-unit)) q (185831 . 12)) ((c def c (c (? . 47) q contract-random-generate)) q (234073 . 5)) ((c form c (c (? . 11) q pubment*)) q (170147 . 2)) ((c def c (c (? . 1) q find-executable-path)) q (426674 . 7)) ((c def c (c (? . 8) q index-where)) q (97476 . 4)) ((c def c (c (? . 0) q bytes->path-element)) q (420500 . 8)) ((c def c (c (? . 0) q make-empty-namespace)) q (363467 . 2)) ((c def c (c (? . 8) q check-duplicates)) q (100373 . 9)) ((c def c (c (? . 13) q dict-update)) q (135027 . 8)) ((c def c (c (? . 5) q unsafe-vector-set!)) q (477668 . 5)) ((c def c (c (? . 5) q unsafe-immutable-hash-iterate-pair)) q (485375 . 5)) ((c form c (c (? . 50) q match/values)) q (235487 . 2)) ((c def c (c (? . 5) q unsafe-flacos)) q (474457 . 3)) ((c def c (c (? . 13) q dict-update!)) q (134630 . 10)) ((c def c (c (? . 2) q sequence-generate)) q (127876 . 3)) ((c def c (c (? . 10) q flat-named-contract)) q (191288 . 8)) ((c form c (c (? . 56) q nor)) q (20804 . 2)) ((c def c (c (? . 0) q procedure-result-arity)) q (153114 . 3)) ((c def c (c (? . 2) q make-exn:fail:contract:variable)) c (? . 48)) ((c def c (c (? . 0) q bytes->string/locale)) q (64065 . 9)) ((c def c (c (? . 0) q impersonate-prompt-tag)) q (386973 . 18)) ((c def c (c (? . 0) q custodian-box-value)) q (397790 . 3)) ((c def c (c (? . 0) q compiled-expression?)) q (373731 . 3)) ((c def c (c (? . 0) q format)) q (349675 . 4)) ((c def c (c (? . 8) q drop-right)) q (98576 . 4)) ((c def c (c (? . 2) q real->decimal-string)) q (29405 . 4)) ((c def c (c (? . 13) q dict-values)) q (135909 . 3)) ((c def c (c (? . 0) q variable-reference->phase)) q (368963 . 3)) ((c def c (c (? . 7) q seteq)) q (141432 . 3)) ((c form c (c (? . 2) q λ)) q (11121 . 11)) ((c def c (c (? . 0) q replace-evt)) q (260481 . 4)) ((c def c (c (? . 15) q fl/)) q (33057 . 4)) ((c form c (c (? . 35) q reset0)) q (253609 . 2)) ((c def c (c (? . 10) q =/c)) q (191984 . 3)) ((c def c (c (? . 25) q udp-receive!)) q (445373 . 11)) ((c def c (c (? . 4) q contract-first-order)) q (227342 . 3)) ((c def c (c (? . 2) q make-exn:fail:read)) c (? . 107)) ((c def c (c (? . 0) q struct:exn:fail:read)) c (? . 107)) ((c def c (c (? . 2) q make-date*)) c (? . 36)) ((c form c (c (? . 0) q letrec-values)) q (12038 . 2)) ((c def c (c (? . 0) q read-string)) q (333576 . 4)) ((c def c (c (? . 17) q most-negative-fixnum)) q (40361 . 2)) ((c def c (c (? . 2) q open-output-file)) q (307477 . 12)) ((c def c (c (? . 0) q current-output-port)) q (305134 . 4)) ((c def c (c (? . 0) q date-year-day)) c (? . 41)) ((c def c (c (? . 0) q output-port?)) q (304653 . 3)) ((c def c (c (? . 15) q flfloor)) q (33782 . 3)) ((c def c (c (? . 0) q system-type)) q (465972 . 6)) ((c form c (c (? . 7) q for/mutable-set)) q (143301 . 2)) ((c def c (c (? . 13) q dict-remove)) q (133686 . 4)) ((c def c (c (? . 0) q inexact-real?)) q (21394 . 3)) ((c def c (c (? . 25) q udp-receive!/enable-break)) q (446245 . 12)) ((c def c (c (? . 0) q will-execute)) q (470307 . 3)) ((c def c (c (? . 5) q unsafe-extfl<=)) q (490983 . 4)) ((c form c (c (? . 2) q struct-out)) q (6605 . 2)) ((c form c (c (? . 66) q lazy)) q (249248 . 2)) ((c def c (c (? . 0) q exact?)) q (22000 . 3)) ((c def c (c (? . 46) q conjugate)) q (31871 . 3)) ((c def c (c (? . 0) q real-part)) q (25274 . 3)) ((c def c (c (? . 47) q contract-random-generate-fail?)) q (234745 . 3)) ((c form c (c (? . 2) q #%plain-lambda)) q (11669 . 2)) ((c def c (c (? . 0) q continuation-prompt-available?)) q (251914 . 5)) ((c form c (c (? . 141) q struct/dc)) q (195073 . 27)) ((c def c (c (? . 11) q writable<%>)) q (180402 . 2)) ((c def c (c (? . 0) q peek-bytes-avail!/enable-break)) q (338372 . 14)) ((c def c (c (? . 47) q contract-random-generate/choose)) q (234536 . 4)) ((c def c (c (? . 0) q set!-transformer-procedure)) q (282975 . 4)) ((c def c (c (? . 0) q hash)) q (111052 . 4)) ((c def c (c (? . 5) q unsafe-fl<=)) q (473569 . 4)) ((c def c (c (? . 0) q filesystem-change-evt)) q (430075 . 5)) ((c def c (c (? . 0) q chaperone-continuation-mark-key)) q (394708 . 13)) ((c def c (c (? . 57) q yield)) q (132214 . 3)) ((c def c (c (? . 21) q open-output-nowhere)) q (323834 . 4)) ((c def c (c (? . 31) q check-duplicate-identifier)) q (280255 . 3)) ((c def c (c (? . 53) q struct-auto-info?)) q (165801 . 3)) ((c def c (c (? . 0) q local-expand/capture-lifts)) q (284692 . 13)) ((c def c (c (? . 5) q unsafe-fxvector-set!)) q (479875 . 5)) ((c def c (c (? . 0) q caaar)) q (93865 . 3)) ((c form c (c (? . 3) q except)) q (185310 . 2)) ((c def c (c (? . 42) q unsupplied-arg?)) q (204038 . 3)) ((c def c (c (? . 0) q =)) q (23972 . 4)) ((c def c (c (? . 0) q make-string)) q (45367 . 4)) ((c form c (c (? . 28) q class/c)) q (175431 . 28)) ((c def c (c (? . 38) q instance-variable-value)) q (416735 . 7)) ((c def c (c (? . 0) q dynamic-require)) q (379963 . 7)) ((c def c (c (? . 2) q in-string)) q (119937 . 6)) ((c def c (c (? . 0) q string<=?)) q (47407 . 4)) ((c form c (c (? . 99) q define-runtime-path-list)) q (430543 . 2)) ((c def c (c (? . 0) q module-compiled-imports)) q (378910 . 5)) ((c def c (c (? . 0) q exn:srclocs?)) q (248252 . 3)) ((c def c (c (? . 5) q unsafe-fl-)) q (473030 . 4)) ((c def c (c (? . 63) q build-flat-contract-property)) q (217396 . 42)) ((c def c (c (? . 25) q udp-send/enable-break)) q (445015 . 9)) ((c def c (c (? . 7) q set-union!)) q (146290 . 4)) ((c def c (c (? . 0) q syntax-local-lift-module)) q (289897 . 3)) ((c def c (c (? . 0) q current-namespace)) q (363898 . 4)) ((c form c (c (? . 66) q delay/name)) q (249473 . 2)) ((c def c (c (? . 0) q peek-bytes!)) q (336619 . 12)) ((c def c (c (? . 0) q struct:exn)) c (? . 93)) ((c def c (c (? . 4) q contract-continuation-mark-key)) q (229009 . 2)) ((c def c (c (? . 5) q unsafe-extflround)) q (491345 . 3)) ((c def c (c (? . 8) q in-permutations)) q (102306 . 3)) ((c form c (c (? . 31) q syntax-id-rules)) q (274137 . 3)) ((c form c (c (? . 3) q unit)) q (183558 . 22)) ((c def c (c (? . 49) q processor-count)) q (266297 . 2)) ((c def c (c (? . 1) q load-relative-extension)) q (371173 . 3)) ((c def c (c (? . 15) q fl+)) q (32871 . 3)) ((c form c (c (? . 0) q #%expression)) q (10772 . 2)) ((c def c (c (? . 0) q compiled-expression-recompile)) q (373627 . 3)) ((c form c (c (? . 42) q unconstrained-domain->)) q (203912 . 2)) ((c def c (c (? . 0) q error)) q (237783 . 10)) ((c def c (c (? . 0) q continuation-mark-set?)) q (256853 . 3)) ((c def c (c (? . 0) q bytes-close-converter)) q (67008 . 3)) ((c def c (c (? . 5) q unsafe-flround)) q (473909 . 3)) ((c def c (c (? . 14) q pretty-print-.-symbol-without-bars)) q (354143 . 4)) ((c form c (c (? . 50) q define-match-expander)) q (236737 . 3)) ((c def c (c (? . 0) q complete-path?)) q (422214 . 3)) ((c form c (c (? . 66) q delay/sync)) q (249610 . 2)) ((c def c (c (? . 0) q plumber-add-flush!)) q (400176 . 5)) ((c def c (c (? . 0) q make-weak-box)) q (469532 . 3)) ((c def c (c (? . 2) q impersonate-procedure)) q (382242 . 11)) ((c def c (c (? . 0) q dynamic-require-for-syntax)) q (380259 . 7)) ((c def c (c (? . 0) q module->indirect-exports)) q (381478 . 5)) ((c form c (c (? . 2) q #%plain-app)) q (11020 . 3)) ((c def c (c (? . 83) q system*)) q (452859 . 13)) ((c def c (c (? . 38) q correlated-column)) q (418117 . 3)) ((c def c (c (? . 0) q struct:exn:break:terminate)) c (? . 98)) ((c form c (c (? . 24) q time)) q (462373 . 2)) ((c def c (c (? . 0) q impersonator-prop:application-mark)) q (395535 . 2)) ((c def c (c (? . 66) q promise-forced?)) q (249320 . 3)) ((c def c (c (? . 5) q unsafe-fxmin)) q (472798 . 4)) ((c form c (c (? . 50) q match-let-values)) q (236315 . 2)) ((c def c (c (? . 5) q unsafe-fl<)) q (473401 . 4)) ((c def c (c (? . 53) q make-struct-info)) q (165461 . 3)) ((c def c (c (? . 0) q chaperone-channel)) q (393420 . 12)) ((c form c (c (? . 2) q define-namespace-anchor)) q (363618 . 2)) ((c def c (c (? . 2) q regexp-quote)) q (73002 . 7)) ((c form c (c (? . 11) q super-instantiate)) q (172318 . 2)) ((c def c (c (? . 0) q odd?)) q (21947 . 3)) ((c def c (c (? . 0) q make-hasheqv-placeholder)) q (103596 . 3)) ((c form c (c (? . 7) q for/mutable-seteq)) q (143357 . 2)) ((c def c (c (? . 0) q exn:fail:read-srclocs)) c (? . 107)) ((c def c (c (? . 20) q blame-source)) q (215961 . 3)) ((c form c (c (? . 9) q stream-cons)) q (130032 . 5)) ((c def c (c (? . 0) q raise-argument-error)) q (238342 . 13)) ((c def c (c (? . 5) q unsafe-extflatan)) q (491972 . 3)) ((c def c (c (? . 0) q subprocess-kill)) q (451794 . 4)) ((c form c (c (? . 11) q with-method)) q (173339 . 3)) ((c def c (c (? . 17) q fx>)) q (38236 . 4)) ((c form c (c (? . 99) q define-runtime-paths)) q (430477 . 2)) ((c def c (c (? . 11) q object-info)) q (182038 . 3)) ((c def c (c (? . 0) q byte-regexp)) q (72655 . 6)) ((c def c (c (? . 12) q extflfloor)) q (41543 . 3)) ((c def c (c (? . 5) q unsafe-fx->fl)) q (475452 . 3)) ((c def c (c (? . 0) q logger?)) q (457160 . 3)) ((c def c (c (? . 63) q build-chaperone-contract-property)) q (220141 . 51)) ((c def c (c (? . 0) q namespace-require/copy)) q (365709 . 5)) ((c def c (c (? . 2) q in-cycle)) q (126208 . 3)) ((c form c (c (? . 2) q :do-in)) q (18230 . 9)) ((c def c (c (? . 0) q raise-syntax-error)) q (241486 . 13)) ((c def c (c (? . 64) q map)) q (90962 . 4)) ((c def c (c (? . 2) q sequence->stream)) q (127807 . 3)) ((c def c (c (? . 0) q make-pseudo-random-generator)) q (27015 . 2)) ((c def c (c (? . 25) q udp-ttl)) q (448796 . 3)) ((c form c (c (? . 11) q instantiate)) q (172215 . 2)) ((c def c (c (? . 0) q directory-exists?)) q (429583 . 3)) ((c def c (c (? . 51) q make-import)) c (? . 70)) ((c def c (c (? . 0) q exn:fail:contract:variable?)) c (? . 48)) ((c def c (c (? . 27) q build-collapsible-contract-property)) q (230793 . 15)) ((c def c (c (? . 0) q global-port-print-handler)) q (352433 . 6)) ((c def c (c (? . 13) q dict-iterate-key)) q (133967 . 4)) ((c def c (c (? . 0) q impersonator-property?)) q (395380 . 3)) ((c def c (c (? . 0) q procedure-impersonator*?)) q (382172 . 3)) ((c def c (c (? . 0) q make-file-or-directory-link)) q (429024 . 4)) ((c def c (c (? . 0) q make-hasheqv)) q (111511 . 3)) ((c form c (c (? . 9) q stream*)) q (130384 . 2)) ((c def c (c (? . 10) q none/c)) q (191633 . 2)) ((c def c (c (? . 17) q fxvector?)) q (38803 . 3)) ((c def c (c (? . 0) q plumber-flush-all)) q (400034 . 3)) ((c form c (c (? . 2) q local-require)) q (5444 . 2)) ((c form c (c (? . 4) q with-collapsible-contract-continuation-mark)) q (230195 . 2)) ((c def c (c (? . 0) q exn:fail:filesystem:missing-module?)) c (? . 39)) ((c def c (c (? . 24) q hash-update)) q (114543 . 9)) ((c def c (c (? . 15) q flsqrt)) q (34423 . 3)) ((c def c (c (? . 0) q call-with-values)) q (237580 . 4)) ((c def c (c (? . 0) q phantom-bytes?)) q (470786 . 3)) ((c def c (c (? . 0) q regexp-replace)) q (87501 . 15)) ((c def c (c (? . 21) q peek-bytes-avail!-evt)) c (? . 130)) ((c def c (c (? . 2) q make-exn:break:hang-up)) c (? . 122)) ((c def c (c (? . 120) q vector-immutable/c)) q (193677 . 3)) ((c def c (c (? . 0) q filesystem-change-evt?)) q (430007 . 3)) ((c def c (c (? . 0) q bytes-converter?)) q (68474 . 3)) ((c def c (c (? . 0) q make-readtable)) q (357543 . 11)) ((c def c (c (? . 25) q udp-connected?)) q (447047 . 3)) ((c def c (c (? . 0) q read-bytes-avail!)) q (334510 . 7)) ((c def c (c (? . 22) q tcp-accept)) q (441374 . 3)) ((c def c (c (? . 14) q pretty-print-remap-stylable)) q (355128 . 5)) ((c form c (c (? . 78) q matching-identifiers-in)) q (10285 . 2)) ((c def c (c (? . 0) q print-vector-length)) q (350332 . 4)) ((c def c (c (? . 12) q extflceiling)) q (41606 . 3)) ((c form c (c (? . 35) q reset-at)) q (253474 . 2)) ((c def c (c (? . 0) q current-print)) q (373169 . 4)) ((c form c (c (? . 28) q object/c)) q (176763 . 11)) ((c def c (c (? . 14) q pretty-print-size-hook)) q (355937 . 9)) ((c def c (c (? . 2) q in-weak-hash-values)) q (124207 . 3)) ((c def c (c (? . 0) q vector-ref)) q (104485 . 4)) ((c form c (c (? . 2) q all-from-out)) q (6420 . 2)) ((c def c (c (? . 0) q peek-bytes-avail!)) q (337114 . 14)) ((c def c (c (? . 58) q prop:provide-pre-transformer)) q (295740 . 2)) ((c def c (c (? . 24) q hash-ref!)) q (113908 . 5)) ((c def c (c (? . 127) q with-intercepted-logging)) q (459644 . 17)) ((c form c (c (? . 7) q for/seteq)) q (143048 . 2)) ((c def c (c (? . 2) q collection-file-path)) q (495269 . 16)) ((c form c (c (? . 3) q link)) q (185492 . 2)) ((c def c (c (? . 13) q dict-iterate-value)) q (134053 . 4)) ((c def c (c (? . 16) q call-with-custodian-shutdown)) c (? . 138)) ((c def c (c (? . 0) q variable-reference-constant?)) q (368244 . 3)) ((c def c (c (? . 0) q bytes>?)) q (63722 . 4)) ((c def c (c (? . 0) q struct:exn:fail:out-of-memory)) c (? . 110)) ((c def c (c (? . 0) q make-known-char-range-list)) q (70916 . 5)) ((c def c (c (? . 0) q prop:evt)) q (260808 . 2)) ((c def c (c (? . 0) q sha256-bytes)) q (363212 . 5)) ((c def c (c (? . 0) q date*-nanosecond)) c (? . 36)) ((c def c (c (? . 26) q format-id)) q (301179 . 18)) ((c def c (c (? . 0) q current-load/use-compiled)) q (371250 . 13)) ((c def c (c (? . 2) q regexp-split)) q (86860 . 15)) ((c def c (c (? . 27) q collapsible-leaf/c)) c (? . 87)) ((c def c (c (? . 5) q unsafe-immutable-hash-iterate-key)) q (484003 . 5)) ((c def c (c (? . 0) q string>=?)) q (47596 . 4)) ((c form c (c (? . 139) q define-opt/c)) q (228966 . 2)) ((c def c (c (? . 6) q get-preference)) q (436865 . 18)) ((c form c (c (? . 66) q delay/thread)) q (249642 . 5)) ((c def c (c (? . 17) q fx*/wraparound)) q (37913 . 4)) ((c def c (c (? . 32) q vector-empty?)) q (106493 . 3)) ((c def c (c (? . 46) q exact-round)) q (32080 . 3)) ((c def c (c (? . 15) q flexpt)) q (34476 . 4)) ((c def c (c (? . 17) q most-positive-fixnum)) q (40315 . 2)) ((c def c (c (? . 89) q ~.v)) q (59202 . 25)) ((c form c (c (? . 2) q for-space)) q (7082 . 2)) ((c def c (c (? . 0) q log-max-level)) q (458578 . 4)) ((c def c (c (? . 59) q normalize-arity)) q (156194 . 4)) ((c def c (c (? . 0) q exn:fail:network:errno?)) c (? . 73)) ((c def c (c (? . 83) q system)) q (452669 . 4)) ((c def c (c (? . 133) q engine-result)) q (269434 . 3)) ((c def c (c (? . 0) q make-shared-bytes)) q (63362 . 4)) ((c def c (c (? . 5) q unsafe-fx*/wraparound)) q (472193 . 4)) ((c def c (c (? . 7) q set-count)) q (145540 . 3)) ((c def c (c (? . 12) q fx->extfl)) q (42712 . 3)) ((c def c (c (? . 0) q exn:missing-module-accessor)) q (248977 . 4)) ((c def c (c (? . 0) q make-log-receiver)) q (459414 . 5)) ((c form c (c (? . 2) q for*/foldr/derived)) q (17827 . 4)) ((c def c (c (? . 2) q make-exn:fail:syntax:missing-module)) c (? . 91)) ((c def c (c (? . 5) q unsafe-flcos)) q (474279 . 3)) ((c def c (c (? . 0) q caaadr)) q (94621 . 3)) ((c def c (c (? . 26) q record-disappeared-uses)) q (302944 . 4)) ((c def c (c (? . 0) q struct:exn:fail:filesystem:errno)) c (? . 119)) ((c form c (c (? . 2) q for*/sum)) q (16911 . 2)) ((c def c (c (? . 5) q unsafe-extflvector-ref)) q (492548 . 4)) ((c def c (c (? . 25) q udp?)) q (446924 . 3)) ((c def c (c (? . 0) q make-hash)) q (111406 . 3)) ((c form c (c (? . 24) q case)) q (12995 . 5)) ((c def c (c (? . 5) q unsafe-extflvector-set!)) q (492646 . 5)) ((c def c (c (? . 5) q unsafe-ephemeron-hash-iterate-key)) q (487989 . 5)) ((c def c (c (? . 8) q take-common-prefix)) q (99205 . 5)) ((c def c (c (? . 0) q string-foldcase)) q (48387 . 3)) ((c form c (c (? . 0) q if)) q (12616 . 2)) ((c def c (c (? . 140) q struct->list)) q (165178 . 4)) ((c def c (c (? . 38) q correlated-property)) q (419462 . 8)) ((c def c (c (? . 89) q ~.a)) q (57958 . 25)) ((c def c (c (? . 0) q checked-procedure-check-and-extract)) q (154766 . 11)) ((c def c (c (? . 28) q mixin-contract)) q (179645 . 2)) ((c def c (c (? . 15) q flsingle)) q (33949 . 3)) ((c def c (c (? . 7) q mutable-seteq)) q (141721 . 4)) ((c def c (c (? . 25) q udp-receive-ready-evt)) q (447201 . 3)) ((c form c (c (? . 61) q splicing-let)) q (297319 . 2)) ((c def c (c (? . 21) q peek-bytes!-evt)) c (? . 130)) ((c form c (c (? . 11) q init-rest)) q (169478 . 3)) ((c form c (c (? . 3) q compound-unit/infer)) q (186344 . 18)) ((c def c (c (? . 30) q path-get-extension)) q (424610 . 3)) ((c form c (c (? . 28) q ->*m)) q (176484 . 2)) ((c def c (c (? . 10) q continuation-mark-key/c)) q (197370 . 3)) ((c def c (c (? . 0) q string?)) q (45314 . 3)) ((c def c (c (? . 8) q dropf-right)) q (98877 . 4)) ((c def c (c (? . 0) q free-template-identifier=?)) q (280028 . 4)) ((c form c (c (? . 141) q struct/c)) q (195024 . 2)) ((c def c (c (? . 12) q extfl*)) q (40676 . 4)) ((c def c (c (? . 10) q suggest/c)) q (198125 . 5)) ((c def c (c (? . 0) q port-provides-progress-evts?)) q (341147 . 3)) ((c def c (c (? . 0) q channel?)) q (261031 . 3)) ((c form c (c (? . 2) q for/vector)) q (14838 . 8)) ((c form c (c (? . 7) q for*/weak-seteqv)) q (143924 . 2)) ((c def c (c (? . 0) q integer->char)) q (68900 . 5)) ((c def c (c (? . 0) q internal-definition-context-add-scopes)) q (286835 . 5)) ((c def c (c (? . 142) q bytes-join)) q (68683 . 4)) ((c def c (c (? . 0) q raise-arguments-error)) q (239124 . 10)) ((c def c (c (? . 13) q dict?)) q (132620 . 3)) ((c form c (c (? . 24) q log-debug)) q (459283 . 3)) ((c def c (c (? . 84) q phase?)) q (303741 . 3)) ((c form c (c (? . 134) q struct/contract)) q (206325 . 6)) ((c def c (c (? . 0) q make-ephemeron-hasheqv)) q (112220 . 4)) ((c def c (c (? . 143) q syntax-local-provide-introduce)) q (13992 . 3)) ((c form c (c (? . 11) q override)) q (169628 . 2))))
+205152
+((3) 0 () 151 ((q lib "racket/unsafe/ops.rkt") (q quote #%kernel) (q lib "racket/port.rkt") (q lib "racket/control.rkt") (q lib "racket/private/base.rkt") (q lib "racket/file.rkt") (q lib "racket/private/class-internal.rkt") (q lib "racket/private/more-scheme.rkt") (q lib "racket/place.rkt") (q lib "racket/private/list.rkt") (q lib "racket/contract/private/guts.rkt") (q lib "racket/extflonum.rkt") (q lib "racket/match.rkt") (q lib "racket/list.rkt") (q lib "racket/contract.rkt") (q lib "racket/fixnum.rkt") (q lib "racket/treelist.rkt") (q lib "racket/contract/private/misc.rkt") (q lib "racket/sandbox.rkt") (q lib "racket/vector.rkt") (q lib "racket/bool.rkt") (q lib "racket/sequence.rkt") (q lib "racket/set.rkt") (q lib "racket/require-transform.rkt") (q lib "racket/linklet.rkt") (q lib "racket/runtime-path.rkt") (q lib "racket/contract/base.rkt") (q lib "racket/unit.rkt") (q lib "racket/udp.rkt") (q 507796 . 23) (q lib "racket/string.rkt") (q lib "racket/dict.rkt") (q lib "racket/flonum.rkt") (q lib "racket/promise.rkt") (q lib "racket/trace.rkt") (q lib "racket/future.rkt") (q lib "racket/function.rkt") (q lib "racket/pretty.rkt") (q lib "racket/private/letstx-scheme.rkt") (q lib "racket/private/stxcase-scheme.rkt") (q 333207 . 5) (q lib "racket/date.rkt") (q 211881 . 3) (q lib "racket/generator.rkt") (q lib "racket/syntax.rkt") (q lib "racket/provide-transform.rkt") (q lib "racket/private/misc.rkt") (q 278875 . 4) (q lib "racket/trait.rkt") (q lib "racket/contract/collapsible.rkt") (q 262440 . 9) (q 279506 . 4) (q lib "racket/stream.rkt") (q lib "racket/mutable-treelist.rkt") (q lib "racket/path.rkt") (q lib "racket/contract/region.rkt") (q lib "racket/splicing.rkt") (q 282419 . 5) (q lib "racket/generic.rkt") (q lib "racket/math.rkt") (q 262282 . 5) (q lib "racket/format.rkt") (q lib "racket/struct-info.rkt") (q lib "racket/fasl.rkt") (q lib "racket/system.rkt") (q 281229 . 5) (q lib "racket/tcp.rkt") (q 335129 . 8) (q 279845 . 5) (q lib "racket/class.rkt") (q 332684 . 17) (q lib "racket/async-channel.rkt") (q 182139 . 4) (q lib "racket/private/map.rkt") (q lib "racket/contract/private/blame.rkt") (q lib "racket/provide-syntax.rkt") (q lib "racket/contract/private/base.rkt") (q lib "racket/hash-code.rkt") (q lib "racket/contract/combinator.rkt") (q lib "racket/phase+space.rkt") (q 279326 . 5) (q 452956 . 6) (q 282573 . 4) (q lib "racket/private/serialize.rkt") (q 452590 . 5) (q lib "racket/hash.rkt") (q 282299 . 4) (q lib "racket/mutability.rkt") (q lib "racket/serialize.rkt") (q lib "racket/require-syntax.rkt") (q 263039 . 5) (q lib "racket/contract/private/prop.rkt") (q lib "racket/engine.rkt") (q lib "racket/contract/parametric.rkt") (q 281460 . 7) (q 280505 . 4) (q 279669 . 5) (q 508456 . 5) (q lib "racket/unit-exptime.rkt") (q lib "racket/private/qqstx.rkt") (q lib "racket/keyword-transform.rkt") (q 372523 . 29) (q 282027 . 4) (q 281679 . 4) (q 280153 . 5) (q 279003 . 4) (q 278580 . 6) (q lib "racket/include.rkt") (q lib "racket/deprecation/transformer.rkt") (q 247279 . 4) (q 283048 . 9) (q 280344 . 5) (q 282702 . 4) (q 281070 . 4) (q 280781 . 4) (q 190813 . 3) (q 280913 . 4) (q lib "racket/contract/private/vector.rkt") (q lib "racket/cmdline.rkt") (q lib "racket/logging.rkt") (q lib "racket/contract/private/box.rkt") (q lib "racket/unsafe/undefined.rkt") (q lib "racket/require.rkt") (q 263192 . 5) (q 281805 . 5) (q 279152 . 5) (q 278770 . 4) (q 280638 . 4) (q lib "racket/stxparam.rkt") (q 280006 . 4) (q lib "racket/contract/private/opt.rkt") (q lib "racket/bytes.rkt") (q 454162 . 6) (q lib "racket/case.rkt") (q lib "racket/provide.rkt") (q 443458 . 40) (q lib "racket/enter.rkt") (q lib "racket/os.rkt") (q lib "racket/random.rkt") (q 282165 . 4) (q lib "racket/contract/private/struct-dc.rkt") (q 263420 . 4) (q lib "racket/struct.rkt") (q lib "racket/stxparam-exptime.rkt") (q lib "racket/contract/private/ds.rkt") (q 445973 . 5) (q lib "racket/list/grouping.rkt") (q lib "racket/list/iteration.rkt") (q lib "racket/lazy-require.rkt") (q lib "racket/performance-hint.rkt") (q lib "racket/contract/private/hash.rkt")) () (h ! (equal) ((c def c (c (? . 26) q predicate/c)) q (234528 . 2)) ((c def c (c (? . 1) q environment-variables-names)) q (512134 . 4)) ((c def c (c (? . 33) q promise-forced?)) q (284745 . 3)) ((c def c (c (? . 4) q syntax-serialize)) q (339396 . 12)) ((c def c (c (? . 0) q flbit-field)) q (521339 . 5)) ((c def c (c (? . 0) q unsafe-extflceiling)) q (540665 . 3)) ((c def c (c (? . 1) q make-hashalw)) q (122054 . 4)) ((c def c (c (? . 45) q make-provide-pre-transformer)) q (334711 . 5)) ((c def c (c (? . 1) q struct:date)) c (? . 29)) ((c def c (c (? . 2) q with-input-from-string)) q (361208 . 4)) ((c def c (c (? . 1) q call-with-continuation-prompt)) q (285695 . 10)) ((c def c (c (? . 1) q stencil-vector-ref)) q (119535 . 4)) ((c def c (c (? . 5) q other-permission-bits)) q (486687 . 2)) ((c def c (c (? . 2) q make-pipe-with-specials)) q (364462 . 7)) ((c form c (c (? . 3) q shift)) q (289156 . 2)) ((c def c (c (? . 1) q struct:exn:fail:filesystem:missing-module)) c (? . 94)) ((c def c (c (? . 1) q struct-accessor-procedure?)) q (193131 . 3)) ((c def c (c (? . 1) q current-load-extension)) q (412330 . 15)) ((c form c (c (? . 3) q control0)) q (289350 . 2)) ((c def c (c (? . 28) q udp-bind!)) q (489112 . 9)) ((c def c (c (? . 15) q most-positive-fixnum)) q (43526 . 2)) ((c form c (c (? . 22) q for/mutable-seteq)) q (170117 . 2)) ((c form c (c (? . 4) q define-struct/derived)) q (186094 . 3)) ((c def c (c (? . 23) q import?)) c (? . 70)) ((c def c (c (? . 7) q hash-ref!)) q (125291 . 5)) ((c form c (c (? . 18) q with-deep-time-limit)) q (454110 . 2)) ((c def c (c (? . 1) q nack-guard-evt)) q (296701 . 3)) ((c def c (c (? . 6) q make-exn:fail:object)) c (? . 42)) ((c def c (c (? . 1) q current-input-port)) q (344621 . 4)) ((c def c (c (? . 1) q make-struct-field-accessor)) q (187497 . 12)) ((c def c (c (? . 10) q contract-late-neg-projection)) q (258678 . 4)) ((c def c (c (? . 13) q sixth)) q (102893 . 3)) ((c def c (c (? . 1) q bytes>?)) q (67769 . 4)) ((c def c (c (? . 1) q current-module-path-for-load)) q (418860 . 11)) ((c def c (c (? . 37) q pretty-print-columns)) q (395365 . 5)) ((c def c (c (? . 1) q module-path?)) q (417815 . 3)) ((c def c (c (? . 83) q serialized=?)) q (401577 . 4)) ((c def c (c (? . 5) q put-preferences)) q (483798 . 9)) ((c def c (c (? . 1) q hash-iterate-pair)) q (128528 . 4)) ((c def c (c (? . 1) q make-custodian-box)) q (440631 . 4)) ((c def c (c (? . 11) q extflonum-available?)) q (43674 . 2)) ((c def c (c (? . 2) q dup-output-port)) q (367163 . 4)) ((c def c (c (? . 52) q stream-empty?)) q (155524 . 3)) ((c def c (c (? . 6) q is-a?)) q (210646 . 4)) ((c def c (c (? . 66) q tcp-connect/enable-break)) q (487526 . 10)) ((c def c (c (? . 1) q peek-char)) q (381013 . 4)) ((c def c (c (? . 8) q place-dead-evt)) q (304830 . 3)) ((c def c (c (? . 16) q treelist-first)) q (131495 . 3)) ((c form c (c (? . 27) q prefix)) q (214869 . 2)) ((c def c (c (? . 1) q make-continuation-prompt-tag)) q (286257 . 4)) ((c form c (c (? . 7) q log-info)) q (505939 . 3)) ((c def c (c (? . 1) q procedure-arity-mask)) q (179518 . 3)) ((c form c (c (? . 7) q do)) q (19501 . 7)) ((c def c (c (? . 1) q will-try-execute)) q (517099 . 4)) ((c def c (c (? . 1) q semaphore?)) q (297933 . 3)) ((c def c (c (? . 9) q build-list)) q (95127 . 4)) ((c def c (c (? . 14) q contract-random-generate-env?)) q (265438 . 3)) ((c def c (c (? . 2) q port->bytes)) q (359529 . 4)) ((c def c (c (? . 1) q hash-set)) q (124540 . 5)) ((c def c (c (? . 5) q preferences-lock-file-mode)) q (484133 . 2)) ((c def c (c (? . 1) q unquoted-printing-string-value)) q (276297 . 3)) ((c def c (c (? . 5) q group-execute-bit)) q (486650 . 2)) ((c def c (c (? . 32) q flround)) q (36416 . 3)) ((c def c (c (? . 7) q hash-has-key?)) q (125406 . 4)) ((c def c (c (? . 1) q bytes-length)) q (66098 . 3)) ((c def c (c (? . 1) q char-grapheme-break-property)) q (75042 . 3)) ((c def c (c (? . 0) q unsafe-char=?)) q (522966 . 4)) ((c def c (c (? . 24) q linklet-body-reserved-symbol?)) q (459490 . 3)) ((c def c (c (? . 1) q impersonate-struct)) q (425986 . 17)) ((c def c (c (? . 19) q vector*-append)) q (118545 . 3)) ((c def c (c (? . 1) q struct-type-make-predicate)) q (442532 . 3)) ((c def c (c (? . 8) q place-wait)) q (304767 . 3)) ((c def c (c (? . 9) q assv)) q (99390 . 7)) ((c def c (c (? . 69) q dynamic-object/c)) q (206626 . 9)) ((c def c (c (? . 4) q make-exn:break)) c (? . 57)) ((c def c (c (? . 0) q unsafe-string-length)) q (526411 . 3)) ((c def c (c (? . 93) q new-∀/c)) q (234703 . 3)) ((c def c (c (? . 1) q syntax-rearm)) q (338368 . 5)) ((c def c (c (? . 1) q memq)) q (98418 . 7)) ((c def c (c (? . 10) q contract-custom-write-property-proc)) q (259690 . 7)) ((c def c (c (? . 1) q car)) q (94765 . 3)) ((c def c (c (? . 1) q bytes=?)) q (67579 . 4)) ((c def c (c (? . 20) q false?)) q (22722 . 3)) ((c form c (c (? . 4) q for*/lists)) q (16979 . 3)) ((c def c (c (? . 64) q system)) q (499395 . 4)) ((c def c (c (? . 21) q sequence-length)) q (152641 . 3)) ((c form c (c (? . 39) q syntax)) q (307979 . 22)) ((c def c (c (? . 1) q struct:exn:break:hang-up)) c (? . 82)) ((c def c (c (? . 1) q namespace-variable-value)) q (406073 . 9)) ((c def c (c (? . 1) q make-ephemeron-hash)) q (123073 . 4)) ((c def c (c (? . 11) q extfl-)) q (43804 . 4)) ((c form c (c (? . 6) q send)) q (201962 . 3)) ((c form c (c (? . 12) q match-define)) q (267179 . 2)) ((c def c (c (? . 4) q in-mutable-hash-pairs)) q (147063 . 3)) ((c def c (c (? . 1) q char-upcase)) q (75315 . 3)) ((c form c (c (? . 12) q match-letrec-values)) q (267111 . 2)) ((c def c (c (? . 13) q takef)) q (105117 . 7)) ((c def c (c (? . 14) q contract-random-generate-fail?)) q (265362 . 3)) ((c def c (c (? . 0) q unsafe-fxpopcount)) q (518829 . 3)) ((c def c (c (? . 1) q string>?)) q (50713 . 4)) ((c def c (c (? . 7) q current-parameterization)) q (302354 . 2)) ((c def c (c (? . 1) q string-grapheme-count)) q (52961 . 6)) ((c def c (c (? . 4) q procedure-reduce-keyword-arity-mask)) q (181505 . 14)) ((c def c (c (? . 15) q fxmin)) q (41680 . 4)) ((c def c (c (? . 1) q raise-arity-mask-error)) q (274183 . 5)) ((c def c (c (? . 13) q check-duplicates)) q (108028 . 9)) ((c def c (c (? . 11) q extflvector-ref)) q (46423 . 4)) ((c def c (c (? . 13) q eleventh)) q (103156 . 3)) ((c form c (c (? . 4) q for*/hash)) q (17152 . 2)) ((c def c (c (? . 4) q exn:fail:filesystem:errno)) c (? . 65)) ((c def c (c (? . 2) q peek-bytes-avail!-evt)) c (? . 101)) ((c def c (c (? . 1) q port-read-handler)) q (389676 . 10)) ((c def c (c (? . 16) q treelist-filter)) q (133430 . 4)) ((c def c (c (? . 1) q hash?)) q (120901 . 3)) ((c def c (c (? . 1) q remainder)) q (25381 . 4)) ((c form c (c (? . 6) q public)) q (198836 . 2)) ((c def c (c (? . 17) q continuation-mark-key/c)) q (227723 . 3)) ((c def c (c (? . 1) q security-guard?)) q (438604 . 3)) ((c def c (c (? . 31) q dict-ref!)) q (160346 . 5)) ((c def c (c (? . 1) q string-ci>?)) q (51194 . 4)) ((c form c (c (? . 25) q define-runtime-paths)) q (475201 . 2)) ((c form c (c (? . 56) q splicing-letrec)) q (336817 . 2)) ((c def c (c (? . 1) q arity-at-least?)) c (? . 72)) ((c def c (c (? . 17) q string-len/c)) q (222770 . 3)) ((c def c (c (? . 6) q object?)) q (209918 . 3)) ((c def c (c (? . 1) q struct:exn:fail:filesystem:version)) c (? . 113)) ((c def c (c (? . 0) q unsafe-list-ref)) q (523922 . 4)) ((c def c (c (? . 18) q sandbox-make-inspector)) q (451054 . 4)) ((c def c (c (? . 2) q display-lines)) q (360370 . 7)) ((c def c (c (? . 19) q vector-append)) q (114957 . 3)) ((c def c (c (? . 1) q acos)) q (27554 . 3)) ((c def c (c (? . 1) q system-language+country)) q (512975 . 2)) ((c def c (c (? . 1) q read)) q (386050 . 3)) ((c def c (c (? . 1) q keyword?)) q (94130 . 3)) ((c form c (c (? . 20) q implies)) q (22823 . 2)) ((c form c (c (? . 7) q parameterize*)) q (301678 . 3)) ((c def c (c (? . 21) q sequence-tail)) q (152821 . 4)) ((c def c (c (? . 1) q mcar)) q (111829 . 3)) ((c def c (c (? . 41) q date->julian/scaliger)) q (510700 . 3)) ((c def c (c (? . 1) q vector*-ref)) q (112872 . 4)) ((c def c (c (? . 22) q list->mutable-setalw)) q (168913 . 4)) ((c def c (c (? . 1) q continuation-mark-set->list*)) q (290805 . 10)) ((c def c (c (? . 23) q current-require-module-path)) q (333390 . 4)) ((c def c (c (? . 58) q struct:exn:fail:support)) c (? . 115)) ((c def c (c (? . 1) q variable-reference->phase)) q (410682 . 3)) ((c form c (c (? . 89) q define-require-syntax)) q (14119 . 3)) ((c def c (c (? . 1) q file-position)) q (345531 . 6)) ((c def c (c (? . 15) q fxior)) q (40274 . 3)) ((c def c (c (? . 11) q extfl/)) q (43970 . 4)) ((c def c (c (? . 73) q andmap)) q (95981 . 4)) ((c def c (c (? . 24) q instance-describe-variable!)) q (461013 . 7)) ((c def c (c (? . 1) q bound-identifier=?)) q (315999 . 6)) ((c def c (c (? . 1) q bytes-utf-8-index)) q (70485 . 12)) ((c def c (c (? . 1) q link-exists?)) q (470880 . 3)) ((c def c (c (? . 36) q negate)) q (183511 . 3)) ((c def c (c (? . 0) q unsafe-extfl->fx)) q (541585 . 3)) ((c def c (c (? . 1) q delete-directory)) q (474358 . 3)) ((c def c (c (? . 1) q eval)) q (411247 . 6)) ((c def c (c (? . 15) q fx+)) q (39746 . 3)) ((c def c (c (? . 1) q read-bytes-avail!*)) q (376130 . 10)) ((c form c (c (? . 25) q define-runtime-path-list)) q (475267 . 2)) ((c def c (c (? . 23) q import-source?)) c (? . 40)) ((c def c (c (? . 48) q trait-sum)) q (204625 . 3)) ((c def c (c (? . 13) q indexes-of)) q (104242 . 6)) ((c def c (c (? . 26) q listof)) q (224248 . 3)) ((c def c (c (? . 10) q contract-first-order-passes?)) q (257848 . 4)) ((c def c (c (? . 5) q file->lines)) q (476172 . 8)) ((c def c (c (? . 1) q syntax-taint)) q (338510 . 3)) ((c def c (c (? . 1) q free-identifier=?)) q (316207 . 10)) ((c def c (c (? . 61) q ~.s)) q (64497 . 25)) ((c def c (c (? . 9) q remv*)) q (97324 . 4)) ((c form c (c (? . 1) q #%top)) q (10977 . 2)) ((c def c (c (? . 22) q set-eqv?)) q (167006 . 3)) ((c def c (c (? . 1) q syntax-local-phase-level)) q (329509 . 2)) ((c def c (c (? . 35) q fsemaphore?)) q (303273 . 3)) ((c def c (c (? . 5) q make-parent-directory*)) q (480559 . 3)) ((c def c (c (? . 1) q path->bytes)) q (464081 . 3)) ((c def c (c (? . 4) q in-input-port-chars)) q (145162 . 3)) ((c def c (c (? . 1) q syntax-property-symbol-keys)) q (337672 . 3)) ((c def c (c (? . 62) q struct-auto-info?)) q (194694 . 3)) ((c def c (c (? . 46) q bytes-environment-variable-name?)) q (511275 . 3)) ((c def c (c (? . 1) q string->immutable-string)) q (48754 . 3)) ((c def c (c (? . 4) q stop-after)) q (151093 . 4)) ((c form c (c (? . 27) q provide-signature-elements)) q (219076 . 2)) ((c def c (c (? . 1) q imag-part)) q (27946 . 3)) ((c def c (c (? . 1) q string->bytes/locale)) q (69078 . 6)) ((c def c (c (? . 17) q char-in)) q (222650 . 4)) ((c def c (c (? . 1) q stencil-vector-set!)) q (119654 . 5)) ((c def c (c (? . 28) q udp-send)) q (490098 . 6)) ((c def c (c (? . 1) q make-readtable)) q (399250 . 11)) ((c def c (c (? . 13) q third)) q (102736 . 3)) ((c def c (c (? . 2) q make-limited-input-port)) q (364195 . 7)) ((c form c (c (? . 6) q class-field-accessor)) q (203233 . 2)) ((c def c (c (? . 26) q symbols)) q (222974 . 3)) ((c def c (c (? . 1) q round)) q (26025 . 3)) ((c def c (c (? . 4) q apply)) q (178210 . 6)) ((c def c (c (? . 74) q blame-contract)) q (246416 . 3)) ((c def c (c (? . 79) q phase+space-phase)) q (343595 . 3)) ((c def c (c (? . 1) q char?)) q (72825 . 3)) ((c def c (c (? . 75) q syntax-local-provide-introduce)) q (14398 . 3)) ((c def c (c (? . 1) q date-minute)) c (? . 29)) ((c def c (c (? . 7) q current-break-parameterization)) q (293057 . 2)) ((c def c (c (? . 1) q identifier-prune-to-source-module)) q (315364 . 3)) ((c form c (c (? . 6) q inner)) q (200845 . 3)) ((c form c (c (? . 6) q super-instantiate)) q (201801 . 2)) ((c def c (c (? . 1) q srcloc?)) c (? . 110)) ((c def c (c (? . 0) q unsafe-flround)) q (521028 . 3)) ((c def c (c (? . 1) q find-compiled-file-roots)) q (414242 . 2)) ((c def c (c (? . 26) q list/c)) q (224885 . 3)) ((c def c (c (? . 30) q string-normalize-spaces)) q (53725 . 11)) ((c def c (c (? . 4) q in-parallel)) q (150769 . 3)) ((c def c (c (? . 2) q eof-evt)) q (371546 . 3)) ((c def c (c (? . 14) q contract-random-generate)) q (264690 . 5)) ((c def c (c (? . 1) q random-seed)) q (29616 . 3)) ((c def c (c (? . 30) q string-trim)) q (54692 . 11)) ((c form c (c (? . 27) q init-depend)) q (215053 . 2)) ((c def c (c (? . 0) q unsafe-fl<=)) q (520688 . 4)) ((c def c (c (? . 1) q module-path-index-submodule)) q (419829 . 4)) ((c def c (c (? . 1) q make-interned-syntax-introducer)) q (331031 . 4)) ((c def c (c (? . 31) q dict-iterate-key)) q (159791 . 4)) ((c def c (c (? . 4) q make-base-empty-namespace)) q (405235 . 2)) ((c def c (c (? . 34) q current-trace-print-args)) q (549744 . 14)) ((c def c (c (? . 1) q char-ci>?)) q (73963 . 4)) ((c def c (c (? . 4) q procedure-reduce-keyword-arity)) q (180900 . 14)) ((c def c (c (? . 1) q rename-transformer?)) q (321791 . 3)) ((c def c (c (? . 1) q peek-bytes)) q (377204 . 5)) ((c def c (c (? . 1) q error-message-adjuster-key)) q (284547 . 2)) ((c def c (c (? . 22) q set-union)) q (173202 . 4)) ((c def c (c (? . 0) q unsafe-string-set!)) q (526630 . 5)) ((c form c (c (? . 15) q for*/fxvector)) q (43071 . 9)) ((c def c (c (? . 120) q box-immutable/c)) q (224182 . 3)) ((c form c (c (? . 6) q absent)) q (205903 . 2)) ((c def c (c (? . 44) q format-symbol)) q (341592 . 5)) ((c def c (c (? . 1) q dynamic-wind)) q (287968 . 7)) ((c def c (c (? . 1) q peek-char-or-special)) q (381373 . 10)) ((c def c (c (? . 32) q flfloor)) q (36470 . 3)) ((c def c (c (? . 11) q extflabs)) q (44053 . 3)) ((c def c (c (? . 59) q sqr)) q (34415 . 3)) ((c def c (c (? . 1) q unquoted-printing-string?)) q (276137 . 3)) ((c def c (c (? . 1) q port-print-handler)) q (393629 . 7)) ((c def c (c (? . 1) q make-output-port)) q (356504 . 59)) ((c def c (c (? . 1) q string-fill!)) q (49860 . 4)) ((c def c (c (? . 1) q complex?)) q (23582 . 3)) ((c def c (c (? . 0) q unsafe-fltan)) q (521612 . 3)) ((c def c (c (? . 13) q drop)) q (104735 . 7)) ((c form c (c (? . 22) q for*/weak-seteq)) q (170803 . 2)) ((c def c (c (? . 1) q syntax-local-lift-module)) q (328832 . 3)) ((c def c (c (? . 1) q keyword<?)) q (94326 . 4)) ((c def c (c (? . 77) q hash-code-combine-unordered)) q (22017 . 3)) ((c def c (c (? . 17) q none/c)) q (221631 . 2)) ((c def c (c (? . 1) q equal-hash-code)) q (21178 . 3)) ((c form c (c (? . 33) q delay)) q (284646 . 2)) ((c form c (c (? . 38) q let/ec)) q (287513 . 2)) ((c def c (c (? . 21) q sequence-add-between)) q (153726 . 4)) ((c form c (c (? . 34) q untrace)) q (549452 . 2)) ((c def c (c (? . 1) q syntax-bound-interned-scope-symbols)) q (320999 . 9)) ((c def c (c (? . 1) q cddr)) q (100135 . 3)) ((c def c (c (? . 35) q fsemaphore-post)) q (303330 . 3)) ((c def c (c (? . 19) q vector-argmax)) q (116622 . 4)) ((c def c (c (? . 32) q fl<=)) q (36104 . 4)) ((c form c (c (? . 3) q shift0-at)) q (289567 . 2)) ((c def c (c (? . 22) q list->weak-set)) q (169244 . 4)) ((c def c (c (? . 22) q list->weak-setalw)) q (169345 . 4)) ((c def c (c (? . 36) q normalize-arity)) q (184089 . 4)) ((c def c (c (? . 1) q namespace?)) q (405130 . 3)) ((c form c (c (? . 99) q unsyntax-splicing)) q (309094 . 2)) ((c def c (c (? . 0) q unsafe-fltruncate)) q (521213 . 3)) ((c def c (c (? . 28) q udp-addresses)) q (494966 . 7)) ((c form c (c (? . 22) q for*/setalw)) q (170009 . 2)) ((c def c (c (? . 6) q member-name-key=?)) q (201179 . 4)) ((c def c (c (? . 5) q set-group-id-bit)) q (486331 . 2)) ((c def c (c (? . 1) q identifier-label-binding)) q (318910 . 12)) ((c def c (c (? . 0) q unsafe-extflvector-ref)) q (541728 . 4)) ((c def c (c (? . 1) q vector->immutable-vector)) q (113526 . 3)) ((c form c (c (? . 33) q lazy)) q (284673 . 2)) ((c def c (c (? . 5) q make-temporary-directory*)) q (481864 . 8)) ((c def c (c (? . 6) q dynamic-set-field!)) q (203072 . 5)) ((c form c (c (? . 33) q delay/thread)) q (285067 . 5)) ((c def c (c (? . 2) q convert-stream)) q (373857 . 9)) ((c def c (c (? . 37) q tentative-pretty-print-port-transfer)) q (398884 . 5)) ((c def c (c (? . 1) q real-part)) q (27892 . 3)) ((c def c (c (? . 1) q cdaadr)) q (101755 . 3)) ((c form c (c (? . 4) q for-meta)) q (7026 . 2)) ((c def c (c (? . 1) q port-progress-evt)) q (382319 . 4)) ((c form c (c (? . 38) q letrec-syntax)) q (12372 . 2)) ((c def c (c (? . 39) q syntax-pattern-variable?)) q (311044 . 3)) ((c def c (c (? . 1) q read-accept-lang)) q (389023 . 4)) ((c def c (c (? . 17) q false/c)) q (222838 . 2)) ((c def c (c (? . 49) q collapsible-leaf/c-proj-list)) c (? . 50)) ((c def c (c (? . 12) q prop:legacy-match-expander)) q (267496 . 2)) ((c def c (c (? . 1) q current-compile-realm)) q (416750 . 4)) ((c def c (c (? . 1) q keyword->string)) q (94184 . 3)) ((c def c (c (? . 1) q readtable-mapping)) q (399641 . 9)) ((c def c (c (? . 1) q hasheqv)) q (121779 . 5)) ((c def c (c (? . 0) q unsafe-flreal-part)) q (522332 . 5)) ((c def c (c (? . 1) q make-empty-namespace)) q (405186 . 2)) ((c def c (c (? . 1) q local-expand)) q (322112 . 11)) ((c def c (c (? . 1) q cddddr)) q (102355 . 3)) ((c def c (c (? . 19) q vector-extend)) q (116024 . 5)) ((c def c (c (? . 22) q set-intersect!)) q (173509 . 4)) ((c def c (c (? . 23) q struct:import-source)) c (? . 40)) ((c def c (c (? . 14) q contract-random-generate-fail)) q (265291 . 2)) ((c def c (c (? . 4) q make-exn:break:terminate)) c (? . 112)) ((c def c (c (? . 1) q write-bytes-avail/enable-break)) q (384739 . 10)) ((c def c (c (? . 1) q make-shared-bytes)) q (67409 . 4)) ((c def c (c (? . 1) q struct:exn:fail:contract)) c (? . 47)) ((c def c (c (? . 22) q subset?)) q (174136 . 4)) ((c def c (c (? . 54) q path-has-extension?)) q (468608 . 4)) ((c def c (c (? . 22) q set-intersect)) q (173402 . 4)) ((c def c (c (? . 18) q sandbox-namespace-specs)) q (448202 . 6)) ((c def c (c (? . 1) q exn:fail:syntax?)) c (? . 68)) ((c def c (c (? . 4) q exn:fail:contract:continuation)) c (? . 51)) ((c def c (c (? . 41) q julian/scaliger->string)) q (510779 . 3)) ((c def c (c (? . 11) q extfl<=)) q (44357 . 4)) ((c def c (c (? . 1) q error-print-width)) q (277058 . 4)) ((c def c (c (? . 4) q hash-keys)) q (127064 . 4)) ((c def c (c (? . 26) q property/c)) q (228294 . 5)) ((c def c (c (? . 4) q prop:sequence)) q (152210 . 2)) ((c def c (c (? . 78) q skip-projection-wrapper?)) q (244922 . 5)) ((c def c (c (? . 1) q hash-remove!)) q (126132 . 4)) ((c def c (c (? . 7) q hash-update!)) q (125490 . 8)) ((c def c (c (? . 30) q string-prefix?)) q (55378 . 4)) ((c def c (c (? . 1) q continuation-mark-set->iterator)) q (291258 . 11)) ((c def c (c (? . 1) q set-box*!)) q (120616 . 4)) ((c def c (c (? . 4) q in-weak-hash-keys)) q (148469 . 3)) ((c form c (c (? . 38) q let*-values)) q (12187 . 2)) ((c def c (c (? . 32) q fl->exact-integer)) q (37451 . 3)) ((c def c (c (? . 1) q date*?)) c (? . 97)) ((c def c (c (? . 28) q udp-receive!*)) q (492355 . 12)) ((c def c (c (? . 24) q make-instance)) q (459626 . 12)) ((c def c (c (? . 1) q semaphore-peek-evt)) q (298379 . 3)) ((c def c (c (? . 6) q method-in-interface?)) q (211009 . 4)) ((c def c (c (? . 1) q read-curly-brace-as-paren)) q (387461 . 4)) ((c def c (c (? . 1) q make-hashalw-placeholder)) q (111610 . 3)) ((c def c (c (? . 6) q exn:fail:object)) c (? . 42)) ((c def c (c (? . 0) q unsafe-extfltruncate)) q (540737 . 3)) ((c def c (c (? . 11) q extflcos)) q (45009 . 3)) ((c def c (c (? . 0) q unsafe-cons-list)) q (523822 . 4)) ((c def c (c (? . 24) q linklet-summarize-target-machine-info)) q (458552 . 3)) ((c def c (c (? . 13) q cons?)) q (102477 . 3)) ((c def c (c (? . 1) q current-library-collection-links)) q (547114 . 11)) ((c def c (c (? . 30) q string-suffix?)) q (55471 . 4)) ((c form c (c (? . 7) q define-logger)) q (504543 . 7)) ((c form c (c (? . 25) q define-runtime-path)) q (475067 . 5)) ((c def c (c (? . 1) q current-compiled-file-roots)) q (414066 . 4)) ((c def c (c (? . 24) q linklet-directory?)) q (458757 . 3)) ((c def c (c (? . 1) q make-set!-transformer)) q (321511 . 3)) ((c def c (c (? . 1) q ephemeron-value)) q (516561 . 5)) ((c def c (c (? . 15) q fxvector-set!)) q (42443 . 5)) ((c form c (c (? . 4) q define-sequence-syntax)) q (18597 . 8)) ((c def c (c (? . 11) q ->extfl)) q (45587 . 3)) ((c def c (c (? . 1) q print-boolean-long-form)) q (391963 . 4)) ((c def c (c (? . 1) q length)) q (95264 . 3)) ((c def c (c (? . 1) q syntax-local-lift-expression)) q (328559 . 3)) ((c def c (c (? . 5) q other-execute-bit)) q (486797 . 2)) ((c def c (c (? . 1) q prefab-key?)) q (193734 . 3)) ((c def c (c (? . 5) q user-permission-bits)) q (486397 . 2)) ((c def c (c (? . 43) q sequence->repeated-generator)) q (158365 . 3)) ((c def c (c (? . 10) q has-contract?)) q (258491 . 3)) ((c def c (c (? . 0) q unsafe-extfl>=)) q (540252 . 4)) ((c def c (c (? . 1) q eq-hash-code)) q (21709 . 3)) ((c def c (c (? . 1) q eqv?)) q (20742 . 4)) ((c form c (c (? . 4) q provide)) q (5598 . 24)) ((c def c (c (? . 0) q unsafe-assert-unreachable)) q (543594 . 2)) ((c def c (c (? . 1) q procedure-arity-includes?)) q (179601 . 5)) ((c def c (c (? . 31) q dict-values)) q (161861 . 3)) ((c def c (c (? . 5) q file-type-bits)) q (485980 . 2)) ((c form c (c (? . 4) q lib)) q (5235 . 2)) ((c form c (c (? . 43) q in-generator)) q (158129 . 5)) ((c def c (c (? . 1) q exn:fail:contract:variable-id)) c (? . 96)) ((c form c (c (? . 4) q submod)) q (5415 . 4)) ((c def c (c (? . 22) q set-empty?)) q (172490 . 3)) ((c form c (c (? . 27) q define-unit/contract)) q (219594 . 15)) ((c def c (c (? . 12) q prop:match-expander)) q (267444 . 2)) ((c form c (c (? . 1) q set!)) q (14666 . 2)) ((c def c (c (? . 1) q make-weak-hasheq)) q (122930 . 4)) ((c def c (c (? . 1) q call-with-composable-continuation)) q (286940 . 6)) ((c def c (c (? . 44) q syntax-local-eval)) q (342991 . 7)) ((c def c (c (? . 45) q pre-expand-export)) q (334157 . 4)) ((c def c (c (? . 0) q unsafe-fxpopcount32)) q (518922 . 3)) ((c def c (c (? . 1) q current-readtable)) q (389119 . 4)) ((c def c (c (? . 1) q caddar)) q (101455 . 3)) ((c form c (c (? . 3) q reset)) q (289129 . 2)) ((c def c (c (? . 1) q expand-to-top-form)) q (339109 . 4)) ((c def c (c (? . 2) q input-port-append)) q (361404 . 7)) ((c def c (c (? . 1) q quotient)) q (25302 . 4)) ((c def c (c (? . 15) q fxpopcount16)) q (40775 . 3)) ((c def c (c (? . 1) q namespace-symbol->identifier)) q (405718 . 3)) ((c def c (c (? . 1) q load-extension)) q (412881 . 3)) ((c form c (c (? . 38) q let-syntaxes)) q (12432 . 2)) ((c def c (c (? . 0) q unsafe-bytes->immutable-bytes!)) q (527571 . 4)) ((c def c (c (? . 1) q cadar)) q (100363 . 3)) ((c def c (c (? . 14) q contract-random-generate-get-current-environment)) q (265652 . 3)) ((c form c (c (? . 44) q define/with-syntax)) q (341806 . 4)) ((c def c (c (? . 15) q fxrshift)) q (40516 . 4)) ((c def c (c (? . 1) q dynamic-require)) q (422464 . 11)) ((c def c (c (? . 1) q use-compiled-file-check)) q (414315 . 4)) ((c def c (c (? . 46) q port?)) q (344305 . 3)) ((c def c (c (? . 1) q single-flonum?)) q (24222 . 3)) ((c def c (c (? . 1) q exn:fail:contract?)) c (? . 47)) ((c def c (c (? . 1) q delete-file)) q (471126 . 3)) ((c def c (c (? . 37) q pretty-display)) q (394920 . 5)) ((c def c (c (? . 53) q mutable-treelist-delete!)) q (138420 . 4)) ((c def c (c (? . 1) q thread-send)) q (295223 . 6)) ((c def c (c (? . 1) q hash-for-each)) q (127504 . 5)) ((c def c (c (? . 1) q procedure-specialize)) q (183005 . 3)) ((c def c (c (? . 22) q set->list)) q (174327 . 3)) ((c def c (c (? . 18) q set-eval-handler)) q (452438 . 4)) ((c form c (c (? . 1) q #%variable-reference)) q (10998 . 4)) ((c form c (c (? . 12) q match-lambda*)) q (266683 . 2)) ((c def c (c (? . 1) q caaadr)) q (100955 . 3)) ((c def c (c (? . 11) q fx->extfl)) q (45923 . 3)) ((c def c (c (? . 26) q treelist/c)) q (225063 . 5)) ((c def c (c (? . 18) q evaluator-alive?)) q (451875 . 3)) ((c def c (c (? . 1) q abs)) q (25739 . 3)) ((c form c (c (? . 48) q trait-exclude-field)) q (204726 . 2)) ((c def c (c (? . 5) q user-execute-bit)) q (486504 . 2)) ((c def c (c (? . 1) q list?)) q (94878 . 3)) ((c form c (c (? . 26) q flat-murec-contract)) q (227962 . 2)) ((c def c (c (? . 0) q unsafe-fxmodulo)) q (518179 . 4)) ((c def c (c (? . 4) q exn:fail:contract:non-fixnum-result)) c (? . 80)) ((c def c (c (? . 1) q syntax-transforming?)) q (330345 . 2)) ((c form c (c (? . 4) q for-space)) q (7194 . 2)) ((c def c (c (? . 15) q fixnum-for-every-system?)) q (41944 . 3)) ((c def c (c (? . 4) q make-parallel-thread-pool)) q (295672 . 3)) ((c form c (c (? . 26) q ->)) q (228600 . 12)) ((c def c (c (? . 21) q in-slice)) q (154078 . 4)) ((c def c (c (? . 1) q syntax-position)) q (311471 . 3)) ((c def c (c (? . 1) q string-locale-ci<?)) q (52388 . 4)) ((c def c (c (? . 32) q fltan)) q (36951 . 3)) ((c form c (c (? . 55) q define-struct/contract)) q (237270 . 6)) ((c def c (c (? . 49) q collapsible-leaf/c?)) c (? . 50)) ((c def c (c (? . 1) q chaperone-continuation-mark-key)) q (437709 . 13)) ((c form c (c (? . 150) q hash/dc)) q (227198 . 7)) ((c def c (c (? . 1) q make-file-or-directory-link)) q (473578 . 4)) ((c def c (c (? . 1) q pipe-content-length)) q (354111 . 3)) ((c def c (c (? . 4) q make-exn:fail:contract:continuation)) c (? . 51)) ((c def c (c (? . 38) q call/ec)) q (287307 . 3)) ((c def c (c (? . 18) q get-uncovered-expressions)) q (453191 . 7)) ((c form c (c (? . 52) q stream-cons)) q (155764 . 5)) ((c def c (c (? . 0) q unsafe-box*-cas!)) q (524677 . 5)) ((c def c (c (? . 1) q regexp-max-lookbehind)) q (77783 . 3)) ((c def c (c (? . 1) q syntax-disarm)) q (338252 . 4)) ((c form c (c (? . 38) q when)) q (14590 . 2)) ((c def c (c (? . 1) q angle)) q (28083 . 3)) ((c def c (c (? . 9) q compose)) q (178356 . 3)) ((c def c (c (? . 4) q regexp-replace*)) q (92837 . 15)) ((c def c (c (? . 1) q read-bytes-avail!/enable-break)) q (376532 . 10)) ((c def c (c (? . 1) q close-output-port)) q (344423 . 3)) ((c def c (c (? . 1) q vector*-length)) q (112755 . 3)) ((c def c (c (? . 1) q error-message->adjusted-string)) q (283799 . 9)) ((c def c (c (? . 1) q syntax-local-apply-transformer)) q (324629 . 12)) ((c def c (c (? . 1) q current-thread)) q (294090 . 2)) ((c def c (c (? . 1) q inspector?)) q (441155 . 3)) ((c def c (c (? . 1) q flonum?)) q (24109 . 3)) ((c def c (c (? . 53) q mutable-treelist-prepend!)) q (138831 . 4)) ((c def c (c (? . 16) q treelist-sublist)) q (132669 . 5)) ((c form c (c (? . 4) q for*/or)) q (17479 . 2)) ((c def c (c (? . 22) q list->weak-seteqv)) q (169456 . 4)) ((c form c (c (? . 12) q ==)) q (268051 . 3)) ((c def c (c (? . 87) q immutable-string?)) q (22982 . 3)) ((c form c (c (? . 4) q #%plain-app)) q (11187 . 3)) ((c def c (c (? . 15) q fxnot)) q (40388 . 3)) ((c def c (c (? . 118) q parse-command-line)) q (515460 . 15)) ((c def c (c (? . 1) q struct:exn:fail:contract:arity)) c (? . 105)) ((c def c (c (? . 45) q export-orig-stx)) c (? . 67)) ((c def c (c (? . 5) q display-to-file)) q (476895 . 11)) ((c def c (c (? . 1) q print-syntax-width)) q (392291 . 5)) ((c def c (c (? . 54) q simple-form-path)) q (469818 . 3)) ((c def c (c (? . 1) q make-ephemeron-hasheq)) q (123546 . 4)) ((c form c (c (? . 1) q #%datum)) q (10913 . 2)) ((c def c (c (? . 22) q set=?)) q (174046 . 4)) ((c form c (c (? . 55) q struct/contract)) q (236945 . 6)) ((c def c (c (? . 1) q magnitude)) q (28000 . 3)) ((c def c (c (? . 1) q current-inexact-monotonic-milliseconds)) q (507619 . 2)) ((c def c (c (? . 1) q find-system-path)) q (470234 . 3)) ((c def c (c (? . 1) q hasheq)) q (121647 . 5)) ((c def c (c (? . 1) q >)) q (26809 . 4)) ((c def c (c (? . 22) q set-subtract)) q (173610 . 4)) ((c def c (c (? . 18) q call-with-custodian-shutdown)) c (? . 84)) ((c def c (c (? . 1) q peek-bytes-avail!*)) q (379045 . 14)) ((c def c (c (? . 10) q contract-projection)) q (258800 . 3)) ((c def c (c (? . 1) q make-directory)) q (474220 . 4)) ((c def c (c (? . 36) q arity=?)) q (184224 . 4)) ((c def c (c (? . 0) q unsafe-vector-append)) q (525320 . 3)) ((c def c (c (? . 1) q syntax-tainted?)) q (337956 . 3)) ((c form c (c (? . 56) q splicing-letrec-values)) q (336867 . 2)) ((c def c (c (? . 9) q remw)) q (97051 . 4)) ((c form c (c (? . 4) q all-defined-out)) q (6507 . 2)) ((c def c (c (? . 7) q call-with-break-parameterization)) q (293129 . 5)) ((c form c (c (? . 7) q parameterize)) q (301567 . 5)) ((c def c (c (? . 53) q mutable-treelist?)) q (136998 . 3)) ((c def c (c (? . 71) q async-channel-get)) q (299407 . 3)) ((c def c (c (? . 1) q struct->vector)) q (192774 . 4)) ((c def c (c (? . 15) q fx>)) q (41447 . 4)) ((c def c (c (? . 1) q raise-arity-error)) q (273317 . 9)) ((c def c (c (? . 1) q exn:break?)) c (? . 57)) ((c def c (c (? . 24) q correlated-span)) q (461910 . 3)) ((c def c (c (? . 1) q continuation-mark-key?)) q (292589 . 3)) ((c def c (c (? . 7) q call/cc)) q (286752 . 5)) ((c def c (c (? . 15) q fxlshift)) q (40440 . 4)) ((c def c (c (? . 1) q prop:custom-print-quotable)) q (400369 . 2)) ((c def c (c (? . 22) q set-copy)) q (172890 . 3)) ((c form c (c (? . 27) q invoke-unit/infer)) q (217154 . 5)) ((c def c (c (? . 0) q unsafe-flsin)) q (521494 . 3)) ((c def c (c (? . 1) q pseudo-random-generator->vector)) q (30015 . 4)) ((c def c (c (? . 17) q >=/c)) q (222203 . 3)) ((c def c (c (? . 16) q treelist-for-each)) q (133324 . 4)) ((c def c (c (? . 13) q remf)) q (110485 . 4)) ((c def c (c (? . 1) q prop:impersonator-of)) q (431296 . 2)) ((c def c (c (? . 1) q hash)) q (121371 . 5)) ((c def c (c (? . 18) q get-error-output)) c (? . 81)) ((c def c (c (? . 1) q error-contract->adjusted-string)) q (284158 . 5)) ((c def c (c (? . 4) q with-input-from-file)) q (351198 . 7)) ((c def c (c (? . 1) q vector-cas!)) q (113189 . 6)) ((c form c (c (? . 22) q for*/weak-seteqv)) q (170859 . 2)) ((c form c (c (? . 58) q redirect-generics)) q (191432 . 4)) ((c def c (c (? . 6) q class-unseal)) q (212535 . 5)) ((c form c (c (? . 4) q for*/vector)) q (17072 . 2)) ((c def c (c (? . 11) q extfl->floating-point-bytes)) q (48092 . 10)) ((c def c (c (? . 98) q unit-static-init-dependencies)) q (220754 . 7)) ((c def c (c (? . 17) q procedure-arity-includes/c)) q (226770 . 3)) ((c def c (c (? . 18) q sandbox-input)) q (446463 . 12)) ((c def c (c (? . 4) q exn:fail:syntax:missing-module)) c (? . 104)) ((c def c (c (? . 1) q compile-enforce-module-constants)) q (416061 . 4)) ((c def c (c (? . 1) q read-byte)) q (374342 . 3)) ((c def c (c (? . 4) q make-exn:fail:out-of-memory)) c (? . 102)) ((c def c (c (? . 16) q chaperone-treelist)) q (134791 . 41)) ((c def c (c (? . 31) q dict-empty?)) q (161483 . 3)) ((c def c (c (? . 1) q print-as-expression)) q (392189 . 4)) ((c def c (c (? . 1) q read-syntax-accept-graph)) q (388211 . 4)) ((c def c (c (? . 18) q put-input)) q (452739 . 6)) ((c def c (c (? . 4) q in-hash-keys)) q (145767 . 6)) ((c form c (c (? . 4) q for)) q (14728 . 18)) ((c def c (c (? . 1) q exn:fail:read?)) c (? . 111)) ((c def c (c (? . 1) q syntax-local-make-delta-introducer)) q (330095 . 3)) ((c def c (c (? . 17) q rename-contract)) q (259940 . 4)) ((c def c (c (? . 39) q generate-temporaries)) q (315069 . 3)) ((c def c (c (? . 1) q compiled-expression-add-target-machine)) q (415650 . 6)) ((c def c (c (? . 1) q struct:exn:fail:contract:divide-by-zero)) c (? . 125)) ((c def c (c (? . 16) q treelist-find)) q (133689 . 4)) ((c def c (c (? . 59) q cosh)) q (34666 . 3)) ((c def c (c (? . 100) q syntax-procedure-alias-property)) q (335558 . 8)) ((c def c (c (? . 1) q datum-intern-literal)) q (314883 . 3)) ((c def c (c (? . 0) q unsafe-stencil-vector-update)) q (529621 . 9)) ((c def c (c (? . 49) q collapsible-ho/c)) c (? . 60)) ((c def c (c (? . 1) q current-security-guard)) q (439333 . 4)) ((c def c (c (? . 14) q raise-contract-error)) q (264137 . 13)) ((c form c (c (? . 12) q match-letrec)) q (267057 . 2)) ((c def c (c (? . 1) q set-port-next-location!)) q (346287 . 9)) ((c def c (c (? . 1) q chaperone?)) q (424862 . 3)) ((c form c (c (? . 6) q super-new)) q (201873 . 2)) ((c def c (c (? . 1) q continuation-prompt-available?)) q (287627 . 5)) ((c form c (c (? . 133) q case/equal)) q (13341 . 2)) ((c form c (c (? . 6) q this%)) q (198614 . 2)) ((c def c (c (? . 1) q append)) q (95716 . 6)) ((c def c (c (? . 52) q stream/c)) q (157802 . 3)) ((c def c (c (? . 137) q gethostname)) q (516172 . 2)) ((c def c (c (? . 1) q ceiling)) q (26191 . 3)) ((c def c (c (? . 22) q set-for-each)) q (174499 . 4)) ((c def c (c (? . 1) q unquoted-printing-string)) q (276208 . 3)) ((c def c (c (? . 53) q chaperone-mutable-treelist)) q (141260 . 25)) ((c def c (c (? . 11) q extflacos)) q (45193 . 3)) ((c form c (c (? . 76) q contract-first-order-try-less-hard)) q (260092 . 2)) ((c def c (c (? . 1) q >=)) q (26880 . 4)) ((q form ((lib "racket/block.rkt") block)) q (19888 . 2)) ((c def c (c (? . 0) q unsafe-ephemeron-hash-iterate-pair)) q (538571 . 5)) ((q def ((lib "racket/symbol.rkt") symbol->immutable-string)) q (76327 . 3)) ((c def c (c (? . 16) q treelist-rest)) q (132887 . 3)) ((c def c (c (? . 0) q unsafe-extfltan)) q (540946 . 3)) ((c def c (c (? . 44) q internal-definition-context-apply)) q (342796 . 5)) ((c form c (c (? . 52) q stream)) q (156092 . 5)) ((c form c (c (? . 25) q define-runtime-module-path)) q (475451 . 2)) ((c def c (c (? . 1) q environment-variables-copy)) q (512284 . 3)) ((c def c (c (? . 4) q namespace-anchor?)) q (405374 . 3)) ((c form c (c (? . 1) q #%declare)) q (1857 . 10)) ((c def c (c (? . 13) q split-common-prefix)) q (107155 . 5)) ((c def c (c (? . 5) q display-lines-to-file)) q (477813 . 13)) ((c def c (c (? . 1) q string=?)) q (50430 . 4)) ((c def c (c (? . 59) q tanh)) q (34717 . 3)) ((c form c (c (? . 34) q trace-let)) q (549396 . 2)) ((c def c (c (? . 2) q read-line-evt)) q (372181 . 5)) ((c def c (c (? . 16) q treelist-append*)) q (134037 . 3)) ((c def c (c (? . 22) q set-first)) q (172637 . 3)) ((c def c (c (? . 13) q list-update)) q (103630 . 5)) ((c form c (c (? . 38) q else)) q (13138 . 2)) ((c def c (c (? . 54) q string->some-system-path)) q (469981 . 4)) ((c def c (c (? . 52) q stream-count)) q (157314 . 4)) ((c def c (c (? . 49) q collapsible-ho/c-latest-ctc)) c (? . 60)) ((c def c (c (? . 1) q use-user-specific-search-paths)) q (547780 . 4)) ((c def c (c (? . 46) q path-add-suffix)) q (468010 . 4)) ((q def ((lib "racket/keyword.rkt") keyword->immutable-string)) q (94443 . 3)) ((c def c (c (? . 4) q in-lines)) q (145236 . 5)) ((c def c (c (? . 49) q collapsible-wrapper-property)) c (? . 141)) ((c def c (c (? . 8) q place-channel-put)) q (305119 . 4)) ((c def c (c (? . 15) q fx<=)) q (41524 . 4)) ((c def c (c (? . 22) q set->stream)) q (172825 . 3)) ((c def c (c (? . 41) q julian/scalinger->string)) q (510956 . 3)) ((c form c (c (? . 39) q syntax-case)) q (306381 . 31)) ((c def c (c (? . 0) q unsafe-extflatan)) q (541152 . 3)) ((c def c (c (? . 10) q collapsible-contract-continuation-mark-key)) q (260735 . 3)) ((c def c (c (? . 41) q date-display-format)) q (509261 . 18)) ((c def c (c (? . 1) q syntax-property)) q (337141 . 9)) ((c def c (c (? . 17) q real-in)) q (222339 . 4)) ((c def c (c (? . 2) q merge-input)) q (364863 . 5)) ((c def c (c (? . 61) q ~.a)) q (62005 . 25)) ((c def c (c (? . 54) q shrink-path-wrt)) q (470113 . 4)) ((c def c (c (? . 1) q thread?)) q (294038 . 3)) ((c def c (c (? . 23) q prop:require-transformer)) q (332561 . 2)) ((c def c (c (? . 62) q prop:struct-info)) q (194591 . 2)) ((c form c (c (? . 27) q unit/new-import-export)) q (217916 . 6)) ((c def c (c (? . 1) q regexp-replace)) q (92241 . 15)) ((c form c (c (? . 4) q rename-in)) q (4752 . 2)) ((c def c (c (? . 0) q unsafe-u16vector-set!)) q (528782 . 5)) ((c def c (c (? . 22) q in-weak-set)) q (171107 . 3)) ((c def c (c (? . 16) q sequence->treelist)) q (134587 . 3)) ((c def c (c (? . 1) q cddadr)) q (102155 . 3)) ((c def c (c (? . 22) q set-map)) q (174388 . 4)) ((c def c (c (? . 1) q exp)) q (27217 . 3)) ((c def c (c (? . 1) q string-normalize-nfkc)) q (51902 . 3)) ((c form c (c (? . 26) q flat-rec-contract)) q (227906 . 2)) ((c form c (c (? . 4) q for*/product)) q (17604 . 2)) ((c def c (c (? . 4) q collection-file-path)) q (545816 . 16)) ((c def c (c (? . 22) q proper-subset?)) q (174228 . 4)) ((c def c (c (? . 0) q unsafe-flexp)) q (521910 . 3)) ((c def c (c (? . 1) q subprocess?)) q (498527 . 3)) ((c def c (c (? . 1) q thread-rewind-receive)) q (295538 . 3)) ((c form c (c (? . 31) q gen:dict)) q (158863 . 2)) ((c form c (c (? . 22) q for*/weak-set)) q (170749 . 2)) ((c def c (c (? . 117) q vector-immutable/c)) q (223785 . 3)) ((c def c (c (? . 63) q s-exp->fasl)) q (403547 . 14)) ((c def c (c (? . 1) q subprocess-pid)) q (498431 . 3)) ((c def c (c (? . 22) q list->seteq)) q (168717 . 3)) ((c def c (c (? . 0) q unsafe-flacos)) q (521731 . 3)) ((c def c (c (? . 4) q in-vector)) q (144240 . 6)) ((c def c (c (? . 0) q unsafe-cdr)) q (523501 . 3)) ((c def c (c (? . 1) q module->exports)) q (423996 . 7)) ((c form c (c (? . 4) q rename-out)) q (6572 . 2)) ((c form c (c (? . 6) q augment-final*)) q (199729 . 2)) ((c def c (c (? . 63) q fasl->s-exp)) q (404145 . 9)) ((c def c (c (? . 11) q extflceiling)) q (44817 . 3)) ((c def c (c (? . 1) q port-display-handler)) q (393408 . 6)) ((c def c (c (? . 1) q regexp-match?)) q (82464 . 13)) ((c def c (c (? . 1) q file-stream-buffer-mode)) q (345322 . 6)) ((c def c (c (? . 1) q box?)) q (120208 . 3)) ((c form c (c (? . 52) q stream*)) q (156195 . 2)) ((c form c (c (? . 3) q cupto)) q (290016 . 2)) ((c def c (c (? . 1) q impersonate-vector)) q (426740 . 15)) ((c def c (c (? . 18) q call-with-deep-time-limit)) q (453986 . 4)) ((c def c (c (? . 64) q process/ports)) q (502046 . 11)) ((c def c (c (? . 1) q symbol<?)) q (76229 . 4)) ((c def c (c (? . 1) q bytes->string/latin-1)) q (68470 . 9)) ((c def c (c (? . 1) q prop:liberal-define-context)) q (332074 . 2)) ((c def c (c (? . 4) q make-exn:fail:filesystem:errno)) c (? . 65)) ((c def c (c (? . 28) q udp-send-ready-evt)) q (493656 . 3)) ((c def c (c (? . 1) q symbol-unreadable?)) q (75791 . 3)) ((c def c (c (? . 11) q extfl<)) q (44195 . 4)) ((c form c (c (? . 6) q new)) q (201488 . 2)) ((c def c (c (? . 6) q interface?)) q (210023 . 3)) ((c def c (c (? . 1) q prop:output-port)) q (354263 . 2)) ((c form c (c (? . 4) q for/product)) q (16029 . 2)) ((c def c (c (? . 4) q in-immutable-hash-keys)) q (147559 . 3)) ((c def c (c (? . 18) q kill-evaluator)) q (451968 . 3)) ((c def c (c (? . 6) q externalizable<%>)) q (209808 . 2)) ((c def c (c (? . 1) q subprocess-group-enabled)) q (498762 . 4)) ((c def c (c (? . 1) q fprintf)) q (390833 . 5)) ((c def c (c (? . 37) q pretty-print-.-symbol-without-bars)) q (395850 . 4)) ((c def c (c (? . 15) q fx>=)) q (41602 . 4)) ((c form c (c (? . 39) q ...)) q (311004 . 2)) ((c form c (c (? . 27) q define-compound-unit/infer)) q (216856 . 5)) ((c def c (c (? . 43) q sequence->generator)) q (158295 . 3)) ((c def c (c (? . 22) q set-clear!)) q (173140 . 3)) ((c def c (c (? . 1) q cdaddr)) q (101955 . 3)) ((c def c (c (? . 1) q make-string)) q (48578 . 4)) ((c def c (c (? . 66) q tcp-accept)) q (487906 . 3)) ((c def c (c (? . 1) q mpair?)) q (111709 . 3)) ((c def c (c (? . 0) q unsafe-extflvector-length)) q (541651 . 3)) ((c def c (c (? . 1) q equal-always-hash-code)) q (21433 . 3)) ((c def c (c (? . 31) q dict-update)) q (160851 . 8)) ((c def c (c (? . 0) q unsafe-extfl<=)) q (540163 . 4)) ((c def c (c (? . 46) q rationalize)) q (26502 . 4)) ((c def c (c (? . 30) q string-join)) q (53279 . 11)) ((c def c (c (? . 1) q namespace-base-phase)) q (405801 . 3)) ((c def c (c (? . 121) q chaperone-struct-unsafe-undefined)) q (544995 . 3)) ((c form c (c (? . 3) q set)) q (289978 . 2)) ((c def c (c (? . 6) q make-generic)) q (203504 . 4)) ((c def c (c (? . 1) q current-print)) q (415080 . 4)) ((c def c (c (? . 1) q port-commit-peeked)) q (382549 . 6)) ((c def c (c (? . 24) q instance-data)) q (460151 . 3)) ((c form c (c (? . 4) q struct)) q (184549 . 34)) ((c def c (c (? . 49) q struct:collapsible-count-property)) c (? . 123)) ((c def c (c (? . 45) q export-protect?)) c (? . 67)) ((c def c (c (? . 4) q hash-values)) q (127174 . 4)) ((c def c (c (? . 13) q group-by)) q (110241 . 5)) ((c def c (c (? . 18) q make-module-evaluator)) c (? . 135)) ((c def c (c (? . 1) q expand-once)) q (338836 . 4)) ((c def c (c (? . 30) q string-find)) q (55151 . 4)) ((c def c (c (? . 1) q exn:fail:syntax-exprs)) c (? . 68)) ((c def c (c (? . 9) q remove)) q (96796 . 5)) ((c def c (c (? . 1) q handle-evt?)) q (297206 . 3)) ((c def c (c (? . 13) q dropf)) q (105271 . 7)) ((c def c (c (? . 4) q make-exn:fail:read:eof)) c (? . 95)) ((c def c (c (? . 4) q pregexp-quote)) q (77553 . 7)) ((c def c (c (? . 19) q vector-argmin)) q (116522 . 4)) ((c form c (c (? . 33) q delay/strict)) q (285001 . 2)) ((c def c (c (? . 1) q read-syntax/recursive)) q (386569 . 11)) ((c form c (c (? . 38) q quasiquote)) q (19727 . 2)) ((c def c (c (? . 1) q filesystem-change-evt-cancel)) q (474975 . 3)) ((c def c (c (? . 1) q module-path-index-resolve)) q (419393 . 7)) ((c form c (c (? . 36) q thunk*)) q (183483 . 2)) ((c def c (c (? . 2) q port->string)) q (359391 . 4)) ((c def c (c (? . 1) q make-bytes)) q (65797 . 4)) ((c form c (c (? . 3) q prompt-at)) q (289028 . 2)) ((c def c (c (? . 54) q normalize-path)) q (469470 . 5)) ((c form c (c (? . 12) q match-let)) q (266823 . 2)) ((c def c (c (? . 52) q stream-take)) q (156655 . 4)) ((c form c (c (? . 7) q with-handlers)) q (276649 . 3)) ((c def c (c (? . 0) q unsafe-flrandom)) q (522846 . 3)) ((c def c (c (? . 1) q namespace-attach-module-declaration)) q (408440 . 7)) ((c def c (c (? . 1) q raise-arguments-error*)) q (271016 . 12)) ((c def c (c (? . 1) q raise-mismatch-error)) q (273082 . 8)) ((c form c (c (? . 27) q invoke-unit)) q (215109 . 3)) ((c form c (c (? . 27) q tag)) q (215008 . 3)) ((c def c (c (? . 8) q dynamic-place*)) q (304141 . 14)) ((c def c (c (? . 22) q set-union!)) q (173305 . 4)) ((c def c (c (? . 4) q open-input-file)) q (346769 . 7)) ((c form c (c (? . 69) q class/c)) q (204914 . 28)) ((c def c (c (? . 11) q extflsin)) q (44948 . 3)) ((c def c (c (? . 26) q failure-result/c)) q (260313 . 2)) ((c def c (c (? . 46) q displayln)) q (390547 . 4)) ((c form c (c (? . 46) q define-syntax-rule)) q (310949 . 2)) ((c def c (c (? . 22) q generic-set?)) q (171171 . 3)) ((c def c (c (? . 10) q get/build-late-neg-projection)) q (260468 . 4)) ((c def c (c (? . 0) q unsafe-ephemeron-hash-iterate-key)) q (537169 . 5)) ((c def c (c (? . 23) q import)) c (? . 70)) ((c def c (c (? . 1) q byte-regexp)) q (76970 . 6)) ((c def c (c (? . 71) q async-channel-put-evt)) q (299649 . 4)) ((c form c (c (? . 3) q control-at)) q (289076 . 2)) ((c def c (c (? . 28) q udp-bound?)) q (493506 . 3)) ((c def c (c (? . 2) q transplant-input-port)) q (368327 . 19)) ((c def c (c (? . 4) q arity-at-least)) c (? . 72)) ((c def c (c (? . 4) q exn:fail)) c (? . 126)) ((c form c (c (? . 27) q define-signature)) q (213722 . 25)) ((c def c (c (? . 1) q char-lower-case?)) q (74222 . 3)) ((c form c (c (? . 34) q trace)) q (549164 . 2)) ((c form c (c (? . 4) q for*/list)) q (16915 . 2)) ((c form c (c (? . 27) q define-unit/new-import-export)) q (218097 . 6)) ((c form c (c (? . 4) q for/last)) q (16333 . 2)) ((c form c (c (? . 144) q contract-struct)) q (234873 . 2)) ((c def c (c (? . 1) q prop:custom-write)) q (400128 . 2)) ((c form c (c (? . 6) q class/derived)) q (200643 . 5)) ((c def c (c (? . 1) q special-comment-value)) q (400020 . 3)) ((c def c (c (? . 1) q semaphore-wait/enable-break)) q (298298 . 3)) ((c def c (c (? . 19) q vector-sort!)) q (117695 . 13)) ((c form c (c (? . 38) q let*)) q (12025 . 2)) ((c form c (c (? . 6) q rename-super)) q (199364 . 2)) ((c def c (c (? . 45) q make-export)) c (? . 67)) ((c def c (c (? . 1) q vector-copy!)) q (113732 . 11)) ((c def c (c (? . 13) q inclusive-range)) q (109212 . 5)) ((c def c (c (? . 1) q struct-type?)) q (192925 . 3)) ((c form c (c (? . 27) q define-signature-form)) q (218550 . 4)) ((c def c (c (? . 73) q for-each)) q (96154 . 4)) ((c form c (c (? . 4) q planet)) q (5292 . 5)) ((c def c (c (? . 15) q fx-/wraparound)) q (40950 . 4)) ((c def c (c (? . 9) q compose1)) q (178427 . 3)) ((c def c (c (? . 1) q <)) q (26666 . 4)) ((c def c (c (? . 1) q set-phantom-bytes!)) q (517660 . 4)) ((c form c (c (? . 1) q define-syntaxes)) q (13943 . 2)) ((c def c (c (? . 1) q bitwise-not)) q (28364 . 3)) ((c form c (c (? . 39) q with-syntax)) q (307915 . 3)) ((c def c (c (? . 46) q channel-get)) q (297582 . 3)) ((c def c (c (? . 74) q blame-replace-negative)) q (246765 . 4)) ((c def c (c (? . 28) q udp-multicast-ttl)) q (496535 . 3)) ((c def c (c (? . 4) q in-value)) q (150509 . 3)) ((c def c (c (? . 1) q bytes-utf-8-length)) q (69900 . 7)) ((c def c (c (? . 23) q struct:import)) c (? . 70)) ((c def c (c (? . 11) q extfltruncate)) q (44882 . 3)) ((c def c (c (? . 1) q variable-reference?)) q (409898 . 3)) ((c def c (c (? . 1) q number->string)) q (31235 . 4)) ((c def c (c (? . 15) q fxand)) q (40217 . 3)) ((c def c (c (? . 1) q hash-ref)) q (124825 . 7)) ((c def c (c (? . 18) q call-with-trusted-sandbox-configuration)) q (446143 . 3)) ((c form c (c (? . 75) q define-provide-syntax)) q (14299 . 3)) ((c def c (c (? . 1) q custodian?)) q (439462 . 3)) ((c form c (c (? . 22) q for*/seteq)) q (169906 . 2)) ((c form c (c (? . 148) q lazy-require-syntax)) q (20442 . 5)) ((c def c (c (? . 54) q filename-extension)) q (468758 . 3)) ((c def c (c (? . 1) q syntax-original?)) q (311658 . 3)) ((c form c (c (? . 76) q current-contract-region)) q (237662 . 2)) ((q def ((lib "racket/private/stx.rkt") identifier?)) q (311167 . 3)) ((c form c (c (? . 16) q for*/treelist)) q (134723 . 2)) ((c def c (c (? . 1) q impersonate-hash)) q (428359 . 22)) ((c def c (c (? . 10) q coerce-contract/f)) q (244846 . 3)) ((c def c (c (? . 11) q extfl->exact-integer)) q (45651 . 3)) ((c def c (c (? . 14) q struct-type-property/c)) q (235101 . 3)) ((c def c (c (? . 2) q call-with-input-bytes)) q (361093 . 4)) ((c def c (c (? . 1) q syntax-local-lift-context)) q (328783 . 2)) ((c def c (c (? . 1) q regexp-match-positions/end)) q (88525 . 16)) ((c def c (c (? . 1) q char-title-case?)) q (74358 . 3)) ((c form c (c (? . 4) q define-namespace-anchor)) q (405337 . 2)) ((c def c (c (? . 1) q peek-byte)) q (381193 . 4)) ((c def c (c (? . 1) q identifier-remove-from-definition-context)) q (327395 . 7)) ((c def c (c (? . 1) q exn:fail:filesystem:errno?)) c (? . 65)) ((c def c (c (? . 19) q vector*-extend)) q (118815 . 5)) ((c def c (c (? . 31) q dict-iterate-next)) q (159702 . 4)) ((c def c (c (? . 1) q path->directory-path)) q (466420 . 3)) ((c def c (c (? . 32) q flasin)) q (37003 . 3)) ((c def c (c (? . 26) q mutable-treelist/c)) q (225235 . 3)) ((c def c (c (? . 0) q unsafe-extfl=)) q (539899 . 4)) ((c def c (c (? . 1) q make-reader-graph)) q (110908 . 3)) ((c def c (c (? . 26) q or/c)) q (221663 . 3)) ((c def c (c (? . 1) q bytes-copy!)) q (66667 . 11)) ((c def c (c (? . 52) q stream-andmap)) q (156899 . 4)) ((c def c (c (? . 1) q read-line)) q (374450 . 5)) ((c def c (c (? . 15) q fx=)) q (41293 . 4)) ((c def c (c (? . 1) q string-ci>=?)) q (51291 . 4)) ((c form c (c (? . 56) q splicing-syntax-parameterize)) q (337105 . 2)) ((c def c (c (? . 49) q collapsible-property?)) c (? . 90)) ((q form ((lib "racket/local.rkt") local)) q (12735 . 2)) ((c def c (c (? . 15) q fxlshift/wraparound)) q (41122 . 4)) ((c def c (c (? . 59) q nonnegative-integer?)) q (35439 . 3)) ((c form c (c (? . 26) q contract-in)) q (235200 . 2)) ((c def c (c (? . 1) q print-reader-abbreviations)) q (392073 . 4)) ((c def c (c (? . 41) q date->seconds)) q (509928 . 4)) ((c def c (c (? . 1) q string-ref)) q (48933 . 4)) ((c def c (c (? . 52) q stream-tail)) q (156557 . 4)) ((c def c (c (? . 13) q append-map)) q (109334 . 4)) ((c form c (c (? . 10) q with-contract-continuation-mark)) q (245049 . 3)) ((c def c (c (? . 1) q read-syntax)) q (386130 . 4)) ((c def c (c (? . 64) q system*/exit-code)) q (500373 . 15)) ((c def c (c (? . 1) q hash-iterate-key+value)) q (128813 . 4)) ((c def c (c (? . 1) q syntax-bound-symbols)) q (320680 . 8)) ((c def c (c (? . 1) q continuation-mark-set->context)) q (292725 . 5)) ((c def c (c (? . 4) q random)) q (29024 . 13)) ((c def c (c (? . 4) q in-immutable-hash-values)) q (147790 . 3)) ((c def c (c (? . 1) q namespace-require/copy)) q (407428 . 5)) ((c form c (c (? . 27) q struct/ctc)) q (218720 . 10)) ((c def c (c (? . 45) q expand-export)) q (334021 . 4)) ((c def c (c (? . 1) q current-read-interaction)) q (414913 . 4)) ((c form c (c (? . 26) q recontract-out)) q (236191 . 2)) ((c def c (c (? . 1) q port-closed-evt)) q (344558 . 3)) ((c def c (c (? . 1) q port-writes-special?)) q (385973 . 3)) ((c def c (c (? . 0) q unsafe-immutable-hash-iterate-pair)) q (534555 . 5)) ((c def c (c (? . 1) q primitive-result-arity)) q (183204 . 3)) ((c def c (c (? . 1) q identifier-template-binding)) q (318476 . 12)) ((c def c (c (? . 24) q correlated-column)) q (461701 . 3)) ((c form c (c (? . 1) q module*)) q (1631 . 3)) ((c def c (c (? . 16) q treelist-set)) q (132032 . 5)) ((c def c (c (? . 6) q object-interface)) q (210570 . 3)) ((c def c (c (? . 1) q subprocess-status)) q (498167 . 4)) ((c def c (c (? . 28) q udp-send-to*)) q (490333 . 13)) ((c def c (c (? . 1) q custom-print-quotable-accessor)) q (400483 . 2)) ((c def c (c (? . 5) q character-device-type-bits)) q (486216 . 2)) ((c def c (c (? . 1) q chaperone-of?)) q (425003 . 4)) ((q form ((lib "racket/contract/private/provide.rkt") provide/contract)) q (236224 . 2)) ((c def c (c (? . 1) q newline)) q (383320 . 3)) ((c def c (c (? . 1) q variable-reference->module-declaration-inspector)) q (410908 . 4)) ((c def c (c (? . 13) q in-permutations)) q (109961 . 3)) ((c def c (c (? . 1) q char-whitespace?)) q (74691 . 3)) ((c def c (c (? . 1) q struct-constructor-procedure?)) q (192983 . 3)) ((c def c (c (? . 21) q in-syntax)) q (154016 . 3)) ((c def c (c (? . 23) q import-local-id)) c (? . 70)) ((c def c (c (? . 77) q hash-code-combine-unordered*)) q (22226 . 4)) ((c def c (c (? . 1) q log-level-evt)) q (505652 . 3)) ((c def c (c (? . 0) q unsafe-set-immutable-cdr!)) q (524258 . 4)) ((c form c (c (? . 12) q define-match-expander)) q (267348 . 3)) ((c def c (c (? . 78) q make-chaperone-contract)) q (240362 . 32)) ((c def c (c (? . 59) q nonpositive-integer?)) q (35373 . 3)) ((c def c (c (? . 71) q chaperone-async-channel)) q (300297 . 13)) ((c form c (c (? . 22) q for*/mutable-setalw)) q (170469 . 2)) ((c form c (c (? . 26) q ->i)) q (229634 . 60)) ((c def c (c (? . 1) q environment-variables?)) q (511054 . 3)) ((c def c (c (? . 79) q phase+space-shift?)) q (343739 . 3)) ((c def c (c (? . 32) q fl/)) q (35745 . 4)) ((c def c (c (? . 31) q dict-can-functional-set?)) q (158793 . 3)) ((c form c (c (? . 6) q augment*)) q (199659 . 2)) ((c form c (c (? . 56) q splicing-letrec-syntax)) q (336924 . 2)) ((c def c (c (? . 28) q udp-send*)) q (490786 . 6)) ((c form c (c (? . 12) q match-lambda)) q (266617 . 2)) ((c def c (c (? . 18) q sandbox-make-environment-variables)) q (451600 . 5)) ((c def c (c (? . 4) q in-hash-pairs)) q (146089 . 6)) ((c def c (c (? . 53) q make-mutable-treelist)) q (137137 . 4)) ((c def c (c (? . 1) q procedure-extract-target)) q (182403 . 3)) ((c form c (c (? . 4) q for*/fold/derived)) q (18184 . 4)) ((c def c (c (? . 1) q prop:authentic)) q (431349 . 2)) ((c def c (c (? . 1) q string-copy)) q (49366 . 3)) ((c form c (c (? . 26) q case->)) q (233120 . 9)) ((c def c (c (? . 5) q user-write-bit)) q (486470 . 2)) ((c form c (c (? . 39) q syntax/loc)) q (309127 . 14)) ((c def c (c (? . 6) q field-names)) q (211443 . 3)) ((c def c (c (? . 32) q make-shared-flvector)) q (39621 . 4)) ((c def c (c (? . 1) q procedure-arity?)) q (179456 . 3)) ((c def c (c (? . 1) q date-time-zone-offset)) c (? . 29)) ((c def c (c (? . 1) q path-convention-type)) q (464957 . 3)) ((c def c (c (? . 36) q arity-includes?)) q (184318 . 4)) ((c def c (c (? . 1) q bytes?)) q (65745 . 3)) ((c def c (c (? . 1) q struct:exn:fail:read:non-char)) c (? . 127)) ((c form c (c (? . 53) q for/mutable-treelist)) q (141081 . 2)) ((c form c (c (? . 6) q mixin)) q (203630 . 3)) ((c def c (c (? . 1) q make-hasheq)) q (122347 . 4)) ((c def c (c (? . 59) q infinite?)) q (35192 . 3)) ((c def c (c (? . 1) q struct:exn:fail:contract:non-fixnum-result)) c (? . 80)) ((c form c (c (? . 44) q with-disappeared-uses)) q (342326 . 4)) ((c def c (c (? . 4) q syntax-local-certifier)) q (330193 . 5)) ((c form c (c (? . 6) q define/augment-final)) q (200471 . 3)) ((c def c (c (? . 13) q filter-map)) q (108763 . 4)) ((c def c (c (? . 0) q unsafe-weak-hash-iterate-value)) q (535627 . 4)) ((c def c (c (? . 18) q get-output)) c (? . 81)) ((c def c (c (? . 1) q equal-secondary-hash-code)) q (21363 . 3)) ((c def c (c (? . 37) q pretty-print-remap-stylable)) q (396835 . 5)) ((c def c (c (? . 1) q namespace-call-with-registry-lock)) q (409134 . 5)) ((c form c (c (? . 1) q begin-for-syntax)) q (14553 . 2)) ((c def c (c (? . 15) q fx-)) q (39801 . 4)) ((c def c (c (? . 5) q file->list)) q (475965 . 5)) ((c def c (c (? . 0) q unsafe-extfl/)) q (539741 . 4)) ((c def c (c (? . 1) q exact?)) q (24603 . 3)) ((c def c (c (? . 13) q drop-right)) q (105793 . 7)) ((c def c (c (? . 9) q assq)) q (99567 . 7)) ((c def c (c (? . 41) q date*->seconds)) q (510047 . 4)) ((c def c (c (? . 0) q unsafe-weak-hash-iterate-first)) q (535003 . 3)) ((c def c (c (? . 1) q file-or-directory-identity)) q (472686 . 5)) ((c def c (c (? . 69) q is-a?/c)) q (209261 . 3)) ((c def c (c (? . 7) q hash-update)) q (125805 . 9)) ((c form c (c (? . 7) q log-error)) q (505791 . 3)) ((c def c (c (? . 1) q hash-weak?)) q (121250 . 3)) ((c def c (c (? . 1) q string-locale-upcase)) q (52596 . 3)) ((c def c (c (? . 1) q bytes->path-element)) q (464380 . 8)) ((c def c (c (? . 4) q make-exn:break:hang-up)) c (? . 82)) ((c def c (c (? . 1) q current-memory-use)) q (517312 . 3)) ((c def c (c (? . 62) q struct-info?)) q (194230 . 3)) ((c def c (c (? . 1) q get-output-bytes)) q (353361 . 9)) ((c def c (c (? . 1) q thread-resume)) q (294402 . 4)) ((c def c (c (? . 1) q open-output-string)) q (353250 . 3)) ((c def c (c (? . 1) q min)) q (25839 . 3)) ((c def c (c (? . 1) q port-next-location)) q (346106 . 6)) ((c def c (c (? . 85) q hash-filter-values)) q (130863 . 4)) ((c def c (c (? . 1) q compile-syntax)) q (415468 . 3)) ((c def c (c (? . 83) q deserialize-module-guard)) q (401658 . 7)) ((c def c (c (? . 1) q exn:fail:user?)) c (? . 86)) ((c def c (c (? . 1) q dump-memory-stats)) q (517446 . 3)) ((c def c (c (? . 8) q prop:place-location)) q (305481 . 2)) ((c def c (c (? . 1) q even?)) q (24496 . 3)) ((c def c (c (? . 4) q in-inclusive-range)) q (143902 . 5)) ((c def c (c (? . 4) q regexp-try-match)) q (79856 . 14)) ((c def c (c (? . 64) q process)) q (501053 . 9)) ((c form c (c (? . 6) q public*)) q (199436 . 2)) ((c form c (c (? . 128) q syntax-parameterize)) q (336516 . 2)) ((c def c (c (? . 1) q bytes-append)) q (67201 . 3)) ((c def c (c (? . 1) q vector-immutable)) q (112288 . 4)) ((c form c (c (? . 31) q define-custom-hash-types)) q (162484 . 12)) ((c def c (c (? . 26) q unsupplied-arg?)) q (234605 . 3)) ((c form c (c (? . 4) q #%app)) q (11122 . 2)) ((c def c (c (? . 1) q syntax-binding-set)) q (313168 . 2)) ((c def c (c (? . 0) q unsafe-fx-/wraparound)) q (519215 . 4)) ((c def c (c (? . 20) q false)) q (22540 . 2)) ((c def c (c (? . 1) q hash-iterate-next)) q (127886 . 5)) ((c def c (c (? . 0) q unsafe-vector-length)) q (524788 . 3)) ((c def c (c (? . 11) q extflasin)) q (45131 . 3)) ((c def c (c (? . 4) q exn:fail:network)) c (? . 103)) ((c def c (c (? . 11) q extflsqrt)) q (45439 . 3)) ((c def c (c (? . 24) q instance-variable-value)) q (460319 . 7)) ((c def c (c (? . 18) q call-with-killing-threads)) c (? . 84)) ((c def c (c (? . 1) q make-vector)) q (112122 . 4)) ((c def c (c (? . 1) q bytes-fill!)) q (67091 . 4)) ((c def c (c (? . 0) q unsafe-fx-)) q (517863 . 4)) ((c def c (c (? . 1) q uncaught-exception-handler)) q (276510 . 4)) ((c def c (c (? . 13) q argmax)) q (110134 . 4)) ((c def c (c (? . 13) q indexes-where)) q (104422 . 4)) ((c def c (c (? . 1) q impersonator-property?)) q (438381 . 3)) ((c def c (c (? . 1) q print-box)) q (391683 . 4)) ((c def c (c (? . 9) q assf)) q (99744 . 7)) ((c def c (c (? . 1) q byte?)) q (66047 . 3)) ((c def c (c (? . 0) q unsafe-fxquotient)) q (518008 . 4)) ((c form c (c (? . 12) q failure-cont)) q (267326 . 2)) ((c def c (c (? . 1) q memv)) q (98276 . 7)) ((c def c (c (? . 17) q <=/c)) q (222147 . 3)) ((c def c (c (? . 1) q set!-transformer-procedure)) q (321614 . 4)) ((c def c (c (? . 4) q in-weak-hash-pairs)) q (148913 . 3)) ((c def c (c (? . 1) q exn-message)) c (? . 106)) ((q def ((lib "racket/interaction-info.rkt") current-interaction-info)) q (548205 . 5)) ((c def c (c (? . 4) q in-bytes)) q (144712 . 6)) ((c def c (c (? . 85) q hash-union)) q (129172 . 12)) ((c def c (c (? . 46) q find-executable-path)) q (470544 . 7)) ((c def c (c (? . 1) q namespace-require/constant)) q (407650 . 5)) ((c def c (c (? . 24) q hash->linklet-directory)) q (458821 . 3)) ((c def c (c (? . 18) q sandbox-make-code-inspector)) q (451183 . 4)) ((c def c (c (? . 92) q engine)) q (305913 . 3)) ((c def c (c (? . 26) q *list/c)) q (224952 . 4)) ((c def c (c (? . 14) q make-proj-contract)) q (263555 . 15)) ((c form c (c (? . 48) q trait-exclude)) q (204687 . 2)) ((c def c (c (? . 1) q exact-integer?)) q (23796 . 3)) ((c def c (c (? . 1) q system-library-subpath)) q (513024 . 3)) ((c def c (c (? . 0) q unsafe-weak-hash-iterate-key)) q (535249 . 4)) ((c def c (c (? . 1) q read-square-bracket-as-paren)) q (387341 . 4)) ((c def c (c (? . 1) q call-with-continuation-barrier)) q (287544 . 3)) ((c def c (c (? . 1) q path->complete-path)) q (466200 . 5)) ((c def c (c (? . 52) q stream-ref)) q (156464 . 4)) ((c def c (c (? . 1) q read-string!)) q (375191 . 7)) ((c def c (c (? . 1) q open-output-bytes)) q (353140 . 3)) ((c def c (c (? . 54) q find-relative-path)) q (468876 . 12)) ((c def c (c (? . 35) q futures-enabled?)) q (302776 . 2)) ((c def c (c (? . 1) q shared-bytes)) q (67518 . 3)) ((c def c (c (? . 1) q environment-variables-ref)) q (511515 . 5)) ((c def c (c (? . 54) q path-only)) q (469694 . 3)) ((c def c (c (? . 23) q require-transformer?)) q (332618 . 3)) ((c form c (c (? . 7) q with-handlers*)) q (276721 . 3)) ((c def c (c (? . 9) q remv)) q (96981 . 4)) ((c def c (c (? . 1) q use-compiled-file-paths)) q (413877 . 5)) ((c def c (c (? . 1) q free-template-identifier=?)) q (316742 . 4)) ((c def c (c (? . 1) q char-ci>=?)) q (74058 . 4)) ((c form c (c (? . 6) q define/augride)) q (200391 . 3)) ((c def c (c (? . 1) q banner)) q (513195 . 2)) ((c def c (c (? . 1) q make-thread-cell)) q (300827 . 4)) ((c def c (c (? . 53) q mutable-treelist-for-each)) q (140157 . 4)) ((c form c (c (? . 6) q inherit)) q (199241 . 2)) ((c def c (c (? . 1) q current-module-declare-name)) q (418474 . 5)) ((c def c (c (? . 10) q has-blame?)) q (258622 . 3)) ((c def c (c (? . 1) q prop:checked-procedure)) q (182548 . 2)) ((c def c (c (? . 1) q syntax-column)) q (311376 . 3)) ((c def c (c (? . 36) q const*)) q (183395 . 3)) ((c form c (c (? . 12) q match/derived)) q (267918 . 2)) ((c def c (c (? . 13) q make-list)) q (103538 . 4)) ((c def c (c (? . 4) q make-exn:fail:user)) c (? . 86)) ((c def c (c (? . 1) q vector->pseudo-random-generator)) q (30149 . 4)) ((c def c (c (? . 1) q struct:exn:fail:filesystem:errno)) c (? . 65)) ((c def c (c (? . 1) q make-parameter)) q (301349 . 6)) ((c def c (c (? . 91) q contract-property?)) q (257165 . 3)) ((c def c (c (? . 1) q exn:fail:contract:continuation?)) c (? . 51)) ((c def c (c (? . 4) q in-range)) q (143738 . 7)) ((c def c (c (? . 53) q mutable-treelist-add!)) q (138323 . 4)) ((c def c (c (? . 3) q call/comp)) q (288523 . 5)) ((c def c (c (? . 53) q mutable-treelist-take!)) q (138977 . 4)) ((c def c (c (? . 1) q impersonate-box)) q (427878 . 12)) ((c def c (c (? . 1) q char-ci<=?)) q (73867 . 4)) ((c def c (c (? . 1) q impersonator-ephemeron)) q (425085 . 3)) ((c def c (c (? . 1) q floor)) q (26108 . 3)) ((c def c (c (? . 30) q string-replace)) q (54182 . 6)) ((c def c (c (? . 0) q unsafe-vector-set/copy)) q (525195 . 5)) ((c def c (c (? . 1) q break-thread)) q (294596 . 4)) ((c def c (c (? . 87) q mutable-vector?)) q (23167 . 3)) ((c def c (c (? . 32) q fl<)) q (35950 . 4)) ((c def c (c (? . 4) q hash-set*)) q (124677 . 5)) ((c def c (c (? . 4) q in-port)) q (144948 . 4)) ((c def c (c (? . 1) q equal-hash-code/recur)) q (21238 . 4)) ((c def c (c (? . 1) q write-byte)) q (383203 . 4)) ((c form c (c (? . 56) q splicing-let-syntax)) q (336897 . 2)) ((c def c (c (? . 1) q read-accept-reader)) q (388923 . 4)) ((c def c (c (? . 1) q logger?)) q (503886 . 3)) ((c def c (c (? . 1) q write-string)) q (383409 . 7)) ((c def c (c (? . 1) q tan)) q (27453 . 3)) ((c def c (c (? . 83) q make-deserialize-info)) q (402847 . 4)) ((c def c (c (? . 53) q mutable-treelist-take-right!)) q (139215 . 4)) ((c def c (c (? . 1) q raise-type-error)) q (272797 . 10)) ((c form c (c (? . 10) q contract-pos/neg-doubling)) q (245170 . 2)) ((c def c (c (? . 5) q symbolic-link-type-bits)) q (486050 . 2)) ((c form c (c (? . 48) q trait)) q (203713 . 18)) ((c form c (c (? . 88) q serializable-struct)) q (401940 . 3)) ((c form c (c (? . 6) q define-member-name)) q (200984 . 2)) ((c def c (c (? . 0) q unsafe-fxvector-set!)) q (527834 . 5)) ((c def c (c (? . 1) q bytes->string/locale)) q (68112 . 9)) ((c form c (c (? . 88) q serializable-struct/versions)) q (402204 . 7)) ((c def c (c (? . 1) q caaar)) q (100199 . 3)) ((c def c (c (? . 5) q call-with-atomic-output-file)) q (482166 . 12)) ((c form c (c (? . 6) q member-name-key)) q (201026 . 2)) ((c def c (c (? . 5) q file->string)) q (475540 . 4)) ((c def c (c (? . 0) q unsafe-fx*)) q (517946 . 3)) ((c def c (c (? . 1) q single-flonum-available?)) q (24282 . 2)) ((c def c (c (? . 11) q extfl=)) q (44114 . 4)) ((c def c (c (? . 4) q procedure-rename)) q (178499 . 5)) ((c def c (c (? . 1) q void)) q (184471 . 3)) ((c form c (c (? . 4) q for/foldr/derived)) q (18318 . 4)) ((c form c (c (? . 6) q augride)) q (199108 . 2)) ((c def c (c (? . 1) q eqv-hash-code)) q (21766 . 3)) ((c def c (c (? . 49) q collapsible-leaf/c-contract-list)) c (? . 50)) ((c def c (c (? . 4) q with-output-to-file)) q (351470 . 18)) ((c form c (c (? . 4) q for/hasheq)) q (15647 . 2)) ((c def c (c (? . 4) q in-hash)) q (145618 . 6)) ((c def c (c (? . 2) q dup-input-port)) q (367054 . 4)) ((c def c (c (? . 1) q char->integer)) q (72876 . 3)) ((c form c (c (? . 38) q let)) q (11926 . 3)) ((c def c (c (? . 17) q </c)) q (222037 . 3)) ((c def c (c (? . 1) q plumber-flush-handle?)) q (443110 . 3)) ((c def c (c (? . 119) q with-logging-to-port)) q (507056 . 12)) ((c form c (c (? . 6) q class*)) q (195867 . 59)) ((c def c (c (? . 0) q unsafe-extflround)) q (540525 . 3)) ((c def c (c (? . 4) q in-values-sequence)) q (150840 . 3)) ((c def c (c (? . 1) q vector->values)) q (114164 . 5)) ((c def c (c (? . 1) q char-blank?)) q (74759 . 3)) ((c def c (c (? . 9) q assw)) q (99213 . 7)) ((c def c (c (? . 16) q treelist-last)) q (131558 . 3)) ((c def c (c (? . 1) q current-process-milliseconds)) q (508710 . 3)) ((c def c (c (? . 0) q unsafe-flvector-ref)) q (528014 . 4)) ((c def c (c (? . 31) q dict-remove)) q (159510 . 4)) ((c def c (c (? . 37) q pretty-print-current-style-table)) q (396321 . 4)) ((c def c (c (? . 1) q make-weak-box)) q (516248 . 3)) ((c form c (c (? . 1) q define-values)) q (13828 . 2)) ((c def c (c (? . 1) q hash-copy)) q (129088 . 3)) ((c form c (c (? . 6) q private*)) q (199770 . 2)) ((c def c (c (? . 1) q port-try-file-lock?)) q (352397 . 4)) ((c def c (c (? . 89) q syntax-local-require-introduce)) q (14218 . 3)) ((c def c (c (? . 0) q unsafe-flceiling)) q (521150 . 3)) ((c def c (c (? . 1) q struct:arity-at-least)) c (? . 72)) ((c def c (c (? . 0) q unsafe-fxrshift/logical)) q (518738 . 4)) ((c def c (c (? . 1) q set-box!)) q (120430 . 4)) ((c def c (c (? . 1) q vector->list)) q (113404 . 3)) ((c form c (c (? . 26) q ->*)) q (228868 . 26)) ((c def c (c (? . 0) q unsafe-struct*-cas!)) q (530472 . 6)) ((c def c (c (? . 1) q namespace-require/expansion-time)) q (407880 . 6)) ((c def c (c (? . 35) q future?)) q (302871 . 3)) ((c def c (c (? . 34) q current-trace-notify)) q (549478 . 4)) ((c def c (c (? . 32) q flsingle)) q (36637 . 3)) ((c form c (c (? . 6) q define/public-final)) q (199963 . 3)) ((c form c (c (? . 26) q contract-out)) q (235252 . 23)) ((c def c (c (? . 49) q collapsible-property-neg-party)) c (? . 90)) ((c def c (c (? . 91) q prop:contract)) q (247601 . 2)) ((c def c (c (? . 4) q in-mutable-hash-keys)) q (146513 . 3)) ((c def c (c (? . 11) q extflvector?)) q (46072 . 3)) ((c def c (c (? . 3) q abort/cc)) q (288432 . 4)) ((c def c (c (? . 1) q module-compiled-name)) q (420272 . 9)) ((c def c (c (? . 16) q treelist-length)) q (131305 . 3)) ((c def c (c (? . 1) q list)) q (94929 . 3)) ((c def c (c (? . 1) q bytes-copy)) q (66606 . 3)) ((c def c (c (? . 11) q extflonum?)) q (43618 . 3)) ((c def c (c (? . 4) q in-ephemeron-hash-values)) q (149608 . 3)) ((c def c (c (? . 77) q hash-code-combine)) q (21939 . 3)) ((c def c (c (? . 46) q channel-put)) q (297700 . 4)) ((c def c (c (? . 1) q phantom-bytes?)) q (517509 . 3)) ((c def c (c (? . 17) q flat-contract-predicate)) q (228206 . 3)) ((c form c (c (? . 26) q ->d)) q (231897 . 34)) ((c def c (c (? . 1) q hash-equal-always?)) q (121011 . 3)) ((c def c (c (? . 1) q char-numeric?)) q (74426 . 3)) ((c form c (c (? . 4) q struct/derived)) q (185931 . 5)) ((c def c (c (? . 11) q extfl->exact)) q (45787 . 3)) ((c form c (c (? . 43) q generator)) q (157917 . 6)) ((c def c (c (? . 1) q current-inspector)) q (441622 . 4)) ((c def c (c (? . 1) q make-special-comment)) q (399884 . 3)) ((c form c (c (? . 4) q only-in)) q (4612 . 2)) ((c form c (c (? . 69) q object/c)) q (206246 . 11)) ((c def c (c (? . 1) q exn:fail:contract:non-fixnum-result?)) c (? . 80)) ((c def c (c (? . 1) q thread-group?)) q (440975 . 3)) ((c def c (c (? . 1) q variable-reference->module-source)) q (410535 . 4)) ((c form c (c (? . 25) q runtime-require)) q (475413 . 2)) ((c form c (c (? . 1) q if)) q (12828 . 2)) ((c def c (c (? . 1) q error-module-path->string-handler)) q (278278 . 9)) ((c def c (c (? . 92) q engine-run)) q (306052 . 4)) ((c def c (c (? . 1) q char-punctuation?)) q (74557 . 3)) ((c def c (c (? . 1) q port-file-unlock)) q (352527 . 3)) ((c def c (c (? . 1) q peek-string)) q (376982 . 5)) ((c def c (c (? . 1) q string->keyword)) q (94259 . 3)) ((c def c (c (? . 0) q unsafe-fl<)) q (520520 . 4)) ((c def c (c (? . 2) q combine-output)) q (364750 . 4)) ((c def c (c (? . 1) q poll-guard-evt)) q (296795 . 3)) ((c def c (c (? . 1) q make-rectangular)) q (27714 . 4)) ((c form c (c (? . 27) q extends)) q (215094 . 2)) ((c form c (c (? . 52) q stream-lazy)) q (155955 . 3)) ((c form c (c (? . 7) q log-fatal)) q (505719 . 3)) ((c form c (c (? . 16) q for/treelist)) q (134656 . 2)) ((c def c (c (? . 9) q reverse)) q (95841 . 3)) ((c def c (c (? . 1) q integer?)) q (23742 . 3)) ((c def c (c (? . 24) q linklet-bundle->hash)) q (459335 . 4)) ((c def c (c (? . 13) q add-between)) q (107314 . 13)) ((c def c (c (? . 13) q first)) q (102580 . 3)) ((c def c (c (? . 1) q denominator)) q (26421 . 3)) ((c def c (c (? . 22) q impersonate-hash-set)) q (174665 . 21)) ((c def c (c (? . 1) q file-position*)) q (345731 . 3)) ((c def c (c (? . 1) q symbol->string)) q (75861 . 3)) ((c def c (c (? . 44) q current-recorded-disappeared-uses)) q (342142 . 5)) ((c form c (c (? . 27) q export)) q (214937 . 2)) ((c def c (c (? . 1) q struct:exn:fail:contract:continuation)) c (? . 51)) ((c form c (c (? . 1) q unquote)) q (19754 . 2)) ((c def c (c (? . 1) q void?)) q (184420 . 3)) ((c def c (c (? . 1) q regexp-match)) q (78031 . 17)) ((c def c (c (? . 37) q pretty-print-size-hook)) q (397644 . 9)) ((c def c (c (? . 1) q special-comment?)) q (399958 . 3)) ((c form c (c (? . 93) q parametric->/c)) q (234666 . 2)) ((c def c (c (? . 2) q regexp-match-evt)) q (373720 . 4)) ((c form c (c (? . 6) q augment)) q (199071 . 2)) ((c def c (c (? . 1) q variable-reference->module-base-phase)) q (410795 . 3)) ((c def c (c (? . 4) q in-mutable-hash-values)) q (146786 . 3)) ((c def c (c (? . 24) q linklet-add-target-machine-info)) q (458354 . 5)) ((c def c (c (? . 13) q list-prefix?)) q (106719 . 5)) ((c def c (c (? . 4) q regexp-match-exact?)) q (83052 . 4)) ((c def c (c (? . 19) q vector-memv)) q (116894 . 4)) ((c def c (c (? . 1) q regexp-match-peek-immediate)) q (84832 . 15)) ((c def c (c (? . 1) q exn:fail:filesystem:missing-module?)) c (? . 94)) ((c def c (c (? . 16) q treelist-insert)) q (131620 . 5)) ((c def c (c (? . 45) q prop:provide-transformer)) q (334875 . 2)) ((c def c (c (? . 5) q socket-type-bits)) q (486014 . 2)) ((c def c (c (? . 45) q provide-transformer?)) q (334993 . 3)) ((c def c (c (? . 13) q twelfth)) q (103211 . 3)) ((c def c (c (? . 74) q blame-context)) q (246223 . 3)) ((c def c (c (? . 35) q fsemaphore-try-wait?)) q (303474 . 3)) ((c def c (c (? . 22) q set?)) q (167113 . 3)) ((c def c (c (? . 1) q syntax-local-get-shadower)) q (329900 . 5)) ((c def c (c (? . 4) q procedure->method)) q (178715 . 3)) ((c def c (c (? . 1) q make-struct-type-property)) q (188748 . 19)) ((c def c (c (? . 87) q immutable-box?)) q (23349 . 3)) ((c form c (c (? . 8) q place/context)) q (305817 . 2)) ((c form c (c (? . 4) q struct-out)) q (6717 . 2)) ((c def c (c (? . 1) q port-file-stat)) q (352701 . 3)) ((c def c (c (? . 53) q mutable-treelist-drop!)) q (139096 . 4)) ((c def c (c (? . 16) q treelist-map)) q (133217 . 4)) ((c def c (c (? . 108) q deprecated-alias-target)) q (463549 . 3)) ((c def c (c (? . 1) q expt)) q (27145 . 4)) ((c def c (c (? . 1) q syntax-source)) q (311224 . 3)) ((c form c (c (? . 6) q define-serializable-class*)) q (209543 . 4)) ((c def c (c (? . 1) q string-append-immutable)) q (50047 . 3)) ((c form c (c (? . 4) q :do-in)) q (18860 . 13)) ((c def c (c (? . 32) q flimag-part)) q (37927 . 5)) ((c def c (c (? . 1) q prop:exn:missing-module)) q (283488 . 2)) ((c def c (c (? . 1) q make-pipe)) q (353862 . 7)) ((c def c (c (? . 32) q flceiling)) q (36524 . 3)) ((c def c (c (? . 15) q fx+/wraparound)) q (40868 . 4)) ((c def c (c (? . 69) q mixin-contract)) q (209128 . 2)) ((c def c (c (? . 24) q correlated-property)) q (463046 . 8)) ((c def c (c (? . 4) q syntax-deserialize)) q (340019 . 7)) ((c def c (c (? . 4) q exn:fail:read:eof)) c (? . 95)) ((c def c (c (? . 2) q make-input-port/read-to-peek)) q (361655 . 50)) ((c def c (c (? . 1) q rational?)) q (23687 . 3)) ((c form c (c (? . 38) q cond)) q (12873 . 7)) ((c def c (c (? . 46) q println)) q (390665 . 5)) ((c def c (c (? . 2) q call-with-input-string)) q (360978 . 4)) ((c def c (c (? . 1) q struct:exn:fail:contract:variable)) c (? . 96)) ((c def c (c (? . 1) q expand-syntax)) q (338711 . 4)) ((c def c (c (? . 26) q and/c)) q (221817 . 3)) ((c def c (c (? . 16) q treelist-reverse)) q (132818 . 3)) ((c def c (c (? . 22) q set-count)) q (172555 . 3)) ((c def c (c (? . 1) q prop:object-name)) q (442671 . 2)) ((c def c (c (? . 1) q date-year)) c (? . 29)) ((c def c (c (? . 52) q stream-for-each)) q (157100 . 4)) ((c def c (c (? . 62) q prop:struct-auto-info)) q (194640 . 2)) ((c def c (c (? . 35) q future)) q (302665 . 3)) ((c form c (c (? . 38) q letrec)) q (12074 . 2)) ((c def c (c (? . 1) q file-size)) q (472829 . 3)) ((c def c (c (? . 1) q cadadr)) q (101355 . 3)) ((c def c (c (? . 1) q struct-type-property-accessor-procedure?)) q (189634 . 3)) ((c def c (c (? . 45) q export)) c (? . 67)) ((c def c (c (? . 1) q cdaaar)) q (101655 . 3)) ((c def c (c (? . 1) q module->namespace)) q (409308 . 6)) ((c def c (c (? . 4) q raise-syntax-error)) q (275431 . 18)) ((c def c (c (? . 12) q match-equality-test)) q (267763 . 4)) ((c def c (c (? . 35) q current-future)) q (302819 . 2)) ((c def c (c (? . 0) q unsafe-struct*-ref)) q (530250 . 4)) ((c def c (c (? . 0) q unsafe-vector-copy)) q (525045 . 5)) ((c def c (c (? . 1) q substring)) q (49187 . 5)) ((c def c (c (? . 4) q date*)) c (? . 97)) ((c def c (c (? . 21) q sequence-ormap)) q (153188 . 4)) ((c def c (c (? . 4) q exn:fail:unsupported)) c (? . 139)) ((c form c (c (? . 88) q define-serializable-struct)) q (402061 . 3)) ((c def c (c (? . 8) q place-message-allowed?)) q (305413 . 3)) ((c def c (c (? . 13) q take-common-prefix)) q (106860 . 5)) ((c def c (c (? . 131) q bytes-append*)) q (72627 . 4)) ((c def c (c (? . 19) q vector-set/copy)) q (115891 . 5)) ((c def c (c (? . 1) q set-mcdr!)) q (111997 . 4)) ((c def c (c (? . 1) q impersonator-property-accessor-procedure?)) q (438449 . 3)) ((c def c (c (? . 1) q string-length)) q (48850 . 3)) ((c def c (c (? . 1) q exn:fail:filesystem:exists?)) c (? . 116)) ((c def c (c (? . 0) q unsafe-fxmin)) q (519917 . 4)) ((c def c (c (? . 1) q pseudo-random-generator-vector?)) q (30478 . 3)) ((c def c (c (? . 45) q export-local-id)) c (? . 67)) ((c def c (c (? . 13) q empty)) q (102455 . 2)) ((c def c (c (? . 0) q unsafe-stencil-vector-length)) q (529216 . 4)) ((c def c (c (? . 98) q signature-members)) q (220396 . 8)) ((c def c (c (? . 4) q impersonate-procedure*)) q (425603 . 11)) ((c def c (c (? . 4) q in-string)) q (144476 . 6)) ((c def c (c (? . 147) q running-foldl)) q (96471 . 5)) ((c def c (c (? . 1) q terminal-port?)) q (345015 . 3)) ((c def c (c (? . 2) q reencode-input-port)) q (365693 . 16)) ((c def c (c (? . 32) q flvector-set!)) q (38661 . 5)) ((c def c (c (? . 0) q unsafe-make-srcloc)) q (539029 . 11)) ((c def c (c (? . 0) q unsafe-mutable-hash-iterate-first)) q (530706 . 3)) ((c def c (c (? . 1) q module-cache-clear!)) q (424760 . 2)) ((c def c (c (? . 1) q prop:sealed)) q (188704 . 2)) ((c def c (c (? . 1) q current-get-interaction-input-port)) q (414631 . 4)) ((c def c (c (? . 1) q char-downcase)) q (75375 . 3)) ((c def c (c (? . 1) q current-write-relative-directory)) q (392683 . 11)) ((c def c (c (? . 1) q wrap-evt)) q (296413 . 4)) ((c def c (c (? . 1) q make-impersonator-property)) q (438219 . 6)) ((c def c (c (? . 79) q phase+space-space)) q (343667 . 3)) ((c def c (c (? . 23) q import-req-mode)) c (? . 70)) ((c form c (c (? . 107) q include/reader)) q (340529 . 2)) ((c def c (c (? . 45) q prop:provide-pre-transformer)) q (334932 . 2)) ((c def c (c (? . 0) q unsafe-mcdr)) q (523609 . 3)) ((c def c (c (? . 1) q make-derived-parameter)) q (301753 . 11)) ((c def c (c (? . 59) q nan?)) q (35142 . 3)) ((c def c (c (? . 15) q fxquotient)) q (39932 . 4)) ((c def c (c (? . 22) q set-weak?)) q (167221 . 3)) ((c def c (c (? . 28) q udp-send-to)) q (489654 . 13)) ((c def c (c (? . 32) q flexpt)) q (37319 . 4)) ((c def c (c (? . 18) q default-language-readers)) q (451778 . 3)) ((c def c (c (? . 1) q *)) q (25136 . 3)) ((c form c (c (? . 99) q unsyntax)) q (309070 . 2)) ((c def c (c (? . 19) q vector-filter-not)) q (116306 . 4)) ((c def c (c (? . 1) q directory-exists?)) q (474144 . 3)) ((c def c (c (? . 1) q set!-transformer?)) q (321448 . 3)) ((c def c (c (? . 1) q numerator)) q (26362 . 3)) ((c def c (c (? . 1) q current-directory)) q (473831 . 4)) ((c def c (c (? . 1) q parameterization?)) q (302602 . 3)) ((c def c (c (? . 1) q internal-definition-context-introduce)) q (326960 . 7)) ((c def c (c (? . 1) q /)) q (25189 . 6)) ((c def c (c (? . 13) q flatten)) q (107978 . 3)) ((c form c (c (? . 27) q except)) q (214793 . 2)) ((c def c (c (? . 1) q identifier-prune-lexical-context)) q (315152 . 5)) ((c def c (c (? . 13) q remove-duplicates)) q (108461 . 7)) ((c form c (c (? . 4) q for/sum)) q (15967 . 2)) ((c def c (c (? . 1) q file-or-directory-permissions)) q (472138 . 11)) ((c def c (c (? . 31) q dict-count)) q (161546 . 3)) ((c def c (c (? . 62) q prop:struct-field-info)) q (194888 . 2)) ((c def c (c (? . 1) q pregexp)) q (76807 . 6)) ((c def c (c (? . 1) q exn:fail:network:errno-errno)) c (? . 124)) ((c def c (c (? . 9) q build-string)) q (50289 . 4)) ((c def c (c (? . 87) q immutable-bytes?)) q (23105 . 3)) ((c def c (c (? . 54) q some-system-path->string)) q (469890 . 3)) ((c def c (c (? . 2) q with-output-to-bytes)) q (360904 . 3)) ((c def c (c (? . 13) q partition)) q (108965 . 4)) ((c form c (c (? . 39) q _)) q (311015 . 2)) ((c def c (c (? . 1) q current-milliseconds)) q (508657 . 2)) ((c def c (c (? . 1) q impersonator-of?)) q (424918 . 4)) ((c def c (c (? . 32) q flsin)) q (36847 . 3)) ((c def c (c (? . 1) q struct-info)) q (441729 . 3)) ((c def c (c (? . 13) q dropf-right)) q (106365 . 7)) ((c form c (c (? . 4) q for*/first)) q (17671 . 2)) ((c form c (c (? . 6) q inherit/super)) q (199278 . 2)) ((c def c (c (? . 0) q unsafe-immutable-hash-iterate-next)) q (532998 . 5)) ((c def c (c (? . 4) q call-with-output-file)) q (348984 . 18)) ((c def c (c (? . 53) q mutable-treelist-map!)) q (140037 . 4)) ((c def c (c (? . 44) q record-disappeared-uses)) q (342538 . 4)) ((c def c (c (? . 0) q unsafe-extflfloor)) q (540595 . 3)) ((c def c (c (? . 1) q syntax-arm)) q (338023 . 5)) ((c form c (c (? . 134) q matching-identifiers-out)) q (10788 . 2)) ((c form c (c (? . 39) q ~@)) q (308950 . 2)) ((c def c (c (? . 0) q unsafe-char<?)) q (523049 . 4)) ((c def c (c (? . 23) q import-source-mod-path-stx)) c (? . 40)) ((c def c (c (? . 0) q unsafe-bytes-ref)) q (526945 . 4)) ((c def c (c (? . 24) q instance-unset-variable!)) q (460901 . 4)) ((c def c (c (? . 1) q system-big-endian?)) q (34184 . 2)) ((c def c (c (? . 100) q syntax-procedure-converted-arguments-property)) q (335898 . 8)) ((c def c (c (? . 4) q open-input-output-file)) q (347825 . 16)) ((c form c (c (? . 4) q for/hash)) q (15584 . 2)) ((c def c (c (? . 74) q raise-blame-error)) q (245265 . 14)) ((c def c (c (? . 1) q syntax-local-context)) q (329407 . 3)) ((c def c (c (? . 1) q make-immutable-hasheqv)) q (123993 . 4)) ((c def c (c (? . 1) q error-print-context-length)) q (277215 . 4)) ((c def c (c (? . 8) q dynamic-place)) q (303801 . 9)) ((c def c (c (? . 1) q box)) q (120258 . 3)) ((c form c (c (? . 22) q for*/mutable-seteq)) q (170350 . 2)) ((c form c (c (? . 6) q override*)) q (199545 . 2)) ((c def c (c (? . 62) q struct-field-info-list)) q (195007 . 3)) ((c def c (c (? . 22) q set-remove)) q (172320 . 4)) ((c def c (c (? . 2) q peek-bytes-evt)) c (? . 101)) ((c def c (c (? . 1) q procedure-result-arity)) q (180567 . 3)) ((c def c (c (? . 1) q file-stream-port?)) q (344952 . 3)) ((c def c (c (? . 53) q mutable-treelist-append!)) q (138686 . 4)) ((c def c (c (? . 1) q sleep)) q (294718 . 3)) ((c def c (c (? . 24) q correlated-e)) q (462013 . 3)) ((c def c (c (? . 2) q call-with-output-string)) q (360638 . 3)) ((c def c (c (? . 69) q instanceof/c)) q (206537 . 3)) ((c def c (c (? . 1) q read-accept-infix-dot)) q (388627 . 4)) ((c form c (c (? . 27) q unit-from-context)) q (217817 . 2)) ((c def c (c (? . 5) q directory-type-bits)) q (486177 . 2)) ((c def c (c (? . 1) q make-immutable-hasheq)) q (124136 . 4)) ((c def c (c (? . 0) q unsafe-mcar)) q (523554 . 3)) ((c def c (c (? . 74) q current-blame-format)) q (247434 . 4)) ((c form c (c (? . 7) q time)) q (509099 . 2)) ((c def c (c (? . 1) q internal-definition-context-add-scopes)) q (325770 . 5)) ((c def c (c (? . 1) q thread-cell?)) q (300769 . 3)) ((c def c (c (? . 11) q extfl->inexact)) q (45982 . 3)) ((c def c (c (? . 4) q double-flonum?)) q (24162 . 3)) ((c def c (c (? . 59) q exact-floor)) q (34835 . 3)) ((c def c (c (? . 10) q coerce-flat-contracts)) q (244730 . 4)) ((c def c (c (? . 54) q file-name-from-path)) q (468356 . 3)) ((c form c (c (? . 6) q init)) q (198660 . 2)) ((c def c (c (? . 8) q place-channel)) q (305057 . 2)) ((c def c (c (? . 19) q vector-copy)) q (115706 . 5)) ((c def c (c (? . 2) q read-bytes-avail!-evt)) q (371828 . 4)) ((c def c (c (? . 1) q current-compile-target-machine)) q (416451 . 5)) ((c def c (c (? . 1) q exn:fail:out-of-memory?)) c (? . 102)) ((c def c (c (? . 1) q struct:exn:fail:network)) c (? . 103)) ((c def c (c (? . 23) q import-orig-mode)) c (? . 70)) ((c def c (c (? . 46) q guard-evt)) q (296622 . 3)) ((c def c (c (? . 1) q symbol?)) q (75670 . 3)) ((c def c (c (? . 1) q plumber-flush-all)) q (443035 . 3)) ((c def c (c (? . 4) q make-exn:fail:contract)) c (? . 47)) ((c def c (c (? . 0) q unsafe-vector-ref)) q (524855 . 4)) ((c def c (c (? . 71) q impersonate-async-channel)) q (299810 . 13)) ((c def c (c (? . 1) q hash-clear!)) q (126363 . 3)) ((c def c (c (? . 17) q printable/c)) q (222871 . 2)) ((c def c (c (? . 1) q module-compiled-realm)) q (422338 . 3)) ((c def c (c (? . 1) q syntax-bound-phases)) q (321352 . 3)) ((c def c (c (? . 6) q class-seal)) q (211983 . 15)) ((c def c (c (? . 1) q bytes<?)) q (67674 . 4)) ((c def c (c (? . 15) q fl->fx)) q (41889 . 3)) ((c form c (c (? . 6) q inspect)) q (198627 . 2)) ((c def c (c (? . 16) q treelist-flatten)) q (133974 . 3)) ((c def c (c (? . 37) q pretty-print-handler)) q (395302 . 3)) ((c def c (c (? . 1) q thread-receive-evt)) q (295497 . 2)) ((c def c (c (? . 16) q treelist?)) q (130956 . 3)) ((c def c (c (? . 22) q list->set)) q (168435 . 3)) ((c def c (c (? . 1) q error-syntax->string-handler)) q (277788 . 9)) ((c def c (c (? . 1) q struct:exn:fail:syntax:missing-module)) c (? . 104)) ((c def c (c (? . 1) q chaperone-struct-type)) q (435568 . 15)) ((c def c (c (? . 13) q argmin)) q (110027 . 4)) ((c def c (c (? . 22) q list->mutable-set)) q (168806 . 4)) ((c def c (c (? . 6) q generate-member-key)) q (201063 . 2)) ((c def c (c (? . 1) q error-print-source-location)) q (277370 . 4)) ((c def c (c (? . 1) q sync/timeout)) q (295986 . 4)) ((c def c (c (? . 41) q find-seconds)) q (510158 . 15)) ((c def c (c (? . 1) q compile-context-preservation-enabled)) q (416315 . 4)) ((c form c (c (? . 6) q overment)) q (198989 . 2)) ((c def c (c (? . 74) q exn:fail:contract:blame)) c (? . 109)) ((c def c (c (? . 1) q raise-arity-error*)) q (273683 . 13)) ((c def c (c (? . 1) q syntax-transforming-with-lifts?)) q (330392 . 2)) ((c def c (c (? . 1) q hash-clear)) q (126449 . 3)) ((c def c (c (? . 1) q chaperone-channel)) q (436421 . 12)) ((c form c (c (? . 1) q let-values)) q (12125 . 2)) ((c def c (c (? . 1) q impersonate-vector*)) q (427297 . 15)) ((c def c (c (? . 22) q in-immutable-set)) q (170973 . 3)) ((c def c (c (? . 37) q pretty-printing)) q (398480 . 4)) ((c def c (c (? . 1) q vector-length)) q (112416 . 3)) ((c def c (c (? . 0) q unsafe-fx>=)) q (519832 . 4)) ((c def c (c (? . 1) q log-max-level)) q (505304 . 4)) ((c def c (c (? . 13) q eighth)) q (102999 . 3)) ((c def c (c (? . 46) q path-string?)) q (463692 . 3)) ((c def c (c (? . 1) q version)) q (513141 . 2)) ((c def c (c (? . 13) q in-combinations)) q (109734 . 6)) ((c def c (c (? . 22) q seteq)) q (167542 . 3)) ((c def c (c (? . 1) q vector?)) q (112069 . 3)) ((c def c (c (? . 9) q remove*)) q (97121 . 5)) ((c def c (c (? . 1) q struct:exn:break)) c (? . 57)) ((c def c (c (? . 4) q exn:fail:contract)) c (? . 47)) ((c form c (c (? . 39) q quote-syntax/prune)) q (310766 . 2)) ((c def c (c (? . 13) q index-where)) q (104109 . 4)) ((c def c (c (? . 79) q phase+space+)) q (343803 . 4)) ((c def c (c (? . 18) q sandbox-run-submodules)) q (450909 . 4)) ((c def c (c (? . 0) q unsafe-char>?)) q (523132 . 4)) ((c def c (c (? . 0) q unsafe-vector*-length)) q (525392 . 3)) ((c def c (c (? . 1) q dynamic-require-for-syntax)) q (422939 . 9)) ((c def c (c (? . 19) q vector*-set/copy)) q (118648 . 5)) ((c def c (c (? . 69) q subclass?/c)) q (209437 . 3)) ((c def c (c (? . 1) q variable-reference->resolved-module-path)) q (410269 . 4)) ((c def c (c (? . 44) q current-syntax-context)) q (341881 . 4)) ((c def c (c (? . 1) q subbytes)) q (66429 . 5)) ((c form c (c (? . 22) q for*/mutable-seteqv)) q (170409 . 2)) ((c def c (c (? . 2) q port->list)) q (359242 . 4)) ((c def c (c (? . 1) q make-weak-hasheqv)) q (122785 . 4)) ((c def c (c (? . 13) q fourteenth)) q (103322 . 3)) ((c def c (c (? . 4) q sequence->stream)) q (152256 . 3)) ((c def c (c (? . 1) q exn:fail:contract:arity?)) c (? . 105)) ((c def c (c (? . 24) q linklet?)) q (454689 . 3)) ((c def c (c (? . 18) q sandbox-error-output)) q (447320 . 14)) ((c def c (c (? . 13) q range)) q (109058 . 7)) ((c def c (c (? . 9) q foldr)) q (96358 . 5)) ((c def c (c (? . 6) q object-method-arity-includes?)) q (211200 . 7)) ((c def c (c (? . 1) q set-mcar!)) q (111925 . 4)) ((c form c (c (? . 6) q define-local-member-name)) q (200941 . 2)) ((c form c (c (? . 22) q for*/seteqv)) q (169957 . 2)) ((c form c (c (? . 6) q override-final*)) q (199617 . 2)) ((c form c (c (? . 58) q define-generics)) q (189928 . 22)) ((c def c (c (? . 4) q regexp-quote)) q (77325 . 7)) ((c def c (c (? . 69) q implementation?/c)) q (209347 . 3)) ((c form c (c (? . 149) q define-inline)) q (20011 . 14)) ((c def c (c (? . 1) q exn:break:hang-up?)) c (? . 82)) ((c def c (c (? . 37) q pretty-print-show-inexactness)) q (395982 . 4)) ((c def c (c (? . 13) q rest)) q (102632 . 3)) ((c def c (c (? . 15) q fxvector-ref)) q (42334 . 4)) ((c def c (c (? . 4) q real->decimal-string)) q (32093 . 4)) ((c def c (c (? . 1) q bytes-open-converter)) q (70917 . 5)) ((c def c (c (? . 1) q =)) q (26591 . 4)) ((c def c (c (? . 1) q assert-unreachable)) q (293753 . 2)) ((c form c (c (? . 27) q define-values-for-export)) q (214668 . 2)) ((c def c (c (? . 23) q make-require-transformer)) q (332322 . 5)) ((c def c (c (? . 1) q string-foldcase)) q (51598 . 3)) ((c def c (c (? . 1) q make-inspector)) q (441211 . 3)) ((c def c (c (? . 22) q set-symmetric-difference!)) q (173934 . 4)) ((c def c (c (? . 53) q mutable-treelist-cons!)) q (138225 . 4)) ((c def c (c (? . 1) q inexact->exact)) q (24713 . 3)) ((c def c (c (? . 1) q prop:exn:srclocs)) q (282835 . 2)) ((c def c (c (? . 21) q sequence-ref)) q (152724 . 4)) ((c form c (c (? . 22) q for/seteqv)) q (169755 . 2)) ((c def c (c (? . 1) q struct:exn)) c (? . 106)) ((c def c (c (? . 1) q real?)) q (23636 . 3)) ((c def c (c (? . 17) q =/c)) q (221982 . 3)) ((c def c (c (? . 18) q gui?)) q (453730 . 2)) ((c def c (c (? . 16) q treelist-cons)) q (131835 . 4)) ((c def c (c (? . 32) q flvector-copy)) q (38792 . 5)) ((c form c (c (? . 33) q delay/name)) q (284898 . 2)) ((c def c (c (? . 1) q filesystem-change-evt)) q (474704 . 5)) ((c form c (c (? . 107) q include-at/relative-to/reader)) q (340577 . 2)) ((c def c (c (? . 39) q syntax-protect)) q (338187 . 3)) ((c form c (c (? . 3) q shift-at)) q (289234 . 2)) ((c def c (c (? . 1) q file-exists?)) q (470809 . 3)) ((c form c (c (? . 6) q class-field-mutator)) q (203285 . 2)) ((c form c (c (? . 56) q splicing-letrec-syntaxes)) q (336983 . 2)) ((c def c (c (? . 59) q exact-truncate)) q (34971 . 3)) ((c def c (c (? . 53) q list->mutable-treelist)) q (139956 . 3)) ((c def c (c (? . 19) q vector-count)) q (116404 . 4)) ((c def c (c (? . 1) q hash-keys-subset?)) q (127414 . 4)) ((c def c (c (? . 52) q in-stream)) q (156239 . 3)) ((c def c (c (? . 41) q current-date)) q (509125 . 2)) ((c def c (c (? . 44) q wrong-syntax)) q (342014 . 5)) ((c def c (c (? . 1) q struct:exn:fail:filesystem)) c (? . 114)) ((c def c (c (? . 108) q deprecated-alias?)) q (463399 . 3)) ((c def c (c (? . 1) q date-month)) c (? . 29)) ((c def c (c (? . 1) q current-force-delete-permissions)) q (473689 . 5)) ((c def c (c (? . 1) q module-compiled-cross-phase-persistent?)) q (422192 . 4)) ((c form c (c (? . 52) q for*/stream)) q (157665 . 2)) ((c def c (c (? . 2) q peek-string-evt)) c (? . 101)) ((c def c (c (? . 46) q path-add-extension)) q (467633 . 5)) ((c def c (c (? . 71) q async-channel/c)) q (299744 . 3)) ((c def c (c (? . 1) q continuation-marks)) q (290060 . 5)) ((c def c (c (? . 1) q lcm)) q (25950 . 3)) ((c form c (c (? . 130) q define-opt/c)) q (259583 . 2)) ((c def c (c (? . 79) q phase+space-shift+)) q (343916 . 4)) ((c def c (c (? . 66) q tcp-connect)) q (487173 . 9)) ((c def c (c (? . 24) q correlated?)) q (461474 . 3)) ((c def c (c (? . 1) q filesystem-change-evt?)) q (474636 . 3)) ((c def c (c (? . 1) q +)) q (24970 . 3)) ((c def c (c (? . 91) q build-contract-property)) q (254013 . 51)) ((c def c (c (? . 1) q thread-suspend-evt)) q (295157 . 3)) ((c def c (c (? . 28) q udp-multicast-loopback?)) q (496344 . 3)) ((c def c (c (? . 0) q unsafe-flvector-length)) q (527943 . 3)) ((c def c (c (? . 74) q blame-update)) q (246926 . 5)) ((c def c (c (? . 1) q subprocess-kill)) q (498326 . 4)) ((c def c (c (? . 1) q stencil-vector-update)) q (119793 . 9)) ((c def c (c (? . 31) q in-dict-values)) q (162105 . 3)) ((c def c (c (? . 0) q unsafe-vector*-append)) q (526203 . 3)) ((c def c (c (? . 1) q print-graph)) q (391509 . 4)) ((c def c (c (? . 0) q unsafe-fl*)) q (520232 . 3)) ((c def c (c (? . 1) q syntax-property-preserved?)) q (337542 . 4)) ((c form c (c (? . 39) q syntax-rules)) q (310798 . 3)) ((c def c (c (? . 39) q check-duplicate-identifier)) q (316969 . 3)) ((c def c (c (? . 59) q pi)) q (34229 . 2)) ((c def c (c (? . 1) q string-grapheme-span)) q (52752 . 5)) ((c def c (c (? . 4) q procedure-realm)) q (178644 . 3)) ((c def c (c (? . 1) q add1)) q (25637 . 3)) ((c def c (c (? . 6) q interface-extension?)) q (210913 . 4)) ((c def c (c (? . 1) q procedure-closure-contents-eq?)) q (178791 . 5)) ((c form c (c (? . 6) q send+)) q (202706 . 5)) ((c def c (c (? . 5) q file->value)) q (475826 . 4)) ((c form c (c (? . 1) q unquote-splicing)) q (19769 . 2)) ((c def c (c (? . 1) q cdar)) q (100071 . 3)) ((c form c (c (? . 22) q for*/set)) q (169857 . 2)) ((c def c (c (? . 28) q udp-multicast-interface)) q (495922 . 3)) ((c def c (c (? . 10) q contract-continuation-mark-key)) q (259626 . 2)) ((c def c (c (? . 5) q group-permission-bits)) q (486540 . 2)) ((c def c (c (? . 1) q print)) q (390265 . 5)) ((c def c (c (? . 1) q char<?)) q (73307 . 4)) ((c form c (c (? . 58) q chaperone-generics)) q (191326 . 4)) ((c def c (c (? . 0) q unsafe-list-tail)) q (524046 . 4)) ((c def c (c (? . 1) q read-accept-bar-quote)) q (388007 . 4)) ((c def c (c (? . 74) q struct:exn:fail:contract:blame)) c (? . 109)) ((c def c (c (? . 0) q unsafe-impersonate-procedure)) q (541944 . 11)) ((c def c (c (? . 1) q make-polar)) q (27794 . 4)) ((c def c (c (? . 11) q extflvector-length)) q (46330 . 3)) ((c def c (c (? . 1) q current-evt-pseudo-random-generator)) q (297307 . 5)) ((c def c (c (? . 1) q cadddr)) q (101555 . 3)) ((c def c (c (? . 0) q unsafe-fl-)) q (520149 . 4)) ((c def c (c (? . 1) q eq?)) q (20815 . 4)) ((c def c (c (? . 22) q set-rest)) q (172728 . 3)) ((c def c (c (? . 10) q chaperone-contract?)) q (258097 . 3)) ((c def c (c (? . 1) q raise-result-error)) q (269844 . 13)) ((c form c (c (? . 4) q for/lists)) q (16095 . 7)) ((c def c (c (? . 1) q compiled-expression?)) q (415995 . 3)) ((c def c (c (? . 1) q sha1-bytes)) q (404535 . 5)) ((c form c (c (? . 4) q #%plain-module-begin)) q (1816 . 2)) ((c def c (c (? . 1) q struct:srcloc)) c (? . 110)) ((c def c (c (? . 6) q object-info)) q (211521 . 3)) ((c def c (c (? . 1) q load/use-compiled)) q (413592 . 3)) ((c def c (c (? . 1) q prefab-key->struct-type)) q (193595 . 4)) ((c def c (c (? . 1) q path-element->bytes)) q (464784 . 3)) ((c def c (c (? . 71) q make-async-channel)) q (299290 . 3)) ((c def c (c (? . 1) q raise-arity-mask-error*)) q (274340 . 9)) ((c def c (c (? . 74) q blame-swap)) q (246587 . 3)) ((c def c (c (? . 0) q unsafe-fx<=)) q (519747 . 4)) ((c form c (c (? . 22) q for/set)) q (169657 . 2)) ((c def c (c (? . 4) q make-exn:fail:read)) c (? . 111)) ((c def c (c (? . 1) q raise-result-error*)) q (270230 . 16)) ((c def c (c (? . 1) q hash-iterate-first)) q (127790 . 3)) ((c def c (c (? . 1) q peek-byte-or-special)) q (381800 . 12)) ((c def c (c (? . 59) q pi.f)) q (34250 . 2)) ((c def c (c (? . 22) q mutable-setalw)) q (167728 . 4)) ((c form c (c (? . 6) q this)) q (198602 . 2)) ((c def c (c (? . 36) q curry)) q (183744 . 6)) ((c def c (c (? . 0) q unsafe-extflsqrt)) q (541357 . 3)) ((c def c (c (? . 21) q sequence-andmap)) q (153083 . 4)) ((c def c (c (? . 1) q expand-user-path)) q (466726 . 3)) ((c def c (c (? . 1) q char<=?)) q (73399 . 4)) ((c def c (c (? . 59) q exact-round)) q (34768 . 3)) ((c form c (c (? . 22) q for/seteq)) q (169705 . 2)) ((c def c (c (? . 22) q in-set)) q (174603 . 3)) ((c def c (c (? . 0) q unsafe-fxvector-ref)) q (527745 . 4)) ((c def c (c (? . 1) q path-for-some-system?)) q (463750 . 3)) ((c def c (c (? . 1) q write-bytes-avail*)) q (384355 . 10)) ((c def c (c (? . 1) q vector->pseudo-random-generator!)) q (30273 . 5)) ((c def c (c (? . 18) q sandbox-eval-handlers)) q (450590 . 7)) ((c def c (c (? . 1) q chaperone-prompt-tag)) q (436929 . 18)) ((c def c (c (? . 1) q hash-strong?)) q (121190 . 3)) ((c def c (c (? . 11) q extfl>)) q (44276 . 4)) ((c form c (c (? . 6) q init-rest)) q (198801 . 3)) ((c def c (c (? . 31) q prop:dict)) q (158879 . 2)) ((c def c (c (? . 1) q progress-evt?)) q (382939 . 6)) ((c form c (c (? . 4) q for*/fold)) q (17800 . 3)) ((c def c (c (? . 1) q regexp-match/end)) q (87597 . 20)) ((c def c (c (? . 1) q sin)) q (27353 . 3)) ((c form c (c (? . 6) q get-field)) q (202894 . 2)) ((c def c (c (? . 1) q char-upper-case?)) q (74290 . 3)) ((c def c (c (? . 1) q exact-positive-integer?)) q (23928 . 3)) ((c def c (c (? . 1) q write-special-avail*)) q (385276 . 4)) ((c form c (c (? . 18) q with-limits)) q (453935 . 2)) ((c def c (c (? . 1) q syntax-source-module)) q (311726 . 5)) ((c def c (c (? . 6) q dynamic-send)) q (202316 . 9)) ((c def c (c (? . 1) q eval-jit-enabled)) q (416861 . 4)) ((c def c (c (? . 12) q syntax-local-match-introduce)) q (267684 . 3)) ((c def c (c (? . 1) q continuation?)) q (287839 . 3)) ((c def c (c (? . 17) q >/c)) q (222092 . 3)) ((c def c (c (? . 1) q pair?)) q (94541 . 3)) ((c def c (c (? . 53) q mutable-treelist-insert!)) q (138081 . 5)) ((c def c (c (? . 1) q struct:exn:break:terminate)) c (? . 112)) ((c def c (c (? . 24) q decompile-linklet)) q (458657 . 3)) ((c def c (c (? . 2) q special-filter-input-port)) q (371095 . 8)) ((c def c (c (? . 1) q hash-ephemeron?)) q (121308 . 3)) ((c def c (c (? . 1) q make-logger)) q (503939 . 10)) ((c def c (c (? . 1) q unbox*)) q (120533 . 3)) ((c def c (c (? . 1) q struct-type-sealed?)) q (442107 . 3)) ((c form c (c (? . 4) q struct-field-index)) q (185731 . 2)) ((c def c (c (? . 31) q dict-can-remove-keys?)) q (158726 . 3)) ((c form c (c (? . 140) q struct/c)) q (225377 . 2)) ((c def c (c (? . 14) q contract-random-generate/choose)) q (265153 . 4)) ((c def c (c (? . 1) q exn:fail:filesystem:version?)) c (? . 113)) ((c def c (c (? . 18) q sandbox-output)) q (446862 . 14)) ((c form c (c (? . 27) q rename)) q (214828 . 2)) ((c def c (c (? . 74) q blame-original?)) q (246642 . 3)) ((c def c (c (? . 0) q unsafe-flexpt)) q (522029 . 4)) ((c def c (c (? . 1) q read-accept-box)) q (387809 . 4)) ((c def c (c (? . 1) q read-decimal-as-inexact)) q (388323 . 4)) ((c def c (c (? . 1) q open-input-bytes)) q (352872 . 4)) ((c def c (c (? . 1) q syntax-local-make-definition-context-introducer)) q (325575 . 4)) ((c def c (c (? . 32) q ->fl)) q (37393 . 3)) ((c form c (c (? . 3) q prompt)) q (288967 . 2)) ((c form c (c (? . 4) q for*/sum)) q (17541 . 2)) ((c def c (c (? . 0) q unsafe-flsingle)) q (521277 . 3)) ((c def c (c (? . 6) q class?)) q (209971 . 3)) ((c def c (c (? . 4) q make-exn:fail:contract:variable)) c (? . 96)) ((c def c (c (? . 22) q list->setalw)) q (168525 . 4)) ((c def c (c (? . 6) q printable<%>)) q (209851 . 2)) ((c def c (c (? . 32) q fl=)) q (35873 . 4)) ((c def c (c (? . 1) q current-inexact-milliseconds)) q (507567 . 2)) ((c def c (c (? . 6) q class-info)) q (211610 . 10)) ((c def c (c (? . 49) q collapsible-property)) c (? . 90)) ((c def c (c (? . 52) q stream-rest)) q (155673 . 3)) ((c def c (c (? . 31) q make-custom-hash)) q (164304 . 14)) ((c def c (c (? . 1) q stencil-vector-length)) q (119409 . 4)) ((c form c (c (? . 22) q define-custom-set-types)) q (176556 . 12)) ((c def c (c (? . 1) q impersonate-continuation-mark-key)) q (430775 . 13)) ((c def c (c (? . 1) q floating-point-bytes->real)) q (33273 . 9)) ((c def c (c (? . 1) q input-port?)) q (344190 . 3)) ((c def c (c (? . 46) q path-replace-suffix)) q (467847 . 4)) ((c def c (c (? . 18) q sandbox-network-guard)) q (449531 . 13)) ((c def c (c (? . 22) q in-mutable-set)) q (171037 . 3)) ((c def c (c (? . 1) q checked-procedure-check-and-extract)) q (182603 . 11)) ((c def c (c (? . 1) q always-evt)) q (297012 . 2)) ((c def c (c (? . 5) q pathlist-closure)) q (479651 . 8)) ((c form c (c (? . 58) q define/generic)) q (190883 . 2)) ((c def c (c (? . 5) q make-directory*)) q (480488 . 3)) ((q def ((lib "racket/syntax-srcloc.rkt") syntax-srcloc)) q (315923 . 3)) ((c def c (c (? . 1) q string-copy!)) q (49428 . 11)) ((c def c (c (? . 4) q exn:fail:contract:arity)) c (? . 105)) ((c def c (c (? . 11) q extfl*)) q (43887 . 4)) ((c def c (c (? . 1) q stencil-vector-mask)) q (119274 . 4)) ((c def c (c (? . 6) q dynamic-get-field)) q (202927 . 4)) ((c def c (c (? . 1) q print-unreadable)) q (391413 . 4)) ((c form c (c (? . 1) q quote)) q (10891 . 2)) ((c def c (c (? . 1) q exn:fail:filesystem?)) c (? . 114)) ((c def c (c (? . 0) q unsafe-mutable-hash-iterate-key)) q (531004 . 4)) ((c def c (c (? . 1) q custodian-limit-memory)) q (440357 . 7)) ((c def c (c (? . 35) q touch)) q (302728 . 3)) ((c def c (c (? . 1) q call-in-nested-thread)) q (294209 . 4)) ((c def c (c (? . 22) q seteqv)) q (167456 . 3)) ((c def c (c (? . 62) q extract-struct-info)) q (194457 . 3)) ((c def c (c (? . 0) q unsafe-mutable-hash-iterate-key+value)) q (531929 . 5)) ((c def c (c (? . 15) q fxxor)) q (40331 . 3)) ((c def c (c (? . 24) q linklet-import-variables)) q (458156 . 3)) ((c def c (c (? . 78) q build-chaperone-contract-property)) q (250721 . 51)) ((c def c (c (? . 15) q in-fxvector)) q (42765 . 6)) ((c def c (c (? . 6) q exn:fail:object?)) c (? . 42)) ((c form c (c (? . 3) q reset-at)) q (289187 . 2)) ((c def c (c (? . 0) q unsafe-weak-hash-iterate-pair)) q (536475 . 4)) ((c def c (c (? . 4) q in-input-port-bytes)) q (145088 . 3)) ((c def c (c (? . 31) q in-dict-pairs)) q (162172 . 3)) ((c def c (c (? . 31) q dict-iterate-first)) q (159635 . 3)) ((c def c (c (? . 1) q split-path)) q (467092 . 5)) ((c def c (c (? . 18) q sandbox-init-hook)) q (446235 . 4)) ((c def c (c (? . 1) q <=)) q (26737 . 4)) ((c form c (c (? . 27) q define-unit)) q (215845 . 7)) ((c def c (c (? . 1) q current-continuation-marks)) q (290284 . 5)) ((c def c (c (? . 58) q exn:fail:support)) c (? . 115)) ((c form c (c (? . 6) q send*)) q (202589 . 5)) ((c def c (c (? . 0) q unsafe-fx<)) q (519579 . 4)) ((c def c (c (? . 1) q display)) q (390149 . 4)) ((c form c (c (? . 122) q filtered-in)) q (10564 . 2)) ((c def c (c (? . 32) q flabs)) q (35821 . 3)) ((c def c (c (? . 19) q vector-set*!)) q (114568 . 5)) ((c def c (c (? . 1) q current-error-port)) q (344841 . 4)) ((c def c (c (? . 1) q make-weak-hashalw)) q (122631 . 4)) ((c def c (c (? . 11) q floating-point-bytes->extfl)) q (47682 . 9)) ((c def c (c (? . 78) q make-flat-contract)) q (242278 . 32)) ((c def c (c (? . 8) q place-channel?)) q (303741 . 3)) ((c def c (c (? . 15) q fxrshift/logical)) q (41209 . 4)) ((c def c (c (? . 23) q import-source-mode)) c (? . 40)) ((c def c (c (? . 1) q syntax-local-lift-require)) q (328994 . 7)) ((c def c (c (? . 0) q unsafe-flimag-part)) q (522529 . 5)) ((c def c (c (? . 22) q weak-seteqv)) q (168245 . 3)) ((c def c (c (? . 4) q memw)) q (98134 . 7)) ((c form c (c (? . 6) q send/keyword-apply)) q (202128 . 4)) ((c def c (c (? . 49) q struct:collapsible-ho/c)) c (? . 60)) ((c def c (c (? . 1) q syntax-local-module-exports)) q (329566 . 5)) ((c form c (c (? . 1) q #%require)) q (7239 . 41)) ((c form c (c (? . 7) q parameterize-break)) q (293003 . 2)) ((c def c (c (? . 1) q custodian-shutdown-all)) q (439666 . 3)) ((c def c (c (? . 87) q immutable-hash?)) q (23468 . 3)) ((c def c (c (? . 11) q extflmax)) q (44606 . 4)) ((c def c (c (? . 2) q peeking-input-port)) q (365275 . 10)) ((c form c (c (? . 6) q define/override)) q (200053 . 3)) ((c def c (c (? . 49) q collapsible-contract?)) q (260934 . 3)) ((c def c (c (? . 1) q write-bytes-avail)) q (383969 . 9)) ((c def c (c (? . 13) q split-at)) q (104915 . 7)) ((c def c (c (? . 43) q yield)) q (158038 . 3)) ((c def c (c (? . 1) q exn:srclocs-accessor)) q (282942 . 4)) ((c def c (c (? . 35) q processor-count)) q (302996 . 2)) ((c def c (c (? . 9) q filter)) q (96713 . 4)) ((c def c (c (? . 0) q unsafe-weak-hash-iterate-next)) q (535115 . 4)) ((c def c (c (? . 58) q raise-support-error)) q (190723 . 4)) ((c def c (c (? . 1) q system-idle-evt)) q (297063 . 2)) ((c def c (c (? . 59) q positive-integer?)) q (35247 . 3)) ((c form c (c (? . 33) q delay/idle)) q (285176 . 8)) ((c def c (c (? . 1) q positive?)) q (24386 . 3)) ((c def c (c (? . 1) q read-single-flonum)) q (388433 . 4)) ((c def c (c (? . 22) q list->seteqv)) q (168626 . 3)) ((c def c (c (? . 16) q empty-treelist)) q (131244 . 2)) ((c def c (c (? . 1) q build-path/convention-type)) q (465434 . 9)) ((c def c (c (? . 23) q convert-relative-module-path)) q (333571 . 6)) ((c def c (c (? . 15) q make-fxvector)) q (42131 . 4)) ((c form c (c (? . 4) q require)) q (2207 . 56)) ((c def c (c (? . 32) q fl>=)) q (36182 . 4)) ((c def c (c (? . 26) q cons/c)) q (224493 . 4)) ((c def c (c (? . 1) q syntax-binding-set->syntax)) q (313224 . 5)) ((c def c (c (? . 4) q make-exn:fail:filesystem:exists)) c (? . 116)) ((c def c (c (? . 1) q integer-sqrt)) q (27003 . 3)) ((c form c (c (? . 1) q begin0)) q (14525 . 2)) ((c form c (c (? . 22) q for*/mutable-set)) q (170293 . 2)) ((c def c (c (? . 1) q load)) q (412144 . 3)) ((c def c (c (? . 1) q arithmetic-shift)) q (28844 . 4)) ((c def c (c (? . 1) q print-vector-length)) q (391765 . 4)) ((c def c (c (? . 1) q make-rename-transformer)) q (321856 . 3)) ((c def c (c (? . 1) q vector)) q (112232 . 3)) ((c def c (c (? . 1) q hash-count)) q (127655 . 3)) ((c def c (c (? . 1) q exn:break-continuation)) c (? . 57)) ((c def c (c (? . 1) q real->double-flonum)) q (24906 . 3)) ((c def c (c (? . 1) q raise-argument-error*)) q (269349 . 16)) ((c def c (c (? . 4) q in-directory)) q (150094 . 5)) ((c def c (c (? . 1) q port-closed?)) q (344494 . 3)) ((c def c (c (? . 1) q internal-definition-context-splice-binding-identifier)) q (325975 . 7)) ((c def c (c (? . 1) q custodian-box-value)) q (440791 . 3)) ((c def c (c (? . 23) q syntax-local-require-certifier)) q (333897 . 4)) ((c form c (c (? . 48) q trait-rename-field)) q (204862 . 2)) ((q form ((lib "racket/shared.rkt") shared)) q (12781 . 2)) ((c def c (c (? . 1) q custodian-box?)) q (440731 . 3)) ((c def c (c (? . 1) q read-accept-quasiquote)) q (388815 . 4)) ((c def c (c (? . 1) q exact-nonnegative-integer?)) q (23856 . 3)) ((c def c (c (? . 20) q xor)) q (22854 . 4)) ((c def c (c (? . 4) q make-keyword-procedure)) q (180666 . 5)) ((c def c (c (? . 1) q resolved-module-path-name)) q (417476 . 8)) ((c def c (c (? . 46) q load-relative)) q (412202 . 3)) ((c def c (c (? . 23) q import-src-sym)) c (? . 70)) ((c def c (c (? . 1) q exact->inexact)) q (24773 . 3)) ((c form c (c (? . 4) q for*)) q (16856 . 2)) ((q def ((lib "racket/undefined.rkt") undefined)) q (184523 . 2)) ((c def c (c (? . 117) q vector-immutableof)) q (223413 . 3)) ((c def c (c (? . 1) q make-will-executor)) q (516774 . 2)) ((c def c (c (? . 19) q vector-map)) q (114732 . 4)) ((c def c (c (? . 32) q fllog)) q (37162 . 3)) ((c form c (c (? . 12) q define/match)) q (266146 . 16)) ((c form c (c (? . 27) q unit/c)) q (219127 . 16)) ((c form c (c (? . 69) q case->m)) q (206037 . 2)) ((c def c (c (? . 46) q channel-try-get)) q (297639 . 3)) ((c def c (c (? . 1) q mcdr)) q (111877 . 3)) ((c def c (c (? . 1) q char>?)) q (73492 . 4)) ((c def c (c (? . 0) q unsafe-ephemeron-hash-iterate-next)) q (536979 . 5)) ((c def c (c (? . 16) q treelist-empty?)) q (131177 . 3)) ((c def c (c (? . 33) q promise/name?)) q (284930 . 3)) ((c def c (c (? . 0) q unsafe-s16vector-ref)) q (528422 . 4)) ((c def c (c (? . 1) q procedure-impersonator*?)) q (425155 . 3)) ((c def c (c (? . 22) q list->weak-seteq)) q (169558 . 3)) ((c def c (c (? . 66) q tcp-listen)) q (486834 . 9)) ((c def c (c (? . 28) q udp-connect!)) q (489411 . 7)) ((c def c (c (? . 46) q path-list-string->path-list)) q (470301 . 6)) ((c def c (c (? . 18) q sandbox-propagate-exceptions)) q (448068 . 4)) ((c def c (c (? . 45) q export?)) c (? . 67)) ((c def c (c (? . 22) q set-remove!)) q (172408 . 4)) ((c form c (c (? . 118) q command-line)) q (513773 . 43)) ((c form c (c (? . 4) q #%top-interaction)) q (19853 . 2)) ((c def c (c (? . 32) q make-flvector)) q (38347 . 4)) ((c def c (c (? . 119) q log-level/c)) q (506313 . 3)) ((c def c (c (? . 1) q procedure-arity)) q (179375 . 3)) ((c def c (c (? . 49) q collapsible-property-ref)) c (? . 90)) ((c def c (c (? . 4) q regexp-match-peek-positions*)) q (86562 . 17)) ((c def c (c (? . 1) q kill-thread)) q (294536 . 3)) ((c def c (c (? . 53) q mutable-treelist-length)) q (137702 . 3)) ((c def c (c (? . 4) q in-values*-sequence)) q (150913 . 3)) ((c def c (c (? . 4) q sequence-generate*)) q (152413 . 5)) ((c def c (c (? . 31) q make-weak-custom-hash)) q (165017 . 14)) ((c form c (c (? . 4) q for/foldr)) q (16567 . 9)) ((c def c (c (? . 66) q tcp-accept-ready?)) q (488109 . 3)) ((c def c (c (? . 13) q filter-not)) q (109427 . 4)) ((c def c (c (? . 1) q shell-execute)) q (499068 . 11)) ((c def c (c (? . 1) q print-hash-table)) q (391867 . 4)) ((c def c (c (? . 1) q make-immutable-hashalw)) q (123841 . 4)) ((c def c (c (? . 13) q tenth)) q (103104 . 3)) ((c def c (c (? . 1) q bytes-utf-8-ref)) q (70179 . 7)) ((c def c (c (? . 1) q pipe-port?)) q (353806 . 3)) ((c def c (c (? . 1) q exn:fail:syntax:missing-module?)) c (? . 104)) ((c def c (c (? . 1) q read-accept-graph)) q (388113 . 4)) ((c def c (c (? . 59) q radians->degrees)) q (34356 . 3)) ((c def c (c (? . 138) q random-ref)) q (30636 . 5)) ((c def c (c (? . 1) q max)) q (25787 . 3)) ((c form c (c (? . 27) q define-unit-from-context)) q (217861 . 2)) ((c def c (c (? . 1) q syntax-local-lift-module-end-declaration)) q (328905 . 3)) ((c def c (c (? . 1) q string-normalize-nfkd)) q (51747 . 3)) ((c def c (c (? . 2) q open-output-nowhere)) q (365051 . 4)) ((c form c (c (? . 6) q define/augment)) q (200311 . 3)) ((c def c (c (? . 4) q make-base-namespace)) q (405289 . 2)) ((c def c (c (? . 1) q string-locale-ci=?)) q (52284 . 4)) ((c def c (c (? . 74) q blame-swapped?)) q (246704 . 3)) ((c def c (c (? . 0) q unsafe-stencil-vector)) q (528912 . 4)) ((c def c (c (? . 5) q regular-file-type-bits)) q (486093 . 2)) ((c def c (c (? . 13) q takef-right)) q (106199 . 7)) ((c def c (c (? . 13) q thirteenth)) q (103265 . 3)) ((c def c (c (? . 13) q permutations)) q (109902 . 3)) ((c def c (c (? . 1) q string-utf-8-length)) q (69686 . 5)) ((c def c (c (? . 24) q instance-variable-names)) q (460225 . 3)) ((c def c (c (? . 0) q unsafe-fl>)) q (520604 . 4)) ((c def c (c (? . 14) q contract-proc)) q (264512 . 6)) ((c def c (c (? . 1) q bytes->list)) q (67269 . 3)) ((c def c (c (? . 1) q current-compile)) q (415199 . 5)) ((c form c (c (? . 4) q for*/foldr)) q (17911 . 4)) ((c form c (c (? . 1) q letrec-values)) q (12250 . 2)) ((c form c (c (? . 32) q for*/flvector)) q (39289 . 9)) ((c form c (c (? . 6) q pubment*)) q (199470 . 2)) ((c def c (c (? . 1) q module->language-info)) q (423521 . 6)) ((c def c (c (? . 4) q in-ephemeron-hash-pairs)) q (149851 . 3)) ((c def c (c (? . 48) q trait->mixin)) q (204548 . 3)) ((c form c (c (? . 17) q any)) q (228041 . 2)) ((c def c (c (? . 120) q box/c)) q (223859 . 9)) ((c def c (c (? . 1) q stencil-vector?)) q (118988 . 3)) ((c def c (c (? . 4) q in-immutable-hash)) q (147338 . 3)) ((c def c (c (? . 32) q fl-)) q (35614 . 4)) ((c def c (c (? . 1) q memory-order-release)) q (306337 . 2)) ((c def c (c (? . 1) q module-predefined?)) q (424615 . 4)) ((c form c (c (? . 4) q except-out)) q (6619 . 2)) ((c def c (c (? . 1) q current-library-collection-paths)) q (546907 . 5)) ((c def c (c (? . 1) q hash-eqv?)) q (121077 . 3)) ((c def c (c (? . 1) q make-security-guard)) q (438665 . 16)) ((c form c (c (? . 6) q override-final)) q (199027 . 2)) ((c def c (c (? . 1) q default-continuation-prompt-tag)) q (286416 . 2)) ((c def c (c (? . 0) q unsafe-fxrshift)) q (518655 . 4)) ((c def c (c (? . 1) q string-titlecase)) q (51525 . 3)) ((c def c (c (? . 13) q index-of)) q (103930 . 5)) ((c def c (c (? . 0) q unsafe-bytes-length)) q (526874 . 3)) ((c def c (c (? . 46) q getenv)) q (512391 . 3)) ((c def c (c (? . 121) q check-not-unsafe-undefined)) q (544800 . 4)) ((c def c (c (? . 1) q syntax->list)) q (311957 . 3)) ((c def c (c (? . 1) q read-bytes-line)) q (374663 . 5)) ((c def c (c (? . 1) q write)) q (390035 . 4)) ((c def c (c (? . 53) q mutable-treelist->list)) q (139792 . 3)) ((c def c (c (? . 1) q custodian-shut-down?)) q (439742 . 3)) ((c def c (c (? . 1) q current-gc-milliseconds)) q (508836 . 2)) ((c def c (c (? . 0) q unsafe-extflcos)) q (540878 . 3)) ((c form c (c (? . 107) q include)) q (340352 . 6)) ((c def c (c (? . 1) q black-box)) q (293701 . 3)) ((c def c (c (? . 1) q read-bytes-avail!)) q (375815 . 7)) ((c def c (c (? . 143) q make-parameter-rename-transformer)) q (336711 . 3)) ((c def c (c (? . 1) q date-dst?)) c (? . 29)) ((c def c (c (? . 1) q syntax-binding-set?)) q (313103 . 3)) ((c def c (c (? . 1) q prop:evt)) q (297266 . 2)) ((c def c (c (? . 22) q mutable-seteq)) q (167943 . 4)) ((c def c (c (? . 36) q disjoin)) q (183660 . 4)) ((c def c (c (? . 19) q vector-split-at)) q (115462 . 4)) ((c def c (c (? . 1) q pregexp?)) q (76476 . 3)) ((c form c (c (? . 52) q for/stream)) q (157600 . 2)) ((c form c (c (? . 76) q contract-first-order-okay-to-give-up?)) q (260045 . 2)) ((c def c (c (? . 1) q make-environment-variables)) q (511353 . 5)) ((c def c (c (? . 1) q build-path)) q (465129 . 6)) ((c form c (c (? . 12) q match)) q (265749 . 10)) ((c def c (c (? . 1) q prop:equal+hash)) q (21891 . 2)) ((c def c (c (? . 4) q procedure-reduce-arity-mask)) q (180084 . 9)) ((c def c (c (? . 1) q subprocess)) q (496612 . 37)) ((c def c (c (? . 1) q namespace-unprotect-module)) q (408769 . 7)) ((c def c (c (? . 1) q open-input-string)) q (353006 . 4)) ((c form c (c (? . 12) q match*)) q (265983 . 4)) ((c form c (c (? . 4) q for/vector)) q (15335 . 8)) ((c def c (c (? . 11) q extfltan)) q (45070 . 3)) ((c form c (c (? . 6) q send/apply)) q (202062 . 2)) ((c form c (c (? . 3) q control)) q (288995 . 2)) ((c def c (c (? . 2) q reencode-output-port)) q (366377 . 16)) ((c def c (c (? . 1) q call-with-immediate-continuation-mark)) q (292157 . 7)) ((c def c (c (? . 46) q read-eval-print-loop)) q (414480 . 2)) ((c def c (c (? . 71) q async-channel-put)) q (299557 . 4)) ((c def c (c (? . 1) q sync)) q (295933 . 3)) ((c def c (c (? . 31) q dict-copy)) q (161626 . 3)) ((c def c (c (? . 0) q unsafe-fl->fx)) q (522786 . 3)) ((c def c (c (? . 1) q port-counts-lines?)) q (346036 . 3)) ((c def c (c (? . 61) q ~v)) q (56796 . 25)) ((c def c (c (? . 13) q cartesian-product)) q (110406 . 3)) ((c def c (c (? . 1) q string<=?)) q (50618 . 4)) ((c def c (c (? . 46) q reroot-path)) q (468169 . 4)) ((c def c (c (? . 4) q exn:break:terminate)) c (? . 112)) ((c def c (c (? . 1) q string-locale<?)) q (52081 . 4)) ((c def c (c (? . 74) q blame-negative)) q (246358 . 3)) ((c def c (c (? . 4) q make-exn)) c (? . 106)) ((c def c (c (? . 13) q fifth)) q (102841 . 3)) ((c form c (c (? . 7) q case)) q (13207 . 5)) ((c def c (c (? . 1) q integer-length)) q (28949 . 3)) ((c def c (c (? . 0) q unsafe-flsqrt)) q (521969 . 3)) ((c def c (c (? . 5) q block-device-type-bits)) q (486135 . 2)) ((c def c (c (? . 13) q remf*)) q (110566 . 4)) ((c form c (c (? . 12) q match/values)) q (266095 . 2)) ((c form c (c (? . 11) q for*/extflvector)) q (47199 . 9)) ((c def c (c (? . 1) q vector-fill!)) q (113622 . 4)) ((c def c (c (? . 1) q bytes)) q (65899 . 3)) ((c def c (c (? . 0) q unsafe-vector*-cas!)) q (525751 . 6)) ((c def c (c (? . 1) q arity-at-least-value)) c (? . 72)) ((c def c (c (? . 4) q exn:fail:user)) c (? . 86)) ((c def c (c (? . 1) q bytes->path)) q (463878 . 4)) ((c def c (c (? . 10) q coerce-contract)) q (244208 . 4)) ((c def c (c (? . 1) q regexp-match-peek-positions/end)) q (89266 . 22)) ((c form c (c (? . 38) q let-syntax)) q (12315 . 2)) ((c def c (c (? . 1) q string-upcase)) q (51389 . 3)) ((c def c (c (? . 3) q new-prompt)) q (289855 . 4)) ((c def c (c (? . 21) q sequence-filter)) q (153620 . 4)) ((c def c (c (? . 1) q make-hasheqv-placeholder)) q (111511 . 3)) ((c def c (c (? . 1) q cadaar)) q (101255 . 3)) ((c def c (c (? . 0) q unsafe-extflsin)) q (540810 . 3)) ((c def c (c (? . 18) q sandbox-make-namespace)) q (448469 . 2)) ((c def c (c (? . 13) q append*)) q (107810 . 7)) ((c def c (c (? . 1) q local-transformer-expand)) q (322819 . 11)) ((c def c (c (? . 10) q coerce-flat-contract)) q (244635 . 4)) ((c def c (c (? . 52) q stream-map)) q (156818 . 4)) ((c def c (c (? . 64) q process*/ports)) q (502558 . 27)) ((c def c (c (? . 11) q extflround)) q (44691 . 3)) ((c def c (c (? . 1) q integer->char)) q (72947 . 5)) ((c def c (c (? . 52) q stream-force)) q (156033 . 3)) ((c def c (c (? . 1) q call-with-values)) q (268191 . 4)) ((c form c (c (? . 32) q for/flvector)) q (39223 . 2)) ((c def c (c (? . 1) q string->list)) q (50147 . 3)) ((c def c (c (? . 27) q unit?)) q (219025 . 3)) ((c def c (c (? . 1) q syntax-e)) q (311900 . 3)) ((c def c (c (? . 0) q unsafe-flvector-set!)) q (528103 . 5)) ((c def c (c (? . 0) q unsafe-impersonate-vector)) q (542753 . 11)) ((c form c (c (? . 12) q match-let*-values)) q (266991 . 2)) ((c def c (c (? . 31) q keyword-apply/dict)) q (166503 . 11)) ((c def c (c (? . 0) q unsafe-extflvector-set!)) q (541826 . 5)) ((c def c (c (? . 73) q map)) q (95895 . 4)) ((c def c (c (? . 1) q prefab-struct-type-key+field-count)) q (193452 . 4)) ((c def c (c (? . 53) q mutable-treelist-reverse!)) q (139627 . 3)) ((c def c (c (? . 4) q in-mutable-hash)) q (146250 . 3)) ((c def c (c (? . 1) q char-graphic?)) q (74626 . 3)) ((c def c (c (? . 1) q handle-evt)) q (296511 . 4)) ((c def c (c (? . 4) q copy-file)) q (472915 . 13)) ((c def c (c (? . 16) q make-treelist)) q (131071 . 4)) ((c def c (c (? . 44) q syntax-local-value/record)) q (342411 . 4)) ((c def c (c (? . 16) q vector->treelist)) q (133083 . 3)) ((c form c (c (? . 122) q path-up)) q (10610 . 2)) ((c def c (c (? . 1) q current-prompt-read)) q (414522 . 4)) ((c def c (c (? . 4) q procedure-keywords)) q (180422 . 4)) ((c def c (c (? . 4) q exn:fail:contract:variable)) c (? . 96)) ((c def c (c (? . 1) q srcloc->string)) q (283405 . 3)) ((c def c (c (? . 61) q ~s)) q (58032 . 25)) ((c def c (c (? . 91) q prop:chaperone-contract)) q (247647 . 2)) ((c def c (c (? . 1) q values)) q (268139 . 3)) ((c def c (c (? . 0) q unsafe-extflacos)) q (541083 . 3)) ((c def c (c (? . 1) q module->imports)) q (423750 . 6)) ((c form c (c (? . 44) q with-syntax*)) q (343242 . 5)) ((c def c (c (? . 74) q blame-add-context)) q (245865 . 9)) ((c def c (c (? . 37) q pretty-print-exact-as-decimal)) q (395712 . 4)) ((c def c (c (? . 0) q unsafe-flmin)) q (520858 . 4)) ((c def c (c (? . 16) q treelist-take)) q (132233 . 4)) ((c def c (c (? . 31) q dict-set*!)) q (160053 . 5)) ((c def c (c (? . 0) q unsafe-extflexp)) q (541289 . 3)) ((c def c (c (? . 1) q bitwise-ior)) q (28133 . 3)) ((c def c (c (? . 10) q contract-equivalent?)) q (257751 . 4)) ((c def c (c (? . 28) q udp-open-socket)) q (488904 . 5)) ((c def c (c (? . 26) q dynamic->*)) q (233306 . 19)) ((c def c (c (? . 1) q make-thread-group)) q (440862 . 3)) ((c def c (c (? . 1) q string->unreadable-symbol)) q (76067 . 3)) ((c def c (c (? . 17) q make-none/c)) q (259010 . 3)) ((c def c (c (? . 64) q bytes-no-nuls?)) q (503826 . 3)) ((c def c (c (? . 1) q date-year-day)) c (? . 29)) ((c def c (c (? . 13) q take-right)) q (105601 . 7)) ((c def c (c (? . 17) q flat-named-contract)) q (221286 . 8)) ((c def c (c (? . 10) q flat-contract?)) q (258230 . 3)) ((c def c (c (? . 1) q char-ci=?)) q (73677 . 4)) ((c def c (c (? . 4) q make-date)) c (? . 29)) ((c def c (c (? . 3) q call/prompt)) q (288175 . 7)) ((c def c (c (? . 1) q identifier-binding)) q (317076 . 20)) ((c def c (c (? . 1) q impersonate-prompt-tag)) q (429956 . 18)) ((c def c (c (? . 22) q set-member?)) q (172071 . 4)) ((c def c (c (? . 4) q exn:fail:filesystem:exists)) c (? . 116)) ((c def c (c (? . 71) q async-channel-try-get)) q (299480 . 3)) ((c def c (c (? . 1) q string-normalize-nfc)) q (51825 . 3)) ((c def c (c (? . 4) q gen:custom-write)) q (400095 . 2)) ((c def c (c (? . 9) q build-vector)) q (114366 . 4)) ((c def c (c (? . 1) q path-element->string)) q (464705 . 3)) ((c def c (c (? . 1) q cons)) q (94643 . 7)) ((c def c (c (? . 7) q break-parameterization?)) q (293320 . 3)) ((c def c (c (? . 2) q peek-string!-evt)) c (? . 101)) ((c def c (c (? . 1) q make-syntax-delta-introducer)) q (331195 . 9)) ((c def c (c (? . 1) q exn:fail:filesystem:errno-errno)) c (? . 65)) ((c def c (c (? . 1) q syntax-local-identifier-as-binding)) q (330572 . 5)) ((c def c (c (? . 0) q unsafe-fxior)) q (518385 . 3)) ((c def c (c (? . 1) q namespace-module-identifier)) q (405920 . 4)) ((c def c (c (? . 1) q odd?)) q (24550 . 3)) ((c form c (c (? . 6) q define/override-final)) q (200217 . 3)) ((c def c (c (? . 1) q semaphore-wait)) q (298154 . 3)) ((c def c (c (? . 1) q bytes-ref)) q (66181 . 4)) ((c def c (c (? . 1) q find-library-collection-paths)) q (545135 . 9)) ((c form c (c (? . 4) q module+)) q (1705 . 2)) ((c def c (c (? . 0) q unsafe-flatan)) q (521791 . 3)) ((c def c (c (? . 1) q call-with-current-continuation)) q (286490 . 6)) ((c def c (c (? . 44) q format-id)) q (340657 . 19)) ((c def c (c (? . 16) q treelist)) q (131011 . 3)) ((c def c (c (? . 10) q value-blame)) q (258550 . 3)) ((c def c (c (? . 92) q engine-kill)) q (306227 . 3)) ((c def c (c (? . 117) q vectorof)) q (223045 . 9)) ((c def c (c (? . 1) q -)) q (25023 . 6)) ((c form c (c (? . 7) q log-debug)) q (506009 . 3)) ((c def c (c (? . 2) q transplant-output-port)) q (369086 . 19)) ((c def c (c (? . 69) q make-mixin-contract)) q (209163 . 3)) ((c def c (c (? . 1) q module-path-index-join)) q (419951 . 5)) ((c form c (c (? . 8) q place)) q (305594 . 2)) ((c def c (c (? . 4) q regexp-replaces)) q (93544 . 8)) ((c def c (c (? . 4) q make-exn:fail:contract:non-fixnum-result)) c (? . 80)) ((c def c (c (? . 0) q unsafe-make-flrectangular)) q (522110 . 7)) ((c def c (c (? . 1) q namespace-mapped-symbols)) q (407090 . 3)) ((c def c (c (? . 1) q read-language)) q (387041 . 5)) ((c def c (c (? . 1) q sqrt)) q (26952 . 3)) ((c def c (c (? . 136) q dynamic-enter!)) q (548588 . 7)) ((c def c (c (? . 1) q environment-variables-set!)) q (511699 . 10)) ((c def c (c (? . 1) q module->indirect-exports)) q (424279 . 5)) ((c def c (c (? . 49) q collapsible-count-property-count)) c (? . 123)) ((c form c (c (? . 1) q letrec-syntaxes+values)) q (12567 . 4)) ((c def c (c (? . 1) q read/recursive)) q (386321 . 6)) ((c def c (c (? . 22) q set-mutable?)) q (167163 . 3)) ((c def c (c (? . 1) q integer->integer-bytes)) q (32700 . 14)) ((c def c (c (? . 5) q file->bytes)) q (475684 . 4)) ((c def c (c (? . 1) q resolved-module-path?)) q (417065 . 3)) ((c def c (c (? . 1) q read-on-demand-source)) q (389488 . 5)) ((c def c (c (? . 1) q prefab-struct-key)) q (193274 . 3)) ((c def c (c (? . 1) q cdr)) q (94811 . 3)) ((c def c (c (? . 1) q custodian-memory-accounting-available?)) q (440034 . 2)) ((c def c (c (? . 13) q seventh)) q (102945 . 3)) ((c form c (c (? . 1) q begin)) q (14479 . 3)) ((c def c (c (? . 1) q caaaar)) q (100855 . 3)) ((c def c (c (? . 9) q remq*)) q (97245 . 4)) ((c form c (c (? . 99) q quasisyntax/loc)) q (309944 . 14)) ((c def c (c (? . 1) q call-with-escape-continuation)) q (287208 . 3)) ((c def c (c (? . 18) q exn:fail:sandbox-terminated?)) c (? . 145)) ((c def c (c (? . 36) q normalized-arity?)) q (184018 . 3)) ((c def c (c (? . 18) q sandbox-propagate-breaks)) q (447942 . 4)) ((c def c (c (? . 1) q primitive-closure?)) q (183140 . 3)) ((c def c (c (? . 4) q sequence?)) q (143683 . 3)) ((q def ((lib "racket/for-clause.rkt") syntax-local-splicing-for-clause-introduce)) q (19408 . 3)) ((c def c (c (? . 4) q exn:fail:network:errno)) c (? . 124)) ((c def c (c (? . 8) q place-channel-put/get)) q (305317 . 4)) ((c def c (c (? . 32) q flsqrt)) q (37266 . 3)) ((c def c (c (? . 22) q list->mutable-seteqv)) q (169030 . 4)) ((c def c (c (? . 1) q string-set!)) q (49032 . 5)) ((c def c (c (? . 66) q port-number?)) q (488831 . 2)) ((c def c (c (? . 10) q prop:contracted)) q (247754 . 2)) ((c def c (c (? . 74) q exn:fail:contract:blame-object)) c (? . 109)) ((c def c (c (? . 1) q placeholder?)) q (110968 . 3)) ((c form c (c (? . 58) q make-struct-type-property/generic)) q (191547 . 29)) ((c def c (c (? . 16) q treelist-append)) q (132160 . 3)) ((c form c (c (? . 12) q match*/derived)) q (267980 . 2)) ((c def c (c (? . 33) q force)) q (284699 . 3)) ((c def c (c (? . 1) q read-char)) q (374234 . 3)) ((c def c (c (? . 53) q mutable-treelist-empty?)) q (137619 . 3)) ((c def c (c (? . 0) q unsafe-fxvector-length)) q (527674 . 3)) ((c def c (c (? . 22) q setalw)) q (167361 . 3)) ((c def c (c (? . 1) q box-immutable)) q (120303 . 3)) ((c def c (c (? . 13) q splitf-at-right)) q (106531 . 7)) ((c def c (c (? . 1) q regexp-match-peek-positions)) q (83833 . 19)) ((c form c (c (? . 7) q let/cc)) q (287482 . 2)) ((c def c (c (? . 59) q exact-ceiling)) q (34902 . 3)) ((c def c (c (? . 4) q syntax-binding-set-extend)) q (313399 . 25)) ((c def c (c (? . 23) q make-import-source)) c (? . 40)) ((c def c (c (? . 53) q vector->mutable-treelist)) q (139871 . 3)) ((c def c (c (? . 4) q namespace-anchor->empty-namespace)) q (405437 . 3)) ((c def c (c (? . 7) q call-with-parameterization)) q (302414 . 5)) ((c def c (c (? . 0) q unsafe-flasin)) q (521671 . 3)) ((c def c (c (? . 1) q inexact-real?)) q (23997 . 3)) ((c def c (c (? . 16) q treelist->vector)) q (132953 . 3)) ((c def c (c (? . 2) q relocate-input-port)) q (367277 . 13)) ((c def c (c (? . 1) q thread-wait)) q (294905 . 4)) ((c def c (c (? . 1) q equal-always?)) q (20660 . 4)) ((c def c (c (? . 37) q tentative-pretty-print-port-cancel)) q (399086 . 3)) ((c def c (c (? . 5) q other-read-bit)) q (486728 . 2)) ((c def c (c (? . 93) q new-∃/c)) q (234788 . 3)) ((c def c (c (? . 1) q struct:exn:fail:syntax)) c (? . 68)) ((c def c (c (? . 1) q syntax-local-introduce)) q (330805 . 3)) ((c form c (c (? . 10) q define/final-prop)) q (257372 . 6)) ((c def c (c (? . 6) q object=?)) q (210133 . 4)) ((c def c (c (? . 17) q complex/c)) q (222540 . 4)) ((c form c (c (? . 27) q unit)) q (213041 . 22)) ((c def c (c (? . 1) q equal-always-hash-code/recur)) q (21500 . 4)) ((c form c (c (? . 6) q super-make-object)) q (201776 . 2)) ((c def c (c (? . 1) q sha224-bytes)) q (404732 . 5)) ((c def c (c (? . 1) q read-char-or-special)) q (380381 . 8)) ((c def c (c (? . 8) q processor-count)) q (305856 . 2)) ((c def c (c (? . 53) q mutable-treelist-drop-right!)) q (139340 . 4)) ((c def c (c (? . 1) q continuation-mark-set?)) q (292657 . 3)) ((c def c (c (? . 1) q chaperone-vector)) q (432967 . 14)) ((c def c (c (? . 10) q get/build-val-first-projection)) q (260350 . 4)) ((c def c (c (? . 15) q fxpopcount)) q (40592 . 3)) ((c def c (c (? . 14) q contract-exercise)) q (264888 . 7)) ((c def c (c (? . 4) q gen:equal+hash)) q (21824 . 2)) ((c def c (c (? . 0) q unsafe-string->immutable-string!)) q (526769 . 4)) ((c form c (c (? . 69) q ->dm)) q (206088 . 6)) ((c def c (c (? . 74) q blame-add-missing-party)) q (247096 . 5)) ((c def c (c (? . 1) q current-error-message-adjuster)) q (284351 . 5)) ((c def c (c (? . 28) q udp-receive!-evt)) q (494601 . 9)) ((c def c (c (? . 1) q file-or-directory-type)) q (470951 . 5)) ((c def c (c (? . 30) q string-append*)) q (53172 . 4)) ((c def c (c (? . 0) q unsafe-char>=?)) q (523299 . 4)) ((c def c (c (? . 18) q sandbox-gui-available)) q (448520 . 4)) ((c form c (c (? . 12) q match-λ**)) q (266789 . 2)) ((c def c (c (? . 19) q vector-memq)) q (116996 . 4)) ((c def c (c (? . 1) q portal-syntax?)) q (336252 . 3)) ((c def c (c (? . 4) q procedure-reduce-arity)) q (179763 . 9)) ((c def c (c (? . 23) q import-source)) c (? . 40)) ((c def c (c (? . 24) q correlated-line)) q (461601 . 3)) ((c form c (c (? . 22) q for/mutable-setalw)) q (170234 . 2)) ((c form c (c (? . 69) q ->*m)) q (205967 . 2)) ((c def c (c (? . 66) q listen-port-number?)) q (488864 . 2)) ((c def c (c (? . 1) q module-compiled-submodules)) q (420715 . 13)) ((c form c (c (? . 12) q match-let-values)) q (266926 . 2)) ((c def c (c (? . 1) q explode-path)) q (467321 . 4)) ((c def c (c (? . 10) q list-contract?)) q (258290 . 3)) ((c form c (c (? . 10) q with-collapsible-contract-continuation-mark)) q (260812 . 2)) ((c def c (c (? . 78) q build-flat-contract-property)) q (247964 . 42)) ((c def c (c (? . 0) q unsafe-fllog)) q (521851 . 3)) ((c def c (c (? . 1) q choice-evt)) q (296353 . 3)) ((c form c (c (? . 4) q relative-in)) q (4849 . 2)) ((c def c (c (? . 31) q dict-value-contract)) q (162353 . 3)) ((c def c (c (? . 1) q exn:fail:contract:divide-by-zero?)) c (? . 125)) ((c def c (c (? . 19) q vector-map!)) q (114829 . 4)) ((c def c (c (? . 31) q dict-map/copy)) q (161246 . 4)) ((c def c (c (? . 1) q char-extended-pictographic?)) q (74891 . 3)) ((c def c (c (? . 1) q prop:set!-transformer)) q (321737 . 2)) ((c def c (c (? . 22) q set-subtract!)) q (173716 . 4)) ((c form c (c (? . 6) q override)) q (198951 . 2)) ((c def c (c (? . 1) q object-name)) q (442619 . 3)) ((c def c (c (? . 1) q namespace-attach-module)) q (408118 . 7)) ((c def c (c (? . 35) q fsemaphore-count)) q (303554 . 3)) ((c def c (c (? . 49) q impersonator-prop:collapsible)) q (262804 . 2)) ((c def c (c (? . 66) q tcp-port?)) q (488776 . 3)) ((c def c (c (? . 49) q merge)) q (261001 . 6)) ((c def c (c (? . 10) q contract-name)) q (258350 . 3)) ((c def c (c (? . 37) q pretty-print-newline)) q (397015 . 4)) ((c form c (c (? . 27) q define-values/invoke-unit/infer)) q (217258 . 18)) ((c def c (c (? . 4) q exn)) c (? . 106)) ((c def c (c (? . 4) q exn:fail:syntax)) c (? . 68)) ((c def c (c (? . 1) q module-declared?)) q (423342 . 5)) ((c def c (c (? . 52) q stream-add-between)) q (157516 . 4)) ((c def c (c (? . 32) q shared-flvector)) q (39552 . 3)) ((c def c (c (? . 53) q mutable-treelist-snapshot)) q (137426 . 5)) ((c form c (c (? . 15) q for/fxvector)) q (43005 . 2)) ((c def c (c (? . 1) q stencil-vector-mask-width)) q (119049 . 2)) ((c def c (c (? . 4) q exn:break:hang-up)) c (? . 82)) ((c def c (c (? . 37) q pretty-print-extend-style-table)) q (396502 . 8)) ((c def c (c (? . 4) q make-exn:fail)) c (? . 126)) ((c def c (c (? . 45) q export-out-id)) c (? . 67)) ((c form c (c (? . 26) q struct-guard/c)) q (236291 . 2)) ((c def c (c (? . 0) q unsafe-set-mcar!)) q (523664 . 4)) ((c def c (c (? . 1) q semaphore-peek-evt?)) q (298465 . 3)) ((c def c (c (? . 32) q fl*)) q (35690 . 3)) ((c def c (c (? . 17) q syntax/c)) q (225308 . 3)) ((c def c (c (? . 18) q set-eval-limits)) q (452237 . 5)) ((c form c (c (? . 3) q prompt0)) q (289293 . 2)) ((c def c (c (? . 31) q dict-keys)) q (161803 . 3)) ((c def c (c (? . 1) q expand-syntax-once)) q (338979 . 4)) ((c def c (c (? . 1) q exn:fail:read:non-char?)) c (? . 127)) ((c def c (c (? . 0) q unsafe-vector*-ref)) q (525493 . 4)) ((c def c (c (? . 0) q unsafe-unbox)) q (524345 . 3)) ((c def c (c (? . 66) q tcp-accept/enable-break)) q (488001 . 3)) ((c def c (c (? . 1) q file-or-directory-stat)) q (472524 . 5)) ((c def c (c (? . 1) q modulo)) q (25560 . 4)) ((c def c (c (? . 16) q treelist-member?)) q (133540 . 5)) ((c def c (c (? . 0) q unsafe-s16vector-set!)) q (528537 . 5)) ((c def c (c (? . 28) q udp-send-to-evt)) q (493813 . 13)) ((c def c (c (? . 74) q blame-missing-party?)) q (247029 . 3)) ((c def c (c (? . 45) q provide-pre-transformer?)) q (335059 . 3)) ((c def c (c (? . 91) q flat-contract-property?)) q (257303 . 3)) ((c def c (c (? . 0) q unsafe-extfl<)) q (539987 . 4)) ((c def c (c (? . 1) q current-module-declare-source)) q (418648 . 5)) ((c def c (c (? . 1) q syntax-local-value)) q (327745 . 9)) ((c def c (c (? . 15) q fx->fl)) q (41836 . 3)) ((c def c (c (? . 0) q unsafe-fxpopcount16)) q (519026 . 3)) ((c form c (c (? . 128) q define-syntax-parameter)) q (336473 . 2)) ((c form c (c (? . 4) q for-label)) q (7156 . 2)) ((c def c (c (? . 24) q correlated-position)) q (461806 . 3)) ((c def c (c (? . 19) q vector-take-right)) q (115132 . 4)) ((c def c (c (? . 31) q dict->list)) q (161921 . 3)) ((c def c (c (? . 1) q bytes-convert)) q (71145 . 21)) ((c def c (c (? . 31) q dict-key-contract)) q (162289 . 3)) ((c def c (c (? . 1) q hashalw)) q (121504 . 5)) ((c def c (c (? . 87) q mutable-box?)) q (23291 . 3)) ((c def c (c (? . 10) q coerce-chaperone-contract)) q (244401 . 4)) ((c form c (c (? . 6) q define/private)) q (200563 . 3)) ((c def c (c (? . 1) q gensym)) q (76143 . 3)) ((c def c (c (? . 1) q log-message)) q (504688 . 13)) ((c def c (c (? . 1) q call-in-continuation)) q (287384 . 4)) ((c def c (c (? . 37) q pretty-print-abbreviate-read-macros)) q (396108 . 4)) ((c def c (c (? . 0) q unsafe-fx*/wraparound)) q (519312 . 4)) ((c def c (c (? . 17) q if/c)) q (260139 . 5)) ((c form c (c (? . 6) q define-serializable-class)) q (209724 . 3)) ((c def c (c (? . 1) q read-byte-or-special)) q (380697 . 8)) ((c def c (c (? . 19) q vector-drop)) q (115244 . 4)) ((c def c (c (? . 4) q impersonate-procedure)) q (425225 . 11)) ((c def c (c (? . 66) q tcp-abandon-port)) q (488405 . 3)) ((c form c (c (? . 4) q prefix-in)) q (4708 . 2)) ((c form c (c (? . 4) q protect-out)) q (6781 . 2)) ((c form c (c (? . 27) q link)) q (214975 . 2)) ((c def c (c (? . 1) q string<?)) q (50524 . 4)) ((c def c (c (? . 1) q regexp-match-peek-positions-immediate/end)) q (90398 . 22)) ((c def c (c (? . 6) q class->interface)) q (210497 . 3)) ((c def c (c (? . 22) q set-add)) q (172156 . 4)) ((c def c (c (? . 1) q make-ephemeron-hashalw)) q (123227 . 4)) ((c def c (c (? . 1) q cdddr)) q (100773 . 3)) ((c def c (c (? . 13) q last-pair)) q (103486 . 3)) ((c def c (c (? . 1) q date-day)) c (? . 29)) ((c form c (c (? . 4) q define)) q (13535 . 14)) ((c def c (c (? . 1) q string)) q (48692 . 3)) ((c def c (c (? . 1) q integer-bytes->integer)) q (32236 . 11)) ((c def c (c (? . 1) q free-transformer-identifier=?)) q (316624 . 4)) ((c def c (c (? . 44) q generate-temporary)) q (342704 . 3)) ((c def c (c (? . 31) q make-custom-hash-types)) q (162977 . 24)) ((c def c (c (? . 0) q unsafe-weak-hash-iterate-key+value)) q (536013 . 5)) ((c def c (c (? . 4) q make-exn:fail:network)) c (? . 103)) ((c def c (c (? . 53) q mutable-treelist-set!)) q (138545 . 5)) ((c def c (c (? . 4) q regexp-match-positions*)) q (81427 . 17)) ((c def c (c (? . 36) q identity)) q (183291 . 3)) ((c form c (c (? . 99) q quasisyntax)) q (309039 . 2)) ((c def c (c (? . 22) q mutable-seteqv)) q (167840 . 4)) ((c form c (c (? . 6) q define/overment)) q (200135 . 3)) ((c def c (c (? . 49) q struct:collapsible-property)) c (? . 90)) ((c def c (c (? . 1) q struct:exn:fail:read:eof)) c (? . 95)) ((c def c (c (? . 1) q raise-range-error*)) q (272053 . 19)) ((c def c (c (? . 53) q treelist-copy)) q (137262 . 3)) ((c def c (c (? . 35) q would-be-future)) q (302924 . 3)) ((c def c (c (? . 1) q current-custodian)) q (439819 . 4)) ((c def c (c (? . 1) q struct-type-info)) q (441812 . 11)) ((c def c (c (? . 1) q make-portal-syntax)) q (336312 . 3)) ((c def c (c (? . 1) q global-port-print-handler)) q (393866 . 6)) ((c def c (c (? . 1) q cddar)) q (100691 . 3)) ((c def c (c (? . 11) q extflexp)) q (45378 . 3)) ((c def c (c (? . 6) q interface->method-names)) q (211111 . 3)) ((c def c (c (? . 1) q null?)) q (94592 . 3)) ((c def c (c (? . 1) q list->bytes)) q (67340 . 3)) ((c def c (c (? . 1) q exn:missing-module-accessor)) q (283609 . 4)) ((c def c (c (? . 0) q unsafe-fx->fl)) q (522726 . 3)) ((q def ((lib "racket/unsafe/struct-type-property.rkt") unsafe-make-struct-type-property/guard-calls-no-arguments)) q (543644 . 20)) ((c def c (c (? . 32) q in-flvector)) q (38983 . 6)) ((c form c (c (? . 39) q syntax-id-rules)) q (310876 . 3)) ((c def c (c (? . 20) q true)) q (22516 . 2)) ((c def c (c (? . 59) q sinh)) q (34615 . 3)) ((c form c (c (? . 4) q #%printing-module-begin)) q (1772 . 2)) ((c form c (c (? . 20) q nor)) q (22799 . 2)) ((c def c (c (? . 1) q relative-path?)) q (465988 . 3)) ((c def c (c (? . 1) q exn:fail:read:eof?)) c (? . 95)) ((c form c (c (? . 27) q open)) q (214644 . 2)) ((c form c (c (? . 3) q reset0)) q (289322 . 2)) ((c def c (c (? . 1) q port-count-lines-enabled)) q (346657 . 4)) ((c def c (c (? . 1) q thread-cell-set!)) q (301008 . 4)) ((c def c (c (? . 0) q unsafe-flfloor)) q (521089 . 3)) ((c def c (c (? . 1) q identifier-binding-symbol)) q (320178 . 6)) ((c def c (c (? . 11) q make-extflvector)) q (46201 . 4)) ((c def c (c (? . 1) q hash-remove)) q (126242 . 4)) ((c form c (c (? . 58) q make-generic-struct-type-property)) q (192554 . 5)) ((c def c (c (? . 10) q contract-val-first-projection)) q (258893 . 4)) ((c def c (c (? . 1) q exn:fail:syntax:unbound?)) c (? . 129)) ((c form c (c (? . 39) q ~?)) q (308974 . 2)) ((c form c (c (? . 27) q define-values/invoke-unit)) q (215198 . 9)) ((c form c (c (? . 4) q case-λ)) q (11755 . 6)) ((c form c (c (? . 27) q contracted)) q (214719 . 2)) ((c def c (c (? . 53) q mutable-treelist->vector)) q (139709 . 3)) ((c def c (c (? . 73) q ormap)) q (96068 . 4)) ((c form c (c (? . 43) q infinite-generator)) q (158089 . 2)) ((c form c (c (? . 22) q for/setalw)) q (169806 . 2)) ((c def c (c (? . 22) q weak-set)) q (168044 . 3)) ((c def c (c (? . 0) q unsafe-char<=?)) q (523215 . 4)) ((c def c (c (? . 1) q exn:missing-module?)) q (283544 . 3)) ((c def c (c (? . 1) q compiled-expression-summarize-target-machine)) q (415879 . 3)) ((c def c (c (? . 45) q export-out-sym)) q (335371 . 3)) ((c def c (c (? . 10) q impersonator-prop:blame)) q (247907 . 2)) ((c def c (c (? . 64) q system*)) q (499585 . 13)) ((c form c (c (? . 4) q for*/hasheqv)) q (17282 . 2)) ((c def c (c (? . 1) q make-known-char-range-list)) q (75115 . 5)) ((c def c (c (? . 32) q flexp)) q (37214 . 3)) ((c def c (c (? . 5) q write-to-file)) q (477358 . 11)) ((c def c (c (? . 74) q exn:fail:contract:blame?)) c (? . 109)) ((c def c (c (? . 31) q dict-implements?)) q (158495 . 4)) ((c def c (c (? . 1) q make-input-port)) q (354312 . 50)) ((c def c (c (? . 16) q treelist-add)) q (131751 . 4)) ((c def c (c (? . 4) q parallel-thread-pool?)) q (295606 . 3)) ((c def c (c (? . 1) q string-locale-downcase)) q (52673 . 3)) ((c def c (c (? . 2) q read-bytes-line-evt)) q (372349 . 5)) ((c def c (c (? . 1) q free-label-identifier=?)) q (316857 . 4)) ((c form c (c (? . 55) q with-contract)) q (236335 . 12)) ((c form c (c (? . 1) q #%stratified-body)) q (19922 . 2)) ((c def c (c (? . 1) q caddr)) q (100445 . 3)) ((c def c (c (? . 0) q unsafe-stencil-vector-set!)) q (529475 . 5)) ((c def c (c (? . 1) q regexp-capture-group-count)) q (77904 . 4)) ((c def c (c (? . 79) q phase+space?)) q (343439 . 3)) ((c def c (c (? . 1) q namespace-require)) q (407216 . 5)) ((c def c (c (? . 9) q findf)) q (98724 . 7)) ((c form c (c (? . 1) q module)) q (1587 . 2)) ((c form c (c (? . 27) q define-compound-unit)) q (216726 . 5)) ((c form c (c (? . 33) q delay/sync)) q (285035 . 2)) ((c def c (c (? . 4) q call-with-output-file*)) q (350233 . 18)) ((c def c (c (? . 4) q make-exn:fail:syntax:unbound)) c (? . 129)) ((c def c (c (? . 16) q treelist->list)) q (133020 . 3)) ((c def c (c (? . 1) q hash-set!)) q (124277 . 5)) ((c def c (c (? . 22) q set-eq?)) q (167060 . 3)) ((c def c (c (? . 53) q in-mutable-treelist)) q (141001 . 3)) ((c def c (c (? . 1) q list->string)) q (50218 . 3)) ((c def c (c (? . 1) q break-enabled)) q (292913 . 4)) ((c form c (c (? . 6) q send-generic)) q (203382 . 3)) ((c def c (c (? . 1) q struct:exn:fail:network:errno)) c (? . 124)) ((c def c (c (? . 0) q unsafe-f64vector-ref)) q (528212 . 4)) ((c def c (c (? . 0) q unsafe-set-mcdr!)) q (523743 . 4)) ((c def c (c (? . 22) q chaperone-hash-set)) q (175616 . 21)) ((c def c (c (? . 1) q path<?)) q (464861 . 4)) ((c def c (c (? . 1) q gcd)) q (25891 . 3)) ((c def c (c (? . 32) q fltruncate)) q (36580 . 3)) ((c def c (c (? . 0) q unsafe-f64vector-set!)) q (528307 . 5)) ((c form c (c (? . 6) q public-final*)) q (199505 . 2)) ((c def c (c (? . 66) q tcp-addresses)) q (488482 . 7)) ((c def c (c (? . 18) q exn:fail:resource?)) c (? . 132)) ((c def c (c (? . 18) q sandbox-eval-limits)) q (450215 . 8)) ((c form c (c (? . 130) q opt/c)) q (259489 . 5)) ((c form c (c (? . 4) q file)) q (5270 . 2)) ((c def c (c (? . 1) q exn:fail:network?)) c (? . 103)) ((c def c (c (? . 0) q unsafe-fxlshift)) q (518572 . 4)) ((c def c (c (? . 31) q dict-set!)) q (159125 . 5)) ((c def c (c (? . 4) q chaperone-procedure)) q (431396 . 11)) ((c def c (c (? . 1) q compile)) q (415377 . 3)) ((c def c (c (? . 1) q rename-transformer-target)) q (321948 . 3)) ((c form c (c (? . 1) q #%expression)) q (10939 . 2)) ((c def c (c (? . 28) q udp-set-ttl!)) q (495233 . 4)) ((c def c (c (? . 131) q bytes-join)) q (72730 . 4)) ((q form ((lib "racket/private/define.rkt") define-values-for-syntax)) q (14068 . 2)) ((c def c (c (? . 2) q copy-port)) q (374138 . 4)) ((c def c (c (? . 19) q vector-filter)) q (116212 . 4)) ((c def c (c (? . 21) q sequence-for-each)) q (153292 . 4)) ((c def c (c (? . 4) q make-exn:fail:contract:arity)) c (? . 105)) ((c def c (c (? . 1) q bitwise-bit-field)) q (28629 . 6)) ((c def c (c (? . 4) q exn:fail:syntax:unbound)) c (? . 129)) ((c def c (c (? . 1) q port-count-lines!)) q (345970 . 3)) ((c def c (c (? . 1) q cdaar)) q (100527 . 3)) ((c form c (c (? . 1) q with-continuation-mark)) q (19662 . 2)) ((c def c (c (? . 1) q list->vector)) q (113465 . 3)) ((c def c (c (? . 52) q stream?)) q (155471 . 3)) ((c def c (c (? . 5) q call-with-file-lock/timeout)) q (484972 . 15)) ((c def c (c (? . 1) q peek-bytes-avail!)) q (378419 . 14)) ((c form c (c (? . 4) q define-splicing-for-clause-syntax)) q (19350 . 2)) ((c def c (c (? . 18) q exn:fail:resource-resource)) c (? . 132)) ((c def c (c (? . 5) q make-handle-get-preference-locked)) q (484205 . 16)) ((c def c (c (? . 1) q module-compiled-indirect-exports)) q (421828 . 4)) ((c def c (c (? . 11) q extflvector)) q (46130 . 3)) ((c def c (c (? . 1) q make-channel)) q (297543 . 2)) ((c def c (c (? . 142) q make-constructor-style-printer)) q (193791 . 6)) ((c def c (c (? . 74) q blame-replaced-negative?)) q (246855 . 3)) ((c def c (c (? . 54) q path-element?)) q (469629 . 3)) ((c def c (c (? . 1) q namespace-syntax-introduce)) q (409547 . 4)) ((c def c (c (? . 49) q collapsible-count-property)) c (? . 123)) ((c form c (c (? . 56) q splicing-local)) q (337054 . 2)) ((c def c (c (? . 16) q treelist-drop)) q (132339 . 4)) ((c def c (c (? . 46) q load-relative-extension)) q (412949 . 3)) ((c def c (c (? . 66) q tcp-accept-evt)) q (488327 . 3)) ((c def c (c (? . 1) q rename-file-or-directory)) q (471193 . 7)) ((c def c (c (? . 19) q vector-split-at-right)) q (115581 . 4)) ((c form c (c (? . 69) q object-contract)) q (206991 . 51)) ((c def c (c (? . 1) q exn:srclocs?)) q (282884 . 3)) ((c def c (c (? . 0) q unsafe-char->integer)) q (523383 . 3)) ((c def c (c (? . 21) q sequence-fold)) q (153391 . 5)) ((c def c (c (? . 24) q variable-reference->instance)) q (461240 . 6)) ((c def c (c (? . 1) q module-compiled-exports)) q (421518 . 7)) ((c def c (c (? . 59) q natural?)) q (35505 . 3)) ((c def c (c (? . 1) q prop:arity-string)) q (182498 . 2)) ((c def c (c (? . 1) q memory-order-acquire)) q (306293 . 2)) ((c def c (c (? . 1) q sync/enable-break)) q (296130 . 3)) ((c form c (c (? . 133) q case/eqv)) q (13489 . 2)) ((c def c (c (? . 1) q peek-bytes!)) q (377924 . 12)) ((c def c (c (? . 1) q regexp-match-peek)) q (83222 . 15)) ((c def c (c (? . 1) q caadar)) q (101055 . 3)) ((c def c (c (? . 1) q current-subprocess-keep-file-descriptors)) q (498874 . 5)) ((c def c (c (? . 0) q unsafe-struct*-type)) q (530637 . 3)) ((c def c (c (? . 1) q current-subprocess-custodian-mode)) q (498584 . 5)) ((c def c (c (? . 18) q sandbox-path-permissions)) q (448989 . 9)) ((c def c (c (? . 53) q mutable-treelist-copy)) q (137336 . 3)) ((c form c (c (? . 27) q define-unit-binding)) q (217008 . 6)) ((c def c (c (? . 15) q fxvector-length)) q (42247 . 3)) ((c def c (c (? . 1) q will-executor?)) q (516825 . 3)) ((c def c (c (? . 1) q make-sibling-inspector)) q (441320 . 3)) ((c def c (c (? . 37) q pretty-print-depth)) q (395545 . 4)) ((c def c (c (? . 17) q between/c)) q (222259 . 4)) ((c form c (c (? . 4) q for*/hasheq)) q (17216 . 2)) ((c def c (c (? . 49) q collapsible-count-property?)) c (? . 123)) ((c def c (c (? . 4) q in-mlist)) q (144178 . 3)) ((c def c (c (? . 4) q in-hash-values)) q (145926 . 6)) ((c form c (c (? . 134) q filtered-out)) q (10844 . 2)) ((c def c (c (? . 1) q expand)) q (338573 . 4)) ((c def c (c (? . 4) q in-cycle)) q (150701 . 3)) ((c def c (c (? . 1) q exn:fail:filesystem:missing-module-path)) c (? . 94)) ((c def c (c (? . 10) q value-contract)) q (258410 . 3)) ((c def c (c (? . 10) q contract-first-order)) q (257959 . 3)) ((c def c (c (? . 59) q sgn)) q (34465 . 3)) ((c form c (c (? . 4) q #%module-begin)) q (1737 . 2)) ((c form c (c (? . 38) q or)) q (13184 . 2)) ((c def c (c (? . 0) q unsafe-extflmax)) q (540433 . 4)) ((c def c (c (? . 1) q make-phantom-bytes)) q (517569 . 3)) ((c def c (c (? . 1) q port-waiting-peer?)) q (345075 . 3)) ((c form c (c (? . 6) q define/pubment)) q (199883 . 3)) ((c def c (c (? . 22) q set-implements?)) q (171229 . 4)) ((c form c (c (? . 12) q match-λ*)) q (266719 . 2)) ((c def c (c (? . 0) q unsafe-fx+/wraparound)) q (519126 . 4)) ((c def c (c (? . 4) q exn:fail:filesystem:version)) c (? . 113)) ((c def c (c (? . 59) q conjugate)) q (34559 . 3)) ((c def c (c (? . 1) q byte-pregexp)) q (77146 . 6)) ((c form c (c (? . 6) q rename-inner)) q (199400 . 2)) ((c def c (c (? . 0) q unsafe-mutable-hash-iterate-value)) q (531440 . 5)) ((c def c (c (? . 1) q identifier-transformer-binding)) q (317859 . 15)) ((c def c (c (? . 0) q unsafe-immutable-hash-iterate-value)) q (533626 . 5)) ((c def c (c (? . 18) q call-in-sandbox-context)) q (453461 . 7)) ((c def c (c (? . 1) q plumber-flush-handle-remove!)) q (443361 . 3)) ((c def c (c (? . 1) q exn:fail:syntax:missing-module-path)) c (? . 104)) ((c form c (c (? . 4) q only-space-in)) q (4956 . 2)) ((c def c (c (? . 0) q unsafe-set-immutable-car!)) q (524171 . 4)) ((c def c (c (? . 1) q make-struct-field-mutator)) q (188104 . 12)) ((c def c (c (? . 31) q in-dict)) q (161980 . 3)) ((c def c (c (? . 1) q unbox)) q (120379 . 3)) ((c def c (c (? . 5) q copy-directory/files)) q (478395 . 11)) ((c def c (c (? . 1) q string-locale>?)) q (52183 . 4)) ((c def c (c (? . 1) q list*)) q (94981 . 7)) ((c form c (c (? . 26) q unconstrained-domain->)) q (234479 . 2)) ((c def c (c (? . 1) q system-type)) q (512698 . 6)) ((c def c (c (? . 1) q syntax-local-submodules)) q (329762 . 2)) ((c def c (c (? . 1) q cdadar)) q (101855 . 3)) ((c def c (c (? . 0) q unsafe-fxand)) q (518321 . 3)) ((c def c (c (? . 46) q call-with-default-reading-parameterization)) q (389260 . 3)) ((c def c (c (? . 16) q treelist-take-right)) q (132445 . 4)) ((c def c (c (? . 18) q make-evaluator)) c (? . 135)) ((c def c (c (? . 85) q hash-filter)) q (130668 . 4)) ((c def c (c (? . 49) q has-impersonator-prop:collapsible?)) q (262867 . 3)) ((c def c (c (? . 5) q make-lock-file-name)) q (485747 . 6)) ((c def c (c (? . 28) q udp-send/enable-break)) q (491547 . 9)) ((c def c (c (? . 24) q instance?)) q (459571 . 3)) ((c def c (c (? . 13) q take)) q (104555 . 7)) ((c form c (c (? . 136) q enter!)) q (548411 . 9)) ((c def c (c (? . 1) q evt?)) q (295883 . 3)) ((c def c (c (? . 52) q prop:stream)) q (157758 . 2)) ((c def c (c (? . 2) q filter-read-input-port)) q (369855 . 27)) ((c def c (c (? . 13) q count)) q (108856 . 4)) ((c def c (c (? . 1) q regexp?)) q (76423 . 3)) ((c def c (c (? . 1) q log-level?)) q (505153 . 5)) ((c form c (c (? . 4) q define-syntax)) q (13868 . 3)) ((c def c (c (? . 1) q cadr)) q (100007 . 3)) ((c def c (c (? . 19) q vector-sort)) q (117098 . 13)) ((c def c (c (? . 8) q place?)) q (303689 . 3)) ((c def c (c (? . 32) q fl+)) q (35559 . 3)) ((c def c (c (? . 37) q make-tentative-pretty-print-output-port)) q (398574 . 8)) ((c def c (c (? . 1) q hash-eq?)) q (121134 . 3)) ((c def c (c (? . 53) q mutable-treelist)) q (137061 . 3)) ((c def c (c (? . 52) q stream-length)) q (156385 . 3)) ((c def c (c (? . 0) q unsafe-ephemeron-hash-iterate-key+value)) q (538085 . 5)) ((c def c (c (? . 117) q vector/c)) q (223482 . 8)) ((c def c (c (? . 36) q curryr)) q (183880 . 6)) ((c def c (c (? . 1) q caar)) q (99943 . 3)) ((c def c (c (? . 1) q make-placeholder)) q (111026 . 3)) ((c def c (c (? . 1) q syntax-track-origin)) q (337748 . 7)) ((c def c (c (? . 1) q string->bytes/latin-1)) q (69325 . 9)) ((c def c (c (? . 1) q peek-string!)) q (377424 . 12)) ((c form c (c (? . 88) q define-serializable-struct/versions)) q (402571 . 4)) ((c def c (c (? . 10) q impersonator-contract?)) q (258162 . 3)) ((c def c (c (? . 1) q current-load-relative-directory)) q (413663 . 5)) ((c def c (c (? . 64) q string-no-nuls?)) q (503765 . 3)) ((c def c (c (? . 4) q call-with-input-file)) q (348696 . 7)) ((c def c (c (? . 4) q hash-copy-clear)) q (126546 . 4)) ((c def c (c (? . 6) q writable<%>)) q (209885 . 2)) ((c def c (c (? . 1) q symbol-interned?)) q (75723 . 3)) ((c def c (c (? . 1) q negative?)) q (24441 . 3)) ((c def c (c (? . 1) q output-port?)) q (344247 . 3)) ((c def c (c (? . 1) q syntax-local-transforming-module-provides?)) q (331578 . 2)) ((c def c (c (? . 59) q negative-integer?)) q (35310 . 3)) ((c def c (c (? . 1) q read-installation-configuration-table)) q (548018 . 3)) ((c def c (c (? . 37) q pretty-print)) q (394406 . 9)) ((c def c (c (? . 1) q read-bytes!)) q (375518 . 7)) ((c form c (c (? . 3) q control0-at)) q (289513 . 2)) ((c def c (c (? . 1) q write-special-evt)) q (385780 . 4)) ((c def c (c (? . 31) q dict-clear!)) q (161743 . 3)) ((c def c (c (? . 137) q getpid)) q (516209 . 2)) ((c def c (c (? . 2) q port->lines)) q (359665 . 8)) ((c def c (c (? . 24) q recompile-linklet)) q (456111 . 28)) ((c def c (c (? . 31) q dict-ref)) q (158921 . 6)) ((c def c (c (? . 52) q stream->list)) q (156328 . 3)) ((c form c (c (? . 34) q trace-define)) q (549188 . 3)) ((c def c (c (? . 45) q struct:export)) c (? . 67)) ((c def c (c (? . 1) q port-file-identity)) q (352604 . 3)) ((c def c (c (? . 13) q last)) q (103435 . 3)) ((c def c (c (? . 1) q struct:exn:fail:filesystem:exists)) c (? . 116)) ((c def c (c (? . 34) q trace-call)) q (549615 . 5)) ((c def c (c (? . 16) q treelist-delete)) q (131920 . 4)) ((c def c (c (? . 24) q instance-set-variable-value!)) q (460567 . 9)) ((c def c (c (? . 138) q crypto-random-bytes)) q (30555 . 3)) ((c def c (c (? . 1) q struct:exn:fail:syntax:unbound)) c (? . 129)) ((c def c (c (? . 1) q date?)) c (? . 29)) ((c def c (c (? . 1) q raise-user-error)) q (268657 . 10)) ((c def c (c (? . 49) q build-collapsible-contract-property)) q (261410 . 15)) ((c def c (c (? . 1) q write-bytes)) q (383689 . 7)) ((c def c (c (? . 16) q treelist-sort)) q (134126 . 9)) ((c def c (c (? . 62) q make-struct-info)) q (194354 . 3)) ((c def c (c (? . 1) q thread/suspend-to-kill)) q (294130 . 3)) ((c def c (c (? . 0) q unsafe-stencil-vector-ref)) q (529349 . 4)) ((c form c (c (? . 4) q all-from-out)) q (6532 . 2)) ((c def c (c (? . 15) q fx*/wraparound)) q (41040 . 4)) ((c def c (c (? . 0) q unsafe-chaperone-procedure)) q (542367 . 11)) ((c def c (c (? . 1) q bitwise-first-bit-set)) q (28547 . 3)) ((c def c (c (? . 0) q unsafe-string-ref)) q (526482 . 5)) ((c def c (c (? . 1) q current-namespace)) q (405617 . 4)) ((c def c (c (? . 17) q flat-contract)) q (228112 . 3)) ((c def c (c (? . 32) q fl>)) q (36027 . 4)) ((c def c (c (? . 1) q thread-cell-values?)) q (301284 . 3)) ((c def c (c (? . 4) q exn:fail:filesystem)) c (? . 114)) ((c def c (c (? . 1) q inspector-superior?)) q (441437 . 5)) ((c def c (c (? . 1) q inexact?)) q (24657 . 3)) ((c def c (c (? . 6) q object=-hash-code)) q (210320 . 3)) ((c def c (c (? . 16) q treelist-index-of)) q (133793 . 6)) ((c def c (c (? . 1) q char-alphabetic?)) q (74154 . 3)) ((c def c (c (? . 4) q in-indexed)) q (150564 . 3)) ((c def c (c (? . 12) q exn:misc:match?)) q (267265 . 3)) ((c def c (c (? . 1) q syntax?)) q (311114 . 3)) ((c def c (c (? . 6) q struct:exn:fail:object)) c (? . 42)) ((c def c (c (? . 0) q unsafe-vector*-set!)) q (525610 . 5)) ((c def c (c (? . 23) q import-mode)) c (? . 70)) ((c def c (c (? . 1) q byte-pregexp?)) q (76588 . 3)) ((c def c (c (? . 28) q udp-send-to/enable-break)) q (491025 . 13)) ((c form c (c (? . 27) q unit/s)) q (218294 . 6)) ((c def c (c (? . 32) q flreal-part)) q (37737 . 5)) ((c def c (c (? . 1) q regexp-match-peek-positions-immediate)) q (85503 . 19)) ((c def c (c (? . 1) q box-cas!)) q (120744 . 5)) ((c def c (c (? . 32) q flrandom)) q (38117 . 3)) ((c def c (c (? . 8) q place-enabled?)) q (303648 . 2)) ((c def c (c (? . 24) q instance-name)) q (460077 . 3)) ((c def c (c (? . 49) q collapsible-guard)) q (261198 . 5)) ((c def c (c (? . 1) q impersonator?)) q (424803 . 3)) ((c def c (c (? . 1) q port-provides-progress-evts?)) q (382468 . 3)) ((c def c (c (? . 4) q prop:procedure)) q (182275 . 2)) ((c def c (c (? . 28) q udp-close)) q (493387 . 3)) ((c def c (c (? . 1) q vector-set!)) q (112602 . 5)) ((c def c (c (? . 21) q empty-sequence)) q (152545 . 2)) ((c def c (c (? . 1) q exn:fail:unsupported?)) c (? . 139)) ((c def c (c (? . 1) q load-on-demand-enabled)) q (416957 . 4)) ((c def c (c (? . 77) q hash-code-combine*)) q (22105 . 4)) ((c form c (c (? . 76) q invariant-assertion)) q (237611 . 2)) ((c def c (c (? . 22) q set-equal-always?)) q (166943 . 3)) ((c def c (c (? . 18) q sandbox-memory-limit)) q (450078 . 4)) ((c def c (c (? . 1) q current-load/use-compiled)) q (413026 . 13)) ((c def c (c (? . 14) q contract-random-generate-stash)) q (265513 . 5)) ((c def c (c (? . 83) q serializable?)) q (400546 . 3)) ((c def c (c (? . 121) q prop:chaperone-unsafe-undefined)) q (545071 . 2)) ((c form c (c (? . 4) q for*/and)) q (17416 . 2)) ((c def c (c (? . 43) q generator-state)) q (158230 . 3)) ((c def c (c (? . 1) q syntax-local-module-interned-scope-symbols)) q (329821 . 3)) ((c def c (c (? . 64) q system/exit-code)) q (500133 . 5)) ((c def c (c (? . 1) q bytes->string/utf-8)) q (67864 . 6)) ((c form c (c (? . 33) q for*/list/concurrent)) q (285604 . 3)) ((c form c (c (? . 4) q for/list)) q (15272 . 2)) ((c def c (c (? . 15) q fx*)) q (39877 . 3)) ((c form c (c (? . 6) q private)) q (199188 . 2)) ((c def c (c (? . 26) q the-unsupplied-arg)) q (234560 . 2)) ((c form c (c (? . 10) q define/subexpression-pos-prop)) q (257508 . 6)) ((c form c (c (? . 6) q with-method)) q (202822 . 3)) ((c def c (c (? . 1) q struct-type-property-predicate-procedure?)) q (189720 . 5)) ((c form c (c (? . 6) q abstract)) q (199214 . 2)) ((c def c (c (? . 15) q fxmax)) q (41758 . 4)) ((c def c (c (? . 83) q serialize)) q (400605 . 16)) ((c def c (c (? . 31) q in-dict-keys)) q (162040 . 3)) ((c def c (c (? . 53) q mutable-treelist-sort!)) q (140564 . 9)) ((c def c (c (? . 1) q real->floating-point-bytes)) q (33676 . 12)) ((c def c (c (? . 4) q make-exn:fail:read:non-char)) c (? . 127)) ((c form c (c (? . 128) q define-rename-transformer-parameter)) q (336581 . 2)) ((c def c (c (? . 4) q make-do-sequence)) q (151198 . 15)) ((c def c (c (? . 0) q unsafe-flabs)) q (520377 . 3)) ((c def c (c (? . 1) q make-plumber)) q (442891 . 2)) ((c def c (c (? . 13) q split-at-right)) q (105985 . 7)) ((c def c (c (? . 2) q port->bytes-lines)) q (360009 . 8)) ((c def c (c (? . 138) q random-sample)) q (30802 . 10)) ((c def c (c (? . 22) q set)) q (167276 . 3)) ((c def c (c (? . 1) q srcloc-position)) c (? . 110)) ((c def c (c (? . 28) q udp-receive!)) q (491905 . 11)) ((c def c (c (? . 1) q make-hash)) q (121913 . 4)) ((c def c (c (? . 4) q make-exn:fail:syntax)) c (? . 68)) ((c form c (c (? . 6) q set-field!)) q (203032 . 2)) ((c def c (c (? . 4) q regexp-match*)) q (78839 . 20)) ((c def c (c (? . 1) q custom-print-quotable?)) q (400428 . 2)) ((c def c (c (? . 1) q parameter?)) q (302202 . 3)) ((c def c (c (? . 1) q channel-put-evt)) q (297778 . 4)) ((c def c (c (? . 87) q mutable-hash?)) q (23409 . 3)) ((c def c (c (? . 4) q make-exn:fail:network:errno)) c (? . 124)) ((c def c (c (? . 1) q struct:exn:fail:user)) c (? . 86)) ((c def c (c (? . 30) q string-split)) q (54356 . 9)) ((c def c (c (? . 1) q peek-bytes-avail!/enable-break)) q (379677 . 14)) ((c def c (c (? . 1) q syntax-local-module-defined-identifiers)) q (331647 . 3)) ((c form c (c (? . 17) q prompt-tag/c)) q (227526 . 8)) ((c def c (c (? . 53) q mutable-treelist-first)) q (137924 . 3)) ((c def c (c (? . 1) q caadr)) q (100281 . 3)) ((c def c (c (? . 16) q treelist-drop-right)) q (132557 . 4)) ((c def c (c (? . 1) q cdadr)) q (100609 . 3)) ((c def c (c (? . 0) q unsafe-fx->extfl)) q (541519 . 3)) ((c def c (c (? . 2) q read-string!-evt)) q (372060 . 4)) ((c def c (c (? . 0) q unsafe-extfl>)) q (540075 . 4)) ((c def c (c (? . 0) q unsafe-mutable-hash-iterate-pair)) q (532441 . 4)) ((c def c (c (? . 10) q build-compound-type-name)) q (244134 . 3)) ((c def c (c (? . 13) q shuffle)) q (109526 . 3)) ((c def c (c (? . 1) q bytes-convert-end)) q (71987 . 13)) ((c form c (c (? . 4) q for/and)) q (15844 . 2)) ((c form c (c (? . 58) q generic-instance/c)) q (190928 . 4)) ((c form c (c (? . 22) q gen:set)) q (172056 . 2)) ((c def c (c (? . 1) q syntax-shift-phase-level)) q (314946 . 4)) ((c def c (c (? . 4) q call-with-input-file*)) q (349942 . 7)) ((c def c (c (? . 17) q promise/c)) q (228052 . 3)) ((c def c (c (? . 4) q directory-list)) q (474430 . 4)) ((c def c (c (? . 32) q flvector-length)) q (38465 . 3)) ((c def c (c (? . 52) q stream-append)) q (156753 . 3)) ((c def c (c (? . 23) q expand-import)) q (332203 . 4)) ((c def c (c (? . 26) q first-or/c)) q (221737 . 3)) ((c def c (c (? . 34) q current-trace-print-results)) q (550320 . 10)) ((c def c (c (? . 1) q plumber?)) q (442837 . 3)) ((c def c (c (? . 1) q string>=?)) q (50807 . 4)) ((c def c (c (? . 12) q legacy-match-expander?)) q (267616 . 3)) ((c def c (c (? . 24) q correlated->datum)) q (462078 . 3)) ((c form c (c (? . 6) q interface*)) q (195438 . 11)) ((c def c (c (? . 1) q readtable?)) q (399194 . 3)) ((c def c (c (? . 1) q read-accept-compiled)) q (387903 . 4)) ((c form c (c (? . 133) q case/equal-always)) q (13389 . 2)) ((c def c (c (? . 13) q second)) q (102683 . 3)) ((c form c (c (? . 12) q struct*)) q (268090 . 2)) ((c def c (c (? . 4) q exn:fail:read:non-char)) c (? . 127)) ((c form c (c (? . 25) q define-runtime-module-path-index)) q (475330 . 2)) ((c def c (c (? . 1) q equal?/recur)) q (20887 . 5)) ((c def c (c (? . 1) q equal?)) q (20585 . 4)) ((c def c (c (? . 61) q ~a)) q (55564 . 25)) ((c def c (c (? . 43) q generator?)) q (157861 . 3)) ((c def c (c (? . 1) q channel?)) q (297489 . 3)) ((c def c (c (? . 2) q read-bytes-evt)) q (371603 . 4)) ((c def c (c (? . 1) q string-normalize-nfd)) q (51670 . 3)) ((c def c (c (? . 0) q unsafe-fx+)) q (517801 . 3)) ((c form c (c (? . 4) q for/first)) q (16269 . 2)) ((c def c (c (? . 1) q cddaar)) q (102055 . 3)) ((c def c (c (? . 31) q dict-implements/c)) q (158587 . 3)) ((c def c (c (? . 23) q make-import)) c (? . 70)) ((c form c (c (? . 4) q for/hasheqv)) q (15712 . 2)) ((c def c (c (? . 10) q get/build-collapsible-late-neg-projection)) q (260579 . 4)) ((c def c (c (? . 32) q flvector?)) q (38230 . 3)) ((c def c (c (? . 4) q make-exn:fail:unsupported)) c (? . 139)) ((c form c (c (? . 140) q struct/dc)) q (225426 . 27)) ((c def c (c (? . 1) q sub1)) q (25688 . 3)) ((c def c (c (? . 6) q object%)) q (195842 . 2)) ((c form c (c (? . 4) q for/hashalw)) q (15778 . 2)) ((c form c (c (? . 6) q super)) q (200777 . 3)) ((q form ((lib "racket/surrogate.rkt") surrogate)) q (212682 . 11)) ((c def c (c (? . 19) q vector*-copy)) q (118326 . 5)) ((c def c (c (? . 1) q print-pair-curly-braces)) q (391191 . 4)) ((c def c (c (? . 1) q make-hasheqv)) q (122205 . 4)) ((c def c (c (? . 1) q will-register)) q (516885 . 5)) ((c def c (c (? . 1) q current-directory-for-user)) q (473960 . 4)) ((c form c (c (? . 12) q match-lambda**)) q (266751 . 2)) ((c def c (c (? . 1) q exit-handler)) q (293443 . 4)) ((c def c (c (? . 1) q make-continuation-mark-key)) q (292440 . 4)) ((c def c (c (? . 16) q in-treelist)) q (134523 . 3)) ((c def c (c (? . 1) q string->number)) q (31347 . 19)) ((c def c (c (? . 1) q current-seconds)) q (507519 . 2)) ((c def c (c (? . 1) q char-symbolic?)) q (74491 . 3)) ((c form c (c (? . 107) q include-at/relative-to)) q (340469 . 2)) ((c def c (c (? . 22) q set-clear)) q (173051 . 3)) ((c def c (c (? . 8) q place-break)) q (304941 . 4)) ((c def c (c (? . 1) q struct:exn:fail)) c (? . 126)) ((c def c (c (? . 28) q udp-receive-ready-evt)) q (493733 . 3)) ((c def c (c (? . 1) q chaperone-vector*)) q (433511 . 14)) ((c def c (c (? . 4) q make-exn:fail:contract:divide-by-zero)) c (? . 125)) ((c def c (c (? . 1) q real->single-flonum)) q (24835 . 3)) ((c def c (c (? . 1) q expand-syntax-to-top-form)) q (339259 . 4)) ((c def c (c (? . 9) q sort)) q (97482 . 9)) ((c def c (c (? . 4) q make-arity-at-least)) c (? . 72)) ((c def c (c (? . 4) q exn:fail:out-of-memory)) c (? . 102)) ((c form c (c (? . 56) q splicing-let-values)) q (336840 . 2)) ((c def c (c (? . 4) q print-value-columns)) q (392487 . 5)) ((c def c (c (? . 4) q in-ephemeron-hash)) q (149136 . 3)) ((c def c (c (? . 1) q log-all-levels)) q (505440 . 5)) ((c form c (c (? . 38) q and)) q (13160 . 2)) ((c def c (c (? . 1) q date-week-day)) c (? . 29)) ((c def c (c (? . 4) q make-date*)) c (? . 97)) ((c def c (c (? . 1) q port-write-handler)) q (393191 . 6)) ((c def c (c (? . 1) q make-log-receiver)) q (506140 . 5)) ((c def c (c (? . 1) q variable-reference-constant?)) q (409963 . 3)) ((c def c (c (? . 8) q place-channel-get)) q (305227 . 3)) ((c def c (c (? . 52) q stream-filter)) q (157416 . 4)) ((c def c (c (? . 13) q ninth)) q (103052 . 3)) ((c def c (c (? . 15) q fxvector)) q (42069 . 3)) ((c def c (c (? . 22) q weak-seteq)) q (168341 . 3)) ((c def c (c (? . 1) q exn:fail:network:errno?)) c (? . 124)) ((c def c (c (? . 1) q hash-ref-key)) q (125056 . 7)) ((c def c (c (? . 1) q current-module-name-resolver)) q (417873 . 19)) ((c def c (c (? . 1) q thread-try-receive)) q (295455 . 2)) ((c def c (c (? . 1) q module-compiled-language-info)) q (422012 . 4)) ((c def c (c (? . 1) q syntax-span)) q (311565 . 3)) ((c def c (c (? . 0) q unsafe-ephemeron-hash-iterate-first)) q (536857 . 3)) ((c def c (c (? . 22) q set-add!)) q (172241 . 4)) ((c def c (c (? . 11) q in-extflvector)) q (46884 . 6)) ((c def c (c (? . 1) q char>=?)) q (73584 . 4)) ((c def c (c (? . 0) q unsafe-fxxor)) q (518449 . 3)) ((c def c (c (? . 31) q dict-set)) q (159255 . 5)) ((c form c (c (? . 22) q for*/weak-setalw)) q (170916 . 2)) ((c def c (c (? . 1) q primitive?)) q (183084 . 3)) ((c def c (c (? . 4) q exn:fail:read)) c (? . 111)) ((c def c (c (? . 18) q sandbox-make-plumber)) q (451439 . 4)) ((c def c (c (? . 0) q unsafe-bytes-set!)) q (527032 . 5)) ((c def c (c (? . 1) q seconds->date)) q (507681 . 4)) ((c def c (c (? . 1) q make-immutable-hash)) q (123699 . 4)) ((c def c (c (? . 1) q chaperone-evt)) q (436182 . 7)) ((c def c (c (? . 52) q empty-stream)) q (156297 . 2)) ((c def c (c (? . 22) q set-implements/c)) q (171329 . 3)) ((c def c (c (? . 15) q fxvector-copy)) q (42574 . 5)) ((c def c (c (? . 1) q variable-reference->namespace)) q (410168 . 3)) ((c def c (c (? . 1) q syntax-local-bind-syntaxes)) q (326278 . 12)) ((c def c (c (? . 92) q engine?)) q (306004 . 3)) ((c def c (c (? . 1) q integer-sqrt/remainder)) q (27064 . 3)) ((c def c (c (? . 1) q impersonator-prop:application-mark)) q (438536 . 2)) ((c form c (c (? . 4) q for/fold/derived)) q (18051 . 4)) ((c def c (c (? . 1) q thread-dead?)) q (294846 . 3)) ((c form c (c (? . 38) q =>)) q (13150 . 2)) ((q form ((lib "racket/deprecation.rkt") define-deprecated-alias)) q (463345 . 2)) ((c def c (c (? . 1) q current-eval)) q (411130 . 4)) ((c def c (c (? . 74) q blame-value)) q (246474 . 3)) ((c def c (c (? . 1) q error-display-handler)) q (276905 . 4)) ((c def c (c (? . 45) q export-mode)) c (? . 67)) ((c def c (c (? . 1) q srcloc-span)) c (? . 110)) ((c def c (c (? . 1) q time-apply)) q (508892 . 7)) ((c def c (c (? . 1) q system-path-convention-type)) q (465060 . 2)) ((c def c (c (? . 2) q call-with-output-bytes)) q (360734 . 3)) ((c def c (c (? . 1) q thread-suspend)) q (294339 . 3)) ((c def c (c (? . 4) q make-exn:fail:filesystem:missing-module)) c (? . 94)) ((c def c (c (? . 46) q load/cd)) q (412269 . 3)) ((c def c (c (? . 1) q syntax-local-value/immediate)) q (328139 . 9)) ((c def c (c (? . 1) q syntax-local-make-definition-context)) q (325320 . 6)) ((c def c (c (? . 11) q extfllog)) q (45317 . 3)) ((c def c (c (? . 21) q sequence-append)) q (152925 . 3)) ((c def c (c (? . 6) q object-or-false=?)) q (210210 . 4)) ((c def c (c (? . 49) q struct:collapsible-wrapper-property)) c (? . 141)) ((c def c (c (? . 1) q srcloc-column)) c (? . 110)) ((c def c (c (? . 62) q struct-field-info?)) q (194943 . 3)) ((c def c (c (? . 18) q call-with-limits)) q (453754 . 5)) ((c def c (c (? . 1) q syntax-debug-info)) q (315726 . 5)) ((c def c (c (? . 31) q dict-map)) q (161130 . 4)) ((c def c (c (? . 1) q replace-evt)) q (296893 . 4)) ((c def c (c (? . 1) q struct-type-property?)) q (189567 . 3)) ((c def c (c (? . 0) q unsafe-vector*-copy)) q (525934 . 5)) ((c def c (c (? . 1) q string->bytes/utf-8)) q (68832 . 6)) ((c form c (c (? . 3) q %)) q (288764 . 4)) ((c def c (c (? . 0) q unsafe-set-box!)) q (524399 . 4)) ((c def c (c (? . 85) q hash-filter-keys)) q (130772 . 4)) ((c form c (c (? . 4) q define-struct)) q (185769 . 6)) ((c def c (c (? . 98) q unit-static-signatures)) q (220050 . 9)) ((c def c (c (? . 1) q raise-result-arity-error*)) q (275001 . 11)) ((c def c (c (? . 4) q make-exn:fail:filesystem:version)) c (? . 113)) ((c def c (c (? . 32) q flatan)) q (37109 . 3)) ((c def c (c (? . 24) q correlated-source)) q (461531 . 3)) ((c def c (c (? . 1) q syntax-local-lift-values-expression)) q (328642 . 5)) ((c def c (c (? . 1) q use-collection-link-paths)) q (547904 . 4)) ((c form c (c (? . 4) q lambda)) q (11248 . 2)) ((c def c (c (? . 1) q struct:exn:fail:read)) c (? . 111)) ((c def c (c (? . 1) q module-path-index-split)) q (419668 . 5)) ((c def c (c (? . 1) q cdddar)) q (102255 . 3)) ((c def c (c (? . 17) q any/c)) q (221600 . 2)) ((c def c (c (? . 1) q char-ready?)) q (382847 . 3)) ((c form c (c (? . 48) q trait-rename)) q (204816 . 2)) ((c def c (c (? . 6) q member-name-key?)) q (201117 . 3)) ((c def c (c (? . 74) q blame?)) q (245213 . 3)) ((c def c (c (? . 79) q space?)) q (343387 . 3)) ((c def c (c (? . 15) q make-shared-fxvector)) q (43403 . 4)) ((c def c (c (? . 15) q fxvector?)) q (42014 . 3)) ((c def c (c (? . 9) q foldl)) q (96245 . 5)) ((c def c (c (? . 74) q blame-source)) q (246529 . 3)) ((c def c (c (? . 0) q unsafe-unbox*)) q (524475 . 3)) ((c def c (c (? . 1) q compile-allow-set!-undefined)) q (416189 . 4)) ((c form c (c (? . 56) q splicing-let)) q (336797 . 2)) ((c def c (c (? . 1) q char-grapheme-step)) q (75562 . 4)) ((c def c (c (? . 1) q struct-predicate-procedure?)) q (193058 . 3)) ((c def c (c (? . 22) q weak-setalw)) q (168139 . 4)) ((c def c (c (? . 4) q for-clause-syntax-protect)) q (19274 . 3)) ((c def c (c (? . 1) q path->string)) q (464018 . 3)) ((c def c (c (? . 0) q unsafe-immutable-hash-iterate-first)) q (532881 . 3)) ((c form c (c (? . 22) q for/weak-seteqv)) q (170637 . 2)) ((c def c (c (? . 16) q treelist-ref)) q (131390 . 4)) ((c def c (c (? . 4) q member)) q (97844 . 9)) ((c def c (c (? . 1) q local-expand/capture-lifts)) q (323331 . 13)) ((c def c (c (? . 4) q in-sequences)) q (150629 . 3)) ((c def c (c (? . 3) q abort)) q (288713 . 3)) ((c def c (c (? . 49) q collapsible-leaf/c-blame-list)) c (? . 50)) ((c form c (c (? . 69) q ->m)) q (205937 . 2)) ((c def c (c (? . 26) q non-empty-listof)) q (224310 . 3)) ((c def c (c (? . 1) q bytes-converter?)) q (72521 . 3)) ((c def c (c (? . 17) q suggest/c)) q (228478 . 5)) ((c def c (c (? . 1) q current-drive)) q (474107 . 2)) ((c def c (c (? . 18) q sandbox-coverage-enabled)) q (447820 . 4)) ((c def c (c (? . 1) q syntax-line)) q (311286 . 3)) ((c def c (c (? . 142) q struct->list)) q (194071 . 4)) ((c def c (c (? . 0) q unsafe-ephemeron-hash-iterate-value)) q (537622 . 5)) ((c def c (c (? . 1) q syntax-property-remove)) q (337446 . 4)) ((c def c (c (? . 1) q internal-definition-context-binding-identifiers)) q (326812 . 4)) ((c def c (c (? . 1) q read-curly-brace-with-tag)) q (387695 . 4)) ((c def c (c (? . 41) q date->julian/scalinger)) q (510876 . 3)) ((c def c (c (? . 1) q logger-name)) q (504364 . 3)) ((c def c (c (? . 1) q quotient/remainder)) q (25461 . 4)) ((c def c (c (? . 21) q sequence-map)) q (152996 . 4)) ((c def c (c (? . 1) q regexp-match-positions)) q (80448 . 19)) ((c def c (c (? . 1) q get-output-string)) q (353710 . 3)) ((c def c (c (? . 4) q hash->list)) q (127286 . 4)) ((c def c (c (? . 1) q make-ephemeron)) q (516476 . 4)) ((c def c (c (? . 10) q coerce-contracts)) q (244293 . 4)) ((c def c (c (? . 1) q current-load)) q (411565 . 15)) ((c def c (c (? . 1) q byte-regexp?)) q (76530 . 3)) ((c def c (c (? . 17) q parameter/c)) q (226498 . 7)) ((c def c (c (? . 1) q vector-set-performance-stats!)) q (513586 . 5)) ((c def c (c (? . 28) q udp-receive!/enable-break)) q (492777 . 12)) ((c def c (c (? . 37) q pretty-write)) q (394750 . 5)) ((c def c (c (? . 1) q exit)) q (293389 . 3)) ((c form c (c (? . 4) q for*/last)) q (17736 . 2)) ((c def c (c (? . 1) q parameter-procedure=?)) q (302258 . 4)) ((c def c (c (? . 1) q executable-yield-handler)) q (293560 . 4)) ((c def c (c (? . 8) q place-location?)) q (305533 . 3)) ((c def c (c (? . 4) q stop-before)) q (150987 . 4)) ((c form c (c (? . 122) q multi-in)) q (10644 . 8)) ((c def c (c (? . 15) q fxremainder)) q (40010 . 4)) ((c def c (c (? . 28) q udp-connected?)) q (493579 . 3)) ((c def c (c (? . 1) q stencil-vector)) q (119119 . 4)) ((c def c (c (? . 0) q unsafe-bytes-copy!)) q (527169 . 11)) ((c def c (c (? . 1) q custom-write-accessor)) q (400237 . 4)) ((c def c (c (? . 1) q string-ci<=?)) q (51096 . 4)) ((c def c (c (? . 59) q order-of-magnitude)) q (35041 . 3)) ((c def c (c (? . 0) q unsafe-extfl-)) q (539561 . 4)) ((q def ((lib "racket/rerequire.rkt") dynamic-rerequire)) q (548940 . 5)) ((c def c (c (? . 9) q assoc)) q (98890 . 9)) ((c def c (c (? . 1) q date*-time-zone-name)) c (? . 97)) ((c def c (c (? . 53) q impersonate-mutable-treelist)) q (142461 . 25)) ((c def c (c (? . 1) q struct-type-make-constructor)) q (442294 . 6)) ((c def c (c (? . 1) q print-struct)) q (391595 . 4)) ((c def c (c (? . 1) q will-execute)) q (517023 . 3)) ((c def c (c (? . 4) q syntax-recertify)) q (315462 . 9)) ((c def c (c (? . 1) q identifier-binding-portal-syntax)) q (320418 . 7)) ((c def c (c (? . 66) q tcp-listener?)) q (488268 . 3)) ((c def c (c (? . 1) q hash-placeholder?)) q (111254 . 3)) ((c def c (c (? . 1) q bytes->immutable-bytes)) q (65953 . 3)) ((c def c (c (? . 1) q string?)) q (48525 . 3)) ((c def c (c (? . 5) q set-user-id-bit)) q (486296 . 2)) ((c def c (c (? . 1) q vector*-set!)) q (113009 . 5)) ((c def c (c (? . 32) q flvector)) q (38285 . 3)) ((c def c (c (? . 1) q struct:exn:fail:unsupported)) c (? . 139)) ((c def c (c (? . 0) q unsafe-extflmin)) q (540341 . 4)) ((c def c (c (? . 4) q exn:fail:contract:divide-by-zero)) c (? . 125)) ((c def c (c (? . 143) q syntax-parameter-value)) q (336636 . 3)) ((c def c (c (? . 1) q sync/timeout/enable-break)) q (296196 . 4)) ((c def c (c (? . 11) q extfl+)) q (43721 . 4)) ((c def c (c (? . 1) q cleanse-path)) q (466611 . 3)) ((c def c (c (? . 1) q date*-nanosecond)) c (? . 97)) ((c def c (c (? . 3) q fcontrol)) q (288846 . 4)) ((c def c (c (? . 1) q syntax-local-expand-expression)) q (322607 . 6)) ((c def c (c (? . 49) q collapsible-contract-property?)) q (261334 . 3)) ((c def c (c (? . 34) q current-prefix-in)) q (550738 . 4)) ((c def c (c (? . 62) q checked-struct-info?)) q (194288 . 3)) ((c def c (c (? . 4) q chaperone-procedure*)) q (431761 . 11)) ((c form c (c (? . 33) q for/list/concurrent)) q (285407 . 8)) ((c def c (c (? . 1) q immutable?)) q (22460 . 3)) ((c def c (c (? . 28) q udp-multicast-join-group!)) q (495395 . 7)) ((c def c (c (? . 1) q current-command-line-arguments)) q (513248 . 5)) ((c def c (c (? . 33) q promise-running?)) q (284821 . 3)) ((c def c (c (? . 31) q dict-for-each)) q (161374 . 4)) ((c def c (c (? . 5) q make-temporary-file*)) q (481477 . 10)) ((c def c (c (? . 1) q close-input-port)) q (344356 . 3)) ((c def c (c (? . 1) q eof)) q (345145 . 2)) ((c def c (c (? . 1) q make-struct-type)) q (186197 . 31)) ((c def c (c (? . 0) q unsafe-fxmax)) q (520002 . 4)) ((c form c (c (? . 4) q for-syntax)) q (7076 . 2)) ((c def c (c (? . 15) q fxpopcount32)) q (40678 . 3)) ((c def c (c (? . 1) q error)) q (268394 . 10)) ((c def c (c (? . 28) q udp-multicast-set-interface!)) q (496007 . 5)) ((c def c (c (? . 24) q eval-linklet)) q (457394 . 3)) ((c def c (c (? . 5) q find-files)) q (479101 . 11)) ((c def c (c (? . 17) q natural-number/c)) q (222728 . 2)) ((c def c (c (? . 79) q phase+space)) q (343497 . 4)) ((c def c (c (? . 1) q not)) q (22411 . 3)) ((c def c (c (? . 31) q dict-has-key?)) q (159965 . 4)) ((c def c (c (? . 0) q unsafe-extflasin)) q (541014 . 3)) ((c def c (c (? . 0) q unsafe-fl/)) q (520294 . 4)) ((c def c (c (? . 2) q with-output-to-string)) q (360828 . 3)) ((c form c (c (? . 76) q contract)) q (238141 . 9)) ((c def c (c (? . 1) q resolve-path)) q (466543 . 3)) ((c def c (c (? . 9) q remq)) q (96911 . 4)) ((c def c (c (? . 1) q syntax-local-compiling-module?)) q (330515 . 2)) ((c def c (c (? . 1) q locale-string-encoding)) q (72583 . 2)) ((c def c (c (? . 26) q integer-in)) q (222417 . 4)) ((c def c (c (? . 0) q unsafe-extflabs)) q (539831 . 3)) ((c def c (c (? . 1) q current-thread-group)) q (441034 . 4)) ((c form c (c (? . 6) q instantiate)) q (201538 . 2)) ((c def c (c (? . 18) q break-evaluator)) q (452056 . 3)) ((c def c (c (? . 83) q make-serialize-info)) q (403035 . 13)) ((c def c (c (? . 1) q print-mpair-curly-braces)) q (391301 . 4)) ((c def c (c (? . 1) q boolean?)) q (22357 . 3)) ((c def c (c (? . 121) q check-not-unsafe-undefined/assign)) q (544894 . 4)) ((c def c (c (? . 49) q collapsible-ho/c?)) c (? . 60)) ((c def c (c (? . 52) q stream-first)) q (155585 . 3)) ((c def c (c (? . 1) q datum->syntax)) q (312092 . 20)) ((c def c (c (? . 1) q srcloc-line)) c (? . 110)) ((c form c (c (? . 6) q field-bound?)) q (203197 . 2)) ((c def c (c (? . 1) q current-logger)) q (504444 . 4)) ((c def c (c (? . 24) q datum->correlated)) q (462163 . 16)) ((c def c (c (? . 4) q open-output-file)) q (347071 . 15)) ((c def c (c (? . 1) q collect-garbage)) q (517198 . 3)) ((c def c (c (? . 31) q dict-iterate-value)) q (159877 . 4)) ((c def c (c (? . 1) q make-pseudo-random-generator)) q (29703 . 2)) ((c def c (c (? . 1) q string-ci<?)) q (50999 . 4)) ((c def c (c (? . 1) q make-semaphore)) q (297989 . 3)) ((c def c (c (? . 87) q mutable-string?)) q (22921 . 3)) ((c form c (c (? . 1) q #%provide)) q (9155 . 31)) ((c def c (c (? . 1) q compiled-expression-recompile)) q (415546 . 3)) ((c def c (c (? . 1) q path?)) q (463641 . 3)) ((c def c (c (? . 13) q empty?)) q (102528 . 3)) ((c def c (c (? . 1) q exn:break:terminate?)) c (? . 112)) ((c def c (c (? . 146) q slice-by)) q (110798 . 4)) ((c def c (c (? . 5) q group-read-bit)) q (486581 . 2)) ((c def c (c (? . 11) q extflfloor)) q (44754 . 3)) ((c def c (c (? . 2) q read-bytes!-evt)) q (371707 . 4)) ((c def c (c (? . 32) q flmin)) q (36260 . 4)) ((c def c (c (? . 11) q extflatan)) q (45255 . 3)) ((c def c (c (? . 1) q exn-continuation-marks)) c (? . 106)) ((c def c (c (? . 6) q dynamic-instantiate)) q (201616 . 5)) ((c def c (c (? . 85) q hash-union!)) q (129661 . 11)) ((c def c (c (? . 1) q raise)) q (268306 . 4)) ((c def c (c (? . 1) q internal-definition-context?)) q (325246 . 3)) ((c def c (c (? . 1) q chaperone-box)) q (434079 . 12)) ((c def c (c (? . 1) q call-with-semaphore)) q (298530 . 9)) ((c def c (c (? . 1) q chaperone-struct)) q (432131 . 19)) ((c def c (c (? . 1) q vector-ref)) q (112499 . 4)) ((c def c (c (? . 16) q list->treelist)) q (133152 . 3)) ((c def c (c (? . 11) q extflmin)) q (44521 . 4)) ((c def c (c (? . 4) q make-exn:fail:filesystem)) c (? . 114)) ((c form c (c (? . 4) q for-template)) q (7115 . 2)) ((c form c (c (? . 53) q for*/mutable-treelist)) q (141170 . 2)) ((c def c (c (? . 1) q char-utf-8-length)) q (73136 . 3)) ((c def c (c (? . 1) q string->path)) q (463817 . 3)) ((c def c (c (? . 1) q write-bytes-avail-evt)) q (385400 . 9)) ((c def c (c (? . 52) q stream-fold)) q (157195 . 5)) ((c form c (c (? . 25) q runtime-paths)) q (475504 . 2)) ((c form c (c (? . 58) q impersonate-generics)) q (191026 . 10)) ((c def c (c (? . 6) q subclass?)) q (210743 . 4)) ((c def c (c (? . 1) q bitwise-bit-set?)) q (28436 . 4)) ((c form c (c (? . 26) q cons/dc)) q (224589 . 8)) ((c def c (c (? . 1) q placeholder-get)) q (111187 . 3)) ((c form c (c (? . 144) q define-contract-struct)) q (235048 . 2)) ((c def c (c (? . 1) q namespace-set-variable-value!)) q (406448 . 11)) ((c def c (c (? . 31) q dict-mutable?)) q (158667 . 3)) ((c def c (c (? . 1) q syntax->datum)) q (312030 . 3)) ((c def c (c (? . 32) q flcos)) q (36899 . 3)) ((c def c (c (? . 1) q subprocess-wait)) q (498091 . 3)) ((c def c (c (? . 49) q collapsible-ho/c-missing-party)) c (? . 60)) ((c def c (c (? . 1) q make-hasheq-placeholder)) q (111413 . 3)) ((c def c (c (? . 22) q list->mutable-seteq)) q (169138 . 4)) ((c def c (c (? . 1) q impersonate-channel)) q (429465 . 13)) ((c def c (c (? . 5) q make-temporary-directory)) q (481235 . 6)) ((c def c (c (? . 21) q sequence/c)) q (153816 . 5)) ((c def c (c (? . 4) q regexp-replace-quote)) q (93998 . 5)) ((c def c (c (? . 1) q variable-reference->empty-namespace)) q (410061 . 3)) ((c def c (c (? . 4) q in-immutable-hash-pairs)) q (148025 . 3)) ((c def c (c (? . 4) q collection-path)) q (546607 . 8)) ((c def c (c (? . 1) q never-evt)) q (297038 . 2)) ((c def c (c (? . 4) q make-srcloc)) c (? . 110)) ((c def c (c (? . 83) q prop:serializable)) q (402985 . 2)) ((c def c (c (? . 1) q char-titlecase)) q (75437 . 3)) ((c def c (c (? . 28) q udp-multicast-set-loopback!)) q (496183 . 5)) ((c form c (c (? . 56) q splicing-parameterize)) q (337076 . 2)) ((c def c (c (? . 4) q in-list)) q (144122 . 3)) ((c def c (c (? . 18) q exn:fail:sandbox-terminated-reason)) c (? . 145)) ((c form c (c (? . 20) q nand)) q (22774 . 2)) ((c def c (c (? . 146) q windows)) q (110648 . 5)) ((c def c (c (? . 1) q read-string)) q (374881 . 4)) ((c def c (c (? . 1) q semaphore-try-wait?)) q (298222 . 3)) ((c def c (c (? . 1) q portal-syntax-content)) q (336388 . 3)) ((c def c (c (? . 1) q syntax-local-lift-provide)) q (329258 . 3)) ((c def c (c (? . 1) q string-ci=?)) q (50902 . 4)) ((c def c (c (? . 18) q sandbox-reader)) q (446342 . 4)) ((c def c (c (? . 6) q object->vector)) q (210384 . 4)) ((c def c (c (? . 1) q identifier-distinct-binding)) q (319355 . 20)) ((c def c (c (? . 1) q procedure-struct-type?)) q (182322 . 3)) ((c def c (c (? . 1) q equal-always-secondary-hash-code)) q (21632 . 3)) ((c def c (c (? . 119) q with-intercepted-logging)) q (506370 . 17)) ((c def c (c (? . 46) q path-replace-extension)) q (467467 . 4)) ((c def c (c (? . 4) q regexp-split)) q (91600 . 15)) ((c def c (c (? . 64) q process*)) q (501429 . 15)) ((c def c (c (? . 18) q get-user-custodian)) q (452145 . 3)) ((c def c (c (? . 1) q error-escape-handler)) q (276794 . 4)) ((c def c (c (? . 1) q call-with-semaphore/enable-break)) q (298854 . 9)) ((c def c (c (? . 15) q fxabs)) q (40165 . 3)) ((c form c (c (? . 27) q compound-unit)) q (215489 . 12)) ((c def c (c (? . 46) q putenv)) q (512496 . 4)) ((c form c (c (? . 55) q define/contract)) q (236795 . 3)) ((c def c (c (? . 1) q current-get-interaction-evt)) q (414786 . 4)) ((c def c (c (? . 17) q not/c)) q (221892 . 3)) ((c def c (c (? . 22) q make-custom-set-types)) q (177043 . 25)) ((c def c (c (? . 0) q unsafe-vector*->immutable-vector!)) q (526276 . 4)) ((c def c (c (? . 1) q make-custodian)) q (439518 . 4)) ((c def c (c (? . 4) q hash-empty?)) q (127731 . 3)) ((c def c (c (? . 36) q const)) q (183342 . 3)) ((c form c (c (? . 6) q class)) q (198551 . 2)) ((c def c (c (? . 0) q unsafe-fxnot)) q (518513 . 3)) ((c def c (c (? . 17) q flat-contract-with-explanation)) q (221022 . 6)) ((c def c (c (? . 49) q collapsible-ho/c-latest-blame)) c (? . 60)) ((c def c (c (? . 0) q unsafe-immutable-hash-iterate-key+value)) q (534079 . 5)) ((c def c (c (? . 1) q regexp)) q (76647 . 6)) ((c def c (c (? . 15) q most-negative-fixnum)) q (43572 . 2)) ((c def c (c (? . 1) q thread-cell-ref)) q (300939 . 3)) ((c def c (c (? . 31) q dict-iter-contract)) q (162419 . 3)) ((c def c (c (? . 1) q compiled-module-expression?)) q (420199 . 3)) ((c def c (c (? . 18) q sandbox-make-logger)) q (451322 . 4)) ((c def c (c (? . 1) q syntax-transforming-module-expression?)) q (330450 . 2)) ((c def c (c (? . 1) q string->uninterned-symbol)) q (75991 . 3)) ((c def c (c (? . 1) q equal-always?/recur)) q (21029 . 5)) ((c def c (c (? . 66) q tcp-close)) q (488194 . 3)) ((c def c (c (? . 37) q pretty-print-style-table?)) q (396250 . 3)) ((c def c (c (? . 1) q module-path-index?)) q (419329 . 3)) ((c def c (c (? . 1) q eof-object?)) q (345171 . 3)) ((c def c (c (? . 147) q running-foldr)) q (96592 . 5)) ((c def c (c (? . 33) q promise?)) q (284592 . 3)) ((c def c (c (? . 1) q read-cdot)) q (388733 . 4)) ((c def c (c (? . 1) q cos)) q (27403 . 3)) ((c def c (c (? . 32) q flacos)) q (37056 . 3)) ((c def c (c (? . 4) q parallel-thread-pool-close)) q (295798 . 3)) ((c def c (c (? . 12) q match-expander?)) q (267555 . 3)) ((c def c (c (? . 108) q deprecated-alias)) q (463462 . 3)) ((c def c (c (? . 23) q import-src-mod-path)) c (? . 70)) ((c def c (c (? . 49) q collapsible-wrapper-property?)) c (? . 141)) ((c def c (c (? . 1) q procedure?)) q (178154 . 3)) ((c def c (c (? . 1) q variable-reference->module-path-index)) q (410405 . 4)) ((c def c (c (? . 1) q struct:date*)) c (? . 97)) ((c form c (c (? . 6) q define/public)) q (199805 . 3)) ((c def c (c (? . 1) q port-writes-atomic?)) q (385897 . 3)) ((c def c (c (? . 1) q write-special)) q (385159 . 4)) ((c def c (c (? . 4) q in-naturals)) q (144029 . 3)) ((c def c (c (? . 0) q unsafe-extflexpt)) q (541426 . 4)) ((c form c (c (? . 1) q quote-syntax)) q (19793 . 3)) ((c def c (c (? . 31) q dict-set*)) q (160194 . 5)) ((c def c (c (? . 121) q unsafe-undefined)) q (544767 . 2)) ((c def c (c (? . 1) q string->symbol)) q (75926 . 3)) ((c def c (c (? . 1) q exn:fail:read-srclocs)) c (? . 111)) ((c form c (c (? . 4) q combine-out)) q (6741 . 2)) ((c def c (c (? . 13) q list-set)) q (103790 . 5)) ((c form c (c (? . 22) q for/weak-seteq)) q (170582 . 2)) ((c def c (c (? . 1) q absolute-path?)) q (465882 . 3)) ((c def c (c (? . 1) q read-case-sensitive)) q (387239 . 4)) ((c def c (c (? . 1) q current-locale)) q (344067 . 4)) ((c def c (c (? . 37) q pretty-print-pre-print-hook)) q (398122 . 5)) ((c def c (c (? . 74) q blame-positive)) q (246300 . 3)) ((c def c (c (? . 1) q list-ref)) q (95338 . 7)) ((c form c (c (? . 27) q only)) q (214760 . 2)) ((c def c (c (? . 0) q unsafe-mutable-hash-iterate-next)) q (530844 . 4)) ((c def c (c (? . 23) q syntax-local-lift-require-top-level-form)) q (333787 . 4)) ((c form c (c (? . 56) q splicing-let-syntaxes)) q (336954 . 2)) ((c def c (c (? . 1) q bytes-set!)) q (66280 . 5)) ((c def c (c (? . 1) q atan)) q (27605 . 6)) ((c def c (c (? . 9) q memf)) q (98560 . 7)) ((c def c (c (? . 0) q unsafe-u16vector-ref)) q (528672 . 4)) ((c def c (c (? . 41) q date->string)) q (509162 . 4)) ((c def c (c (? . 1) q exn:fail:contract:variable?)) c (? . 96)) ((c def c (c (? . 54) q path-get-extension)) q (468490 . 3)) ((c def c (c (? . 1) q current-preserved-thread-cell-values)) q (301097 . 4)) ((c def c (c (? . 10) q prop:blame)) q (247864 . 2)) ((c form c (c (? . 6) q inherit/inner)) q (199321 . 2)) ((c def c (c (? . 1) q current-code-inspector)) q (442720 . 4)) ((c def c (c (? . 1) q eval-syntax)) q (411419 . 6)) ((c form c (c (? . 4) q for/or)) q (15906 . 2)) ((c def c (c (? . 6) q member-name-key-hash-code)) q (201299 . 3)) ((c form c (c (? . 56) q splicing-letrec-syntaxes+values)) q (337015 . 2)) ((c def c (c (? . 31) q dict-remove!)) q (159396 . 4)) ((c form c (c (? . 12) q match-define-values)) q (267212 . 2)) ((c form c (c (? . 27) q compound-unit/infer)) q (216002 . 18)) ((q def ((lib "racket/exn.rkt") exn->string)) q (283725 . 3)) ((c def c (c (? . 1) q current-environment-variables)) q (511122 . 4)) ((c def c (c (? . 24) q hash->linklet-bundle)) q (459195 . 3)) ((c def c (c (? . 49) q collapsible-leaf/c)) c (? . 50)) ((c form c (c (? . 148) q lazy-require)) q (20318 . 5)) ((c def c (c (? . 1) q char-iso-control?)) q (74822 . 3)) ((c form c (c (? . 6) q init-field)) q (198690 . 2)) ((c def c (c (? . 13) q fifteenth)) q (103379 . 3)) ((c def c (c (? . 1) q filesystem-change-evt-ready?)) q (474880 . 3)) ((c def c (c (? . 1) q current-reader-guard)) q (389355 . 4)) ((c def c (c (? . 61) q ~e)) q (59268 . 25)) ((c def c (c (? . 1) q continuation-mark-set->list)) q (290463 . 8)) ((c form c (c (? . 4) q only-meta-in)) q (4902 . 2)) ((c def c (c (? . 1) q string-downcase)) q (51453 . 3)) ((c def c (c (? . 21) q initiate-sequence)) q (154188 . 24)) ((c def c (c (? . 1) q date-hour)) c (? . 29)) ((c def c (c (? . 0) q unsafe-stencil-vector-mask)) q (529074 . 4)) ((c def c (c (? . 18) q sandbox-security-guard)) q (448797 . 5)) ((c form c (c (? . 3) q shift0)) q (289384 . 2)) ((c def c (c (? . 1) q struct:exn:fail:out-of-memory)) c (? . 102)) ((c def c (c (? . 1) q weak-box-value)) q (516308 . 4)) ((c def c (c (? . 1) q filesystem-root-list)) q (474582 . 2)) ((c def c (c (? . 19) q vector-member)) q (116722 . 5)) ((c def c (c (? . 20) q boolean=?)) q (22642 . 4)) ((c def c (c (? . 5) q make-temporary-file)) q (480637 . 13)) ((c def c (c (? . 11) q extflvector-set!)) q (46541 . 5)) ((c def c (c (? . 0) q unsafe-extfl*)) q (539651 . 4)) ((c form c (c (? . 6) q interface)) q (195101 . 9)) ((c def c (c (? . 1) q placeholder-set!)) q (111092 . 4)) ((c form c (c (? . 122) q subtract-in)) q (10507 . 2)) ((c def c (c (? . 0) q unsafe-fl+)) q (520087 . 3)) ((c form c (c (? . 4) q define-for-syntax)) q (13985 . 3)) ((c form c (c (? . 38) q unless)) q (14627 . 2)) ((c def c (c (? . 4) q exn:break)) c (? . 57)) ((c def c (c (? . 0) q unsafe-vector*-set/copy)) q (526085 . 5)) ((c form c (c (? . 4) q combine-in)) q (4810 . 2)) ((c def c (c (? . 1) q string-append)) q (49978 . 3)) ((c def c (c (? . 28) q udp-send-evt)) q (494280 . 9)) ((c form c (c (? . 4) q local-require)) q (5556 . 2)) ((c def c (c (? . 1) q null)) q (94857 . 2)) ((c def c (c (? . 87) q mutable-bytes?)) q (23045 . 3)) ((c def c (c (? . 1) q string-locale-ci>?)) q (52492 . 4)) ((c def c (c (? . 10) q coerce-chaperone-contracts)) q (244506 . 5)) ((c def c (c (? . 30) q string-contains?)) q (55277 . 4)) ((c def c (c (? . 1) q weak-box?)) q (516421 . 3)) ((c def c (c (? . 1) q make-resolved-module-path)) q (417132 . 7)) ((c def c (c (? . 8) q place-kill)) q (304887 . 3)) ((c form c (c (? . 22) q for/mutable-seteqv)) q (170175 . 2)) ((c form c (c (? . 4) q struct-copy)) q (192642 . 5)) ((c def c (c (? . 0) q unsafe-struct-set!)) q (530145 . 5)) ((c def c (c (? . 1) q variable-reference-from-unsafe?)) q (411029 . 3)) ((c form c (c (? . 7) q log-warning)) q (505863 . 3)) ((c def c (c (? . 4) q in-weak-hash-values)) q (148690 . 3)) ((c def c (c (? . 1) q syntax-local-name)) q (329366 . 2)) ((c def c (c (? . 46) q normal-case-path)) q (466973 . 3)) ((c def c (c (? . 1) q truncate)) q (26276 . 3)) ((c form c (c (? . 36) q thunk)) q (183454 . 2)) ((c def c (c (? . 20) q symbol=?)) q (22565 . 4)) ((c def c (c (? . 9) q remw*)) q (97403 . 4)) ((c def c (c (? . 5) q fold-files)) q (479987 . 12)) ((c def c (c (? . 0) q unsafe-fl>=)) q (520773 . 4)) ((c def c (c (? . 1) q read-accept-dot)) q (388533 . 4)) ((c def c (c (? . 1) q raise-arguments-error)) q (270713 . 10)) ((c def c (c (? . 1) q list-tail)) q (95526 . 7)) ((c def c (c (? . 5) q get-preference)) q (482827 . 18)) ((c def c (c (? . 24) q linklet-directory->hash)) q (458967 . 4)) ((c def c (c (? . 91) q chaperone-contract-property?)) q (257229 . 3)) ((c def c (c (? . 21) q sequence->list)) q (152580 . 3)) ((c def c (c (? . 48) q trait?)) q (204496 . 3)) ((c def c (c (? . 4) q hash-map/copy)) q (126852 . 5)) ((c form c (c (? . 122) q matching-identifiers-in)) q (10452 . 2)) ((c def c (c (? . 32) q make-flrectangular)) q (37522 . 7)) ((c def c (c (? . 4) q sequence-generate)) q (152325 . 3)) ((c form c (c (? . 3) q reset0-at)) q (289465 . 2)) ((c def c (c (? . 1) q channel-put-evt?)) q (297871 . 3)) ((c def c (c (? . 15) q fxmodulo)) q (40089 . 4)) ((c def c (c (? . 32) q flbit-field)) q (36692 . 5)) ((c form c (c (? . 4) q λ)) q (11288 . 11)) ((c def c (c (? . 1) q continuation-prompt-tag?)) q (287898 . 3)) ((c def c (c (? . 0) q unsafe-fxlshift/wraparound)) q (519401 . 4)) ((q form ((lib "racket/help.rkt") help)) q (548101 . 6)) ((c def c (c (? . 4) q gen:equal-mode+hash)) q (21855 . 2)) ((c def c (c (? . 79) q phase?)) q (343335 . 3)) ((c def c (c (? . 1) q log-receiver?)) q (506081 . 3)) ((c def c (c (? . 1) q hash-iterate-value)) q (128275 . 4)) ((c def c (c (? . 1) q thread-receive)) q (295417 . 2)) ((c def c (c (? . 1) q fixnum?)) q (24056 . 3)) ((c def c (c (? . 0) q unsafe-immutable-hash-iterate-key)) q (533183 . 5)) ((c def c (c (? . 0) q unsafe-fx>)) q (519663 . 4)) ((c def c (c (? . 0) q unsafe-chaperone-vector)) q (543180 . 11)) ((c def c (c (? . 1) q byte-ready?)) q (382755 . 3)) ((c def c (c (? . 1) q prop:expansion-contexts)) q (327689 . 2)) ((c form c (c (? . 8) q place*)) q (305625 . 9)) ((c def c (c (? . 22) q set-equal?)) q (166887 . 3)) ((c def c (c (? . 1) q printf)) q (390945 . 4)) ((c def c (c (? . 1) q struct-mutator-procedure?)) q (193203 . 3)) ((c def c (c (? . 1) q custodian-require-memory)) q (440099 . 7)) ((c form c (c (? . 12) q match-λ)) q (266652 . 2)) ((c def c (c (? . 35) q make-fsemaphore)) q (303182 . 3)) ((c def c (c (? . 61) q ~r)) q (60504 . 31)) ((c form c (c (? . 1) q case-lambda)) q (11706 . 2)) ((c def c (c (? . 30) q non-empty-string?)) q (55088 . 3)) ((c def c (c (? . 37) q pretty-print-print-line)) q (397139 . 15)) ((c form c (c (? . 22) q for/mutable-set)) q (170061 . 2)) ((c def c (c (? . 6) q implementation?)) q (210822 . 4)) ((c def c (c (? . 61) q ~.v)) q (63249 . 25)) ((c form c (c (? . 4) q except-in)) q (4666 . 2)) ((c form c (c (? . 4) q #%plain-lambda)) q (11881 . 2)) ((c def c (c (? . 23) q import-orig-stx)) c (? . 70)) ((c form c (c (? . 6) q generic)) q (203336 . 2)) ((c form c (c (? . 48) q trait-alias)) q (204771 . 2)) ((c def c (c (? . 0) q unsafe-flmax)) q (520943 . 4)) ((c def c (c (? . 1) q string->path-element)) q (464158 . 6)) ((c def c (c (? . 1) q abort-current-continuation)) q (286106 . 5)) ((c def c (c (? . 1) q current-thread-initial-stack-size)) q (513421 . 4)) ((c def c (c (? . 37) q pretty-print-post-print-hook)) q (398300 . 5)) ((c def c (c (? . 22) q set-symmetric-difference)) q (173816 . 4)) ((c def c (c (? . 46) q string-environment-variable-name?)) q (512619 . 3)) ((c def c (c (? . 5) q file->bytes-lines)) q (476525 . 8)) ((c def c (c (? . 37) q pretty-print-print-hook)) q (397930 . 5)) ((c def c (c (? . 4) q exn:fail:filesystem:missing-module)) c (? . 94)) ((c def c (c (? . 28) q udp-multicast-leave-group!)) q (495657 . 7)) ((c def c (c (? . 2) q open-input-nowhere)) q (365187 . 3)) ((c def c (c (? . 1) q chaperone-hash)) q (434515 . 22)) ((c def c (c (? . 28) q udp-set-receive-buffer-size!)) q (493211 . 5)) ((c def c (c (? . 24) q correlated-property-symbol-keys)) q (463259 . 3)) ((c def c (c (? . 53) q mutable-treelist-member?)) q (140279 . 5)) ((c def c (c (? . 4) q in-producer)) q (150312 . 7)) ((c def c (c (? . 24) q linklet-bundle?)) q (459134 . 3)) ((c def c (c (? . 31) q dict?)) q (158444 . 3)) ((c def c (c (? . 1) q write-char)) q (383086 . 4)) ((c def c (c (? . 87) q immutable-vector?)) q (23228 . 3)) ((c def c (c (? . 5) q fifo-type-bits)) q (486262 . 2)) ((c def c (c (? . 71) q async-channel?)) q (299230 . 3)) ((c def c (c (? . 32) q flvector-ref)) q (38552 . 4)) ((c def c (c (? . 1) q struct-type-authentic?)) q (442199 . 3)) ((c def c (c (? . 1) q char-foldcase)) q (75500 . 3)) ((c def c (c (? . 1) q char-ci<?)) q (73772 . 4)) ((c def c (c (? . 1) q compile-target-machine?)) q (416675 . 3)) ((c def c (c (? . 53) q mutable-treelist-ref)) q (137803 . 4)) ((c def c (c (? . 11) q extfl->fx)) q (45864 . 3)) ((c form c (c (? . 6) q pubment)) q (198872 . 2)) ((c def c (c (? . 7) q call-with-exception-handler)) q (276396 . 4)) ((c def c (c (? . 2) q relocate-output-port)) q (367797 . 13)) ((c def c (c (? . 22) q set/c)) q (171408 . 14)) ((c def c (c (? . 24) q instantiate-linklet)) q (457467 . 17)) ((c def c (c (? . 1) q make-weak-hash)) q (122487 . 4)) ((c def c (c (? . 0) q unsafe-set-box*!)) q (524563 . 4)) ((c def c (c (? . 0) q unsafe-extfllog)) q (541221 . 3)) ((c def c (c (? . 1) q string-locale=?)) q (51980 . 4)) ((c def c (c (? . 10) q contract?)) q (258042 . 3)) ((c def c (c (? . 0) q unsafe-fl=)) q (520436 . 4)) ((c def c (c (? . 1) q syntax-local-module-required-identifiers)) q (331732 . 8)) ((c def c (c (? . 15) q shared-fxvector)) q (43334 . 3)) ((c def c (c (? . 26) q list*of)) q (224382 . 4)) ((c form c (c (? . 39) q syntax-case*)) q (307831 . 3)) ((c def c (c (? . 1) q custodian-managed-list)) q (439926 . 4)) ((c def c (c (? . 59) q degrees->radians)) q (34297 . 3)) ((c def c (c (? . 11) q extfl>=)) q (44439 . 4)) ((c def c (c (? . 5) q delete-directory/files)) q (478902 . 5)) ((c def c (c (? . 4) q in-weak-hash)) q (148258 . 3)) ((c def c (c (? . 1) q make-hash-placeholder)) q (111317 . 3)) ((c def c (c (? . 36) q conjoin)) q (183576 . 4)) ((c def c (c (? . 5) q user-read-bit)) q (486437 . 2)) ((c form c (c (? . 35) q for*/async)) q (303117 . 2)) ((c def c (c (? . 1) q continuation-mark-set-first)) q (291735 . 10)) ((c def c (c (? . 46) q writeln)) q (390431 . 4)) ((c def c (c (? . 92) q engine-result)) q (306161 . 3)) ((c def c (c (? . 4) q date)) c (? . 29)) ((c form c (c (? . 11) q for/extflvector)) q (47130 . 2)) ((c def c (c (? . 13) q drop-common-prefix)) q (107004 . 5)) ((c def c (c (? . 1) q pseudo-random-generator?)) q (29774 . 3)) ((c def c (c (? . 11) q pi.t)) q (46046 . 2)) ((c def c (c (? . 11) q shared-extflvector)) q (47468 . 3)) ((c def c (c (? . 91) q make-contract)) q (238566 . 32)) ((c def c (c (? . 1) q ephemeron?)) q (516718 . 3)) ((c def c (c (? . 1) q current-output-port)) q (344728 . 4)) ((c form c (c (? . 149) q begin-encourage-inline)) q (19968 . 2)) ((c def c (c (? . 1) q raise-argument-error)) q (268953 . 13)) ((c def c (c (? . 1) q module-provide-protected?)) q (409690 . 5)) ((c def c (c (? . 1) q current-pseudo-random-generator)) q (29844 . 4)) ((c def c (c (? . 18) q sandbox-override-collection-paths)) q (448632 . 4)) ((c def c (c (? . 52) q stream-ormap)) q (157000 . 4)) ((c def c (c (? . 5) q group-write-bit)) q (486615 . 2)) ((c def c (c (? . 1) q read-bytes)) q (375037 . 4)) ((c def c (c (? . 1) q exn?)) c (? . 106)) ((c def c (c (? . 45) q syntax-local-provide-certifier)) q (335434 . 4)) ((c form c (c (? . 6) q augride*)) q (199694 . 2)) ((c def c (c (? . 11) q real->extfl)) q (45728 . 3)) ((c def c (c (? . 28) q udp-multicast-set-ttl!)) q (496430 . 4)) ((c def c (c (? . 1) q thread-resume-evt)) q (295092 . 3)) ((c def c (c (? . 31) q make-immutable-custom-hash)) q (165750 . 14)) ((c def c (c (? . 1) q error-syntax->name-handler)) q (278096 . 5)) ((c def c (c (? . 15) q fx<)) q (41370 . 4)) ((c def c (c (? . 1) q namespace-module-registry)) q (409047 . 3)) ((c def c (c (? . 3) q spawn)) q (289619 . 3)) ((c def c (c (? . 1) q current-plumber)) q (442930 . 4)) ((c def c (c (? . 1) q mcons)) q (111761 . 4)) ((c def c (c (? . 13) q combinations)) q (109580 . 6)) ((c form c (c (? . 26) q define-module-boundary-contract)) q (237693 . 13)) ((c def c (c (? . 1) q char=?)) q (73215 . 4)) ((c def c (c (? . 0) q unsafe-fxabs)) q (518262 . 3)) ((c def c (c (? . 1) q flush-output)) q (345228 . 3)) ((c def c (c (? . 1) q namespace-undefine-variable!)) q (406898 . 5)) ((c def c (c (? . 1) q string-port?)) q (352814 . 3)) ((c def c (c (? . 0) q unsafe-struct-ref)) q (530064 . 4)) ((c def c (c (? . 19) q vector-empty?)) q (114507 . 3)) ((c def c (c (? . 1) q bitwise-xor)) q (28287 . 3)) ((c form c (c (? . 6) q field)) q (198726 . 2)) ((c def c (c (? . 4) q make-exn:fail:syntax:missing-module)) c (? . 104)) ((c def c (c (? . 49) q struct:collapsible-leaf/c)) c (? . 50)) ((c def c (c (? . 1) q make-prefab-struct)) q (193355 . 4)) ((c def c (c (? . 5) q other-write-bit)) q (486762 . 2)) ((c def c (c (? . 5) q sticky-bit)) q (486367 . 2)) ((c def c (c (? . 1) q raise-result-arity-error)) q (274649 . 9)) ((c def c (c (? . 1) q module->realm)) q (424476 . 4)) ((c def c (c (? . 13) q fourth)) q (102788 . 3)) ((c def c (c (? . 26) q one-of/c)) q (222908 . 3)) ((c def c (c (? . 11) q extflvector-copy)) q (46684 . 5)) ((c def c (c (? . 10) q contract-stronger?)) q (257656 . 4)) ((c def c (c (? . 49) q collapsible-count-property-prev)) c (? . 123)) ((c def c (c (? . 34) q current-prefix-out)) q (550843 . 4)) ((c def c (c (? . 31) q dict-clear)) q (161684 . 3)) ((c def c (c (? . 1) q prop:input-port)) q (354215 . 2)) ((c def c (c (? . 85) q hash-intersect)) q (130160 . 12)) ((c def c (c (? . 1) q char-general-category)) q (74970 . 3)) ((c def c (c (? . 1) q format)) q (391108 . 4)) ((c def c (c (? . 6) q make-object)) q (201389 . 4)) ((c def c (c (? . 35) q fsemaphore-wait)) q (303402 . 3)) ((c def c (c (? . 62) q struct-auto-info-lists)) q (194757 . 4)) ((c form c (c (? . 6) q overment*)) q (199581 . 2)) ((c def c (c (? . 17) q channel/c)) q (227462 . 3)) ((c def c (c (? . 53) q mutable-treelist-last)) q (138003 . 3)) ((c def c (c (? . 1) q plumber-add-flush!)) q (443177 . 5)) ((c def c (c (? . 1) q find-library-collection-links)) q (545589 . 5)) ((c form c (c (? . 6) q public-final)) q (198909 . 2)) ((c def c (c (? . 1) q simplify-path)) q (466798 . 4)) ((c def c (c (? . 1) q module-compiled-imports)) q (421285 . 5)) ((c def c (c (? . 2) q read-string-evt)) q (371955 . 4)) ((c form c (c (? . 3) q prompt0-at)) q (289416 . 2)) ((c def c (c (? . 0) q unsafe-fxremainder)) q (518093 . 4)) ((c def c (c (? . 24) q compile-linklet)) q (454743 . 29)) ((c def c (c (? . 1) q file-truncate)) q (345827 . 4)) ((c def c (c (? . 1) q local-transformer-expand/capture-lifts)) q (323962 . 13)) ((c def c (c (? . 11) q make-shared-extflvector)) q (47546 . 4)) ((c form c (c (? . 133) q case/eq)) q (13444 . 2)) ((c def c (c (? . 1) q custom-write?)) q (400178 . 3)) ((c def c (c (? . 4) q srcloc)) c (? . 110)) ((c form c (c (? . 35) q for/async)) q (303053 . 2)) ((c def c (c (? . 2) q peek-bytes!-evt)) c (? . 101)) ((c def c (c (? . 2) q with-input-from-bytes)) q (361306 . 4)) ((c form c (c (? . 4) q prefix-out)) q (6672 . 2)) ((c def c (c (? . 1) q struct?)) q (192877 . 3)) ((c def c (c (? . 6) q generic?)) q (210079 . 3)) ((c def c (c (? . 19) q vector-take)) q (115026 . 4)) ((c def c (c (? . 1) q eprintf)) q (391026 . 4)) ((c def c (c (? . 1) q read-square-bracket-with-tag)) q (387575 . 4)) ((c def c (c (? . 1) q thread-dead-evt)) q (295029 . 3)) ((c def c (c (? . 21) q sequence-count)) q (153514 . 4)) ((c def c (c (? . 0) q unsafe-struct*-set!)) q (530349 . 5)) ((c def c (c (? . 0) q unsafe-car)) q (523448 . 3)) ((c def c (c (? . 13) q splitf-at)) q (105425 . 7)) ((c def c (c (? . 6) q equal<%>)) q (209509 . 2)) ((c def c (c (? . 1) q hash-map)) q (126694 . 5)) ((c def c (c (? . 62) q struct:struct-info)) q (194549 . 2)) ((c def c (c (? . 3) q splitter)) q (289701 . 5)) ((c def c (c (? . 49) q collapsible-leaf/c-missing-party-list)) c (? . 50)) ((c def c (c (? . 1) q srcloc-source)) c (? . 110)) ((c def c (c (? . 24) q linklet-export-variables)) q (458260 . 3)) ((c form c (c (? . 76) q recursive-contract)) q (259084 . 10)) ((c def c (c (? . 4) q in-bytes-lines)) q (145424 . 5)) ((c def c (c (? . 49) q collapsible-wrapper-property-checking-wrapper)) c (? . 141)) ((c form c (c (? . 38) q letrec-syntaxes)) q (12498 . 2)) ((c form c (c (? . 6) q augment-final)) q (199145 . 2)) ((c def c (c (? . 1) q alarm-evt)) q (297101 . 4)) ((c def c (c (? . 1) q make-syntax-introducer)) q (330878 . 4)) ((c def c (c (? . 1) q error-value->string-handler)) q (277498 . 9)) ((c def c (c (? . 16) q treelist-chaperone-state)) q (136737 . 7)) ((c def c (c (? . 4) q keyword-apply)) q (178955 . 13)) ((c def c (c (? . 22) q set-copy-clear)) q (172957 . 3)) ((c def c (c (? . 1) q semaphore-post)) q (298086 . 3)) ((c def c (c (? . 52) q gen:stream)) q (157731 . 2)) ((c def c (c (? . 91) q prop:flat-contract)) q (247703 . 2)) ((c def c (c (? . 1) q internal-definition-context-seal)) q (327279 . 3)) ((c def c (c (? . 53) q mutable-treelist-sublist!)) q (139465 . 5)) ((c def c (c (? . 49) q get-impersonator-prop:collapsible)) q (262947 . 3)) ((c def c (c (? . 4) q hash-set*!)) q (124403 . 5)) ((c form c (c (? . 22) q for/weak-set)) q (170529 . 2)) ((c def c (c (? . 1) q number?)) q (23529 . 3)) ((c def c (c (? . 31) q prop:dict/contract)) q (162238 . 2)) ((c def c (c (? . 1) q prop:rename-transformer)) q (322056 . 2)) ((c form c (c (? . 27) q define-unit/s)) q (218414 . 6)) ((c form c (c (? . 6) q inherit-field)) q (198758 . 2)) ((c def c (c (? . 74) q make-exn:fail:contract:blame)) c (? . 109)) ((c def c (c (? . 28) q udp?)) q (493456 . 3)) ((c form c (c (? . 4) q for*/foldr/derived)) q (18457 . 4)) ((c def c (c (? . 53) q mutable-treelist-find)) q (140444 . 4)) ((c def c (c (? . 32) q flmax)) q (36338 . 4)) ((c form c (c (? . 27) q import)) q (214899 . 2)) ((c def c (c (? . 1) q raise-range-error)) q (271389 . 17)) ((c def c (c (? . 0) q unsafe-vector-set!)) q (524938 . 5)) ((c def c (c (? . 1) q asin)) q (27503 . 3)) ((c def c (c (? . 22) q mutable-set)) q (167626 . 4)) ((c def c (c (? . 1) q sha256-bytes)) q (404931 . 5)) ((c def c (c (? . 1) q caaddr)) q (101155 . 3)) ((c form c (c (? . 4) q for*/hashalw)) q (17349 . 2)) ((q form ((lib "racket/unreachable.rkt") with-assert-unreachable)) q (293796 . 3)) ((c def c (c (? . 1) q bitwise-and)) q (28210 . 3)) ((c def c (c (? . 83) q deserialize)) q (401525 . 3)) ((c def c (c (? . 1) q default-global-port-print-handler)) q (394132 . 7)) ((c def c (c (? . 1) q hash-equal?)) q (120952 . 3)) ((c form c (c (? . 34) q trace-lambda)) q (549348 . 2)) ((c def c (c (? . 1) q hash-iterate-key)) q (128026 . 4)) ((c def c (c (? . 4) q in-ephemeron-hash-keys)) q (149367 . 3)) ((c def c (c (? . 10) q impersonator-prop:contracted)) q (247802 . 2)) ((c def c (c (? . 1) q file-or-directory-modify-seconds)) q (471439 . 16)) ((c form c (c (? . 4) q for/fold)) q (16396 . 6)) ((c form c (c (? . 7) q set!-values)) q (14690 . 2)) ((c def c (c (? . 150) q hash/c)) q (226869 . 9)) ((c def c (c (? . 4) q namespace-anchor->namespace)) q (405530 . 3)) ((c def c (c (? . 45) q make-provide-transformer)) q (334287 . 10)) ((c def c (c (? . 1) q thread-running?)) q (294784 . 3)) ((c def c (c (? . 31) q dict-update!)) q (160454 . 10)) ((c def c (c (? . 0) q unsafe-extfl+)) q (539471 . 4)) ((c def c (c (? . 1) q bytes-close-converter)) q (71055 . 3)) ((c def c (c (? . 11) q extflexpt)) q (45501 . 4)) ((c def c (c (? . 18) q sandbox-exit-handler)) q (449939 . 4)) ((c def c (c (? . 49) q collapsible-property-c-c)) c (? . 90)) ((c def c (c (? . 0) q unsafe-fx=)) q (519495 . 4)) ((c def c (c (? . 1) q log)) q (27267 . 4)) ((c def c (c (? . 1) q make-ephemeron-hasheqv)) q (123391 . 4)) ((c def c (c (? . 17) q evt/c)) q (227811 . 3)) ((c def c (c (? . 49) q prop:collapsible-contract)) q (260876 . 2)) ((c def c (c (? . 1) q date-second)) c (? . 29)) ((c def c (c (? . 4) q thread)) q (293844 . 5)) ((c form c (c (? . 12) q match-let*)) q (266874 . 2)) ((c form c (c (? . 34) q trace-define-syntax)) q (549261 . 3)) ((c def c (c (? . 1) q exn:fail?)) c (? . 126)) ((c def c (c (? . 1) q zero?)) q (24333 . 3)) ((c form c (c (? . 22) q for/weak-setalw)) q (170693 . 2)) ((c def c (c (? . 1) q liberal-define-context?)) q (332134 . 3)) ((c def c (c (? . 58) q exn:fail:support?)) c (? . 115)) ((c def c (c (? . 28) q udp-ttl)) q (495328 . 3)) ((c def c (c (? . 37) q pretty-format)) q (395092 . 5)) ((c def c (c (? . 1) q complete-path?)) q (466094 . 3)) ((c def c (c (? . 0) q unsafe-flcos)) q (521553 . 3)) ((c def c (c (? . 19) q vector-drop-right)) q (115350 . 4))))
 syntax
 (if test-expr then-expr else-expr)
 syntax
@@ -53,10 +53,6 @@ parameter
   argv : (vectorof (and/c string? immutable?))
 value
 object% : class?
-
-(something id thing-expr ...)
- 
-  thing-expr : number?
 syntax
 (module id module-path form ...)
 syntax
@@ -75,7 +71,11 @@ syntax
  
 declaration-keyword = #:cross-phase-persistent
                     | #:empty-namespace
+                    | #:require=define
+                    | #:flatten-requires
+                    | #:unlimited-compile
                     | #:unsafe
+                    | #:realm identifier
 syntax
 (require require-spec ...)
  
@@ -256,6 +256,7 @@ syntax
                      | (for-template raw-require-spec ...)
                      | (for-label raw-require-spec ...)
                      | (just-meta phase-level raw-require-spec ...)
+                     | (portal portal-id content)
                         
          phase-level = exact-integer
                      | #f
@@ -396,6 +397,8 @@ keyword [id default-expr]
 (arg ...+ . rest-id)
 syntax
 (case-lambda [formals body ...+] ...)
+syntax
+(case-λ [formals body ...+] ...)
  
 formals = (id ...)
         | (id ...+ . rest-id)
@@ -460,6 +463,14 @@ syntax
 case-clause = [(datum ...) then-body ...+]
             | [else then-body ...+]
 syntax
+(case/equal val-expr case-clause ...)
+syntax
+(case/equal-always val-expr case-clause ...)
+syntax
+(case/eq val-expr case-clause ...)
+syntax
+(case/eqv val-expr case-clause ...)
+syntax
 (define id expr)
 (define (head args) body ...+)
  
@@ -519,7 +530,9 @@ syntax
               | [(id ...) seq-expr]
               | #:when guard-expr
               | #:unless guard-expr
+              | #:do [do-body ...]
               | break-clause
+              | #:splice (splicing-id . form)
                  
  break-clause = #:break guard-expr
               | #:final guard-expr
@@ -544,6 +557,8 @@ syntax
 (for/hasheq (for-clause ...) body-or-break ... body)
 syntax
 (for/hasheqv (for-clause ...) body-or-break ... body)
+syntax
+(for/hashalw (for-clause ...) body-or-break ... body)
 syntax
 (for/and (for-clause ...) body-or-break ... body)
 syntax
@@ -594,6 +609,8 @@ syntax
 syntax
 (for*/hasheqv (for-clause ...) body-or-break ... body)
 syntax
+(for*/hashalw (for-clause ...) body-or-break ... body)
+syntax
 (for*/and (for-clause ...) body-or-break ... body)
 syntax
 (for*/or (for-clause ...) body-or-break ... body)
@@ -638,15 +655,24 @@ syntax
   clause-transform-expr : (syntax? . -> . syntax?)
 syntax
 (:do-in ([(outer-id ...) outer-expr] ...)
-        outer-check
+        outer-defn-or-expr
         ([loop-id loop-expr] ...)
         pos-guard
         ([(inner-id ...) inner-expr] ...)
+        maybe-inner-defn-or-expr
         pre-guard
         post-guard
         (loop-arg ...))
+ 
+maybe-inner-defn/expr = 
+                      | inner-defn-or-expr
 procedure
 (for-clause-syntax-protect stx) -> syntax?
+  stx : syntax?
+syntax
+(define-splicing-for-clause-syntax id proc-expr)
+procedure
+(syntax-local-splicing-for-clause-introduce stx) -> syntax?
   stx : syntax?
 syntax
 (do ([id init-expr step-expr-maybe] ...)
@@ -703,6 +729,10 @@ procedure
   v1 : any/c
   v2 : any/c
 procedure
+(equal-always? v1 v2) -> boolean?
+  v1 : any/c
+  v2 : any/c
+procedure
 (eqv? v1 v2) -> boolean?
   v1 : any/c
   v2 : any/c
@@ -714,12 +744,31 @@ procedure
 (equal?/recur v1 v2 recur-proc) -> boolean?
   v1 : any/c
   v2 : any/c
-  recur-proc : (any/c any/c -> any/c)
+  recur-proc : (any/c any/c . -> . any/c)
+procedure
+(equal-always?/recur v1 v2 recur-proc) -> boolean?
+  v1 : any/c
+  v2 : any/c
+  recur-proc : (any/c any/c . -> . any/c)
 procedure
 (equal-hash-code v) -> fixnum?
   v : any/c
 procedure
+(equal-hash-code/recur v recur-proc) -> fixnum?
+  v : any/c
+  recur-proc : (-> any/c exact-integer?)
+procedure
 (equal-secondary-hash-code v) -> fixnum?
+  v : any/c
+procedure
+(equal-always-hash-code v) -> fixnum?
+  v : any/c
+procedure
+(equal-always-hash-code/recur v recur-proc) -> fixnum?
+  v : any/c
+  recur-proc : (-> any/c exact-integer?)
+procedure
+(equal-always-secondary-hash-code v) -> fixnum?
   v : any/c
 procedure
 (eq-hash-code v) -> fixnum?
@@ -730,7 +779,23 @@ procedure
 value
 gen:equal+hash : any/c
 value
+gen:equal-mode+hash : any/c
+value
 prop:equal+hash : struct-type-property?
+procedure
+(hash-code-combine hc ...) -> fixnum?
+  hc : exact-integer?
+procedure
+(hash-code-combine-unordered hc ...) -> fixnum?
+  hc : exact-integer?
+procedure
+(hash-code-combine* hc ... hcs) -> fixnum?
+  hc : exact-integer?
+  hcs : (listof exact-integer?)
+procedure
+(hash-code-combine-unordered* hc ... hcs) -> fixnum?
+  hc : exact-integer?
+  hcs : (listof exact-integer?)
 procedure
 (boolean? v) -> boolean?
   v : any/c
@@ -765,6 +830,36 @@ procedure
 (xor b1 b2) -> any
   b1 : any/c
   b2 : any/c
+procedure
+(mutable-string? v) -> boolean?
+  v : any/c
+procedure
+(immutable-string? v) -> boolean?
+  v : any/c
+procedure
+(mutable-bytes? v) -> boolean?
+  v : any/c
+procedure
+(immutable-bytes? v) -> boolean?
+  v : any/c
+procedure
+(mutable-vector? v) -> boolean?
+  v : any/c
+procedure
+(immutable-vector? v) -> boolean?
+  v : any/c
+procedure
+(mutable-box? v) -> boolean?
+  v : any/c
+procedure
+(immutable-box? v) -> boolean?
+  v : any/c
+procedure
+(mutable-hash? v) -> boolean?
+  v : any/c
+procedure
+(immutable-hash? v) -> boolean?
+  v : any/c
 procedure
 (number? v) -> boolean?
   v : any/c
@@ -892,7 +987,7 @@ procedure
 (gcd n ...) -> rational?
   n : rational?
 procedure
-(lcm n ...) -> rational?
+(lcm n ...) -> (or/c rational? +inf.0)
   n : rational?
 procedure
 (round x) -> (or/c integer? +inf.0 -inf.0 +nan.0)
@@ -929,7 +1024,7 @@ procedure
   x : real?
   y : real?
 procedure
-(> x y ...+) -> boolean?
+(> x y ...) -> boolean?
   x : real?
   y : real?
 procedure
@@ -1014,6 +1109,9 @@ procedure
   n : exact-integer?
   m : exact-nonnegative-integer?
 procedure
+(bitwise-first-bit-set n) -> exact-integer?
+  n : exact-integer?
+procedure
 (bitwise-bit-field n start end) -> exact-integer?
   n : exact-integer?
   start : exact-nonnegative-integer?
@@ -1031,7 +1129,7 @@ procedure
   k : (integer-in 1 4294967087)
   rand-gen : pseudo-random-generator?
            = (current-pseudo-random-generator)
-(random min max [rand-gen]) -> exact-nonnegative-integer?
+(random min max [rand-gen]) -> exact-integer?
   min : exact-integer?
   max : (integer-in (+ 1 min) (+ 4294967087 min))
   rand-gen : pseudo-random-generator?
@@ -1285,6 +1383,11 @@ procedure
 (flsingle a) -> flonum?
   a : flonum?
 procedure
+(flbit-field a start end) -> exact-nonnegative-integer?
+  a : flonum?
+  start : (integer-in 0 64)
+  end : (integer-in 0 64)
+procedure
 (flsin a) -> flonum?
   a : flonum?
 procedure
@@ -1438,12 +1541,21 @@ procedure
   a : fixnum?
   b : fixnum?
 procedure
+(fxpopcount a) -> fixnum?
+  a : (and/c fixnum? (not/c negative?))
+procedure
+(fxpopcount32 a) -> fixnum?
+  a : (and/c fixnum? (integer-in 0 #xFFFFFFFF))
+procedure
+(fxpopcount16 a) -> fixnum?
+  a : (and/c fixnum? (integer-in 0 #xFFFF))
+procedure
 (fx+/wraparound a b) -> fixnum?
   a : fixnum?
   b : fixnum?
 procedure
-(fx-/wraparound a b) -> fixnum?
-  a : fixnum?
+(fx-/wraparound [a] b) -> fixnum?
+  a : fixnum? = 0
   b : fixnum?
 procedure
 (fx*/wraparound a b) -> fixnum?
@@ -1451,6 +1563,10 @@ procedure
   b : fixnum?
 procedure
 (fxlshift/wraparound a b) -> fixnum?
+  a : fixnum?
+  b : fixnum?
+procedure
+(fxrshift/logical a b) -> fixnum?
   a : fixnum?
   b : fixnum?
 procedure
@@ -1892,6 +2008,17 @@ procedure
 (string-locale-downcase string) -> string?
   string : string?
 procedure
+(string-grapheme-span str start [end]) -> exact-nonnegative-integer?
+  str : string?
+  start : exact-nonnegative-integer?
+  end : exact-nonnegative-integer? = (string-length str)
+procedure
+(string-grapheme-count str start [end])
+ -> exact-nonnegative-integer?
+  str : string?
+  start : exact-nonnegative-integer?
+  end : exact-nonnegative-integer? = (string-length str)
+procedure
 (string-append* str ... strs) -> string?
   str : string?
   strs : (listof string?)
@@ -1946,6 +2073,10 @@ procedure
 procedure
 (non-empty-string? x) -> boolean?
   x : any/c
+procedure
+(string-find s contained) -> (or/c exact-nonnegative-integer? #f)
+  s : string?
+  contained : string?
 procedure
 (string-contains? s contained) -> boolean?
   s : string?
@@ -2066,7 +2197,10 @@ procedure
      #:notation notation                   
      #:format-exponent format-exponent     
      #:min-width min-width                 
-     #:pad-string pad-string])         -> string?
+     #:pad-string pad-string               
+     #:groups groups                       
+     #:group-sep group-sep                 
+     #:decimal-sep decimal-sep])       -> string?
   x : rational?
   sign : (or/c #f '+ '++ 'parens
                (let ([ind (or/c string? (list/c string? string?))])
@@ -2083,6 +2217,9 @@ procedure
                   = #f
   min-width : exact-positive-integer? = 1
   pad-string : non-empty-string? = " "
+  groups : (non-empty-listof exact-positive-integer?) = '(3)
+  group-sep : string? = ""
+  decimal-sep : string? = "."
 procedure
 (~.a  v                                         
       ...                                       
@@ -2456,7 +2593,13 @@ procedure
 (char-iso-control? char) -> boolean?
   char : char?
 procedure
+(char-extended-pictographic? char) -> boolean?
+  char : char?
+procedure
 (char-general-category char) -> symbol?
+  char : char?
+procedure
+(char-grapheme-break-property char) -> ?
   char : char?
 procedure
 (make-known-char-range-list)
@@ -2475,6 +2618,10 @@ procedure
 procedure
 (char-foldcase char) -> char?
   char : char?
+procedure
+(char-grapheme-step char state) -> boolean? fixnum?
+  char : char?
+  state : fixnum?
 procedure
 (symbol? v) -> boolean?
   v : any/c
@@ -2523,25 +2670,25 @@ procedure
   str : string?
 (regexp str handler) -> any
   str : string?
-  handler : (or/c #f (string? -> any))
+  handler : (or/c #f (string? . -> . any))
 procedure
 (pregexp str) -> pregexp?
   str : string?
 (pregexp str handler) -> any
   str : string?
-  handler : (or/c #f (string? -> any))
+  handler : (or/c #f (string? . -> . any))
 procedure
 (byte-regexp bstr) -> byte-regexp?
   bstr : bytes?
 (byte-regexp bstr handler) -> any
   bstr : bytes?
-  handler : (or/c #f (bytes? -> any))
+  handler : (or/c #f (bytes? . -> . any))
 procedure
 (byte-pregexp bstr) -> byte-pregexp?
   bstr : bytes?
 (byte-pregexp bstr handler) -> any
   bstr : bytes?
-  handler : (or/c #f (bytes? -> any))
+  handler : (or/c #f (bytes? . -> . any))
 procedure
 (regexp-quote str [case-sensitive?]) -> string?
   str : string?
@@ -2550,7 +2697,18 @@ procedure
   bstr : bytes?
   case-sensitive? : any/c = #t
 procedure
+(pregexp-quote str [case-sensitive?]) -> string?
+  str : string?
+  case-sensitive? : any/c = #t
+(pregexp-quote bstr [case-sensitive?]) -> bytes?
+  bstr : bytes?
+  case-sensitive? : any/c = #t
+procedure
 (regexp-max-lookbehind pattern) -> exact-nonnegative-integer?
+  pattern : (or/c regexp? byte-regexp?)
+procedure
+(regexp-capture-group-count pattern)
+ -> exact-nonnegative-integer?
   pattern : (or/c regexp? byte-regexp?)
 procedure
 (regexp-match  pattern        
@@ -2563,7 +2721,7 @@ procedure
              (or (string? input) (path? input)))
         (or/c #f (cons/c string? (listof (or/c string? #f))))
         (or/c #f (cons/c bytes?  (listof (or/c bytes?  #f)))))
-  pattern : (or/c string? bytes? regexp? byte-regexp?)
+  pattern : (or/c regexp? byte-regexp? string? bytes?)
   input : (or/c string? bytes? path? input-port?)
   start-pos : exact-nonnegative-integer? = 0
   end-pos : (or/c exact-nonnegative-integer? #f) = #f
@@ -2581,7 +2739,7 @@ procedure
              (or (string? input) (path? input)))
         (listof (or/c string? (listof (or/c #f string?))))
         (listof (or/c bytes? (listof (or/c #f bytes?)))))
-  pattern : (or/c string? bytes? regexp? byte-regexp?)
+  pattern : (or/c regexp? byte-regexp? string? bytes?)
   input : (or/c string? bytes? path? input-port?)
   start-pos : exact-nonnegative-integer? = 0
   end-pos : (or/c exact-nonnegative-integer? #f) = #f
@@ -2597,7 +2755,7 @@ procedure
                    output-port    
                    input-prefix]) 
  -> (or/c #f (cons/c bytes? (listof (or/c bytes? #f))))
-  pattern : (or/c string? bytes? regexp? byte-regexp?)
+  pattern : (or/c regexp? byte-regexp? string? bytes?)
   input : input-port?
   start-pos : exact-nonnegative-integer? = 0
   end-pos : (or/c exact-nonnegative-integer? #f) = #f
@@ -2616,7 +2774,7 @@ procedure
                                         exact-integer?)
                                 #f)))
           #f)
-  pattern : (or/c string? bytes? regexp? byte-regexp?)
+  pattern : (or/c regexp? byte-regexp? string? bytes?)
   input : (or/c string? bytes? path? input-port?)
   start-pos : exact-nonnegative-integer? = 0
   end-pos : (or/c exact-nonnegative-integer? #f) = #f
@@ -2633,7 +2791,7 @@ procedure
                           exact-nonnegative-integer?))
           (listof (listof (or/c #f (cons/c exact-nonnegative-integer?
                                            exact-nonnegative-integer?)))))
-  pattern : (or/c string? bytes? regexp? byte-regexp?)
+  pattern : (or/c regexp? byte-regexp? string? bytes?)
   input : (or/c string? bytes? path? input-port?)
   start-pos : exact-nonnegative-integer? = 0
   end-pos : (or/c exact-nonnegative-integer? #f) = #f
@@ -2646,7 +2804,7 @@ procedure
                 end-pos            
                 output-port        
                 input-prefix]) -> boolean?
-  pattern : (or/c string? bytes? regexp? byte-regexp?)
+  pattern : (or/c regexp? byte-regexp? string? bytes?)
   input : (or/c string? bytes? path? input-port?)
   start-pos : exact-nonnegative-integer? = 0
   end-pos : (or/c exact-nonnegative-integer? #f) = #f
@@ -2654,7 +2812,7 @@ procedure
   input-prefix : bytes? = #""
 procedure
 (regexp-match-exact? pattern input) -> boolean?
-  pattern : (or/c string? bytes? regexp? byte-regexp?)
+  pattern : (or/c regexp? byte-regexp? string? bytes?)
   input : (or/c string? bytes? path?)
 procedure
 (regexp-match-peek  pattern        
@@ -2665,11 +2823,11 @@ procedure
                     input-prefix]) 
  -> (or/c (cons/c bytes? (listof (or/c bytes? #f)))
           #f)
-  pattern : (or/c string? bytes? regexp? byte-regexp?)
+  pattern : (or/c regexp? byte-regexp? string? bytes?)
   input : input-port?
   start-pos : exact-nonnegative-integer? = 0
   end-pos : (or/c exact-nonnegative-integer? #f) = #f
-  progress : (or/c evt #f) = #f
+  progress : (or/c progress-evt? #f) = #f
   input-prefix : bytes? = #""
 procedure
 (regexp-match-peek-positions  pattern        
@@ -2684,11 +2842,11 @@ procedure
                                         exact-nonnegative-integer?)
                                 #f)))
           #f)
-  pattern : (or/c string? bytes? regexp? byte-regexp?)
+  pattern : (or/c regexp? byte-regexp? string? bytes?)
   input : input-port?
   start-pos : exact-nonnegative-integer? = 0
   end-pos : (or/c exact-nonnegative-integer? #f) = #f
-  progress : (or/c evt #f) = #f
+  progress : (or/c progress-evt? #f) = #f
   input-prefix : bytes? = #""
 procedure
 (regexp-match-peek-immediate  pattern        
@@ -2699,11 +2857,11 @@ procedure
                               input-prefix]) 
  -> (or/c (cons/c bytes? (listof (or/c bytes? #f)))
           #f)
-  pattern : (or/c string? bytes? regexp? byte-regexp?)
+  pattern : (or/c regexp? byte-regexp? string? bytes?)
   input : input-port?
   start-pos : exact-nonnegative-integer? = 0
   end-pos : (or/c exact-nonnegative-integer? #f) = #f
-  progress : (or/c evt #f) = #f
+  progress : (or/c progress-evt? #f) = #f
   input-prefix : bytes? = #""
 procedure
 (regexp-match-peek-positions-immediate  pattern        
@@ -2718,11 +2876,11 @@ procedure
                                         exact-nonnegative-integer?)
                                 #f)))
           #f)
-  pattern : (or/c string? bytes? regexp? byte-regexp?)
+  pattern : (or/c regexp? byte-regexp? string? bytes?)
   input : input-port?
   start-pos : exact-nonnegative-integer? = 0
   end-pos : (or/c exact-nonnegative-integer? #f) = #f
-  progress : (or/c evt #f) = #f
+  progress : (or/c progress-evt? #f) = #f
   input-prefix : bytes? = #""
 procedure
 (regexp-match-peek-positions*  pattern                       
@@ -2735,7 +2893,7 @@ procedure
                           exact-nonnegative-integer?))
           (listof (listof (or/c #f (cons/c exact-nonnegative-integer?
                                            exact-nonnegative-integer?)))))
-  pattern : (or/c string? bytes? regexp? byte-regexp?)
+  pattern : (or/c regexp? byte-regexp? string? bytes?)
   input : input-port?
   start-pos : exact-nonnegative-integer? = 0
   end-pos : (or/c exact-nonnegative-integer? #f) = #f
@@ -2754,7 +2912,7 @@ procedure
         (or/c #f (cons/c string? (listof (or/c string? #f))))
         (or/c #f (cons/c bytes?  (listof (or/c bytes?  #f)))))
     (or/c #f bytes?)
-  pattern : (or/c string? bytes? regexp? byte-regexp?)
+  pattern : (or/c regexp? byte-regexp? string? bytes?)
   input : (or/c string? bytes? path? input-port?)
   start-pos : exact-nonnegative-integer? = 0
   end-pos : (or/c exact-nonnegative-integer? #f) = #f
@@ -2771,7 +2929,7 @@ procedure
  -> (listof (cons/c exact-nonnegative-integer?
                     exact-nonnegative-integer?))
     (or/c #f bytes?)
-  pattern : (or/c string? bytes? regexp? byte-regexp?)
+  pattern : (or/c regexp? byte-regexp? string? bytes?)
   input : (or/c string? bytes? path? input-port?)
   start-pos : exact-nonnegative-integer? = 0
   end-pos : (or/c exact-nonnegative-integer? #f) = #f
@@ -2792,11 +2950,11 @@ procedure
                                 #f)))
           #f)
     (or/c #f bytes?)
-  pattern : (or/c string? bytes? regexp? byte-regexp?)
+  pattern : (or/c regexp? byte-regexp? string? bytes?)
   input : input-port?
   start-pos : exact-nonnegative-integer? = 0
   end-pos : (or/c exact-nonnegative-integer? #f) = #f
-  progress : (or/c evt #f) = #f
+  progress : (or/c progress-evt? #f) = #f
   input-prefix : bytes? = #""
   count : exact-nonnegative-integer? = 1
 procedure
@@ -2814,11 +2972,11 @@ procedure
                                 #f)))
           #f)
     (or/c #f bytes?)
-  pattern : (or/c string? bytes? regexp? byte-regexp?)
+  pattern : (or/c regexp? byte-regexp? string? bytes?)
   input : input-port?
   start-pos : exact-nonnegative-integer? = 0
   end-pos : (or/c exact-nonnegative-integer? #f) = #f
-  progress : (or/c evt #f) = #f
+  progress : (or/c progress-evt? #f) = #f
   input-prefix : bytes? = #""
   count : exact-nonnegative-integer? = 1
 procedure
@@ -2831,7 +2989,7 @@ procedure
              (string? input))
         (cons/c string? (listof string?))
         (cons/c bytes? (listof bytes?)))
-  pattern : (or/c string? bytes? regexp? byte-regexp?)
+  pattern : (or/c regexp? byte-regexp? string? bytes?)
   input : (or/c string? bytes? input-port?)
   start-pos : exact-nonnegative-integer? = 0
   end-pos : (or/c exact-nonnegative-integer? #f) = #f
@@ -2845,11 +3003,11 @@ procedure
              (string? input))
         string?
         bytes?)
-  pattern : (or/c string? bytes? regexp? byte-regexp?)
+  pattern : (or/c regexp? byte-regexp? string? bytes?)
   input : (or/c string? bytes?)
   insert : (or/c string? bytes?
-                 ((string?) () #:rest (listof string?) . ->* . string?)
-                 ((bytes?) () #:rest (listof bytes?) . ->* . bytes?))
+                 (string? string? ... . -> . string?)
+                 (bytes? bytes? ... . -> . bytes?))
   input-prefix : bytes? = #""
 procedure
 (regexp-replace*  pattern            
@@ -2858,11 +3016,11 @@ procedure
                  [start-pos          
                   end-pos            
                   input-prefix]) -> (or/c string? bytes?)
-  pattern : (or/c string? bytes? regexp? byte-regexp?)
+  pattern : (or/c regexp? byte-regexp? string? bytes?)
   input : (or/c string? bytes?)
   insert : (or/c string? bytes?
-                 ((string?) () #:rest (listof string?) . ->* . string?)
-                 ((bytes?) () #:rest (listof bytes?) . ->* . bytes?))
+                 (string? string? ... . -> . string?)
+                 (bytes? bytes? ... . -> . bytes?))
   start-pos : exact-nonnegative-integer? = 0
   end-pos : (or/c exact-nonnegative-integer? #f) = #f
   input-prefix : bytes? = #""
@@ -2870,10 +3028,10 @@ procedure
 (regexp-replaces input replacements) -> (or/c string? bytes?)
   input : (or/c string? bytes?)
   replacements : (listof
-                  (list/c (or/c string? bytes? regexp? byte-regexp?)
+                  (list/c (or/c regexp? byte-regexp? string? bytes?)
                           (or/c string? bytes?
-                              ((string?) () #:rest (listof string?) . ->* . string?)
-                              ((bytes?) () #:rest (listof bytes?) . ->* . bytes?))))
+                                (string? string? ... . -> . string?)
+                                (bytes? bytes? ... . -> . bytes?))))
 procedure
 (regexp-replace-quote str) -> string?
   str : string?
@@ -2902,6 +3060,9 @@ procedure
 (null? v) -> boolean?
   v : any/c
 procedure
+(cons a d) -> list?
+  a : any/c
+  d : list?
 (cons a d) -> pair?
   a : any/c
   d : any/c
@@ -2920,21 +3081,30 @@ procedure
 (list v ...) -> list?
   v : any/c
 procedure
+(list* v ... tail) -> list?
+  v : any/c
+  tail : list?
 (list* v ... tail) -> any/c
   v : any/c
   tail : any/c
 procedure
 (build-list n proc) -> list?
   n : exact-nonnegative-integer?
-  proc : (exact-nonnegative-integer? . -> . any)
+  proc : (exact-nonnegative-integer? . -> . any/c)
 procedure
 (length lst) -> exact-nonnegative-integer?
   lst : list?
 procedure
 (list-ref lst pos) -> any/c
+  lst : list?
+  pos : exact-nonnegative-integer?
+(list-ref lst pos) -> any/c
   lst : pair?
   pos : exact-nonnegative-integer?
 procedure
+(list-tail lst pos) -> list?
+  lst : list?
+  pos : exact-nonnegative-integer?
 (list-tail lst pos) -> any/c
   lst : any/c
   pos : exact-nonnegative-integer?
@@ -2974,6 +3144,16 @@ procedure
   init : any/c
   lst : list?
 procedure
+(running-foldl proc init lst ...+) -> list?
+  proc : procedure?
+  init : any/c
+  lst : list?
+procedure
+(running-foldr proc init lst ...+) -> list?
+  proc : procedure?
+  init : any/c
+  lst : list?
+procedure
 (filter pred lst) -> list?
   pred : procedure?
   lst : list?
@@ -2991,6 +3171,10 @@ procedure
   v : any/c
   lst : list?
 procedure
+(remw v lst) -> list?
+  v : any/c
+  lst : list?
+procedure
 (remove* v-lst lst [proc]) -> list?
   v-lst : list?
   lst : list?
@@ -3004,52 +3188,99 @@ procedure
   v-lst : list?
   lst : list?
 procedure
+(remw* v-lst lst) -> list?
+  v-lst : list?
+  lst : list?
+procedure
 (sort  lst                             
        less-than?                      
       [#:key extract-key               
        #:cache-keys? cache-keys?]) -> list?
   lst : list?
   less-than? : (any/c any/c . -> . any/c)
-  extract-key : (any/c . -> . any/c) = (lambda (x) x)
+  extract-key : (or/c #f (any/c . -> . any/c)) = #f
   cache-keys? : boolean? = #f
 procedure
-(member v lst [is-equal?]) -> (or/c #f list? any/c)
+(member v lst [is-equal?]) -> (or/c #f list?)
   v : any/c
-  lst : (or/c list? any/c)
-  is-equal? : (any/c any/c -> any/c) = equal?
-procedure
-(memv v lst) -> (or/c #f list? any/c)
+  lst : list?
+  is-equal? : (any/c any/c . -> . any/c) = equal?
+(member v lst [is-equal?]) -> any/c
   v : any/c
-  lst : (or/c list? any/c)
+  lst : any/c
+  is-equal? : (any/c any/c . -> . any/c) = equal?
 procedure
-(memq v lst) -> (or/c #f list? any/c)
+(memw v lst) -> (or/c #f list?)
   v : any/c
-  lst : (or/c list? any/c)
+  lst : list?
+(memw v lst) -> any/c
+  v : any/c
+  lst : any/c
 procedure
-(memf proc lst) -> (or/c #f list? any/c)
-  proc : procedure?
-  lst : (or/c list? any/c)
+(memv v lst) -> (or/c #f list?)
+  v : any/c
+  lst : list?
+(memv v lst) -> any/c
+  v : any/c
+  lst : any/c
 procedure
-(findf proc lst) -> any/c
+(memq v lst) -> (or/c #f list?)
+  v : any/c
+  lst : list?
+(memq v lst) -> any/c
+  v : any/c
+  lst : any/c
+procedure
+(memf proc lst) -> (or/c #f list?)
   proc : procedure?
   lst : list?
+(memf proc lst) -> any/c
+  proc : procedure?
+  lst : any/c
+procedure
+(findf proc lst) -> (or/c #f any/c)
+  proc : procedure?
+  lst : list?
+(findf proc lst) -> any/c
+  proc : procedure?
+  lst : any/c
 procedure
 (assoc v lst [is-equal?]) -> (or/c pair? #f)
   v : any/c
-  lst : (or/c (listof pair?) any/c)
-  is-equal? : (any/c any/c -> any/c) = equal?
+  lst : (listof pair?)
+  is-equal? : (any/c any/c . -> . any/c) = equal?
+(assoc v lst [is-equal?]) -> pair?
+  v : any/c
+  lst : (list*of pair? (not/c '()))
+  is-equal? : (any/c any/c . -> . any/c) = equal?
+procedure
+(assw v lst) -> (or/c pair? #f)
+  v : any/c
+  lst : (listof pair?)
+(assw v lst) -> pair?
+  v : any/c
+  lst : (list*of pair? (not/c '()))
 procedure
 (assv v lst) -> (or/c pair? #f)
   v : any/c
-  lst : (or/c (listof pair?) any/c)
+  lst : (listof pair?)
+(assv v lst) -> pair?
+  v : any/c
+  lst : (list*of pair? (not/c '()))
 procedure
 (assq v lst) -> (or/c pair? #f)
   v : any/c
-  lst : (or/c (listof pair?) any/c)
+  lst : (listof pair?)
+(assq v lst) -> pair?
+  v : any/c
+  lst : (list*of pair? (not/c '()))
 procedure
 (assf proc lst) -> (or/c pair? #f)
   proc : procedure?
-  lst : (or/c (listof pair?) any/c)
+  lst : (listof pair?)
+(assf proc lst) -> pair?
+  proc : procedure?
+  lst : (list*of pair? (not/c '()))
 procedure
 (caar v) -> any/c
   v : (cons/c pair? any/c)
@@ -3149,34 +3380,49 @@ procedure
 (rest lst) -> list?
   lst : list?
 procedure
-(second lst) -> any
+(second lst) -> any/c
   lst : list?
 procedure
-(third lst) -> any
+(third lst) -> any/c
   lst : list?
 procedure
-(fourth lst) -> any
+(fourth lst) -> any/c
   lst : list?
 procedure
-(fifth lst) -> any
+(fifth lst) -> any/c
   lst : list?
 procedure
-(sixth lst) -> any
+(sixth lst) -> any/c
   lst : list?
 procedure
-(seventh lst) -> any
+(seventh lst) -> any/c
   lst : list?
 procedure
-(eighth lst) -> any
+(eighth lst) -> any/c
   lst : list?
 procedure
-(ninth lst) -> any
+(ninth lst) -> any/c
   lst : list?
 procedure
-(tenth lst) -> any
+(tenth lst) -> any/c
   lst : list?
 procedure
-(last lst) -> any
+(eleventh lst) -> any/c
+  lst : list?
+procedure
+(twelfth lst) -> any/c
+  lst : list?
+procedure
+(thirteenth lst) -> any/c
+  lst : list?
+procedure
+(fourteenth lst) -> any/c
+  lst : list?
+procedure
+(fifteenth lst) -> any/c
+  lst : list?
+procedure
+(last lst) -> any/c
   lst : list?
 procedure
 (last-pair p) -> pair?
@@ -3216,49 +3462,85 @@ procedure
   proc : (any/c . -> . any/c)
 procedure
 (take lst pos) -> list?
+  lst : list?
+  pos : exact-nonnegative-integer?
+(take lst pos) -> list?
   lst : any/c
   pos : exact-nonnegative-integer?
 procedure
+(drop lst pos) -> list?
+  lst : list?
+  pos : exact-nonnegative-integer?
 (drop lst pos) -> any/c
   lst : any/c
   pos : exact-nonnegative-integer?
 procedure
+(split-at lst pos) -> list? list?
+  lst : list?
+  pos : exact-nonnegative-integer?
 (split-at lst pos) -> list? any/c
   lst : any/c
   pos : exact-nonnegative-integer?
 procedure
 (takef lst pred) -> list?
+  lst : list?
+  pred : procedure?
+(takef lst pred) -> list?
   lst : any/c
   pred : procedure?
 procedure
+(dropf lst pred) -> list?
+  lst : list?
+  pred : procedure?
 (dropf lst pred) -> any/c
   lst : any/c
   pred : procedure?
 procedure
+(splitf-at lst pred) -> list? list?
+  lst : list?
+  pred : procedure?
 (splitf-at lst pred) -> list? any/c
   lst : any/c
   pred : procedure?
 procedure
+(take-right lst pos) -> list?
+  lst : list?
+  pos : exact-nonnegative-integer?
 (take-right lst pos) -> any/c
   lst : any/c
   pos : exact-nonnegative-integer?
 procedure
 (drop-right lst pos) -> list?
+  lst : list?
+  pos : exact-nonnegative-integer?
+(drop-right lst pos) -> list?
   lst : any/c
   pos : exact-nonnegative-integer?
 procedure
+(split-at-right lst pos) -> list? list?
+  lst : list?
+  pos : exact-nonnegative-integer?
 (split-at-right lst pos) -> list? any/c
   lst : any/c
   pos : exact-nonnegative-integer?
 procedure
+(takef-right lst pred) -> list?
+  lst : list?
+  pred : procedure?
 (takef-right lst pred) -> any/c
   lst : any/c
   pred : procedure?
 procedure
 (dropf-right lst pred) -> list?
+  lst : list?
+  pred : procedure?
+(dropf-right lst pred) -> list?
   lst : any/c
   pred : procedure?
 procedure
+(splitf-at-right lst pred) -> list? list?
+  lst : list?
+  pred : procedure?
 (splitf-at-right lst pred) -> list? any/c
   lst : any/c
   pred : procedure?
@@ -3399,6 +3681,15 @@ procedure
   pred : procedure?
   lst : list?
 procedure
+(windows size step lst) -> (listof list?)
+  size : exact-positive-integer?
+  step : exact-positive-integer?
+  lst : list?
+procedure
+(slice-by proc lst) -> (listof list?)
+  proc : (-> any/c any/c any/c)
+  lst : list?
+procedure
 (make-reader-graph v) -> any/c
   v : any/c
 procedure
@@ -3425,6 +3716,9 @@ procedure
   assocs : (listof pair?)
 procedure
 (make-hasheqv-placeholder assocs) -> hash-placeholder?
+  assocs : (listof pair?)
+procedure
+(make-hashalw-placeholder assocs) -> hash-placeholder?
   assocs : (listof pair?)
 procedure
 (mpair? v) -> boolean?
@@ -3573,6 +3867,16 @@ procedure
   start : exact-nonnegative-integer? = 0
   end : exact-nonnegative-integer? = (vector-length v)
 procedure
+(vector-set/copy vec pos val) -> vector?
+  vec : vector?
+  pos : exact-nonnegative-integer?
+  val : any/c
+procedure
+(vector-extend vec new-size [val]) -> vector?
+  vec : vector?
+  new-size : (and/c exact-nonnegative-integer? (>=/c (vector-length vec)))
+  val : any/c = 0
+procedure
 (vector-filter pred vec) -> vector?
   pred : procedure?
   vec : vector?
@@ -3593,9 +3897,10 @@ procedure
   proc : (-> any/c real?)
   vec : vector?
 procedure
-(vector-member v vec) -> (or/c natural-number/c #f)
+(vector-member v vec [is-equal?]) -> (or/c natural-number/c #f)
   v : any/c
   vec : vector?
+  is-equal? : (-> any/c any/c any/c) = equal?
 procedure
 (vector-memv v vec) -> (or/c natural-number/c #f)
   v : any/c
@@ -3614,8 +3919,8 @@ procedure
   vec : vector?
   less-than? : (any/c any/c . -> . any/c)
   start : exact-nonnegative-integer? = 0
-  end : exact-nonnegative-integer? = (vector-length vec)
-  key : (any/c . -> . any/c) = (λ (x) x)
+  end : (or/c #f exact-nonnegative-integer?) = #f
+  key : (or/c #f (any/c . -> . any/c)) = #f
   cache-keys? : boolean? = #f
 procedure
 (vector-sort!  vec                             
@@ -3627,9 +3932,62 @@ procedure
   vec : (and/c vector? (not/c immutable?))
   less-than? : (any/c any/c . -> . any/c)
   start : exact-nonnegative-integer? = 0
-  end : exact-nonnegative-integer? = (vector-length vec)
-  key : (any/c . -> . any/c) = (λ (x) x)
+  end : (or/c #f exact-nonnegative-integer?) = #f
+  key : (or/c #f (any/c . -> . any/c)) = #f
   cache-keys? : boolean? = #f
+procedure
+(vector*-copy vec [start end]) -> vector?
+  vec : (and/c vector? (not/c impersonator?))
+  start : exact-nonnegative-integer? = 0
+  end : exact-nonnegative-integer? = (vector-length v)
+procedure
+(vector*-append vec ...) -> vector?
+  vec : (and/c vector? (not/c impersonator?))
+procedure
+(vector*-set/copy vec pos val) -> vector?
+  vec : (and/c vector? (not/c impersonator?))
+  pos : exact-nonnegative-integer?
+  val : any/c
+procedure
+(vector*-extend vec pos [val]) -> vector?
+  vec : (and/c vector? (not/c impersonator?))
+  pos : exact-nonnegative-integer?
+  val : any/c = 0
+procedure
+(stencil-vector? v) -> boolean?
+  v : any/c
+procedure
+(stencil-vector-mask-width) -> exact-nonnegative-integer?
+procedure
+(stencil-vector mask v ...) -> stencil-vector?
+  mask : (integer-in 0 (sub1 (expt 2 (stencil-vector-mask-width))))
+  v : any/c
+procedure
+(stencil-vector-mask vec)
+ -> (integer-in 0 (sub1 (expt 2 (stencil-vector-mask-width))))
+  vec : stencil-vector?
+procedure
+(stencil-vector-length vec)
+ -> (integer-in 0 (sub1 (stencil-vector-mask-width)))
+  vec : stencil-vector?
+procedure
+(stencil-vector-ref vec pos) -> any/c
+  vec : stencil-vector?
+  pos : exact-nonnegative-integer?
+procedure
+(stencil-vector-set! vec pos v) -> void?
+  vec : stencil-vector?
+  pos : exact-nonnegative-integer?
+  v : any/c
+procedure
+(stencil-vector-update vec             
+                       remove-mask     
+                       add-mask        
+                       v ...)      -> stencil-vector?
+  vec : stencil-vector?
+  remove-mask : (integer-in 0 (sub1 (expt 2 (stencil-vector-mask-width))))
+  add-mask : (integer-in 0 (sub1 (expt 2 (stencil-vector-mask-width))))
+  v : any/c
 procedure
 (box? v) -> boolean?
   v : any/c
@@ -3662,271 +4020,697 @@ procedure
 (hash? v) -> boolean?
   v : any/c
 procedure
-(hash-equal? hash) -> boolean?
-  hash : hash?
+(hash-equal? ht) -> boolean?
+  ht : hash?
 procedure
-(hash-eqv? hash) -> boolean?
-  hash : hash?
+(hash-equal-always? ht) -> boolean?
+  ht : hash?
 procedure
-(hash-eq? hash) -> boolean?
-  hash : hash?
+(hash-eqv? ht) -> boolean?
+  ht : hash?
 procedure
-(hash-strong? hash) -> boolean?
-  hash : hash?
+(hash-eq? ht) -> boolean?
+  ht : hash?
 procedure
-(hash-weak? hash) -> boolean?
-  hash : hash?
+(hash-strong? ht) -> boolean?
+  ht : hash?
 procedure
-(hash-ephemeron? hash) -> boolean?
-  hash : hash?
+(hash-weak? ht) -> boolean?
+  ht : hash?
 procedure
-(hash key val ... ...) -> (and/c hash? hash-equal? immutable?)
+(hash-ephemeron? ht) -> boolean?
+  ht : hash?
+procedure
+(hash key val ... ...)
+ -> (and/c hash? hash-equal? immutable? hash-strong?)
   key : any/c
   val : any/c
 procedure
-(hasheq key val ... ...) -> (and/c hash? hash-eq? immutable?)
+(hashalw key val ... ...)
+ -> (and/c hash? hash-equal-always? immutable? hash-strong?)
   key : any/c
   val : any/c
 procedure
-(hasheqv key val ... ...) -> (and/c hash? hash-eqv? immutable?)
+(hasheq key val ... ...)
+ -> (and/c hash? hash-eq? immutable? hash-strong?)
   key : any/c
   val : any/c
 procedure
-(make-hash [assocs]) -> (and/c hash? hash-equal?)
+(hasheqv key val ... ...)
+ -> (and/c hash? hash-eqv? immutable? hash-strong?)
+  key : any/c
+  val : any/c
+procedure
+(make-hash [assocs])
+ -> (and/c hash? hash-equal? (not/c immutable?) hash-strong?)
   assocs : (listof pair?) = null
 procedure
-(make-hasheqv [assocs]) -> (and/c hash? hash-eqv?)
+(make-hashalw [assocs])
+ -> (and/c hash? hash-equal-always? (not/c immutable?) hash-strong?)
   assocs : (listof pair?) = null
 procedure
-(make-hasheq [assocs]) -> (and/c hash? hash-eq?)
+(make-hasheqv [assocs])
+ -> (and/c hash? hash-eqv? (not/c immutable?) hash-strong?)
   assocs : (listof pair?) = null
 procedure
-(make-weak-hash [assocs]) -> (and/c hash? hash-equal? hash-weak?)
+(make-hasheq [assocs])
+ -> (and/c hash? hash-eq? (not/c immutable?) hash-strong?)
   assocs : (listof pair?) = null
 procedure
-(make-weak-hasheqv [assocs]) -> (and/c hash? hash-eqv? hash-weak?)
+(make-weak-hash [assocs])
+ -> (and/c hash? hash-equal? (not/c immutable?) hash-weak?)
   assocs : (listof pair?) = null
 procedure
-(make-weak-hasheq [assocs]) -> (and/c hash? hash-eq? hash-weak?)
+(make-weak-hashalw [assocs])
+ -> (and/c hash? hash-equal-always? (not/c immutable?) hash-weak?)
+  assocs : (listof pair?) = null
+procedure
+(make-weak-hasheqv [assocs])
+ -> (and/c hash? hash-eqv? (not/c immutable?) hash-weak?)
+  assocs : (listof pair?) = null
+procedure
+(make-weak-hasheq [assocs])
+ -> (and/c hash? hash-eq? (not/c immutable?) hash-weak?)
   assocs : (listof pair?) = null
 procedure
 (make-ephemeron-hash [assocs])
- -> (and/c hash? hash-equal? hash-ephemeron?)
+ -> (and/c hash? hash-equal? (not/c immutable?) hash-ephemeron?)
+  assocs : (listof pair?) = null
+procedure
+(make-ephemeron-hashalw [assocs])
+ -> (and/c hash? hash-equal-always? (not/c immutable?) hash-ephemeron?)
   assocs : (listof pair?) = null
 procedure
 (make-ephemeron-hasheqv [assocs])
- -> (and/c hash? hash-eqv? hash-ephemeron?)
+ -> (and/c hash? hash-eqv? (not/c immutable?) hash-ephemeron?)
   assocs : (listof pair?) = null
 procedure
 (make-ephemeron-hasheq [assocs])
- -> (and/c hash? hash-eq? hash-ephemeron?)
+ -> (and/c hash? hash-eq? (not/c immutable?) hash-ephemeron?)
   assocs : (listof pair?) = null
 procedure
 (make-immutable-hash [assocs])
- -> (and/c hash? hash-equal? immutable?)
+ -> (and/c hash? hash-equal? immutable? hash-strong?)
+  assocs : (listof pair?) = null
+procedure
+(make-immutable-hashalw [assocs])
+ -> (and/c hash? hash-equal-always? immutable? hash-strong?)
   assocs : (listof pair?) = null
 procedure
 (make-immutable-hasheqv [assocs])
- -> (and/c hash? hash-eqv? immutable?)
+ -> (and/c hash? hash-eqv? immutable? hash-strong?)
   assocs : (listof pair?) = null
 procedure
 (make-immutable-hasheq [assocs])
- -> (and/c hash? hash-eq? immutable?)
+ -> (and/c hash? hash-eq? immutable? hash-strong?)
   assocs : (listof pair?) = null
 procedure
-(hash-set! hash key v) -> void?
-  hash : (and/c hash? (not/c immutable?))
+(hash-set! ht key v) -> void?
+  ht : (and/c hash? (not/c immutable?))
   key : any/c
   v : any/c
 procedure
-(hash-set*! hash key v ... ...) -> void?
-  hash : (and/c hash? (not/c immutable?))
+(hash-set*! ht key v ... ...) -> void?
+  ht : (and/c hash? (not/c immutable?))
   key : any/c
   v : any/c
 procedure
-(hash-set hash key v) -> (and/c hash? immutable?)
-  hash : (and/c hash? immutable?)
+(hash-set ht key v) -> (and/c hash? immutable?)
+  ht : (and/c hash? immutable?)
   key : any/c
   v : any/c
 procedure
-(hash-set* hash key v ... ...) -> (and/c hash? immutable?)
-  hash : (and/c hash? immutable?)
+(hash-set* ht key v ... ...) -> (and/c hash? immutable?)
+  ht : (and/c hash? immutable?)
   key : any/c
   v : any/c
 procedure
-(hash-ref hash key [failure-result]) -> any
-  hash : hash?
+(hash-ref ht key [failure-result]) -> any
+  ht : hash?
   key : any/c
   failure-result : failure-result/c
                  = (lambda ()
                      (raise (make-exn:fail:contract ....)))
 procedure
-(hash-ref-key hash key [failure-result]) -> any
-  hash : hash?
+(hash-ref-key ht key [failure-result]) -> any
+  ht : hash?
   key : any/c
   failure-result : failure-result/c
                  = (lambda ()
                      (raise (make-exn:fail:contract ....)))
 procedure
-(hash-ref! hash key to-set) -> any
-  hash : hash?
+(hash-ref! ht key to-set) -> any
+  ht : hash?
   key : any/c
   to-set : failure-result/c
 procedure
-(hash-has-key? hash key) -> boolean?
-  hash : hash?
+(hash-has-key? ht key) -> boolean?
+  ht : hash?
   key : any/c
 procedure
-(hash-update!  hash                 
-               key                  
-               updater              
-              [failure-result]) -> void?
-  hash : (and/c hash? (not/c immutable?))
+(hash-update! ht key updater [failure-result]) -> void?
+  ht : (and/c hash? (not/c immutable?))
   key : any/c
   updater : (any/c . -> . any/c)
   failure-result : failure-result/c
                  = (lambda ()
                      (raise (make-exn:fail:contract ....)))
 procedure
-(hash-update hash key updater [failure-result])
+(hash-update ht key updater [failure-result])
  -> (and/c hash? immutable?)
-  hash : (and/c hash? immutable?)
+  ht : (and/c hash? immutable?)
   key : any/c
   updater : (any/c . -> . any/c)
   failure-result : failure-result/c
                  = (lambda ()
                      (raise (make-exn:fail:contract ....)))
 procedure
-(hash-remove! hash key) -> void?
-  hash : (and/c hash? (not/c immutable?))
+(hash-remove! ht key) -> void?
+  ht : (and/c hash? (not/c immutable?))
   key : any/c
 procedure
-(hash-remove hash key) -> (and/c hash? immutable?)
-  hash : (and/c hash? immutable?)
+(hash-remove ht key) -> (and/c hash? immutable?)
+  ht : (and/c hash? immutable?)
   key : any/c
 procedure
-(hash-clear! hash) -> void?
-  hash : (and/c hash? (not/c immutable?))
+(hash-clear! ht) -> void?
+  ht : (and/c hash? (not/c immutable?))
 procedure
-(hash-clear hash) -> (and/c hash? immutable?)
-  hash : (and/c hash? immutable?)
+(hash-clear ht) -> (and/c hash? immutable?)
+  ht : (and/c hash? immutable?)
 procedure
-(hash-copy-clear hash) -> hash?
-  hash : hash?
+(hash-copy-clear ht [#:kind kind]) -> hash?
+  ht : hash?
+  kind : (or/c #f 'immutable 'mutable 'weak 'ephemeron) = #f
 procedure
-(hash-map hash proc [try-order?]) -> (listof any/c)
-  hash : hash?
+(hash-map ht proc [try-order?]) -> (listof any/c)
+  ht : hash?
   proc : (any/c any/c . -> . any/c)
   try-order? : any/c = #f
 procedure
-(hash-keys hash) -> (listof any/c)
-  hash : hash?
+(hash-map/copy ht proc [#:kind kind]) -> hash?
+  ht : hash?
+  proc : (any/c any/c . -> . (values any/c any/c))
+  kind : (or/c #f 'immutable 'mutable 'weak 'ephemeron) = #f
 procedure
-(hash-values hash) -> (listof any/c)
-  hash : hash?
+(hash-keys ht [try-order?]) -> (listof any/c)
+  ht : hash?
+  try-order? : any/c = #f
 procedure
-(hash->list hash) -> (listof (cons/c any/c any/c))
-  hash : hash?
+(hash-values ht [try-order?]) -> (listof any/c)
+  ht : hash?
+  try-order? : any/c = #f
 procedure
-(hash-keys-subset? hash1 hash2) -> boolean?
-  hash1 : hash?
-  hash2 : hash?
+(hash->list ht [try-order?]) -> (listof (cons/c any/c any/c))
+  ht : hash?
+  try-order? : any/c = #f
 procedure
-(hash-for-each hash proc [try-order?]) -> void?
-  hash : hash?
+(hash-keys-subset? ht1 ht2) -> boolean?
+  ht1 : hash?
+  ht2 : hash?
+procedure
+(hash-for-each ht proc [try-order?]) -> void?
+  ht : hash?
   proc : (any/c any/c . -> . any)
   try-order? : any/c = #f
 procedure
-(hash-count hash) -> exact-nonnegative-integer?
-  hash : hash?
+(hash-count ht) -> exact-nonnegative-integer?
+  ht : hash?
 procedure
-(hash-empty? hash) -> boolean?
-  hash : hash?
+(hash-empty? ht) -> boolean?
+  ht : hash?
 procedure
-(hash-iterate-first hash)
+(hash-iterate-first ht) -> (or/c #f exact-nonnegative-integer?)
+  ht : hash?
+procedure
+(hash-iterate-next ht pos)
  -> (or/c #f exact-nonnegative-integer?)
-  hash : hash?
-procedure
-(hash-iterate-next hash pos)
- -> (or/c #f exact-nonnegative-integer?)
-  hash : hash?
+  ht : hash?
   pos : exact-nonnegative-integer?
 procedure
-(hash-iterate-key hash pos) -> any/c
-  hash : hash?
+(hash-iterate-key ht pos) -> any/c
+  ht : hash?
   pos : exact-nonnegative-integer?
 procedure
-(hash-iterate-key hash pos bad-index-v) -> any/c
-  hash : hash?
+(hash-iterate-key ht pos bad-index-v) -> any/c
+  ht : hash?
   pos : exact-nonnegative-integer?
   bad-index-v : any/c
 procedure
-(hash-iterate-value hash pos) -> any
-  hash : hash?
+(hash-iterate-value ht pos) -> any/c
+  ht : hash?
   pos : exact-nonnegative-integer?
 procedure
-(hash-iterate-value hash pos bad-index-v) -> any
-  hash : hash?
-  pos : exact-nonnegative-integer?
-  bad-index-v : any/c
-procedure
-(hash-iterate-pair hash pos) -> (cons any/c any/c)
-  hash : hash?
-  pos : exact-nonnegative-integer?
-procedure
-(hash-iterate-pair hash pos bad-index-v) -> (cons any/c any/c)
-  hash : hash?
+(hash-iterate-value ht pos bad-index-v) -> any/c
+  ht : hash?
   pos : exact-nonnegative-integer?
   bad-index-v : any/c
 procedure
-(hash-iterate-key+value hash pos) -> any/c any/c
-  hash : hash?
+(hash-iterate-pair ht pos) -> (cons/c any/c any/c)
+  ht : hash?
   pos : exact-nonnegative-integer?
 procedure
-(hash-iterate-key+value hash             
-                        pos              
-                        bad-index-v) -> any/c any/c
-  hash : hash?
+(hash-iterate-pair ht pos bad-index-v) -> (cons/c any/c any/c)
+  ht : hash?
   pos : exact-nonnegative-integer?
   bad-index-v : any/c
 procedure
-(hash-copy hash) -> (and/c hash? (not/c immutable?))
-  hash : hash?
+(hash-iterate-key+value ht pos) -> any/c any/c
+  ht : hash?
+  pos : exact-nonnegative-integer?
 procedure
-(hash-union  h0                          
-             h ...                       
+(hash-iterate-key+value ht pos bad-index-v) -> any/c any/c
+  ht : hash?
+  pos : exact-nonnegative-integer?
+  bad-index-v : any/c
+procedure
+(hash-copy ht) -> (and/c hash? (not/c immutable?))
+  ht : hash?
+procedure
+(hash-union  ht0                         
+             ht ...                      
             [#:combine combine           
              #:combine/key combine/key]) 
  -> (and/c hash? immutable?)
-  h0 : (and/c hash? immutable?)
-  h : hash?
+  ht0 : (and/c hash? immutable?)
+  ht : hash?
   combine : (-> any/c any/c any/c)
           = (lambda _ (error 'hash-union ....))
   combine/key : (-> any/c any/c any/c any/c)
               = (lambda (k a b) (combine a b))
 procedure
-(hash-union!  h0                              
-              h ...                           
+(hash-union!  ht0                             
+              ht ...                          
              [#:combine combine               
               #:combine/key combine/key]) -> void?
-  h0 : (and/c hash? (not/c immutable?))
-  h : hash?
+  ht0 : (and/c hash? (not/c immutable?))
+  ht : hash?
   combine : (-> any/c any/c any/c)
           = (lambda _ (error 'hash-union ....))
   combine/key : (-> any/c any/c any/c any/c)
               = (lambda (k a b) (combine a b))
 procedure
-(hash-intersect  h0                          
-                 h ...                       
+(hash-intersect  ht0                         
+                 ht ...                      
                 [#:combine combine           
                  #:combine/key combine/key]) 
  -> (and/c hash? immutable?)
-  h0 : (and/c hash? immutable?)
-  h : hash?
+  ht0 : (and/c hash? immutable?)
+  ht : hash?
   combine : (-> any/c any/c any/c)
           = (lambda _ (error 'hash-intersect ...))
   combine/key : (-> any/c any/c any/c any/c)
               = (lambda (k a b) (combine a b))
+procedure
+(hash-filter ht pred) -> hash?
+  ht : hash?
+  pred : (-> any/c any/c boolean?)
+procedure
+(hash-filter-keys ht pred) -> hash?
+  ht : hash?
+  pred : procedure?
+procedure
+(hash-filter-values ht pred) -> hash?
+  ht : hash?
+  pred : procedure?
+procedure
+(treelist? v) -> boolean?
+  v : any/c
+procedure
+(treelist v ...) -> treelist?
+  v : any/c
+procedure
+(make-treelist size v) -> treelist?
+  size : exact-nonnegative-integer?
+  v : any/c
+procedure
+(treelist-empty? tl) -> boolean?
+  tl : treelist?
+value
+empty-treelist : (and/c treelist? treelist-empty?)
+procedure
+(treelist-length tl) -> exact-nonnegative-integer?
+  tl : treelist?
+procedure
+(treelist-ref tl pos) -> any/c
+  tl : treelist?
+  pos : exact-nonnegative-integer?
+procedure
+(treelist-first tl) -> any/c
+  tl : treelist?
+procedure
+(treelist-last tl) -> any/c
+  tl : treelist?
+procedure
+(treelist-insert tl pos v) -> treelist?
+  tl : treelist?
+  pos : exact-nonnegative-integer?
+  v : any/c
+procedure
+(treelist-add tl v) -> treelist?
+  tl : treelist?
+  v : any/c
+procedure
+(treelist-cons tl v) -> treelist?
+  tl : treelist?
+  v : any/c
+procedure
+(treelist-delete tl pos) -> treelist?
+  tl : treelist?
+  pos : exact-nonnegative-integer?
+procedure
+(treelist-set tl pos v) -> treelist?
+  tl : treelist?
+  pos : exact-nonnegative-integer?
+  v : any/c
+procedure
+(treelist-append tl ...) -> treelist?
+  tl : treelist?
+procedure
+(treelist-take tl n) -> treelist?
+  tl : treelist?
+  n : exact-nonnegative-integer?
+procedure
+(treelist-drop tl n) -> treelist?
+  tl : treelist?
+  n : exact-nonnegative-integer?
+procedure
+(treelist-take-right tl n) -> treelist?
+  tl : treelist?
+  n : exact-nonnegative-integer?
+procedure
+(treelist-drop-right tl n) -> treelist?
+  tl : treelist?
+  n : exact-nonnegative-integer?
+procedure
+(treelist-sublist tl n m) -> treelist?
+  tl : treelist?
+  n : exact-nonnegative-integer?
+  m : exact-nonnegative-integer?
+procedure
+(treelist-reverse tl) -> treelist?
+  tl : treelist?
+procedure
+(treelist-rest tl) -> treelist?
+  tl : treelist?
+procedure
+(treelist->vector tl) -> vector?
+  tl : treelist?
+procedure
+(treelist->list tl) -> list?
+  tl : treelist?
+procedure
+(vector->treelist vec) -> treelist?
+  vec : vector?
+procedure
+(list->treelist lst) -> treelist?
+  lst : list?
+procedure
+(treelist-map tl proc) -> treelist?
+  tl : treelist?
+  proc : (any/c . -> . any/c)
+procedure
+(treelist-for-each tl proc) -> void?
+  tl : treelist?
+  proc : (any/c . -> . any)
+procedure
+(treelist-filter keep tl) -> treelist?
+  keep : (any/c . -> . any/c)
+  tl : treelist?
+procedure
+(treelist-member? tl v [eql?]) -> boolean?
+  tl : treelist?
+  v : any/c
+  eql? : (any/c any/c . -> . any/c) = equal?
+procedure
+(treelist-find tl pred) -> any/c
+  tl : treelist?
+  pred : (any/c . -> . any/c)
+procedure
+(treelist-index-of tl v [eql?])
+ -> (or/c exact-nonnegative-integer? #f)
+  tl : treelist?
+  v : any/c
+  eql? : (any/c any/c . -> . any/c) = equal?
+procedure
+(treelist-flatten v) -> treelist?
+  v : any/c
+procedure
+(treelist-append* tlotl) -> treelist?
+  tlotl : (treelist/c treelist?)
+procedure
+(treelist-sort  tl                              
+                less-than?                      
+               [#:key key                       
+                #:cache-keys? cache-keys?]) -> treelist?
+  tl : treelist?
+  less-than? : (any/c any/c . -> . any/c)
+  key : (or/c #f (any/c . -> . any/c)) = #f
+  cache-keys? : boolean? = #f
+procedure
+(in-treelist tl) -> sequence?
+  tl : treelist?
+procedure
+(sequence->treelist s) -> treelist?
+  s : sequence?
+syntax
+(for/treelist (for-clause ...) body-or-break ... body)
+syntax
+(for*/treelist (for-clause ...) body-or-break ... body)
+procedure
+(chaperone-treelist  tl                      
+                     #:state state           
+                    [#:state-key state-key]  
+                     #:ref ref-proc          
+                     #:set set-proc          
+                     #:insert insert-proc    
+                     #:delete delete-proc    
+                     #:take take-proc        
+                     #:drop drop-proc        
+                     #:append append-proc    
+                     #:prepend prepend-proc  
+                    [#:append2 append2-proc] 
+                     prop                    
+                     prop-val ...            
+                     ...)                    
+ -> (and/c treelist? chaperone?)
+  tl : treelist?
+  state : any/c
+  state-key : any/c = (list 'fresh)
+  ref-proc : (treelist? exact-nonnegative-integer? any/c any/c
+              . -> . any/c)
+  set-proc : (treelist? exact-nonnegative-integer? any/c any/c
+              . -> . (values any/c any/c))
+  insert-proc : (treelist? exact-nonnegative-integer? any/c any/c
+                 . -> . (values any/c any/c))
+  delete-proc : (treelist? exact-nonnegative-integer? any/c
+                 . -> . any/c)
+  take-proc : (treelist? exact-nonnegative-integer? any/c
+               . -> . any/c)
+  drop-proc : (treelist? exact-nonnegative-integer? any/c
+               . -> . any/c)
+  append-proc : (treelist? treelist? any/c
+                 . -> . (values treelist? any/c))
+  prepend-proc : (treelist? treelist? any/c
+                  . -> . (values treelist? any/c))
+  append2-proc : (or/c #f (treelist? treelist? any/c any/c
+                           . -> . (values treelist? any/c any/c)))
+               = #f
+  prop : impersonator-property?
+  prop-val : any/c
+procedure
+(treelist-chaperone-state  tl            
+                           state-key     
+                          [fail-k])  -> any/c
+  tl : treelist?
+  state-key : any/c
+  fail-k : (procedure-arity-includes/c 0) = key-error
+procedure
+(mutable-treelist? v) -> boolean?
+  v : any/c
+procedure
+(mutable-treelist v ...) -> mutable-treelist?
+  v : any/c
+procedure
+(make-mutable-treelist n [v]) -> mutable-treelist?
+  n : exact-nonnegative-integer?
+  v : any/c = #f
+procedure
+(treelist-copy tl) -> mutable-treelist?
+  tl : treelist?
+procedure
+(mutable-treelist-copy tl) -> mutable-treelist?
+  tl : mutable-treelist?
+procedure
+(mutable-treelist-snapshot tl [n m]) -> treelist?
+  tl : mutable-treelist?
+  n : exact-nonnegative-integer? = 0
+  m : (or/c #f exact-nonnegative-integer?) = #f
+procedure
+(mutable-treelist-empty? tl) -> boolean?
+  tl : mutable-treelist?
+procedure
+(mutable-treelist-length tl) -> exact-nonnegative-integer?
+  tl : mutable-treelist?
+procedure
+(mutable-treelist-ref tl pos) -> any/c
+  tl : mutable-treelist?
+  pos : exact-nonnegative-integer?
+procedure
+(mutable-treelist-first tl) -> any/c
+  tl : mutable-treelist?
+procedure
+(mutable-treelist-last tl) -> any/c
+  tl : mutable-treelist?
+procedure
+(mutable-treelist-insert! tl pos v) -> void?
+  tl : mutable-treelist?
+  pos : exact-nonnegative-integer?
+  v : any/c
+procedure
+(mutable-treelist-cons! tl v) -> void?
+  tl : mutable-treelist?
+  v : any/c
+procedure
+(mutable-treelist-add! tl v) -> void?
+  tl : mutable-treelist?
+  v : any/c
+procedure
+(mutable-treelist-delete! tl pos) -> void?
+  tl : mutable-treelist?
+  pos : exact-nonnegative-integer?
+procedure
+(mutable-treelist-set! tl pos v) -> void?
+  tl : mutable-treelist?
+  pos : exact-nonnegative-integer?
+  v : any/c
+procedure
+(mutable-treelist-append! tl other-tl) -> void?
+  tl : mutable-treelist?
+  other-tl : (or/c treelist? mutable-treelist?)
+procedure
+(mutable-treelist-prepend! tl other-tl) -> void?
+  tl : mutable-treelist?
+  other-tl : (or/c treelist? mutable-treelist?)
+procedure
+(mutable-treelist-take! tl n) -> void?
+  tl : mutable-treelist?
+  n : exact-nonnegative-integer?
+procedure
+(mutable-treelist-drop! tl n) -> void?
+  tl : mutable-treelist?
+  n : exact-nonnegative-integer?
+procedure
+(mutable-treelist-take-right! tl n) -> void?
+  tl : mutable-treelist?
+  n : exact-nonnegative-integer?
+procedure
+(mutable-treelist-drop-right! tl n) -> void?
+  tl : mutable-treelist?
+  n : exact-nonnegative-integer?
+procedure
+(mutable-treelist-sublist! tl n m) -> void?
+  tl : mutable-treelist?
+  n : exact-nonnegative-integer?
+  m : exact-nonnegative-integer?
+procedure
+(mutable-treelist-reverse! tl) -> void?
+  tl : mutable-treelist?
+procedure
+(mutable-treelist->vector tl) -> vector?
+  tl : mutable-treelist?
+procedure
+(mutable-treelist->list tl) -> list?
+  tl : mutable-treelist?
+procedure
+(vector->mutable-treelist vec) -> mutable-treelist?
+  vec : vector?
+procedure
+(list->mutable-treelist lst) -> mutable-treelist?
+  lst : list?
+procedure
+(mutable-treelist-map! tl proc) -> void?
+  tl : mutable-treelist?
+  proc : (any/c . -> . any/c)
+procedure
+(mutable-treelist-for-each tl proc) -> void?
+  tl : mutable-treelist?
+  proc : (any/c . -> . any)
+procedure
+(mutable-treelist-member? tl v [eql?]) -> boolean?
+  tl : mutable-treelist?
+  v : any/c
+  eql? : (any/c any/c . -> . any/c) = equal?
+procedure
+(mutable-treelist-find tl pred) -> any/c
+  tl : mutable-treelist?
+  pred : (any/c . -> . any/c)
+procedure
+(mutable-treelist-sort!  tl                              
+                         less-than?                      
+                        [#:key key                       
+                         #:cache-keys? cache-keys?]) -> void?
+  tl : mutable-treelist?
+  less-than? : (any/c any/c . -> . any/c)
+  key : (or/c #f (any/c . -> . any/c)) = #f
+  cache-keys? : boolean? = #f
+procedure
+(in-mutable-treelist tl) -> sequence?
+  tl : mutable-treelist?
+syntax
+(for/mutable-treelist maybe-length (for-clause ...) body-or-break ... body)
+syntax
+(for*/mutable-treelist maybe-length (for-clause ...) body-or-break ... body)
+procedure
+(chaperone-mutable-treelist  tl                      
+                             #:ref ref-proc          
+                             #:set set-proc          
+                             #:insert insert-proc    
+                             #:append append-proc    
+                            [#:prepend prepend-proc] 
+                             prop                    
+                             prop-val ...            
+                             ...)                    
+ -> (and/c mutable-treelist? chaperone?)
+  tl : mutable-treelist?
+  ref-proc : (mutable-treelist? exact-nonnegative-integer? any/c
+              . -> . any/c)
+  set-proc : (mutable-treelist? exact-nonnegative-integer? any/c
+              . -> . any/c)
+  insert-proc : (mutable-treelist? exact-nonnegative-integer? any/c
+                 . -> . any/c)
+  append-proc : (mutable-treelist? treelist?
+                 . -> . treelist?)
+  prepend-proc : (treelist? mutable-treelist?
+                  . -> . treelist?)
+               = (λ (o t) (append-proc t o))
+  prop : impersonator-property?
+  prop-val : any/c
+procedure
+(impersonate-mutable-treelist  tl                      
+                               #:ref ref-proc          
+                               #:set set-proc          
+                               #:insert insert-proc    
+                               #:append append-proc    
+                              [#:prepend prepend-proc] 
+                               prop                    
+                               prop-val ...            
+                               ...)                    
+ -> (and/c mutable-treelist? impersonator?)
+  tl : mutable-treelist?
+  ref-proc : (mutable-treelist? exact-nonnegative-integer? any/c
+              . -> . any/c)
+  set-proc : (mutable-treelist? exact-nonnegative-integer? any/c
+              . -> . any/c)
+  insert-proc : (mutable-treelist? exact-nonnegative-integer? any/c
+                 . -> . any/c)
+  append-proc : (mutable-treelist? treelist?
+                 . -> . treelist?)
+  prepend-proc : (treelist? mutable-treelist?
+                  . -> . treelist?)
+               = (λ (o t) (append-proc t o))
+  prop : impersonator-property?
+  prop-val : any/c
 procedure
 (sequence? v) -> boolean?
   v : any/c
@@ -4015,31 +4799,31 @@ procedure
   bad-index-v : any/c
 procedure
 (in-mutable-hash hash) -> sequence?
-  hash : (and/c hash? (not/c immutable?) (not/c hash-weak?))
+  hash : (and/c hash? (not/c immutable?) hash-strong?)
 procedure
 (in-mutable-hash hash bad-index-v) -> sequence?
-  hash : (and/c hash? (not/c immutable?) (not/c hash-weak?))
+  hash : (and/c hash? (not/c immutable?) hash-strong?)
   bad-index-v : any/c
 procedure
 (in-mutable-hash-keys hash) -> sequence?
-  hash : (and/c hash? (not/c immutable?) (not/c hash-weak?))
+  hash : (and/c hash? (not/c immutable?) hash-strong?)
 procedure
 (in-mutable-hash-keys hash bad-index-v) -> sequence?
-  hash : (and/c hash? (not/c immutable?) (not/c hash-weak?))
+  hash : (and/c hash? (not/c immutable?) hash-strong?)
   bad-index-v : any/c
 procedure
 (in-mutable-hash-values hash) -> sequence?
-  hash : (and/c hash? (not/c immutable?) (not/c hash-weak?))
+  hash : (and/c hash? (not/c immutable?) hash-strong?)
 procedure
 (in-mutable-hash-values hash bad-index-v) -> sequence?
-  hash : (and/c hash? (not/c immutable?) (not/c hash-weak?))
+  hash : (and/c hash? (not/c immutable?) hash-strong?)
   bad-index-v : any/c
 procedure
 (in-mutable-hash-pairs hash) -> sequence?
-  hash : (and/c hash? (not/c immutable?) (not/c hash-weak?))
+  hash : (and/c hash? (not/c immutable?) hash-strong?)
 procedure
 (in-mutable-hash-pairs hash bad-index-v) -> sequence?
-  hash : (and/c hash? (not/c immutable?) (not/c hash-weak?))
+  hash : (and/c hash? (not/c immutable?) hash-strong?)
   bad-index-v : any/c
 procedure
 (in-immutable-hash hash) -> sequence?
@@ -4126,7 +4910,7 @@ procedure
   hash : (and/c hash? hash-ephemeron?)
   bad-index-v : any/c
 procedure
-(in-directory [dir use-dir?]) -> sequence?
+(in-directory [dir use-dir?]) -> (sequence/c path?)
   dir : (or/c #f path-string?) = #f
   use-dir? : ((and/c path? complete-path?) . -> . any/c)
            = (lambda (dir-path) #t)
@@ -4172,15 +4956,15 @@ procedure
                             (any/c . -> . any/c)
                             any/c
                             (or/c (any/c . -> . any/c) #f)
-                            (or/c (() () #:rest list? . ->* . any/c) #f)
-                            (or/c ((any/c) () #:rest list? . ->* . any/c) #f)))
+                            (or/c (any/c ... . -> . any/c) #f)
+                            (or/c (any/c any/c ... . -> . any/c) #f)))
                 (-> (values (any/c . -> . any)
                             (or/c (any/c . -> . any/c) #f)
                             (any/c . -> . any/c)
                             any/c
                             (or/c (any/c . -> . any/c) #f)
-                            (or/c (() () #:rest list? . ->* . any/c) #f)
-                            (or/c ((any/c) () #:rest list? . ->* . any/c) #f))))
+                            (or/c (any/c ... . -> . any/c) #f)
+                            (or/c (any/c any/c ... . -> . any/c) #f))))
 value
 prop:sequence : struct-type-property?
 procedure
@@ -4259,6 +5043,30 @@ procedure
   length : exact-positive-integer?
   seq : sequence?
 procedure
+(initiate-sequence                                                      
+                    #:pos->element pos->element                         
+                   [#:early-next-pos early-next-pos]                    
+                    #:next-pos next-pos                                 
+                    #:init-pos init-pos                                 
+                   [#:continue-with-pos? continue-with-pos?             
+                    #:continue-with-val? continue-with-val?             
+                    #:continue-after-pos+val? continue-after-pos+val?]) 
+ -> (any/c . -> . any)
+    (or/c (any/c . -> . any) #f)
+    (any/c . -> . any/c)
+    any/c
+    (or/c (any/c . -> . any/c) #f)
+    (or/c (any/c ... . -> . any/c) #f)
+    (or/c (any/c any/c ... . -> . any/c) #f)
+  pos->element : (any/c . -> . any)
+  early-next-pos : (or/c (any/c . -> . any) #f) = #f
+  next-pos : (any/c . -> . any/c)
+  init-pos : any/c
+  continue-with-pos? : (or/c (any/c . -> . any/c) #f) = #f
+  continue-with-val? : (or/c (any/c ... . -> . any/c) #f) = #f
+  continue-after-pos+val? : (or/c (any/c any/c ... . -> . any/c) #f)
+                          = #f
+procedure
 (stream? v) -> boolean?
   v : any/c
 procedure
@@ -4282,9 +5090,12 @@ procedure
 (stream-force s) -> stream?
   s : stream?
 syntax
-(stream e ...)
+(stream elem-expr ...)
+ 
+elem-expr = (values single-expr ...)
+          | single-expr
 syntax
-(stream* e ... tail)
+(stream* elem-expr ... tail-expr)
 procedure
 (in-stream s) -> sequence?
   s : stream?
@@ -4487,6 +5298,10 @@ procedure
   dict : dict?
   proc : (any/c any/c . -> . any/c)
 procedure
+(dict-map/copy dict proc) -> dict?
+  dict : dict?
+  proc : (any/c any/c . -> . (values any/c any/c))
+procedure
 (dict-for-each dict proc) -> void?
   dict : dict?
   proc : (any/c any/c . -> . any)
@@ -4630,6 +5445,9 @@ procedure
 (set-equal? x) -> boolean?
   x : any/c
 procedure
+(set-equal-always? x) -> boolean?
+  x : any/c
+procedure
 (set-eqv? x) -> boolean?
   x : any/c
 procedure
@@ -4648,6 +5466,9 @@ procedure
 (set v ...) -> (and/c generic-set? set-equal? set?)
   v : any/c
 procedure
+(setalw v ...) -> (and/c generic-set? set-equal-always? set?)
+  v : any/c
+procedure
 (seteqv v ...) -> (and/c generic-set? set-eqv? set?)
   v : any/c
 procedure
@@ -4656,6 +5477,10 @@ procedure
 procedure
 (mutable-set v ...)
  -> (and/c generic-set? set-equal? set-mutable?)
+  v : any/c
+procedure
+(mutable-setalw v ...)
+ -> (and/c generic-set? set-equal-always? set-mutable?)
   v : any/c
 procedure
 (mutable-seteqv v ...)
@@ -4669,6 +5494,10 @@ procedure
 (weak-set v ...) -> (and/c generic-set? set-equal? set-weak?)
   v : any/c
 procedure
+(weak-setalw v ...)
+ -> (and/c generic-set? set-equal-always? set-weak?)
+  v : any/c
+procedure
 (weak-seteqv v ...) -> (and/c generic-set? set-eqv? set-weak?)
   v : any/c
 procedure
@@ -4676,6 +5505,10 @@ procedure
   v : any/c
 procedure
 (list->set lst) -> (and/c generic-set? set-equal? set?)
+  lst : list?
+procedure
+(list->setalw lst)
+ -> (and/c generic-set? set-equal-always? set?)
   lst : list?
 procedure
 (list->seteqv lst) -> (and/c generic-set? set-eqv? set?)
@@ -4688,6 +5521,10 @@ procedure
  -> (and/c generic-set? set-equal? set-mutable?)
   lst : list?
 procedure
+(list->mutable-setalw lst)
+ -> (and/c generic-set? set-equal-always? set-mutable?)
+  lst : list?
+procedure
 (list->mutable-seteqv lst)
  -> (and/c generic-set? set-eqv? set-mutable?)
   lst : list?
@@ -4698,6 +5535,10 @@ procedure
 procedure
 (list->weak-set lst)
  -> (and/c generic-set? set-equal? set-weak?)
+  lst : list?
+procedure
+(list->weak-setalw lst)
+ -> (and/c generic-set? set-equal-always? set-weak?)
   lst : list?
 procedure
 (list->weak-seteqv lst)
@@ -4713,11 +5554,15 @@ syntax
 syntax
 (for/seteqv (for-clause ...) body ...+)
 syntax
+(for/setalw (for-clause ...) body ...+)
+syntax
 (for*/set (for-clause ...) body ...+)
 syntax
 (for*/seteq (for-clause ...) body ...+)
 syntax
 (for*/seteqv (for-clause ...) body ...+)
+syntax
+(for*/setalw (for-clause ...) body ...+)
 syntax
 (for/mutable-set (for-clause ...) body ...+)
 syntax
@@ -4725,11 +5570,15 @@ syntax
 syntax
 (for/mutable-seteqv (for-clause ...) body ...+)
 syntax
+(for/mutable-setalw (for-clause ...) body ...+)
+syntax
 (for*/mutable-set (for-clause ...) body ...+)
 syntax
 (for*/mutable-seteq (for-clause ...) body ...+)
 syntax
 (for*/mutable-seteqv (for-clause ...) body ...+)
+syntax
+(for*/mutable-setalw (for-clause ...) body ...+)
 syntax
 (for/weak-set (for-clause ...) body ...+)
 syntax
@@ -4737,11 +5586,15 @@ syntax
 syntax
 (for/weak-seteqv (for-clause ...) body ...+)
 syntax
+(for/weak-setalw (for-clause ...) body ...+)
+syntax
 (for*/weak-set (for-clause ...) body ...+)
 syntax
 (for*/weak-seteq (for-clause ...) body ...+)
 syntax
 (for*/weak-seteqv (for-clause ...) body ...+)
+syntax
+(for*/weak-setalw (for-clause ...) body ...+)
 procedure
 (in-immutable-set st) -> sequence?
   st : set?
@@ -4768,7 +5621,8 @@ procedure
         #:lazy? lazy?                   
         #:equal-key/c equal-key/c]) -> contract?
   elem/c : chaperone-contract?
-  cmp : (or/c 'dont-care 'equal 'eqv 'eq) = 'dont-care
+  cmp : (or/c 'dont-care 'equal 'equal-always 'eqv 'eq)
+      = 'dont-care
   kind : (or/c 'dont-care 'immutable 'mutable 'weak 'mutable-or-weak)
        = 'immutable
   lazy? : any/c = (not (and (equal? kind 'immutable)
@@ -4976,9 +5830,13 @@ procedure
 (compose1 proc ...) -> procedure?
   proc : procedure?
 procedure
-(procedure-rename proc name) -> procedure?
+(procedure-rename proc name [realm]) -> procedure?
   proc : procedure?
   name : symbol?
+  realm : symbol? = 'racket
+procedure
+(procedure-realm proc) -> symbol?
+  proc : procedure?
 procedure
 (procedure->method proc) -> procedure?
   proc : procedure?
@@ -5015,15 +5873,23 @@ procedure
   k : exact-nonnegative-integer?
   kws-ok? : any/c = #f
 procedure
-(procedure-reduce-arity proc arity [name]) -> procedure?
+(procedure-reduce-arity  proc        
+                         arity       
+                        [name        
+                         realm]) -> procedure?
   proc : procedure?
   arity : procedure-arity?
   name : (or/c symbol? #f) = #f
+  realm : symbol? = 'racket
 procedure
-(procedure-reduce-arity-mask proc mask [name]) -> procedure?
+(procedure-reduce-arity-mask  proc        
+                              mask        
+                             [name        
+                              realm]) -> procedure?
   proc : procedure?
   mask : exact-integer?
   name : (or/c symbol? #f) = #f
+  realm : symbol? = 'racket
 procedure
 (procedure-keywords proc) -> (listof keyword?)
                              (or/c (listof keyword?) #f)
@@ -5033,29 +5899,37 @@ procedure
   proc : procedure?
 procedure
 (make-keyword-procedure proc [plain-proc]) -> procedure?
-  proc : (((listof keyword?) list?) () #:rest list? . ->* . any)
+  proc : ((listof keyword?) list? any/c ... . -> . any)
   plain-proc : procedure?
              = (lambda args (apply proc null null args))
 procedure
-(procedure-reduce-keyword-arity proc             
-                                arity            
-                                required-kws     
-                                allowed-kws) -> procedure?
+(procedure-reduce-keyword-arity  proc             
+                                 arity            
+                                 required-kws     
+                                 allowed-kws      
+                                [name             
+                                 realm])      -> procedure?
   proc : procedure?
   arity : procedure-arity?
   required-kws : (listof keyword?)
   allowed-kws : (or/c (listof keyword?)
                       #f)
+  name : (or/c symbol? #f) = #f
+  realm : symbol? = 'racket
 procedure
-(procedure-reduce-keyword-arity-mask proc             
-                                     mask             
-                                     required-kws     
-                                     allowed-kws) -> procedure?
+(procedure-reduce-keyword-arity-mask  proc             
+                                      mask             
+                                      required-kws     
+                                      allowed-kws      
+                                     [name             
+                                      realm])      -> procedure?
   proc : procedure?
   mask : exact-integer?
   required-kws : (listof keyword?)
   allowed-kws : (or/c (listof keyword?)
                        #f)
+  name : (or/c symbol? #f) = #f
+  realm : symbol? = 'racket
 struct
 (struct arity-at-least (value)
     #:extra-constructor-name make-arity-at-least)
@@ -5090,7 +5964,7 @@ procedure
 (primitive? v) -> boolean?
   v : any/c
 procedure
-(primitive-closure? v) -> boolean
+(primitive-closure? v) -> boolean?
   v : any/c
 procedure
 (primitive-result-arity prim) -> procedure-arity?
@@ -5100,7 +5974,10 @@ procedure
   v : any/c
 procedure
 (const v) -> procedure?
-  v : any
+  v : any/c
+procedure
+(const* v ...) -> procedure?
+  v : any/c
 syntax
 (thunk  body ...+)
 syntax
@@ -5119,13 +5996,13 @@ procedure
 procedure
 (curry proc) -> procedure?
   proc : procedure?
-(curry proc v ...+) -> any/c
+(curry proc v ...+) -> any
   proc : procedure?
   v : any/c
 procedure
 (curryr proc) -> procedure?
   proc : procedure?
-(curryr proc v ...+) -> any/c
+(curryr proc v ...+) -> any
   proc : procedure?
   v : any/c
 procedure
@@ -5167,6 +6044,7 @@ struct-option = #:mutable
               | #:auto-value auto-expr
               | #:guard guard-expr
               | #:property prop-expr val-expr
+              | #:properties prop-list-expr
               | #:transparent
               | #:prefab
               | #:sealed
@@ -5232,36 +6110,50 @@ procedure
   guard : (or/c procedure? #f) = #f
   constructor-name : (or/c symbol? #f) = #f
 procedure
-(make-struct-field-accessor  accessor-proc     
-                             field-pos         
-                            [field-name])  -> procedure?
+(make-struct-field-accessor  accessor-proc        
+                             field-pos            
+                            [field/proc-name      
+                             arg-contract-str     
+                             realm])          -> procedure?
   accessor-proc : struct-accessor-procedure?
   field-pos : exact-nonnegative-integer?
-  field-name : (or/c symbol? #f)
-             = (symbol->string (format "field~a" field-pos))
+  field/proc-name : (or/c symbol? #f)
+                  = (symbol->string (format "field~a" field-pos))
+  arg-contract-str : (or/c string? symbol? #f) = #f
+  realm : symbol? = 'racket
 procedure
-(make-struct-field-mutator  mutator-proc     
-                            field-pos        
-                           [field-name]) -> procedure?
+(make-struct-field-mutator  mutator-proc         
+                            field-pos            
+                           [field/proc-name      
+                            arg-contract-str     
+                            realm])          -> procedure?
   mutator-proc : struct-mutator-procedure?
   field-pos : exact-nonnegative-integer?
-  field-name : (or/c symbol? #f)
-             = (symbol->string (format "field~a" field-pos))
+  field/proc-name : (or/c symbol? #f)
+                  = (symbol->string (format "field~a" field-pos))
+  arg-contract-str : (or/c string? symbol? #f) = #f
+  realm : symbol? = 'racket
 value
 prop:sealed : struct-type-property?
 procedure
-(make-struct-type-property  name               
-                           [guard              
-                            supers             
-                            can-impersonate?]) 
+(make-struct-type-property  name             
+                           [guard            
+                            supers           
+                            can-impersonate? 
+                            accessor-name    
+                            contract-str     
+                            realm])          
  -> struct-type-property?
-    procedure?
+    (any/c . -> . boolean?)
     procedure?
   name : symbol?
   guard : (or/c procedure? #f 'can-impersonate) = #f
   supers : (listof (cons/c struct-type-property?  = null
                            (any/c . -> . any/c)))
   can-impersonate? : any/c = #f
+  accessor-name : (or/c symbol? #f) = #f
+  contract-str : (or/c string? symbol? #f) = #f
+  realm : symbol? = 'racket
 procedure
 (struct-type-property? v) -> boolean?
   v : any/c
@@ -5285,6 +6177,7 @@ generics-opt = #:defaults ([default-pred? default-impl ...] ...)
              | #:defined-predicate defined-pred-id
              | #:defined-table defined-table-id
              | #:derive-property prop-expr prop-value-expr
+             | #:requires [required-method-id ...]
                 
  kw-formals* = (arg* ...)
              | (arg* ...+ . rest-id)
@@ -5394,6 +6287,10 @@ procedure
   key : prefab-key?
   v : any/c
 procedure
+(prefab-struct-type-key+field-count type)
+ -> (or/c #f (cons/c prefab-key? (integer-in 0 32768)))
+  type : struct-type?
+procedure
 (prefab-key->struct-type key field-count) -> struct-type?
   key : prefab-key?
   field-count : (integer-in 0 32768)
@@ -5448,6 +6345,10 @@ syntax
  
 name-clause = id
             | (id contract-expr)
+            | (id #:public default-expr)
+            | (id #:override default-expr)
+            | (id contract-expr #:public impl-expr)
+            | (id contract-expr #:override impl-expr)
 syntax
 (interface* (super-interface-expr ...)
             ([property-expr val-expr] ...)
@@ -5455,6 +6356,10 @@ syntax
  
 name-clause = id
             | (id contract-expr)
+            | (id #:public default-expr)
+            | (id #:override default-expr)
+            | (id contract-expr #:public default-expr)
+            | (id contract-expr #:override default-expr)
 value
 object% : class?
 syntax
@@ -5654,6 +6559,11 @@ syntax
 (new class-expr (id by-name-expr) ...)
 syntax
 (instantiate class-expr (by-pos-expr ...) (id by-name-expr) ...)
+procedure
+(dynamic-instantiate cls pos-vs named-vs) -> object?
+  cls : class?
+  pos-vs : list?
+  named-vs : (listof (cons/c symbol? any/c))
 syntax
 super-make-object
 syntax
@@ -5691,7 +6601,7 @@ syntax
 msg = (method-id arg ...)
     | (method-id arg ... . arg-list-expr)
 syntax
-(with-method ((id (obj-expr method-id)) ...)
+(with-method ([id (obj-expr method-id)] ...)
   body ...+)
 syntax
 (get-field id obj-expr)
@@ -6099,7 +7009,12 @@ syntax
 syntax
 (define-values/invoke-unit unit-expr
   (import tagged-sig-spec ...)
-  (export tagged-sig-spec ...))
+  (export tagged-sig-spec ...)
+  maybe-results-clause)
+ 
+maybe-results-clause = 
+                     | (values result-id ...)
+                     | (values result-id ... . rest-results-id)
 syntax
 (compound-unit
   (import link-binding ...)
@@ -6159,13 +7074,23 @@ syntax
 unit-spec = unit-id
           | (link link-unit-id ...)
 syntax
-(define-values/invoke-unit/infer maybe-exports unit-spec)
+(define-values/invoke-unit/infer
+  unit-spec
+  maybe-exports
+  maybe-results-clause)
+(define-values/invoke-unit/infer
+  (export tagged-sig-spec ...)
+  unit-spec)
  
-maybe-exports = 
-              | (export tagged-sig-spec ...)
-                 
-    unit-spec = unit-id
-              | (link link-unit-id ...)
+           unit-spec = unit-id
+                     | (link link-unit-id ...)
+                        
+       maybe-exports = 
+                     | (export tagged-sig-spec ...)
+                        
+maybe-results-clause = 
+                     | (values result-id ...)
+                     | (values result-id ... . rest-results-id)
 syntax
 (unit-from-context tagged-sig-spec)
 syntax
@@ -6215,13 +7140,13 @@ syntax
 (provide-signature-elements sig-spec ...)
 syntax
 (unit/c
-  (import sig-block ...)
-  (export sig-block ...)
+  (import sig-spec-block ...)
+  (export sig-spec-block ...)
   init-depends-decl
   optional-body-ctc)
  
-        sig-block = (tagged-sig-id [id contract] ...)
-                  | tagged-sig-id
+   sig-spec-block = (tagged-sig-spec [id contract] ...)
+                  | tagged-sig-spec
                      
 init-depends-decl = 
                   | (init-depend tagged-sig-id ...)
@@ -6326,6 +7251,10 @@ procedure
   j : (or/c exact-integer? #f)
   k : (or/c exact-integer? #f)
 procedure
+(complex/c real imag) -> flat-contract?
+  real : flat-contract?
+  imag : flat-contract?
+procedure
 (char-in a b) -> flat-contract?
   a : char?
   b : char?
@@ -6408,6 +7337,14 @@ procedure
 (*list/c prefix suffix ...) -> list-contract?
   prefix : contract?
   suffix : contract?
+procedure
+(treelist/c ctc [#:flat? flat? #:lazy? lazy?]) -> contract?
+  ctc : contract?
+  flat? : any/c = (flat-contract? ctc)
+  lazy? : any/c = #f
+procedure
+(mutable-treelist/c ctc) -> contract?
+  ctc : contract?
 procedure
 (syntax/c c) -> flat-contract?
   c : flat-contract?
@@ -6551,6 +7488,7 @@ syntax
      (mandatory-dependent-dom ...)
      dependent-rest
      pre-condition
+     param-value
      dependent-range
      post-condition)
 (->i maybe-chaperone
@@ -6558,6 +7496,7 @@ syntax
      (optional-dependent-dom ...)
      dependent-rest
      pre-condition
+     param-value
      dependent-range
      post-condition)
  
@@ -6580,6 +7519,10 @@ mandatory-dependent-dom = id+ctc
                           expr pre-condition
                         | #:pre/name (id ...)
                           string boolean-expr pre-condition
+                           
+            param-value = 
+                        | #:param (id ...)
+                          param-expr val-expr param-value
                            
         dependent-range = any
                         | id+ctc
@@ -6692,19 +7635,21 @@ procedure
 (struct-type-property/c value-contract) -> contract?
   value-contract : contract?
 syntax
-(contract-out unprotected-submodule contract-out-item ...)
+(contract-in module-path in-out-item ...)
+syntax
+(contract-out unprotected-submodule in-out-item ...)
  
-unprotected-submodule = 
-                      | #:unprotected-submodule submodule-name
-                         
-    contract-out-item = (struct id/ignored ((id contract-expr) ...)
+          in-out-item = [id contract-expr]
+                      | (rename internal-id external-id contract-expr)
+                      | (struct id/ignored ([id contract-expr] ...)
                           struct-option)
-                      | (rename orig-id id contract-expr)
-                      | (id contract-expr)
                       | #:∃ poly-variables
                       | #:exists poly-variables
                       | #:∀ poly-variables
                       | #:forall poly-variables
+                         
+unprotected-submodule = 
+                      | #:unprotected-submodule submodule-name
                          
        poly-variables = id
                       | (id ...)
@@ -6717,7 +7662,7 @@ unprotected-submodule = 
 syntax
 (recontract-out id ...)
 syntax
-(provide/contract unprotected-submodule contract-out-item ...)
+(provide/contract unprotected-submodule in-out-item ...)
 syntax
 (struct-guard/c contract-expr ...)
 syntax
@@ -6755,22 +7700,15 @@ syntax
 (define-module-boundary-contract id
   orig-id
   contract-expr
-  pos-blame-party
-  source-loc
-  name-for-blame
-  context-limit)
+  d-m-b-c-kwd-arg ...)
  
-pos-blame-party = 
-                | #:pos-source pos-source-expr
-                   
-     source-loc = 
-                | #:srcloc srcloc-expr
-                   
- name-for-blame = 
+d-m-b-c-kwd-arg = #:name-for-contract name-for-contract-id
                 | #:name-for-blame blame-id
-                   
-  context-limit = 
+                | #:srcloc srcloc-expr
+                | #:pos-source pos-source-expr
                 | #:context-limit limit-expr
+                | #:lift-to-end? boolean
+                | #:start-swapped? boolean
 syntax
 (contract contract-expr to-protect-expr
           positive-blame-expr negative-blame-expr)
@@ -7025,7 +7963,7 @@ procedure
                                #:generate generate                                         
                                #:list-contract? is-list-contract?])                        
  -> flat-contract-property?
-  get-name : (-> contract? any/c)
+  get-name : (or/c #f (-> contract? any/c))
            = (λ (c) 'anonymous-flat-contract)
   get-first-order : (-> contract? (-> any/c boolean?))
                   = (λ (c) (λ (x) #t))
@@ -7068,7 +8006,7 @@ procedure
                                     #:exercise exercise                                         
                                     #:list-contract? is-list-contract?])                        
  -> chaperone-contract-property?
-  get-name : (-> contract? any/c)
+  get-name : (or/c #f (-> contract? any/c))
            = (λ (c) 'anonymous-chaperone-contract)
   get-first-order : (-> contract? (-> any/c boolean?))
                   = (λ (c) (λ (x) #t))
@@ -7119,7 +8057,8 @@ procedure
                           #:exercise exercise                                         
                           #:list-contract? is-list-contract?])                        
  -> contract-property?
-  get-name : (-> contract? any/c) = (λ (c) 'anonymous-contract)
+  get-name : (or/c #f (-> contract? any/c))
+           = (λ (c) 'anonymous-contract)
   get-first-order : (-> contract? (-> any/c boolean?))
                   = (λ (c) (λ (x) #t))
   late-neg-proj : (or/c #f (-> contract? (-> blame? (-> any/c any/c any/c))))
@@ -7432,17 +8371,19 @@ procedure
 syntax
 (match val-expr clause ...)
  
-clause = [pat body ...+]
-       | [pat (=> id) body ...+]
-       | [pat #:when cond-expr body ...+]
+  clause = [pat option=> option ... body ...+]
+            
+option=> = 
+         | (=> id)
+            
+  option = #:when cond-expr
+         | #:do [do-body ...]
 syntax
 (match* (val-expr ...+) clause* ...)
  
-clause* = [(pat ...+) body ...+]
-        | [(pat ...+) (=> id) body ...+]
-        | [(pat ...+) #:when cond-expr body ...+]
+clause* = [(pat ...+) option=> option ... body ...+]
 syntax
-(match/values expr clause clause ...)
+(match/values expr clause* clause* ...)
 syntax
 (define/match (head args)
   match*-clause ...)
@@ -7458,15 +8399,19 @@ syntax
               | keyword arg-id
               | keyword [arg-id default-expr]
                  
-match*-clause = [(pat ...+) body ...+]
-              | [(pat ...+) (=> id) body ...+]
-              | [(pat ...+) #:when cond-expr body ...+]
+match*-clause = [(pat ...+) option=> option ... body ...+]
 syntax
 (match-lambda clause ...)
 syntax
+(match-λ clause ...)
+syntax
 (match-lambda* clause ...)
 syntax
+(match-λ* clause ...)
+syntax
 (match-lambda** clause* ...)
+syntax
+(match-λ** clause* ...)
 syntax
 (match-let ([pat expr] ...) body ...+)
 syntax
@@ -7562,6 +8507,22 @@ procedure
   bad-pos : exact-nonnegative-integer?
   v : any/c
 procedure
+(raise-argument-error* name realm expected v) -> any
+  name : symbol?
+  realm : symbol?
+  expected : string?
+  v : any/c
+(raise-argument-error* name         
+                       realm        
+                       expected     
+                       bad-pos      
+                       v ...)   -> any
+  name : symbol?
+  realm : symbol?
+  expected : string?
+  bad-pos : exact-nonnegative-integer?
+  v : any/c
+procedure
 (raise-result-error name expected v) -> any
   name : symbol?
   expected : string?
@@ -7571,6 +8532,22 @@ procedure
                     bad-pos      
                     v ...)   -> any
   name : symbol?
+  expected : string?
+  bad-pos : exact-nonnegative-integer?
+  v : any/c
+procedure
+(raise-result-error* name realm expected v) -> any
+  name : symbol?
+  realm : symbol?
+  expected : string?
+  v : any/c
+(raise-result-error* name         
+                     realm        
+                     expected     
+                     bad-pos      
+                     v ...)   -> any
+  name : symbol?
+  realm : symbol?
   expected : string?
   bad-pos : exact-nonnegative-integer?
   v : any/c
@@ -7585,6 +8562,18 @@ procedure
   field : string?
   v : any/c
 procedure
+(raise-arguments-error* name        
+                        realm       
+                        message     
+                        field       
+                        v ...       
+                        ...)    -> any
+  name : symbol?
+  realm : symbol?
+  message : string?
+  field : string?
+  v : any/c
+procedure
 (raise-range-error  name                  
                     type-description      
                     index-prefix          
@@ -7594,6 +8583,25 @@ procedure
                     upper-bound           
                    [alt-lower-bound]) -> any
   name : symbol?
+  type-description : string?
+  index-prefix : string?
+  index : exact-integer?
+  in-value : any/c
+  lower-bound : exact-integer?
+  upper-bound : exact-integer?
+  alt-lower-bound : (or/c #f exact-integer?) = #f
+procedure
+(raise-range-error*  name                  
+                     realm                 
+                     type-description      
+                     index-prefix          
+                     index                 
+                     in-value              
+                     lower-bound           
+                     upper-bound           
+                    [alt-lower-bound]) -> any
+  name : symbol?
+  realm : symbol?
   type-description : string?
   index-prefix : string?
   index : exact-integer?
@@ -7629,8 +8637,30 @@ procedure
                          arity-at-least?)))
   arg-v : any/c
 procedure
+(raise-arity-error* name           
+                    realm          
+                    arity-v        
+                    arg-v ...) -> any
+  name : (or/c symbol? procedure?)
+  realm : symbol?
+  arity-v : (or/c exact-nonnegative-integer?
+                  arity-at-least?
+                  (listof
+                   (or/c exact-nonnegative-integer?
+                         arity-at-least?)))
+  arg-v : any/c
+procedure
 (raise-arity-mask-error name mask arg-v ...) -> any
   name : (or/c symbol? procedure?)
+  mask : exact-integer?
+  arg-v : any/c
+procedure
+(raise-arity-mask-error* name           
+                         realm          
+                         mask           
+                         arg-v ...) -> any
+  name : (or/c symbol? procedure?)
+  realm : symbol?
   mask : exact-integer?
   arg-v : any/c
 procedure
@@ -7643,18 +8673,34 @@ procedure
   detail-str : (or/c string? #f)
   result-v : any/c
 procedure
-(raise-syntax-error  name                 
-                     message              
-                    [expr                 
-                     sub-expr             
-                     extra-sources        
-                     message-suffix]) -> any
+(raise-result-arity-error* name              
+                           realm             
+                           arity-v           
+                           detail-str        
+                           result-v ...) -> any
+  name : (or/c symbol? #f)
+  realm : symbol?
+  arity-v : exact-nonnegative-integer?
+  detail-str : (or/c string? #f)
+  result-v : any/c
+procedure
+(raise-syntax-error  name               
+                     message            
+                    [expr               
+                     sub-expr           
+                     extra-sources      
+                     message-suffix     
+                     #:exn exn])    -> any
   name : (or/c symbol? #f)
   message : string?
   expr : any/c = #f
   sub-expr : any/c = #f
   extra-sources : (listof syntax?) = null
   message-suffix : string? = ""
+  exn : (-> string?                = exn:fail:syntax
+            continuation-mark-set?
+            (listof syntax?)
+            exn:fail:syntax?)
 procedure
 (unquoted-printing-string? v) -> boolean?
   v : any/c
@@ -7695,6 +8741,10 @@ parameter
 (error-print-context-length cnt) -> void?
   cnt : exact-nonnegative-integer?
 parameter
+(error-print-source-location) -> boolean?
+(error-print-source-location include?) -> void?
+  include? : any/c
+parameter
 (error-value->string-handler)
  -> (any/c exact-nonnegative-integer?
            . -> .
@@ -7713,9 +8763,19 @@ parameter
                . -> .
                string?)
 parameter
-(error-print-source-location) -> boolean?
-(error-print-source-location include?) -> void?
-  include? : any/c
+(error-syntax->name-handler)
+ -> (syntax? . -> . (or/c symbol? #f))
+(error-syntax->name-handler proc) -> void?
+  proc : (syntax? . -> . (or/c symbol? #f))
+parameter
+(error-module-path->string-handler)
+ -> (any/c exact-nonnegative-integer?
+           . -> .
+           string?)
+(error-module-path->string-handler proc) -> void?
+  proc : (any/c exact-nonnegative-integer?
+                . -> .
+                string?)
 struct
 (struct exn (message continuation-marks)
     #:extra-constructor-name make-exn
@@ -7872,6 +8932,27 @@ procedure
 (exn->string exn) -> string?
   exn : (or/c exn? any/c)
 procedure
+(error-message->adjusted-string name               
+                                name-realm         
+                                message            
+                                message-realm) -> string?
+  name : (or/c symbol? #f)
+  name-realm : symbol?
+  message : string?
+  message-realm : symbol?
+procedure
+(error-contract->adjusted-string contract-str        
+                                 contract-realm) -> string?
+  contract-str : string?
+  contract-realm : symbol?
+parameter
+(current-error-message-adjuster)
+ -> (symbol? . -> . (or/c procedure? #f))
+(current-error-message-adjuster proc) -> void?
+  proc : (symbol? . -> . (or/c procedure? #f))
+value
+error-message-adjuster-key : symbol?
+procedure
 (promise? v) -> boolean?
   v : any/c
 syntax
@@ -7909,6 +8990,17 @@ body/option = body
             | #:work-while while-evt-expr
             | #:tick tick-secs-expr
             | #:use use-ratio-expr
+syntax
+(for/list/concurrent maybe-group (for-clause ...)
+  body-or-break ... body)
+ 
+maybe-group = 
+            | #:group thread-group-expr
+ 
+  thread-group-expr : thread-group?
+syntax
+(for*/list/concurrent maybe-group (for-clause ...)
+  body-or-break ... body)
 procedure
 (call-with-continuation-prompt  proc           
                                [prompt-tag     
@@ -8050,7 +9142,9 @@ procedure
           ((continuation? . -> . any) . -> . any)
           . -> . any)
 procedure
-(new-prompt) -> any
+(new-prompt) -> continuation-prompt-tag?
+(new-prompt name) -> continuation-prompt-tag?
+  name : symbol?
 syntax
 (set prompt-expr expr ...+)
 syntax
@@ -8122,8 +9216,10 @@ procedure
 (continuation-mark-set? v) -> boolean?
   v : any/c
 procedure
-(continuation-mark-set->context mark-set) -> list?
+(continuation-mark-set->context  mark-set      
+                                [realms?]) -> list?
   mark-set : continuation-mark-set?
+  realms? : any/c = #f
 procedure
 (break-enabled) -> boolean?
 (break-enabled on?) -> void?
@@ -8152,13 +9248,18 @@ parameter
 (executable-yield-handler proc) -> void?
   proc : (byte? . -> . any)
 procedure
+(black-box v) -> any/c
+  v : any/c
+procedure
 (assert-unreachable) -> none/c
 syntax
 (with-assert-unreachable
   body ...+)
 procedure
-(thread thunk) -> thread?
+(thread thunk [#:pool pool #:keep keep]) -> thread?
   thunk : (-> any)
+  pool : (or/c #f 'own parallel-thread-pool?) = #f
+  keep : (or/c #f 'results) = #f
 procedure
 (thread? v) -> thread?
   v : any/c
@@ -8195,8 +9296,9 @@ procedure
 (thread-dead? thd) -> any
   thd : thread?
 procedure
-(thread-wait thd) -> void?
+(thread-wait thd [fail-k]) -> any
   thd : thread?
+  fail-k : (procedure-arity-includes/c 0) = void
 procedure
 (thread-dead-evt thd) -> evt?
   thd : thread?
@@ -8221,6 +9323,15 @@ procedure
 procedure
 (thread-rewind-receive lst) -> void?
   lst : list?
+procedure
+(parallel-thread-pool? v) -> thread?
+  v : any/c
+procedure
+(make-parallel-thread-pool [n]) -> parallel-thread-pool?
+  n : exact-positive-integer? = (processor-count)
+procedure
+(parallel-thread-pool-close p) -> void?
+  p : parallel-thread-pool?
 procedure
 (evt? v) -> boolean?
   v : any/c
@@ -8269,8 +9380,9 @@ never-evt : evt?
 procedure
 (system-idle-evt) -> evt?
 procedure
-(alarm-evt msecs) -> evt?
+(alarm-evt msecs [monotonic?]) -> evt?
   msecs : real?
+  monotonic? : any/c = #f
 procedure
 (handle-evt? evt) -> boolean?
   evt : evt?
@@ -8416,10 +9528,11 @@ procedure
 (thread-cell-values? v) -> boolean?
   v : any/c
 procedure
-(make-parameter v [guard name]) -> parameter?
+(make-parameter v [guard name realm]) -> parameter?
   v : any/c
   guard : (or/c (any/c . -> . any) #f) = #f
   name : symbol? = 'parameter-procedure
+  realm : symbol? = 'racket
 syntax
 (parameterize ([parameter-expr value-expr] ...)
   body ...+)
@@ -8429,12 +9542,16 @@ syntax
 (parameterize* ((parameter-expr value-expr) ...)
   body ...+)
 procedure
-(make-derived-parameter parameter     
-                        guard         
-                        wrap)     -> parameter?
+(make-derived-parameter  parameter     
+                         guard         
+                         wrap          
+                        [name          
+                         realm])   -> parameter?
   parameter : parameter?
   guard : (any/c . -> . any)
   wrap : (any/c . -> . any)
+  name : symbol? = (object-name parameter)
+  realm : symbol? = (procedure-realm parameter)
 procedure
 (parameter? v) -> boolean?
   v : any/c
@@ -8471,9 +9588,9 @@ procedure
 procedure
 (processor-count) -> exact-positive-integer?
 syntax
-(for/async (for-clause ...) body ...+)
+(for/async (for-clause ...) body-or-break ... body)
 syntax
-(for*/async (for-clause ...) body ...+)
+(for*/async (for-clause ...) body-or-break ... body)
 procedure
 (make-fsemaphore init) -> fsemaphore?
   init : exact-nonnegative-integer?
@@ -8699,9 +9816,9 @@ const
 template
 
 head-template ellipsis ...+
-
+syntax
 (~@ . template)
-
+syntax
 (~? head-template1 head-template2)
 
 (~? head-template)
@@ -8861,8 +9978,8 @@ procedure
   stx : syntax?
   shift : (or/c exact-integer? #f)
 procedure
-(generate-temporaries stx-pair) -> (listof identifier?)
-  stx-pair : (or syntax? list?)
+(generate-temporaries v) -> (listof identifier?)
+  v : stx-list?
 procedure
 (identifier-prune-lexical-context  id-stx     
                                   [syms]) -> identifier?
@@ -8920,9 +10037,10 @@ procedure
 (check-duplicate-identifier ids) -> (or/c identifier? #f)
   ids : (listof identifier?)
 procedure
-(identifier-binding  id-stx              
-                    [phase-level         
-                     top-level-symbol?]) 
+(identifier-binding  id-stx            
+                    [phase-level       
+                     top-level-symbol? 
+                     exact-scopes?])   
  -> (or/c 'lexical
           #f
           (list/c module-path-index?
@@ -8937,6 +10055,7 @@ procedure
   phase-level : (or/c exact-integer? #f)
               = (syntax-local-phase-level)
   top-level-symbol? : any/c = #f
+  exact-scopes? : any/c = #f
 procedure
 (identifier-transformer-binding  id-stx           
                                 [rt-phase-level]) 
@@ -8977,11 +10096,58 @@ procedure
                   phase+space?))
   id-stx : identifier?
 procedure
+(identifier-distinct-binding  id-stx              
+                              wrt-id-stx          
+                             [phase-level         
+                              top-level-symbol?]) 
+ -> (or/c 'lexical
+          #f
+          (list/c module-path-index?
+                  symbol?
+                  module-path-index?
+                  symbol?
+                  exact-nonnegative-integer?
+                  phase+space-shift?
+                  phase+space?)
+          (list/c symbol?))
+  id-stx : identifier?
+  wrt-id-stx : identifier?
+  phase-level : (or/c exact-integer? #f)
+              = (syntax-local-phase-level)
+  top-level-symbol? : any/c = #f
+procedure
 (identifier-binding-symbol  id-stx            
                            [phase-level]) -> symbol?
   id-stx : identifier?
   phase-level : (or/c exact-integer? #f)
               = (syntax-local-phase-level)
+procedure
+(identifier-binding-portal-syntax  id-stx        
+                                  [phase-level]) 
+ -> (or/c #f syntax?)
+  id-stx : identifier?
+  phase-level : (or/c exact-integer? #f)
+              = (syntax-local-phase-level)
+procedure
+(syntax-bound-symbols  stx                 
+                      [phase-level         
+                       exact-scopes?]) -> (listof symbol?)
+  stx : stx?
+  phase-level : (or/c exact-integer? #f)
+              = (syntax-local-phase-level)
+  exact-scopes? : any/c = #f
+procedure
+(syntax-bound-interned-scope-symbols  stx             
+                                     [phase-level     
+                                      exact-scopes?]) 
+ -> (listof symbol?)
+  stx : stx?
+  phase-level : (or/c exact-integer? #f)
+              = (syntax-local-phase-level)
+  exact-scopes? : any/c = #f
+procedure
+(syntax-bound-phases stx) -> (listof (or/c exact-integer? #f))
+  stx : stx?
 procedure
 (set!-transformer? v) -> boolean?
   v : any/c
@@ -9060,13 +10226,14 @@ procedure
                      (listof internal-definition-context?))
   lift-ctx : any/c = (gensym 'lifts)
 procedure
-(syntax-local-apply-transformer transformer     
-                                binding-id      
-                                context-v       
-                                intdef-ctx      
-                                v ...)      -> any
+(syntax-local-apply-transformer transformer         
+                                binding-id/insp     
+                                context-v           
+                                intdef-ctx          
+                                v ...)          -> any
   transformer : procedure?
-  binding-id : (or/c identifier? #f)
+  binding-id/insp : (or/c #f identifier? inspector?
+                          (list identifier? inspector?))
   context-v : (or/c 'expression 'top-level 'module 'module-begin list?)
   intdef-ctx : (or/c internal-definition-context? #f)
   v : any/c
@@ -9079,6 +10246,10 @@ procedure
  -> internal-definition-context?
   parent-ctx : (or/c internal-definition-context? #f) = #f
   add-scope? : any/c = #t
+procedure
+(syntax-local-make-definition-context-introducer [name])
+ -> ((syntax?) ((or/c 'flip 'add 'remove)) . ->* . syntax?)
+  name : (and/c symbol? (not/c 'macro)) = 'intdef
 procedure
 (internal-definition-context-add-scopes intdef-ctx     
                                         stx)       -> syntax?
@@ -9161,10 +10332,12 @@ procedure
 (syntax-local-lift-module-end-declaration stx) -> void?
   stx : syntax?
 procedure
-(syntax-local-lift-require raw-require-spec     
-                           stx)             -> syntax?
+(syntax-local-lift-require  raw-require-spec     
+                            stx                  
+                           [new-scope?])     -> syntax?
   raw-require-spec : any/c
   stx : syntax?
+  new-scope? : any/c = #t
 procedure
 (syntax-local-lift-provide raw-provide-spec-stx) -> void?
   raw-provide-spec-stx : syntax?
@@ -9204,6 +10377,8 @@ procedure
 (syntax-transforming-with-lifts?) -> boolean?
 procedure
 (syntax-transforming-module-expression?) -> boolean?
+procedure
+(syntax-local-compiling-module?) -> boolean?
 procedure
 (syntax-local-identifier-as-binding  id-stx           
                                     [intdef-ctx]) -> identifier?
@@ -9294,6 +10469,10 @@ procedure
   module-path : (or/c module-path?
                       (syntax/c module-path?))
 procedure
+(syntax-local-lift-require-top-level-form top-level-stx)
+ -> void?
+  top-level-stx : syntax?
+procedure
 (syntax-local-require-certifier)
  -> ((syntax?) (or/c #f (syntax? . -> . syntax?))
      . ->* . syntax?)
@@ -9331,13 +10510,16 @@ procedure
 (provide-pre-transformer? v) -> boolean?
   v : any/c
 struct
-(struct export (local-id out-sym mode protect? orig-stx)
+(struct export (local-id out-id mode protect? orig-stx)
     #:extra-constructor-name make-export)
   local-id : identifier?
-  out-sym : symbol?
+  out-id : identifier?
   mode : phase+space?
   protect? : any/c
   orig-stx : syntax?
+procedure
+(export-out-sym ex) -> symbol?
+  ex : export?
 procedure
 (syntax-local-provide-certifier)
  -> ((syntax?) (or/c #f (syntax? . -> . syntax?))
@@ -9358,6 +10540,15 @@ procedure
                                 (cons/c val? val?)))])
             val?))
   stx : syntax?
+procedure
+(portal-syntax? v) -> boolean?
+  v : any/c
+procedure
+(make-portal-syntax stx) -> portal-syntax?
+  stx : syntax?
+procedure
+(portal-syntax-content portal) -> syntax?
+  portal : portal-syntax?
 syntax
 (define-syntax-parameter id expr)
 syntax
@@ -9510,7 +10701,8 @@ procedure
             #:subs-intro subs-introducer]) -> identifier?
   lctx : (or/c syntax? #f)
   fmt : string?
-  v : (or/c string? symbol? identifier? keyword? char? number?)
+  v : (or/c string? symbol? keyword? char? number?
+            (syntax/c (or/c string? symbol? keyword? char? number?)))
   src : (or/c syntax? #f) = #f
   props : (or/c syntax? #f) = #f
   ignored : (or/c syntax? #f) = #f
@@ -9520,15 +10712,16 @@ procedure
 procedure
 (format-symbol fmt v ...) -> symbol?
   fmt : string?
-  v : (or/c string? symbol? identifier? keyword? char? number?)
+  v : (or/c string? symbol? keyword? char? number?
+            (syntax/c (or/c string? symbol? keyword? char? number?)))
 syntax
 (define/with-syntax pattern stx-expr)
  
   stx-expr : syntax?
 parameter
-(current-syntax-context) -> (or/c syntax? false/c)
+(current-syntax-context) -> (or/c syntax? #f)
 (current-syntax-context stx) -> void?
-  stx : (or/c syntax? false/c)
+  stx : (or/c syntax? #f)
 procedure
 (wrong-syntax stx format-string v ...) -> any
   stx : syntax?
@@ -9536,9 +10729,9 @@ procedure
   v : any/c
 parameter
 (current-recorded-disappeared-uses)
- -> (or/c (listof identifier?) false/c)
+ -> (or/c (listof identifier?) #f)
 (current-recorded-disappeared-uses ids) -> void?
-  ids : (or/c (listof identifier?) false/c)
+  ids : (or/c (listof identifier?) #f)
 syntax
 (with-disappeared-uses body-expr ... stx-expr)
  
@@ -9707,10 +10900,12 @@ procedure
   mode-flag : (or/c 'binary 'text) = 'binary
   for-module? : any/c = #f
 procedure
-(open-output-file  path                            
-                  [#:mode mode-flag                
-                   #:exists exists-flag            
-                   #:permissions permissions]) -> output-port?
+(open-output-file  path                                          
+                  [#:mode mode-flag                              
+                   #:exists exists-flag                          
+                   #:permissions permissions                     
+                   #:replace-permissions? replace-permissions?]) 
+ -> output-port?
   path : path-string?
   mode-flag : (or/c 'binary 'text) = 'binary
   exists-flag : (or/c 'error 'append 'update 'can-update
@@ -9718,18 +10913,23 @@ procedure
                       'must-truncate 'truncate/replace)
               = 'error
   permissions : (integer-in 0 65535) = #o666
+  replace-permissions? : any/c = #f
 procedure
-(open-input-output-file  path                        
-                        [#:mode mode-flag            
-                         #:exists exists-flag        
-                         #:permissions permissions]) 
+(open-input-output-file                                                
+                         path                                          
+                        [#:mode mode-flag                              
+                         #:exists exists-flag                          
+                         #:permissions permissions                     
+                         #:replace-permissions? replace-permissions?]) 
  -> input-port? output-port?
   path : path-string?
   mode-flag : (or/c 'binary 'text) = 'binary
   exists-flag : (or/c 'error 'append 'update 'can-update
-                      'replace 'truncate 'truncate/replace)
+                      'replace 'truncate
+                      'must-truncate 'truncate/replace)
               = 'error
   permissions : (integer-in 0 65535) = #o666
+  replace-permissions? : any/c = #f
 procedure
 (call-with-input-file  path                   
                        proc                   
@@ -9738,18 +10938,23 @@ procedure
   proc : (input-port? . -> . any)
   mode-flag : (or/c 'binary 'text) = 'binary
 procedure
-(call-with-output-file  path                            
-                        proc                            
-                       [#:mode mode-flag                
-                        #:exists exists-flag            
-                        #:permissions permissions]) -> any
+(call-with-output-file                                                
+                        path                                          
+                        proc                                          
+                       [#:mode mode-flag                              
+                        #:exists exists-flag                          
+                        #:permissions permissions                     
+                        #:replace-permissions? replace-permissions?]) 
+ -> any
   path : path-string?
   proc : (output-port? . -> . any)
   mode-flag : (or/c 'binary 'text) = 'binary
-  exists-flag : (or/c 'error 'append 'update
-                      'replace 'truncate 'truncate/replace)
+  exists-flag : (or/c 'error 'append 'update 'can-update
+                      'replace 'truncate
+                      'must-truncate 'truncate/replace)
               = 'error
   permissions : (integer-in 0 65535) = #o666
+  replace-permissions? : any/c = #f
 procedure
 (call-with-input-file*  path                   
                         proc                   
@@ -9758,18 +10963,23 @@ procedure
   proc : (input-port? . -> . any)
   mode-flag : (or/c 'binary 'text) = 'binary
 procedure
-(call-with-output-file*  path                            
-                         proc                            
-                        [#:mode mode-flag                
-                         #:exists exists-flag            
-                         #:permissions permissions]) -> any
+(call-with-output-file*                                                
+                         path                                          
+                         proc                                          
+                        [#:mode mode-flag                              
+                         #:exists exists-flag                          
+                         #:permissions permissions                     
+                         #:replace-permissions? replace-permissions?]) 
+ -> any
   path : path-string?
   proc : (output-port? . -> . any)
   mode-flag : (or/c 'binary 'text) = 'binary
-  exists-flag : (or/c 'error 'append 'update
-                      'replace 'truncate 'truncate/replace)
+  exists-flag : (or/c 'error 'append 'update 'can-update
+                      'replace 'truncate
+                      'must-truncate 'truncate/replace)
               = 'error
   permissions : (integer-in 0 65535) = #o666
+  replace-permissions? : any/c = #f
 procedure
 (with-input-from-file  path                   
                        thunk                  
@@ -9778,18 +10988,23 @@ procedure
   thunk : (-> any)
   mode-flag : (or/c 'binary 'text) = 'binary
 procedure
-(with-output-to-file  path                            
-                      thunk                           
-                     [#:mode mode-flag                
-                      #:exists exists-flag            
-                      #:permissions permissions]) -> any
+(with-output-to-file                                                
+                      path                                          
+                      thunk                                         
+                     [#:mode mode-flag                              
+                      #:exists exists-flag                          
+                      #:permissions permissions                     
+                      #:replace-permissions? replace-permissions?]) 
+ -> any
   path : path-string?
   thunk : (-> any)
   mode-flag : (or/c 'binary 'text) = 'binary
-  exists-flag : (or/c 'error 'append 'update
-                      'replace 'truncate 'truncate/replace)
+  exists-flag : (or/c 'error 'append 'update 'can-update
+                      'replace 'truncate
+                      'must-truncate 'truncate/replace)
               = 'error
   permissions : (integer-in 0 65535) = #o666
+  replace-permissions? : any/c = #f
 procedure
 (port-try-file-lock? port mode) -> boolean?
   port : file-stream-port?
@@ -9799,6 +11014,9 @@ procedure
   port : file-stream-port?
 procedure
 (port-file-identity port) -> exact-positive-integer?
+  port : file-stream-port?
+procedure
+(port-file-stat port) -> (and/c (hash/c symbol? any/c) hash-eq?)
   port : file-stream-port?
 procedure
 (string-port? p) -> boolean?
@@ -9830,14 +11048,18 @@ procedure
 (get-output-string out) -> string?
   out : (and/c output-port? string-port?)
 procedure
+(pipe-port? p) -> boolean?
+  p : port?
+procedure
 (make-pipe [limit input-name output-name])
- -> input-port? output-port?
+ -> (and/c input-port? pipe-port?)
+    (and/c output-port? pipe-port?)
   limit : exact-positive-integer? = #f
   input-name : any/c = 'pipe
   output-name : any/c = 'pipe
 procedure
 (pipe-content-length pipe-port) -> exact-nonnegative-integer?
-  pipe-port : port?
+  pipe-port : pipe-port?
 value
 prop:input-port : struct-type-property?
 value
@@ -10098,6 +11320,9 @@ procedure
 (open-output-nowhere [name special-ok?]) -> output-port?
   name : any/c = 'nowhere
   special-ok? : any/c = #t
+procedure
+(open-input-nowhere [name]) -> input-port?
+  name : any/c = 'nowhere
 procedure
 (peeking-input-port  in                              
                     [name                            
@@ -10473,7 +11698,7 @@ procedure
                        source-name]) 
  -> (or/c char? eof-object? any/c)
   in : input-port? = (current-input-port)
-  special-wrap : (or/c (any/c -> any/c) #f) = #f
+  special-wrap : (or/c (any/c . -> . any/c) #f) = #f
   source-name : any/c = #f
 procedure
 (read-byte-or-special [in            
@@ -10481,7 +11706,7 @@ procedure
                        source-name]) 
  -> (or/c byte? eof-object? any/c)
   in : input-port? = (current-input-port)
-  special-wrap : (or/c (any/c -> any/c) #f) = #f
+  special-wrap : (or/c (any/c . -> . any/c) #f) = #f
   source-name : any/c = #f
 procedure
 (peek-char [in skip-bytes-amt]) -> (or/c char? eof-object?)
@@ -10499,7 +11724,7 @@ procedure
  -> (or/c char? eof-object? any/c)
   in : input-port? = (current-input-port)
   skip-bytes-amt : exact-nonnegative-integer? = 0
-  special-wrap : (or/c (any/c -> any/c) #f 'special) = #f
+  special-wrap : (or/c (any/c . -> . any/c) #f 'special) = #f
   source-name : any/c = #f
 procedure
 (peek-byte-or-special [in             
@@ -10511,7 +11736,7 @@ procedure
   in : input-port? = (current-input-port)
   skip-bytes-amt : exact-nonnegative-integer? = 0
   progress : (or/c progress-evt? #f) = #f
-  special-wrap : (or/c (any/c -> any/c) #f 'special) = #f
+  special-wrap : (or/c (any/c . -> . any/c) #f 'special) = #f
   source-name : any/c = #f
 procedure
 (port-progress-evt [in]) -> progress-evt?
@@ -10683,6 +11908,10 @@ parameter
 parameter
 (read-accept-graph) -> boolean?
 (read-accept-graph on?) -> void?
+  on? : any/c
+parameter
+(read-syntax-accept-graph) -> boolean?
+(read-syntax-accept-graph on?) -> void?
   on? : any/c
 parameter
 (read-decimal-as-inexact) -> boolean?
@@ -10875,6 +12104,13 @@ procedure
 (global-port-print-handler proc) -> void?
   proc : (or/c (->* (any/c output-port?) ((or/c 0 1)) any)
                (any/c output-port? . -> . any))
+procedure
+(default-global-port-print-handler  v                 
+                                    out               
+                                   [print-depth]) -> void?
+  v : any/c
+  out : output-port?
+  print-depth : (or/c 0 1) = 0
 procedure
 (pretty-print  v                         
               [port                      
@@ -11114,7 +12350,7 @@ procedure
   make : procedure?
   cycle-make : (-> (values any/c procedure?))
 value
-prop:serializable : property?
+prop:serializable : struct-type-property?
 procedure
 (make-serialize-info to-vector          
                      deserialize-id     
@@ -11335,13 +12571,17 @@ parameter
 (current-eval proc) -> void?
   proc : (any/c . -> . any)
 procedure
-(eval top-level-form [namespace]) -> any
+(eval top-level-form) -> any
   top-level-form : any/c
-  namespace : namespace? = (current-namespace)
+(eval top-level-form namespace) -> any
+  top-level-form : any/c
+  namespace : namespace?
 procedure
-(eval-syntax stx [namespace]) -> any
+(eval-syntax stx) -> any
   stx : syntax?
-  namespace : namespace? = (current-namespace)
+(eval-syntax stx namespace) -> any
+  stx : syntax?
+  namespace : namespace?
 parameter
 (current-load)
  -> (path? (or/c #f
@@ -11434,13 +12674,17 @@ parameter
 (current-get-interaction-input-port proc) -> void?
   proc : (-> input-port?)
 parameter
-(current-read-interaction) -> (any/c input-port? -> any)
-(current-read-interaction proc) -> void?
-  proc : (any/c input-port? -> any)
+(current-get-interaction-evt) -> (-> evt?)
+(current-get-interaction-evt proc) -> void?
+  proc : (-> evt?)
 parameter
-(current-print) -> (any/c -> any)
+(current-read-interaction) -> (any/c input-port? . -> . any)
+(current-read-interaction proc) -> void?
+  proc : (any/c input-port? . -> . any)
+parameter
+(current-print) -> (any/c . -> . any)
 (current-print proc) -> void?
-  proc : (any/c -> any)
+  proc : (any/c . -> . any)
 parameter
 (current-compile)
  -> (any/c boolean? . -> . compiled-expression?)
@@ -11455,6 +12699,15 @@ procedure
 procedure
 (compiled-expression-recompile ce) -> compiled-expression?
   ce : compiled-expression?
+procedure
+(compiled-expression-add-target-machine ce        
+                                        other-ce) 
+ -> compiled-expression?
+  ce : compiled-expression?
+  other-ce : (or/c compiled-expression? hash?)
+procedure
+(compiled-expression-summarize-target-machine other-ce) -> hash?
+  other-ce : compiled-expression?
 procedure
 (compiled-expression? v) -> boolean?
   v : any/c
@@ -11478,6 +12731,10 @@ parameter
 procedure
 (compile-target-machine? sym) -> boolean?
   sym : symbol?
+parameter
+(current-compile-realm) -> symbol?
+(current-compile-realm realm) -> void?
+  realm : symbol?
 parameter
 (eval-jit-enabled) -> boolean?
 (eval-jit-enabled on?) -> void?
@@ -11621,19 +12878,28 @@ procedure
  -> boolean?
   compiled-module-code : compiled-module-expression?
 procedure
-(dynamic-require mod provided [fail-thunk]) -> (or/c void? any/c)
+(module-compiled-realm compiled-module-code) -> symbol?
+  compiled-module-code : compiled-module-expression?
+procedure
+(dynamic-require  mod                
+                  provided           
+                 [fail-thunk         
+                  syntax-thunk]) -> (or/c void? any/c)
   mod : (or/c module-path?
               resolved-module-path?
               module-path-index?)
   provided : (or/c symbol? #f 0 void?)
-  fail-thunk : (-> any) = (lambda () ....)
+  fail-thunk : (or/c 'error (-> any)) = 'error
+  syntax-thunk : (or/c 'eval (-> any)) = 'eval
 procedure
-(dynamic-require-for-syntax  mod              
-                             provided         
-                            [fail-thunk]) -> any
+(dynamic-require-for-syntax  mod                
+                             provided           
+                            [fail-thunk         
+                             syntax-thunk]) -> any
   mod : module-path?
   provided : (or/c symbol? #f)
-  fail-thunk : (-> any) = (lambda () ....)
+  fail-thunk : (or/c 'error (-> any)) = 'error
+  syntax-thunk : (or/c 'eval (-> any)) = 'eval
 procedure
 (module-declared? mod [load?]) -> boolean?
   mod : (or/c module-path? module-path-index?
@@ -11664,9 +12930,15 @@ procedure
   mod : (or/c module-path? module-path-index?
               resolved-module-path?)
 procedure
+(module->realm mod) -> symbol?
+  mod : (or/c module-path? module-path-index?
+              resolved-module-path?)
+procedure
 (module-predefined? mod) -> boolean?
   mod : (or/c module-path? module-path-index?
               resolved-module-path?)
+procedure
+(module-cache-clear!) -> void?
 procedure
 (impersonator? v) -> boolean?
   v : any/c
@@ -11874,7 +13146,8 @@ procedure
   orig-proc : (or/c struct-accessor-procedure?
                     struct-mutator-procedure?
                     struct-type-property-accessor-procedure?
-                    (one-of/c struct-info))
+                    (lambda (proc)
+                      (eq? proc struct-info)))
   redirect-proc : (or/c procedure? #f)
   prop : impersonator-property?
   prop-val : any/c
@@ -11899,7 +13172,7 @@ procedure
                    prop             
                    prop-val ...     
                    ...)         -> (and/c vector? chaperone?)
-  vec : (and/c vector? (not/c immutable?))
+  vec : vector?
   ref-proc : (or/c (vector? vector? exact-nonnegative-integer? any/c .
 -> . any/c) #f)
   set-proc : (or/c (vector? vector? exact-nonnegative-integer? any/c .
@@ -12468,51 +13741,53 @@ procedure
   v : any/c
 procedure
 (compile-linklet  form            
-                 [name            
+                 [info            
                   import-keys     
                   get-import      
                   options])   -> linklet?
   form : (or/c correlated? any/c)
-  name : any/c = #f
+  info : (or/c hash? any/c) = #f
   import-keys : #f = #f
   get-import : #f = #f
   options : (listof (or/c 'serializable 'unsafe 'static 'quick
-                           'use-prompt 'uninterned-literal))
+                           'use-prompt 'unlimited-compile
+                           'uninterned-literal))
           = '(serializable)
 (compile-linklet  form            
-                  name            
+                  info            
                   import-keys     
                  [get-import      
                   options])   -> linklet? vector?
   form : (or/c correlated? any/c)
-  name : any/c
+  info : (or/c hash? any/c)
   import-keys : vector?
   get-import : (or/c #f (any/c . -> . (values (or/c linklet? instance? #f)
                                               (or/c vector? #f))))
              = #f
   options : (listof (or/c 'serializable 'unsafe 'static 'quick
-                          'use-prompt 'uninterned-literal))
+                          'use-prompt 'unlimited-compile
+                          'uninterned-literal))
           = '(serializable)
 procedure
 (recompile-linklet  linklet         
-                   [name            
+                   [info            
                     import-keys     
                     get-import      
                     options])   -> linklet?
   linklet : linklet?
-  name : any/c = #f
+  info : (or/c hash? any/c) = #f
   import-keys : #f = #f
   get-import : #f = #f
   options : (listof (or/c 'serializable 'unsafe 'static 'quick
                           'use-prompt 'uninterned-literal))
           = '(serializable)
 (recompile-linklet  linklet         
-                    name            
+                    info            
                     import-keys     
                    [get-import      
                     options])   -> linklet? vector?
   linklet : linklet?
-  name : any/c
+  info : (or/c hash? any/c)
   import-keys : vector?
   get-import : (or/c (any/c . -> . (values (or/c linklet? #f)
                                            (or/c vector? #f)))
@@ -12546,6 +13821,17 @@ procedure
   linklet : linklet?
 procedure
 (linklet-export-variables linklet) -> (listof symbol?)
+  linklet : linklet?
+procedure
+(linklet-add-target-machine-info linklet           
+                                 from-linklet) -> linklet?
+  linklet : linklet?
+  from-linklet : (or linklet? hash?)
+procedure
+(linklet-summarize-target-machine-info from-linklet) -> hash?
+  from-linklet : linklet?
+procedure
+(decompile-linklet linklet) -> (or/c #f correlated? any/c)
   linklet : linklet?
 procedure
 (linklet-directory? v) -> boolean?
@@ -12678,6 +13964,17 @@ procedure
 procedure
 (correlated-property-symbol-keys crlt) -> list?
   crlt : correlated?
+syntax
+(define-deprecated-alias alias-id target-id)
+procedure
+(deprecated-alias? v) -> boolean?
+  v : any/c
+procedure
+(deprecated-alias target) -> deprecated-alias?
+  target : identifier?
+procedure
+(deprecated-alias-target alias) -> identifier?
+  alias : deprecated-alias?
 procedure
 (path? v) -> boolean?
   v : any/c
@@ -12814,7 +14111,7 @@ procedure
 (path-get-extension path) -> (or/c bytes? #f)
   path : (or/c path-string? path-for-some-system?)
 procedure
-(path-has-extension? path ext) -> (or/c bytes? #f)
+(path-has-extension? path ext) -> boolean?
   path : (or/c path-string? path-for-some-system?)
   ext : (or/c bytes? string?)
 procedure
@@ -12922,6 +14219,11 @@ procedure
   path : path-string?
   mode : (integer-in 0 65535)
 procedure
+(file-or-directory-stat path [as-link?])
+ -> (and/c (hash/c symbol? any/c) hash-eq?)
+  path : path-string?
+  as-link? : boolean? = #f
+procedure
 (file-or-directory-identity path [as-link?])
  -> exact-positive-integer?
   path : path-string?
@@ -12930,18 +14232,27 @@ procedure
 (file-size path) -> exact-nonnegative-integer?
   path : path-string?
 procedure
-(copy-file src dest [exists-ok?]) -> void?
+(copy-file  src                                               
+            dest                                              
+           [exists-ok?/pos                                    
+            #:exists-ok? exists-ok?                           
+            #:permissions permissions                         
+            #:replace-permissions? replace-permissions?]) -> void?
   src : path-string?
   dest : path-string?
-  exists-ok? : any/c = #f
+  exists-ok?/pos : any/c = #f
+  exists-ok? : any/c = exists-ok?/pos
+  permissions : (or/c #f (integer-in 0 65535)) = #f
+  replace-permissions? : any/c = #t
 procedure
 (make-file-or-directory-link to path) -> void?
   to : path-string?
   path : path-string?
 parameter
 (current-force-delete-permissions) -> boolean?
-(current-force-delete-permissions any/c) -> void?
-  any/c : boolean?
+(current-force-delete-permissions force?) -> void?
+  force? : any/c
+ = #t
 parameter
 (current-directory) -> (and/c path? complete-path?)
 (current-directory path) -> void?
@@ -12956,8 +14267,9 @@ procedure
 (directory-exists? path) -> boolean?
   path : path-string?
 procedure
-(make-directory path) -> void?
+(make-directory path [permissions]) -> void?
   path : path-string?
+  permissions : (integer-in 0 65535) = #o777
 procedure
 (delete-directory path) -> void?
   path : path-string?
@@ -12975,6 +14287,9 @@ procedure
  -> (or/c filesystem-change-evt? any)
   path : path-string?
   failure-thunk : (or/c (-> any) #f) = #f
+procedure
+(filesystem-change-evt-ready? evt) -> boolean?
+  evt : filesystem-change-evt?
 procedure
 (filesystem-change-evt-cancel evt) -> void?
   evt : filesystem-change-evt?
@@ -13064,32 +14379,32 @@ procedure
                       'replace 'truncate 'truncate/replace)
               = 'error
 procedure
-(copy-directory/files                                             
-                      src                                         
-                      dest                                        
-                      #:keep-modify-seconds? keep-modify-seconds? 
-                      #:preserve-links? preserve-links?)          
+(copy-directory/files                                              
+                       src                                         
+                       dest                                        
+                      [#:keep-modify-seconds? keep-modify-seconds? 
+                       #:preserve-links? preserve-links?])         
  -> void?
   src : path-string?
   dest : path-string?
-  keep-modify-seconds? : #f
-  preserve-links? : #f
+  keep-modify-seconds? : any/c = #f
+  preserve-links? : any/c = #f
 procedure
-(delete-directory/files path                           
-                        #:must-exist? must-exist?) -> void?
+(delete-directory/files  path                            
+                        [#:must-exist? must-exist?]) -> void?
   path : path-string?
-  must-exist? : #t
+  must-exist? : any/c = #t
 procedure
 (find-files                                                      
              predicate                                           
-            [start-path]                                         
+            [start-path                                          
              #:skip-filtered-directory? skip-filtered-directory? 
-             #:follow-links? follow-links?)                      
+             #:follow-links? follow-links?])                     
  -> (listof path?)
   predicate : (path? . -> . any/c)
   start-path : (or/c path-string? #f) = #f
-  skip-filtered-directory? : #f
-  follow-links? : #f
+  skip-filtered-directory? : any/c = #f
+  follow-links? : any/c = #f
 procedure
 (pathlist-closure  path-list                       
                   [#:path-filter path-filter       
@@ -13117,12 +14432,42 @@ procedure
 (make-parent-directory* path) -> void?
   path : path-string?
 procedure
-(make-temporary-file [template               
-                      copy-from-filename     
-                      directory])        -> path?
+(make-temporary-file [template              
+                      #:copy-from copy-from 
+                      #:base-dir base-dir   
+                      compat-copy-from      
+                      compat-base-dir])     
+ -> (and/c path? complete-path?)
   template : string? = "rkttmp~a"
-  copy-from-filename : (or/c path-string? #f 'directory) = #f
-  directory : (or/c path-string? #f) = #f
+  copy-from : (or/c path-string? #f 'directory) = #f
+  base-dir : (or/c path-string? #f) = #f
+  compat-copy-from : (or/c path-string? #f 'directory)
+                   = copy-from
+  compat-base-dir : (or/c path-string? #f) = base-dir
+procedure
+(make-temporary-directory [template              
+                           #:base-dir base-dir]) 
+ -> (and/c path? complete-path?)
+  template : string? = "rkttmp~a"
+  base-dir : (or/c path-string? #f) = #f
+procedure
+(make-temporary-file*  prefix                
+                       suffix                
+                      [#:copy-from copy-from 
+                       #:base-dir base-dir]) 
+ -> (and/c path? complete-path?)
+  prefix : bytes?
+  suffix : bytes?
+  copy-from : (or/c path-string? #f) = #f
+  base-dir : (or/c path-string? #f) = #f
+procedure
+(make-temporary-directory*  prefix                
+                            suffix                
+                           [#:base-dir base-dir]) 
+ -> (and/c path? complete-path?)
+  prefix : bytes?
+  suffix : bytes?
+  base-dir : (or/c path-string? #f) = #f
 procedure
 (call-with-atomic-output-file                                              
                                file                                        
@@ -13131,9 +14476,9 @@ procedure
                                #:rename-fail-handler rename-fail-handler]) 
  -> any
   file : path-string?
-  proc : ([port output-port?] [tmp-path path?]  . -> . any)
+  proc : (output-port? path? . -> . any)
   security-guard : (or/c #f security-guard?) = #f
-  rename-fail-handler : (or/c #f (exn:fail:filesystem? path> . -> . any))
+  rename-fail-handler : (or/c #f (exn:fail:filesystem? path? . -> . any))
                       = #f
 procedure
 (get-preference  name                                        
@@ -13146,7 +14491,7 @@ procedure
   name : symbol?
   failure-thunk : (-> any) = (lambda () #f)
   flush-mode : any/c = 'timestamp
-  filename : (or/c string-path? #f) = #f
+  filename : (or/c path-string? #f) = #f
   use-lock? : any/c = #t
   timeout-lock-there : (or/c (path? . -> . any) #f) = #f
   lock-there : (or/c (path? . -> . any) #f)
@@ -13197,28 +14542,56 @@ procedure
   max-delay : (and/c real? (not/c negative?)) = 0.2
 procedure
 (make-lock-file-name path) -> path?
-  path : (or path-string? path-for-some-system?)
+  path : (or/c path-string? path-for-some-system?)
 (make-lock-file-name dir name) -> path?
-  dir : (or path-string? path-for-some-system?)
+  dir : (or/c path-string? path-for-some-system?)
   name : path-element?
 value
-user-read-bit : #o400
+file-type-bits : #o170000
 value
-user-write-bit : #o200
+socket-type-bits : #o140000
 value
-user-execute-bit : #o100
+symbolic-link-type-bits : #o120000
 value
-group-read-bit : #o040
+regular-file-type-bits : #o100000
 value
-group-write-bit : #o020
+block-device-type-bits : #o060000
 value
-group-execute-bit : #o010
+directory-type-bits : #o040000
 value
-other-read-bit : #o004
+character-device-type-bits : #o020000
 value
-other-write-bit : #o002
+fifo-type-bits : #o010000
 value
-other-execute-bit : #o001
+set-user-id-bit : #o004000
+value
+set-group-id-bit : #o002000
+value
+sticky-bit : #o001000
+value
+user-permission-bits : #o000700
+value
+user-read-bit : #o000400
+value
+user-write-bit : #o000200
+value
+user-execute-bit : #o000100
+value
+group-permission-bits : #o000070
+value
+group-read-bit : #o000040
+value
+group-write-bit : #o000020
+value
+group-execute-bit : #o000010
+value
+other-permission-bits : #o000007
+value
+other-read-bit : #o000004
+value
+other-write-bit : #o000002
+value
+other-execute-bit : #o000001
 procedure
 (tcp-listen  port-no            
             [max-allow-wait     
@@ -13566,6 +14939,11 @@ parameter
 (subprocess-group-enabled) -> boolean?
 (subprocess-group-enabled on?) -> void?
   on? : any/c
+parameter
+(current-subprocess-keep-file-descriptors)
+ -> (or/c 'inherited 'all '())
+(current-subprocess-keep-file-descriptors keeps) -> void?
+  keeps : (or/c 'inherited 'all '())
 procedure
 (shell-execute verb           
                target         
@@ -14037,7 +15415,7 @@ procedure
   name : (or/c string? path?)
   argv : (or/c (listof string?) (vectorof string?))
   table : (listof (cons/c symbol? list?))
-  finish-proc : ((list?) () #:rest list? . ->* . any)
+  finish-proc : (list? any/c ... . -> . any)
   arg-help-strs : (listof string?)
   help-proc : (string? . -> . any) = (lambda (str) ....)
   unknown-proc : (string? . -> . any) = (lambda (str) ...)
@@ -14089,7 +15467,7 @@ procedure
   request : (or/c 'major 'minor 'incremental) = 'major
 procedure
 (current-memory-use [mode]) -> exact-nonnegative-integer?
-  mode : (or/c #f 'cumulative custodian?) = #f
+  mode : (or/c #f 'cumulative 'peak custodian?) = #f
 procedure
 (dump-memory-stats v ...) -> any
   v : any/c
@@ -14149,12 +15527,25 @@ procedure
   a : fixnum?
   b : fixnum?
 procedure
+(unsafe-fxrshift/logical a b) -> fixnum?
+  a : fixnum?
+  b : fixnum?
+procedure
+(unsafe-fxpopcount a) -> fixnum?
+  a : (and/c fixnum? (not/c negative?))
+procedure
+(unsafe-fxpopcount32 a) -> fixnum?
+  a : (and/c fixnum? (integer-in 0 #xFFFFFFFF))
+procedure
+(unsafe-fxpopcount16 a) -> fixnum?
+  a : (and/c fixnum? (integer-in 0 #xFFFF))
+procedure
 (unsafe-fx+/wraparound a b) -> fixnum?
   a : fixnum?
   b : fixnum?
 procedure
-(unsafe-fx-/wraparound a b) -> fixnum?
-  a : fixnum?
+(unsafe-fx-/wraparound [a] b) -> fixnum?
+  a : fixnum? = 0
   b : fixnum?
 procedure
 (unsafe-fx*/wraparound a b) -> fixnum?
@@ -14252,6 +15643,11 @@ procedure
 procedure
 (unsafe-flsingle a) -> flonum?
   a : flonum?
+procedure
+(flbit-field a start end) -> exact-nonnegative-integer?
+  a : flonum?
+  start : (integer-in 0 64)
+  end : (integer-in 0 64)
 procedure
 (unsafe-flsin a) -> flonum?
   a : flonum?
@@ -14373,12 +15769,12 @@ procedure
   p : pair?
   v : any/c
 procedure
-(unsafe-unbox b) -> fixnum?
+(unsafe-unbox b) -> any/c
   b : box?
 procedure
 (unsafe-set-box! b k) -> void?
   b : box?
-  k : fixnum?
+  k : any/c
 procedure
 (unsafe-unbox* v) -> any/c
   v : (and/c box? (not/c impersonator?))
@@ -14404,6 +15800,19 @@ procedure
   k : fixnum?
   val : any/c
 procedure
+(unsafe-vector-copy v [start end]) -> vector?
+  v : vector?
+  start : fixnum? = 0
+  end : fixnum? = (vector-length v)
+procedure
+(unsafe-vector-set/copy v [pos] val) -> vector?
+  v : vector?
+  pos : fixnum? = 0
+  val : any/c
+procedure
+(unsafe-vector-append v ...) -> vector?
+  v : vector?
+procedure
 (unsafe-vector*-length v) -> fixnum?
   v : (and/c vector? (not/c impersonator?))
 procedure
@@ -14421,6 +15830,19 @@ procedure
   k : fixnum?
   old-val : any/c
   new-val : any/c
+procedure
+(unsafe-vector*-copy v [start end]) -> vector?
+  v : vector?
+  start : fixnum? = 0
+  end : fixnum? = (vector-length v)
+procedure
+(unsafe-vector*-set/copy v pos val) -> vector?
+  v : vector?
+  pos : fixnum?
+  val : any/c
+procedure
+(unsafe-vector*-append v ...) -> vector?
+  v : vector?
 procedure
 (unsafe-vector*->immutable-vector! v)
  -> (and/c vector? immutable?)
@@ -14521,6 +15943,36 @@ procedure
   k : fixnum?
   n : (integer-in 0 65535)
 procedure
+(unsafe-stencil-vector mask v ...) -> stencil-vector?
+  mask : (integer-in 0 (sub1 (expt 2 (stencil-vector-mask-width))))
+  v : any/c
+procedure
+(unsafe-stencil-vector-mask vec)
+ -> (integer-in 0 (sub1 (expt 2 (stencil-vector-mask-width))))
+  vec : stencil-vector?
+procedure
+(unsafe-stencil-vector-length vec)
+ -> (integer-in 0 (sub1 (stencil-vector-mask-width)))
+  vec : stencil-vector?
+procedure
+(unsafe-stencil-vector-ref vec pos) -> any/c
+  vec : stencil-vector?
+  pos : exact-nonnegative-integer?
+procedure
+(unsafe-stencil-vector-set! vec pos v) -> void?
+  vec : stencil-vector?
+  pos : exact-nonnegative-integer?
+  v : any/c
+procedure
+(unsafe-stencil-vector-update vec             
+                              remove-mask     
+                              add-mask        
+                              v ...)      -> stencil-vector?
+  vec : stencil-vector?
+  remove-mask : (integer-in 0 (sub1 (expt 2 (stencil-vector-mask-width))))
+  add-mask : (integer-in 0 (sub1 (expt 2 (stencil-vector-mask-width))))
+  v : any/c
+procedure
 (unsafe-struct-ref v k) -> any/c
   v : any/c
   k : fixnum?
@@ -14544,6 +15996,9 @@ procedure
   k : fixnum?
   old-val : any/c
   new-val : any/c
+procedure
+(unsafe-struct*-type v) -> struct-type?
+  v : any/c
 procedure
 (unsafe-mutable-hash-iterate-first hash) -> (or/c #f any/c)
   hash : (and/c hash? (not/c immutable?) hash-strong?)
@@ -14929,16 +16384,34 @@ procedure
   prop-val : any/c
 procedure
 (unsafe-assert-unreachable) -> none/c
+procedure
+(unsafe-make-struct-type-property/guard-calls-no-arguments                   
+                                                            name             
+                                                           [guard            
+                                                            supers           
+                                                            can-impersonate? 
+                                                            accessor-name    
+                                                            contract-str     
+                                                            realm])          
+ -> struct-type-property?
+    (any/c . -> . boolean?)
+    procedure?
+  name : symbol?
+  guard : (or/c procedure? #f 'can-impersonate) = #f
+  supers : (listof (cons/c struct-type-property?  = null
+                           (any/c . -> . any/c)))
+  can-impersonate? : any/c = #f
+  accessor-name : (or/c symbol? #f) = #f
+  contract-str : (or/c string? symbol? #f) = #f
+  realm : symbol? = 'racket
 value
 unsafe-undefined : any/c
 procedure
-(check-not-unsafe-undefined v sym)
- -> (and/c any/c (not/c (one-of/c unsafe-undefined)))
+(check-not-unsafe-undefined v sym) -> any/c
   v : any/c
   sym : symbol?
 procedure
-(check-not-unsafe-undefined/assign v sym)
- -> (and/c any/c (not/c (one-of/c unsafe-undefined)))
+(check-not-unsafe-undefined/assign v sym) -> any/c
   v : any/c
   sym : symbol?
 procedure
@@ -14947,13 +16420,19 @@ procedure
 value
 prop:chaperone-unsafe-undefined : struct-type-property?
 procedure
-(find-library-collection-paths [pre-extras        
-                                post-extras]) -> (listof path?)
+(find-library-collection-paths [pre-extras      
+                                post-extras     
+                                config]         
+                                name)       -> (listof path?)
   pre-extras : (listof path-string?) = null
   post-extras : (listof path-string?) = null
+  config : hash? = (read-installation-configuration-table)
+  name : (get-installation-name config)
 procedure
-(find-library-collection-links)
+(find-library-collection-links [config] name)
  -> (listof (or/c #f (and/c path? complete-path?)))
+  config : hash? = (read-installation-configuration-table)
+  name : (get-installation-name config)
 procedure
 (collection-file-path  file                                
                        collection ...+                     
@@ -15002,12 +16481,20 @@ parameter
 (use-collection-link-paths) -> boolean?
 (use-collection-link-paths on?) -> void?
   on? : any/c
+procedure
+(read-installation-configuration-table)
+ -> (and/c hash? immutable?)
 syntax
 help
 (help string ...)
 (help id)
 (help id #:from module-path)
 (help #:search datum ...)
+parameter
+(current-interaction-info)
+ -> (or/c #f (vector/c module-path? symbol? any/c))
+(current-interaction-info info) -> void?
+  info : (or/c #f (vector/c module-path? symbol? any/c))
 syntax
 (enter! module-path)
 (enter! #f)

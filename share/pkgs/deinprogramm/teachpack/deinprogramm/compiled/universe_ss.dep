@@ -1,1 +1,0 @@
-("8.3" ta6nt ("14d04eba03421d23326eba785341ce85eb49102a" "09090f0197d30bde826053bd6816fdad34e59160" . "68c320aafdf57f05e0be086e46dfb238505c52a2") (collects #"2htdp" #"universe.rkt") (collects #"mzscheme" #"main.rkt"))

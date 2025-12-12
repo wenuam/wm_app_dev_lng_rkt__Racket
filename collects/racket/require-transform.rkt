@@ -6,11 +6,13 @@
              "private/qq-and-or.rkt"
              "private/cond.rkt"
              "private/define.rkt"
+             "private/require-lift.rkt"
              "phase+space.rkt"
              (for-template (only '#%kernel quote))
              (for-syntax '#%kernel))
   
-  (#%provide expand-import 
+  (#%provide expand-import
+             syntax-local-lift-require-top-level-form
              current-require-module-path convert-relative-module-path
              syntax-local-require-certifier
              make-require-transformer prop:require-transformer require-transformer?
@@ -246,7 +248,7 @@
             (define old (collapse-mpi rmp))
             (if (and (pair? old)
                      (eq? (car old) 'submod))
-                (d->s (append old ".."))
+                (d->s (append old (list "..")))
                 sub/stx)]
            [else
             (convert-relative-module-path sub/stx)]))
@@ -258,8 +260,8 @@
                               new-sub/stx))
           (if (and (pair? new-sub)
                    (eq? (car new-sub) 'submod))
-              (d->s (append new-sub (cddr sub)))
-              (d->s `(submod ,new-sub/stx . ,(cddr sub))))])]
+              (d->s (append new-sub (cddr mp)))
+              (d->s `(submod ,new-sub/stx . ,(cddr mp))))])]
        [else mp/stx])]))
 
   ;; expand-import : stx bool -> (listof import)
@@ -344,4 +346,15 @@
          (raise-syntax-error
           #f
           "bad syntax for require sub-form"
-          stx)]))))
+          stx)])))
+
+  (define (syntax-local-lift-require-top-level-form exp)
+    (unless (syntax? exp)
+      (raise-argument-error 'syntax-local-lift-require-top-level-form
+                            "syntax?"
+                            exp))
+    (define b (syntax-local-lift-require-definition-param))
+    (unless b
+      (error 'syntax-local-lift-require-definition
+             "not currently expanding `require`"))
+    (set-box! b (cons exp (unbox b)))))

@@ -33,6 +33,7 @@ var link_dirs = [
  ["embedded-gui", "../embedded-gui"],
  ["eopl", "../eopl"],
  ["errortrace", "../errortrace"],
+ ["expeditor", "../expeditor"],
  ["file", "../file"],
  ["foreign", "../foreign"],
  ["framework", "../framework"],
@@ -68,6 +69,7 @@ var link_dirs = [
  ["option-contract", "../option-contract"],
  ["osx-ssl", "../osx-ssl"],
  ["parser-tools", "../parser-tools"],
+ ["pconvert", "../pconvert"],
  ["pict", "../pict"],
  ["pict-snip", "../pict-snip"],
  ["picturing-programs", "../picturing-programs"],
@@ -100,7 +102,6 @@ var link_dirs = [
  ["slideshow", "../slideshow"],
  ["source-syntax", "../source-syntax"],
  ["srfi", "../srfi"],
- ["srfi-nf", "../srfi-nf"],
  ["stepper", "../stepper"],
  ["string-constants", "../string-constants"],
  ["style", "../style"],
@@ -169,7 +170,7 @@ function demand_load(p, callback) {
 
 var loaded_link_targets = [];
 var link_targets = [];
-var num_link_target_bins = 6;
+var num_link_target_bins = 7;
 
 function convert_all_links() {
    var elements = document.getElementsByClassName("Sq");
@@ -193,7 +194,7 @@ function convert_all_links() {
          }
      }
      if (tag) {
-       var v = hash_string(decodeURIComponent(tag[0].substring(4))) % 6;
+       var v = hash_string(decodeURIComponent(tag[0].substring(4))) % 7;
        if (!loaded_link_targets[v]) {
          loaded_link_targets[v] = true;
          var p = "../local-redirect/local-redirect_" + v + ".js";

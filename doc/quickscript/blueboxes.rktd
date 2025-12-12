@@ -1,5 +1,5 @@
-100
-((3) 0 () 0 () () (h ! (equal) ((q form ((lib "quickscript/main.rkt") define-script)) q (0 . 28))))
+168
+((3) 0 () 1 ((q lib "quickscript/main.rkt")) () (h ! (equal) ((c form c (c (? . 0) q define-script)) q (0 . 28)) ((c form c (c (? . 0) q define-hook)) q (1098 . 19))))
 syntax
 (define-script name
   property ...
@@ -28,3 +28,22 @@ shortcut-prefix = alt | cmd | meta | ctl | shift | option
                       [#:file file-id])
                     body-expr ...
                     return-expr)
+syntax
+(define-hook name
+  property ...
+  proc)
+ 
+property = #:help-string string
+         | #:persistent? #t | #f
+         | #:os-types (os-type ...)
+            
+ os-type = macosx | unix | windows
+            
+    proc = (λ ([#:editor editor-id]
+               [#:definitions definitions-id]
+               [#:interactions interactions-id]
+               [#:frame frame-id]
+               [#:file file-id]
+               other-kwargs ...)
+             body-expr ...
+             return-expr)

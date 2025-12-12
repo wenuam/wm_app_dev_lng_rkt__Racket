@@ -195,29 +195,30 @@ This is used in the standard @web-server pipeline to provide
 a URL that refreshes the password file, servlet cache, etc.}
 
 @; ------------------------------------------------------------
-@section[#:tag "dispatch-log"]{Logging}
-@a-dispatcher[web-server/dispatchers/dispatch-log
+@section[#:tag "dispatch-logresp"]{Logging}
+@a-dispatcher[web-server/dispatchers/dispatch-logresp
               @elem{defines a dispatcher constructor
-                    for transparent logging of requests.}]{
+                    for transparent logging of requests and responses.}]{
 
-@defthing[format-req/c contract?]{
- Equivalent to @racket[(request? . -> . string?)].
+@defthing[format-reqresp/c contract?]{
+ Equivalent to @racket[(or/c (request? . -> . string?) (request? response? . -> . string?))].
 }
 
-@defthing[paren-format format-req/c]{
- Formats a request by:
+@defthing[paren-format format-reqresp/c]{
+ Formats a request and a response by:
  @racketblock[
   (format
    "~s\n"
    (list 'from (request-client-ip req)
          'to (request-host-ip req)
-         'for (url->string (request-uri req)) 'at
-         (date->string
-          (seconds->date (current-seconds)) #t)))
+         'for (url->string (request-uri req))
+         'at (date->string
+              (seconds->date (current-seconds)) #t)
+         'code (response-code resp)))
   ]}
 
-@defthing[extended-format format-req/c]{
- Formats a request by:
+@defthing[extended-format format-reqresp/c]{
+ Formats a request and a response by:
  @racketblock[
   (format
    "~s\n"
@@ -231,35 +232,100 @@ a URL that refreshes the password file, servlet cache, etc.}
              (header-value R)
              #f)))
      (uri ,(url->string (request-uri req)))
-     (time ,(current-seconds))))
+     (time ,(current-seconds))
+     (code ,(response-code resp))))
  ]}
 
-@defthing[apache-default-format format-req/c]{
+@defthing[apache-default-format format-reqresp/c]{
+ Formats a request and a response like Apache's default. However, Apache's default
+ includes information about the size of the object returned to the client,
+ which this function does not have access to, so it defaults the last field
+ to @litchar{-}.
+}
 
- Formats a request like Apache's default. However, Apache's default
- includes information about the response to a request, which this
- function does not have access to, so it defaults the last two fields
- to @racket[200] and @racket[512].
-
+@defthing[combined-log-format format-reqresp/c]{
+ Formats a request and a response to approximate the Combined Log Format.
+ As this function does not have access to the size of the object returned
+ to the client, it defaults the field to @litchar{-}.
 }
 
 @defthing[log-format/c contract?]{
- Equivalent to @racket[(symbols 'parenthesized-default 'extended 'apache-default)].
+ Equivalent to @racket[(symbols 'parenthesized-default 'extended 'apache-default 'combined)].
+}
+
+@defproc[(log-format->format [id log-format/c])
+         format-reqresp/c]{
+ Maps @racket['parenthesized-default] to @racket[paren-format],
+ @racket['extended] to @racket[extended-format],
+ @racket['apache-default] to @racket[apache-default-format], and
+ @racket['combined] to @racket[combined-log-format]
+}
+
+@defproc[(make [#:format format (or/c log-format/c format-reqresp/c) paren-format]
+               [#:log-path log-path (or/c path-string? output-port?) "log"]
+               [dispatcher dispatcher/c])
+         dispatcher/c]{
+ If @racket[dispatcher] is successfully dispatched,
+ logs requests and responses (without the @racket[body] information)
+ to @racket[log-path], which can be either a filepath or an @racket[output-port?],
+ using @racket[format] to format the requests and responses
+ (or just requests if @racket[format] only accepts one argument).
+ If @racket[format] is a symbol, a log formatter will be tacitly made using @racket[log-format->format].
+
+ @history[#:added "1.12"]
+}}
+
+@; ------------------------------------------------------------
+@section[#:tag "dispatch-log"]{Basic Logging}
+@a-dispatcher[web-server/dispatchers/dispatch-log
+              @elem{defines a dispatcher constructor
+                    for transparent logging of requests.
+                    Consider using the facilities in
+                    @secref{dispatch-logresp} instead,
+                    as it provides more flexibility.}]{
+
+@defthing[format-req/c contract?]{
+ Equivalent to @racket[(request? . -> . string?)].
+}
+
+@defthing[paren-format format-req/c]{
+ Formats a request like its counterpart in @secref{dispatch-logresp}, but without the response code information.}
+
+@defthing[extended-format format-req/c]{
+ Formats a request like its counterpart in @secref{dispatch-logresp}, but without the response code information.}
+
+@defthing[apache-default-format format-req/c]{
+ Formats a request like Apache's default. However, Apache's default
+ includes information about the response to a request, which this
+ function does not have access to, so it defaults the last two fields
+ to @litchar{-} and @litchar{-}.
+}
+
+@defthing[combined-log-format format-req/c]{
+ Formats a request and a response to approximate the Combined Log Format.
+ As this function does not have access to the size of the object returned
+ to the client, it defaults the field to @litchar{-}.
+}
+
+@defthing[log-format/c contract?]{
+ Equivalent to @racket[(symbols 'parenthesized-default 'extended 'apache-default 'combined)].
 }
 
 @defproc[(log-format->format [id log-format/c])
          format-req/c]{
  Maps @racket['parenthesized-default] to @racket[paren-format],
- @racket['extended] to @racket[extended-format], and
- @racket['apache-default] to @racket[apache-default-format].
+ @racket['extended] to @racket[extended-format],
+ @racket['apache-default] to @racket[apache-default-format], and
+ @racket['combined] to @racket[combined-log-format]
 }
 
 @defproc[(make [#:format format (or/c log-format/c format-req/c) paren-format]
                [#:log-path log-path (or/c path-string? output-port?) "log"])
          dispatcher/c]{
  Logs requests to @racket[log-path], which can be either a filepath or an @racket[output-port?],
- using @racket[format] to format the requests. (If @racket[format] is a symbol, a log formatter
- will be tacitly made using @racket[log-format->format].)
+ using @racket[format] to format the requests.
+ If @racket[format] is a symbol,
+ a log formatter will be tacitly made using @racket[log-format->format].
  Then invokes @racket[next-dispatcher].
 
  @history[
@@ -350,8 +416,22 @@ Creates a denied procedure from an authorized procedure.
                 It defines a dispatcher construction procedure.}]{
 
 @defproc[(make [#:url->path url->path url->path/c]
-               [#:path->mime-type path->mime-type (path? . -> . (or/c false/c bytes)?) (lambda (path) #f)]
-               [#:indices indices (listof string?) (list "index.html" "index.htm")])
+               [#:path->mime-type path->mime-type (path? . -> . (or/c false/c bytes?)) (lambda (path) #f)]
+               [#:path->headers path->headers (path? . -> . (listof header?)) (lambda (path) '())]
+               [#:indices indices (listof string?) (list "index.html" "index.htm")]
+               [#:cache-max-age cache-max-age (or/c false/c (and/c exact-integer? positive?)) #f]
+               [#:cache-smaxage cache-smaxage (or/c false/c (and/c exact-integer? positive?)) #f]
+               [#:cache-stale-while-revalidate cache-stale-while-revalidate (or/c false/c (and/c exact-integer? positive?)) #f]
+               [#:cache-stale-if-error cache-stale-if-error (or/c false/c (and/c exact-integer? positive?)) #f]
+               [#:cache-no-cache cache-no-cache boolean? #f]
+               [#:cache-no-store cache-no-store boolean? #f]
+               [#:cache-no-transform cache-no-transform boolean? #f]
+               [#:cache-must-revalidate cache-must-revalidate boolean? #f]
+               [#:cache-proxy-revalidate cache-proxy-revalidate boolean? #f]
+               [#:cache-must-understand cache-must-understand boolean? #f]
+               [#:cache-private cache-private boolean? #f]
+               [#:cache-public cache-public boolean? #f]
+               [#:cache-immutable cache-immutable boolean? #f])
          dispatcher/c]{
  Uses @racket[url->path] to extract a path from the URL in the request
  object. If this path does not exist, then the dispatcher does not apply and
@@ -359,8 +439,10 @@ Creates a denied procedure from an authorized procedure.
  If the path is a directory, then the @racket[indices] are checked in order
  for an index file to serve. In that case, or in the case of a path that is
  a file already, @racket[path->mime-type] is consulted for the MIME
- Type of the path. The file is then
- streamed out the connection object.
+ Type of the path.
+ Similarly, @racket[path->headers] is consulted for additional
+ headers of the path.
+ The file is then streamed out the connection object.
 
  This dispatcher supports HTTP Range GET requests and HEAD
  requests. If the request's method is neither HEAD nor GET,
@@ -371,13 +453,45 @@ Creates a denied procedure from an authorized procedure.
  specified @racket[indices] files in that directory), it
  needs to be readable by the process that is running the web
  server. Existing but unreadable files are handled as
- non-existing files.}
+ non-existing files.
+
+ The various keyword arguments that start with @tt{cache-}
+ (@racket[cache-public], @racket[cache-max-age] and so on)
+ all map straightforwardly to legal values that can appear
+ in the standard @tt{Cache-Control} response header. By
+ default, all are @racket[#f], which has the effect that
+ responses emitted by this dispatcher do not have a
+ @tt{Cache-Control} header. If any cache-related keyword has
+ a non-@racket[#f] value, a @tt{Cache-Control} header will
+ be present in the response. Thus, if
+ @racket[cache-immutable] is @racket[#t] and
+ @racket[cache-max-age] is @racket[12345], an
+ @tt{Cache-Control} header will be present in all responses
+ and its value will be @tt{max-age=12345, immutable}. For
+ more information see
+ @hyperlink["https://www.ietf.org/rfc/rfc2616.html#section-14.9"]{RFC
+ 2616 section 14.9 “Cache Control”} and the
+ @hyperlink["https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Cache-Control"]{Mozilla
+ Developer Network documentation on
+ @tt{Cache-Control}}. Note that some combinations of cache
+ headers may lead to unintended behavior. Example: using
+ @racket[#t] for both @racket[#:cache-public] and
+ @racket[#:cache-private] (those two are effectively
+ antonyms). Beyond the contract for each of the keyword
+ arguments, no additional checks are made by @racket[make]
+ to ensure that the supplied cache-related arguments are a
+ meaningful combination or are suitable for your web
+ application.}
 
 @history[
   #:changed "1.7"
   @elem{Support for non-{GET,HEAD} requests.}
   #:changed "1.7"
   @elem{Treat unreadable files as non-existing files.}
+  #:changed "1.9"
+  @elem{Support a number of options for setting a @tt{Cache-Control} response header}
+  #:changed "1.10"
+  @elem{Support @racket[#:path->headers].}
 ]
 
 }
@@ -468,3 +582,45 @@ Consider this example:
 
 (do-not-return)
 ]
+
+@; ------------------------------------------------------------
+@section[#:tag "wrap"]{Wrapping Requests & Responses}
+@a-dispatcher[web-server/dispatchers/dispatch-wrap
+              @elem{provides a general-purpose wrapping dispatcher that allows one to intercept an incoming request as well as the response returned by other servlets}]{
+
+@defproc[(make [servlet (-> request? response?)]
+               [req-trans (-> request? request?)]
+               [res-trans (-> response? response?)])
+         dispatcher/c]{
+
+Returns a dispatcher that wraps @racket[res-trans] around
+@racket[servlet], which itself receives requests transformed
+by @racket[req-trans]. Put differently, the servlet
+underlying the dispatcher returned by @racket[make] is
+equivalent to @racket[(λ (r) (res-trans (servlet (req-trans
+r))))].
+
+If you're not interested in transforming requests, pass in
+@racket[identity] (the identity function) for
+@racket[req-trans]. Similarly, using @racket[identity] for
+@racket[res-trans] will cause responses to pass through
+unchanged. (Using @racket[identity] for @emph{both}
+@racket[req-trans] and @racket[res-trans] is equivalent to
+just using @racket[servlet] as-is.)
+
+A typical use case for this dispatcher would be to inject
+headers into requests or responses. Similarly, functionally
+updating existing headers also fits into this pattern. Since
+the entire request -- not just its headers -- is available
+to @racket[req-trans] (and similarly for the response and
+@racket[res-trans]), arbitrary rewriting of request/response
+bodies is possible. Side effects in @racket[req-trans] and
+@racket[res-trans] are permitted as long as @racket[make]'s
+contracts are adhered to.
+
+}
+
+@history[#:changed "1.9"
+         @elem{First version of this dispatcher}]
+
+}

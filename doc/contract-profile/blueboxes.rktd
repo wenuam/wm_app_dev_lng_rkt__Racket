@@ -1,5 +1,5 @@
 184
-((3) 0 () 1 ((q lib "contract-profile/main.rkt")) () (h ! (equal) ((c form c (c (? . 0) q contract-profile)) q (0 . 7)) ((c def c (c (? . 0) q contract-profile-thunk)) q (290 . 13))))
+((3) 0 () 1 ((q lib "contract-profile/main.rkt")) () (h ! (equal) ((c def c (c (? . 0) q contract-profile-thunk)) q (290 . 13)) ((c form c (c (? . 0) q contract-profile)) q (0 . 7))))
 syntax
 (contract-profile option ... body ...)
  

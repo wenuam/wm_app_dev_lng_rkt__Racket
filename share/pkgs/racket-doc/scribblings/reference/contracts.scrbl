@@ -2,12 +2,13 @@
 @(require "mz.rkt")
 @(require (for-label syntax/modcollapse
                      racket/stxparam
-                     racket/serialize))
+                     racket/serialize
+                     racket/treelist))
 
 @(define contract-eval
    (lambda ()
      (let ([the-eval (make-base-eval)])
-       (the-eval '(require racket/contract racket/contract/parametric racket/list racket/math))
+       (the-eval '(require racket/contract racket/treelist racket/contract/parametric racket/list racket/math racket/mutable-treelist))
        the-eval)))
 
 @(define blame-object @tech{blame object})
@@ -19,8 +20,8 @@
 
 The contract system guards one part of a program from
 another. Programmers specify the behavior of a module's exports via
-@racket[(provide (contract-out ....))], and the contract system enforces those
-constraints.
+@racket[(provide (contract-out ....))] or @racket[(require (contract-in ...))],
+and the contract system enforces those constraints.
 
 @(define-syntax-rule
    (add-use-sources (x y ...))
@@ -56,12 +57,12 @@ ordinary Racket values that double as contracts, including
 @racket[null], which are treated as contracts that recognize
 themselves, using @racket[eq?], }
 
-@item{@tech{strings}, @tech{byte strings}, @tech{characters}, 
-      @racket[+nan.0], and @racket[+nan.f], which are treated
+@item{@tech{strings}, @tech{byte strings}, @tech{characters},
+      @racket[+nan.0], and @racketvalfont{+nan.f}, which are treated
       as contracts that recognize themselves using @racket[equal?], }
 
 @item{@tech{numbers} (except @racket[+nan.0] and
-       @racket[+nan.f]), which are treated as contracts
+       @racketvalfont{+nan.f}), which are treated as contracts
 that recognize themselves using @racket[=],}
 
 @item{@tech{regular expressions}, which are treated as contracts
@@ -117,7 +118,7 @@ For more about this hierarchy, see the section ``@secref["chaperones"]''
 as well as a research paper @cite{Strickland12} on chaperones, impersonators,
 and how they can be used to implement contracts.
 
-@history[#:changed "6.1.1.8" @list{Changed @racket[+nan.0] and @racket[+nan.f] to
+@history[#:changed "6.1.1.8" @list{Changed @racket[+nan.0] and @racketvalfont{+nan.f} to
                                            be @racket[equal?]-based contracts.}]
 
 @local-table-of-contents[]
@@ -238,7 +239,7 @@ returns a @racket[list-contract?].
  The @racket[first-or/c] result tests any value by applying the
  contracts in order from left to right. Thus, a contract
  such as @racket[(first-or/c (not/c real?) positive?)]
- is guaranteed to only invoke the 
+ is guaranteed to only invoke the
  @racket[positive?] predicate on real numbers.
 
  If all of the arguments are procedures or @tech{flat
@@ -247,9 +248,9 @@ returns a @racket[list-contract?].
   contracts} the result is too. Otherwise, the result is an
  @tech{impersonator contract}.
 
- If there are multiple higher-order contracts, 
+ If there are multiple higher-order contracts,
  @racket[first-or/c] uses @racket[contract-first-order-passes?]
- to distinguish between them. More precisely, when an 
+ to distinguish between them. More precisely, when an
  @racket[first-or/c] is checked, it checks the first order passes
  of the first contract against the value. If it succeeds,
  then it uses only that contract. If it fails, then it moves
@@ -310,14 +311,14 @@ a number:
            (define ((show-me n) x)
              (printf "show-me ~a\n" n)
              #t)
-           
+
            (define/contract identity-with-complex-printing-contract
              (and/c (-> (show-me 4) (show-me 5))
                     (-> (show-me 3) (show-me 6))
                     (-> (show-me 2) (show-me 7))
                     (-> (show-me 1) (show-me 8)))
              (λ (x) x))
-           
+
            (identity-with-complex-printing-contract 101)]
 
  The checking order is just like the usual ordering when a contract
@@ -391,6 +392,25 @@ is @racket[#f], then the range is unbounded on that end.
              4))]
 
 @history[#:changed "6.8.0.2" @elem{Allow @racket[j] and @racket[k] to be @racket[#f]}]
+
+}
+
+@defproc[(complex/c [real flat-contract?] [imag flat-contract?]) flat-contract?]{
+
+Returns a @tech{flat contract} that accepts complex numbers whose real parts match @racket[real]
+and whose imaginary parts match @racket[imag].
+
+@examples[#:eval (contract-eval) #:once
+          (eval:error
+           (define/contract can-be-converted-to-exact
+             (complex/c rational? rational?)
+             +inf.0))
+
+          (define/contract complex-integer
+            (complex/c integer? integer?)
+           1+2i)]
+
+@history[#:added "8.11.1.10"]
 
 }
 
@@ -570,7 +590,7 @@ a value, the result is not necessarily @racket[eq?] to the input.
                  (define/contract some-numbers
                    (non-empty-listof number?)
                    (list 1 2 3))
-                                
+
                  (eval:error
                   (define/contract not-enough-numbers
                     (non-empty-listof number?)
@@ -591,7 +611,7 @@ a value, the result is not necessarily @racket[eq?] to the input.
                  (define/contract improper-numbers
                    (list*of number?)
                    (cons 1 (cons 2 3)))
-                                
+
                  (eval:error
                   (define/contract not-improper-numbers
                     (list*of number?)
@@ -616,7 +636,7 @@ If the @racket[cdr-c] contract is a @racket[list-contract?], then
                  (define/contract a-pair-of-numbers
                    (cons/c number? number?)
                    (cons 1 2))
-                                
+
                  (eval:error
                   (define/contract not-a-pair-of-numbers
                     (cons/c number? number?)
@@ -643,7 +663,7 @@ the second case, the reverse is true.
                  (define/contract an-ordered-pair-of-reals
                    (cons/dc [hd real?] [tl (hd) (>=/c hd)])
                    (cons 1 2))
-                                
+
                  (eval:error
                   (define/contract not-an-ordered-pair-of-reals
                     (cons/dc [hd real?] [tl (hd) (>=/c hd)])
@@ -675,7 +695,7 @@ necessarily @racket[eq?] to the input.
            (define/contract a-list-of-numbers-ending-with-two-integers
              (*list/c number? integer? integer?)
              (list 1/2 4/5 +1i -11 322))
-           
+
            (eval:error
             (define/contract not-enough-integers-at-the-end
               (*list/c number? integer? integer? integer?)
@@ -683,6 +703,72 @@ necessarily @racket[eq?] to the input.
 
 }
 
+@defproc[(treelist/c [ctc contract?]
+                     [#:flat? flat? any/c (flat-contract? ctc)]
+                     [#:lazy? lazy? any/c #f])
+         contract?]{
+
+ Produces a contract for @tech{treelists} whose elements
+ match @racket[ctc].
+
+ If @racket[flat?] is a true value then @racket[ctc] must be
+ a @tech{flat contract}. In that situation, the result of
+ @racket[treelist/c] will also be a flat contract.
+
+ If @racket[lazy?] is a true value, then @racket[ctc] must
+ be a @tech{chaperone contract} and the resulting contract
+ will be a chaperone contract. In that situation, the
+ contracts on the elements of the treelist are not checked
+ until the values are accessed.
+
+ If both @racket[flat?] and @racket[lazy?] are @racket[#f],
+ then the contract will copy the treelist as part of the
+ process of checking the contract and the result will be
+ a @tech{chaperone contract} if @racket[ctc] is a
+ chaperone contract.
+
+ At least one of @racket[flat?] and @racket[lazy?] must be
+ @racket[#f].
+
+ @examples[#:eval (contract-eval) #:once
+           (define/contract natural-treelist
+             (treelist/c natural?)
+             (treelist 1 2 3))
+
+           (eval:error
+            (define/contract unnatural-treelist
+              (treelist/c natural?)
+              (treelist -1 -2 -3)))]
+
+@history[#:added "8.12.0.7"
+         #:changed "8.15.0.2" @elem{Changed the default value of @racket[lazy?]
+           from @racket[(and (chaperone-contract? ctc) (not (flat-contract? ctc)))]
+           to @racket[#f].}]
+}
+
+@defproc[(mutable-treelist/c [ctc contract?])
+         contract?]{
+
+ Produces a contract for @tech{mutable treelists} whose elements
+ match @racket[ctc].
+
+ @examples[#:eval (contract-eval) #:once
+           (define/contract natural-treelist
+             (mutable-treelist/c natural?)
+             (mutable-treelist 0 1 2 3))
+           (mutable-treelist-ref natural-treelist 1)
+
+           (define/contract unnatural-treelist
+             (mutable-treelist/c natural?)
+             (mutable-treelist -1 2 3))
+
+           (eval:error
+            (mutable-treelist-ref unnatural-treelist 0))
+           (eval:error
+            (mutable-treelist-set! unnatural-treelist 2 -3))]
+
+@history[#:added "8.12.0.11"]
+}
 
 @defproc[(syntax/c [c flat-contract?]) flat-contract?]{
 
@@ -755,7 +841,7 @@ each time the corresponding field is accessed (or mutated, if it is a mutable
 field). Otherwise, the contract expression for a dependent field contract
 is evaluated when the contract is applied to a value.
 
-If the @racket[#:inv] clause appears, then the invariant expression is 
+If the @racket[#:inv] clause appears, then the invariant expression is
 evaluated (and must return a non-@racket[#f] value) when the contract
 is applied to a struct.
 
@@ -868,25 +954,25 @@ behave.
           (flat-contract? (hash/c integer? boolean?))
           (flat-contract? (hash/c integer? boolean? #:flat? #t))
           (eval:error (hash/c integer? (-> integer? integer?) #:flat? #t))]
- 
+
  Such @tech{flat contracts} will be unsound if applied to mutable hash tables,
  as they will not check future mutations to the hash table.
 
 @examples[#:eval (contract-eval) #:once
           (define original-h (make-hasheq))
-          (define/contract ctc-h 
+          (define/contract ctc-h
             (hash/c integer? boolean? #:flat? #t)
             original-h)
           (hash-set! original-h 1 "not a boolean")
           (hash-ref ctc-h 1)]}
            @item{
 If the @racket[immutable] argument is @racket[#t] and the @racket[key] and
-@racket[val] arguments are @racket[flat-contract?]s, the result will be a 
+@racket[val] arguments are @racket[flat-contract?]s, the result will be a
 @racket[flat-contract?].
 
 @examples[#:eval (contract-eval) #:once
           (flat-contract? (hash/c integer? boolean? #:immutable #t))]
-          
+
 If either the domain or the range is a @racket[chaperone-contract?], then the result will
 be a @racket[chaperone-contract?].
 
@@ -906,7 +992,7 @@ can be applied only to @racket[equal?]-based hash tables.
            (define/contract h
              (hash/c (-> integer? integer?) any/c)
              (make-hasheq)))]
-Also, when such a @racket[hash/c] contract is applied to a hash table, the result is not 
+Also, when such a @racket[hash/c] contract is applied to a hash table, the result is not
 @racket[eq?]
 to the input. The result of applying the contract will be a copy for immutable hash tables,
 and either a @tech{chaperone} or @tech{impersonator} of the original hash table
@@ -922,18 +1008,18 @@ for mutable hash tables.
  and where the contract on the values can depend on the key itself, since
  @racket[key-id] will be bound to the corresponding key before evaluating
  the @racket[values-contract-expr].
- 
+
  If @racket[immutable?-expr] is @racket[#t], then only @racket[immutable?] hashes
  are accepted. If it is @racket[#f] then @racket[immutable?] hashes are always
  rejected. It defaults to @racket['dont-care], in which case both mutable and
  immutable hashes are accepted.
- 
+
  If @racket[kind-expr] evaluates to @racket['flat], then @racket[key-contract-expr]
  and @racket[value-contract-expr] are expected to evaluate to @racket[flat-contract?]s.
  If it is @racket['chaperone], then they are expected to be @racket[chaperone-contract?]s,
  and it may also be @racket['impersonator], in which case they may be any @racket[contract?]s.
  The default is @racket['chaperone].
- 
+
  @examples[#:eval (contract-eval) #:once
             (define/contract h
               (hash/dc [k real?] [v (k) (>=/c k)])
@@ -944,8 +1030,8 @@ for mutable hash tables.
                (hash/dc [k real?] [v (k) (>=/c k)])
                (hash 3 1
                      4 2)))]
- 
- 
+
+
 }
 
 @defproc[(channel/c [val contract?])
@@ -1317,11 +1403,11 @@ each value must match its respective contract.
            [optional-doms (code:line) (optional-dom ...)]
            [optional-dom dom-expr (code:line keyword dom-expr)]
            [rest (code:line) (code:line #:rest rest-expr)]
-           [pre (code:line) 
+           [pre (code:line)
                 (code:line #:pre pre-cond-expr)
                 (code:line #:pre/desc pre-cond-expr)]
            [range range-expr (values range-expr ...) any]
-           [post (code:line) 
+           [post (code:line)
                  (code:line #:post post-cond-expr)
                  (code:line #:post/desc post-cond-expr)])]{
 
@@ -1375,6 +1461,7 @@ symbols, and that return a symbol.
       (mandatory-dependent-dom ...)
       dependent-rest
       pre-condition
+      param-value
       dependent-range
       post-condition)
  (->i maybe-chaperone
@@ -1382,6 +1469,7 @@ symbols, and that return a symbol.
       (optional-dependent-dom ...)
       dependent-rest
       pre-condition
+      param-value
       dependent-range
       post-condition)]
 ([maybe-chaperone #:chaperone (code:line)]
@@ -1391,12 +1479,15 @@ symbols, and that return a symbol.
                          (code:line keyword id+ctc)]
  [dependent-rest (code:line) (code:line #:rest id+ctc)]
  [pre-condition (code:line)
-                (code:line #:pre (id ...) 
+                (code:line #:pre (id ...)
                            boolean-expr pre-condition)
-                (code:line #:pre/desc (id ...) 
+                (code:line #:pre/desc (id ...)
                            expr pre-condition)
                 (code:line #:pre/name (id ...)
                            string boolean-expr pre-condition)]
+ [param-value (code:line)
+              (code:line #:param (id ...)
+                         param-expr val-expr param-value)]
  [dependent-range any
                   id+ctc
                   un+ctc
@@ -1432,8 +1523,15 @@ rest-args contract, and an optional pre-condition. The pre-condition is
 introduced with the @racket[#:pre] keyword followed by the list of names on
 which it depends. If the @racket[#:pre/name] keyword is used, the string
 supplied is used as part of the error message; similarly with @racket[#:post/name].
-If @racket[#:pre/desc] or @racket[#:post/desc] is used, the the result of
+If @racket[#:pre/desc] or @racket[#:post/desc] is used, the result of
 the expression is treated the same way as @racket[->*].
+
+Following the pre-condition is the optional @racket[param-value] non-terminal
+that specifies parameters to be assigned to during the dynamic extent of the
+function. Each assignment is introduced with the @racket[#:param] keyword followed
+by the list of names on which it depends, a @racket[param-expr] that determines
+the parameter to set, and a @racket[val-expr] that will be associated with
+the parameter.
 
 The @racket[dependent-range] non-terminal specifies the possible result
 contracts. If it is @racket[any], then any value is allowed. Otherwise, the
@@ -1526,6 +1624,8 @@ is supplied:
 In contrast, @racket[_x]'s expression is always evaluated (indeed,
 it is evaluated when the @racket[->i] expression is evaluated because
 it does not have any dependencies).
+
+@history[#:changed "8.7.0.1" @list{Added @racket[#:param].}]
 }
 
 @defform*/subs[#:literals (any values)
@@ -1582,7 +1682,7 @@ The @racket[#:pre-cond] and @racket[#:post-cond] keywords are aliases for
   present, the corresponding clause must accept an arbitrary
   number of arguments. The @racket[range] specification is
   just like that for @racket[->] and @racket[->*].
-  
+
   For example, this contract matches a function with two
   cases, one that accepts an integer, returning void, and one
   that accepts no arguments and returns an integer.
@@ -1592,7 +1692,7 @@ The @racket[#:pre-cond] and @racket[#:post-cond] keywords are aliases for
   access to a single shared integer.
 }
 
-@defproc[(dynamic->* 
+@defproc[(dynamic->*
           [#:mandatory-domain-contracts mandatory-domain-contracts (listof contract?) '()]
           [#:optional-domain-contracts optional-domain-contracts (listof contract?) '()]
           [#:mandatory-keywords mandatory-keywords (listof keyword?) '()]
@@ -1606,8 +1706,8 @@ The @racket[#:pre-cond] and @racket[#:post-cond] keywords are aliases for
   at runtime, instead of being fixed at compile-time. Passing @racket[#f] as the
   @racket[#:range-contracts] argument produces a contract like one where @racket[any]
   is used with @racket[->] or @racket[->*].
-  
-  For many uses, @racket[dynamic->*]'s result is slower than @racket[->*] (or @racket[->]), 
+
+  For many uses, @racket[dynamic->*]'s result is slower than @racket[->*] (or @racket[->]),
   but for some it has comparable speed. The name of the contract returned by
   @racket[dynamic->*] uses the @racket[->] or @racket[->*] syntax.
 }
@@ -1650,14 +1750,11 @@ be blamed using the above contract:
 ]}
 
 @defthing[predicate/c contract?]{
-  Use this contract to indicate that some function
-  is a predicate. It is semantically equivalent to
-  @racket[(-> any/c boolean?)].
-
-  This contract also includes an optimization so that functions returning
-  @racket[#t] from @racket[struct-predicate-procedure?] are just returned directly, without
-  being wrapped. This contract is used by @racket[provide/contract]'s
-  @racket[struct] sub-form so that struct predicates end up not being wrapped.
+ Equivalent to @racket[(-> any/c boolean?)]. Previously, this contract
+ was necessary as it included an additional optimization that was not
+ included in @racket[->]. Now however, @racket[->] performs the same
+ optimization, so the contract should no longer be used. The contract
+ is still provided for backward compatibility.
 }
 
 @defthing[the-unsupplied-arg unsupplied-arg?]{
@@ -1845,64 +1942,79 @@ earlier fields.}}
 @section[#:tag "attaching-contracts-to-values"]{Attaching Contracts to Values}
 @declare-exporting-ctc[racket/contract/base]
 
-@defform/subs[
-#:literals (struct rename)
-(contract-out unprotected-submodule contract-out-item ...)
-([unprotected-submodule
-  (code:line)
-  (code:line #:unprotected-submodule submodule-name)]
- [contract-out-item
-  (struct id/ignored ((id contract-expr) ...)
-    struct-option)
-  (rename orig-id id contract-expr)
-  (id contract-expr)
-  (code:line #:∃ poly-variables)
-  (code:line #:exists poly-variables)
-  (code:line #:∀ poly-variables)
-  (code:line #:forall poly-variables)]
- [poly-variables id (id ...)]
- [id/ignored id
-             (id ignored-id)]
- [struct-option (code:line)
-                #:omit-constructor])]{
+@deftogether[(@defform[
+ #:literals (struct rename)
+ (contract-in module-path in-out-item ...)]
+              @defform[
+ #:literals (struct rename)
+ (contract-out unprotected-submodule in-out-item ...)
+ #:grammar
+ ([in-out-item
+   [id contract-expr]
+   (rename internal-id external-id contract-expr)
+   (struct id/ignored ([id contract-expr] ...)
+     struct-option)
+   (code:line #:∃ poly-variables)
+   (code:line #:exists poly-variables)
+   (code:line #:∀ poly-variables)
+   (code:line #:forall poly-variables)]
+  [unprotected-submodule
+   (code:line)
+   (code:line #:unprotected-submodule submodule-name)]
+  [poly-variables id (id ...)]
+  [id/ignored id
+   (id ignored-id)]
+  [struct-option (code:line)
+   #:omit-constructor])])]{
 
-A @racket[_provide-spec] for use in @racket[provide] (currently only for
-the same @tech{phase level} as the @racket[provide] form; for example,
-@racket[contract-out] cannot be nested within @racket[for-syntax]). Each @racket[id]
-is provided from the module. In
-addition, clients of the module must live up to the contract specified
-by @racket[contract-expr] for each export.
+ Use @racket[contract-in] in @racket[require] and
+ @racket[contract-out] in @racket[provide] (currently only
+ for the same @tech{phase level} as the @racket[provide]
+ form; for example, @racket[contract-out] cannot be nested
+ within @racket[for-syntax]). Each identifier in
+ @racket[contract-out] is provided from the enclosing module
+ and each one in @racket[contract-in] is required from the
+ named module. In addition, uses of the identifies must live
+ up to the contract specified by @racket[contract-expr] for
+ each export.
 
-The @racket[contract-out] form treats modules as units of
-blame. The module that defines the provided variable is expected to
-meet the positive (co-variant) positions of the contract. Each module
-that imports the provided variable must obey the negative
-(contra-variant) positions of the contract. Each @racket[contract-expr]
-in a @racket[contract-out] form is effectively moved to the end of the
-enclosing module, so a @racket[contract-expr] can refer to variables
-that are defined later in the same module.
+ The @racket[contract-out] and @racket[contract-in] forms
+ treat modules as units of blame. The module that provides
+ each identifier is expected to meet the positive
+ (co-variant) positions of the contract. Each module that
+ imports the provided variable must obey the negative
+ (contra-variant) positions of the contract. Only uses of the
+ contracted variable outside the module that provides them
+ are checked. Inside the providing module, no contract
+ checking occurs.
 
-Only uses of the contracted variable outside the module are
-checked. Inside the module, no contract checking occurs.
+ In a @racket[contract-out] form, each
+ @racket[contract-expr] in a @racket[contract-out] form is
+ effectively moved to the end of the enclosing module, so a
+ @racket[contract-expr] can refer to variables that are
+ defined later in the same module.
 
-The @racket[rename] form of @racket[contract-out] exports the
-first variable (the internal name) with the name specified by the
-second variable (the external name).
+ The @racket[rename] form exports the first variable (the
+ internal name) with the name specified by the second
+ variable (the external name).
 
-The @racket[struct] form of @racket[contract-out]
-provides a structure-type definition @racket[id], and each field has a contract
-that dictates the contents of the fields. Unlike a @racket[struct]
-definition, however, all of the fields (and their contracts) must be
-listed. The contract on the fields that the sub-struct shares with its
-parent are only used in the contract for the sub-struct's constructor, and
-the selector or mutators for the super-struct are not provided. The
-exported structure-type name always doubles as a constructor, even if
-the original structure-type name does not act as a constructor.
-If the @racket[#:omit-constructor] option is present, the constructor
-is not provided. The second form of @racket[id/ignored], which has both
-@racket[id] and @racket[ignored-id], is deprecated and allowed
-in the grammar only for backward compatability, where @racket[ignored-id] is ignored.
-The first form should be used instead.
+ The @racket[struct] form gives contracts to a structure-type
+ definition @racket[id], and each field has a contract that
+ dictates the contents of the fields. Unlike a
+ @racket[struct] definition, however, all of the fields (and
+ their contracts) must be listed. The contract on the fields
+ that the sub-struct shares with its parent are only used in
+ the contract for the sub-struct's constructor, and the
+ selector or mutators for the super-struct are not provided.
+ The exported structure-type name always doubles as a
+ constructor, even if the original structure-type name does
+ not act as a constructor. If the @racket[#:omit-constructor]
+ option is present, the constructor is not provided. The
+ second form of @racket[id/ignored], which has both
+ @racket[id] and @racket[ignored-id], is deprecated and
+ allowed in the grammar only for backward compatibility,
+ where @racket[ignored-id] is ignored. The first form should
+ be used instead.
 
 Note that if the struct is created with @racket[serializable-struct]
 or @racket[define-serializable-struct], @racket[contract-out] does not
@@ -1920,7 +2032,9 @@ If @racket[#:unprotected-submodule] appears, the identifier
 that follows it is used as the name of a submodule that
 @racket[contract-out] generates. The submodule exports all
 of the names in the @racket[contract-out], but without
-contracts.
+contracts. In particular, the original structure-type name is exported
+for each @racket[struct] form, which means @racket[#:omit-constructor]
+only omits the extra constructor, if any.
 
 The implementation of @racket[contract-out] uses
 @racket[syntax-property] to attach properties to the code it generates
@@ -1930,24 +2044,39 @@ is bound to vectors of two elements, the exported identifier and a
 syntax object for the expression that produces the contract controlling
 the export.
 
+@examples[#:eval (contract-eval) #:once
+          (module math-example racket/base
+            (require racket/contract)
+            (code:comment "Compute the reciprocal of a real number")
+            (define (recip x) (/ 1 x))
+            (provide
+             (contract-out
+              [recip (-> (and/c real? (not/c zero?)) real?)])))
+
+          (require 'math-example)
+          (recip 3)
+          (eval:error (recip 1+2i))]
+
 @history[#:changed "7.3.0.3" @list{Added @racket[#:unprotected-submodule].}
-         #:changed "7.7.0.9" @list{Started ignoring @racket[ignored-id].}]
+         #:changed "7.7.0.9" @list{Started ignoring @racket[ignored-id].}
+         #:changed "8.12.0.13" @list{Added @racket[contract-in]}
+         #:changed "8.13.0.1" @list{Added @racket[rename] and @racket[struct] to @racket[contract-in]}]
 }
 
 @defform[(recontract-out id ...)]{
    A @racket[_provide-spec] for use in @racket[provide] (currently,
      just like @racket[contract-out], only for
      the same @tech{phase level} as the @racket[provide] form).
-     
+
    It re-exports @racket[id], but with positive blame associated
    to the module containing @racket[recontract-out] instead of the
    location of the original site of @racket[id].
-   
+
    This can be useful when a public module wants to export an
    identifier from a private module but where any contract violations
    should be reported in terms of the public module instead of the
    private one.
-   
+
    @examples[#:eval (contract-eval) #:once
              (module private-implementation racket/base
                (require racket/contract)
@@ -1959,18 +2088,18 @@ the export.
                (require racket/contract
                         'private-implementation)
                (provide (recontract-out recip)))
-             
+
              (require 'public)
              (eval:error (recip +nan.0))]
-   
+
    Replacing the use of @racket[recontract-out] with just
    @racket[recip] would result in a contract violation blaming
-   the private module.                              
+   the private module.
 }
 
-@defform[(provide/contract unprotected-submodule contract-out-item ...)]{
+@defform[(provide/contract unprotected-submodule in-out-item ...)]{
 
-A legacy shorthand for @racket[(provide (contract-out unprotected-submodule contract-out-item ...))],
+A legacy shorthand for @racket[(provide (contract-out unprotected-submodule in-out-item ...))],
 except that a @racket[_contract-expr] within @racket[provide/contract]
 is evaluated at the position of the @racket[provide/contract] form
 instead of at the end of the enclosing module.}
@@ -2136,18 +2265,18 @@ The @racket[define-struct/contract] form only allows a subset of the
 
 @defform[(invariant-assertion invariant-expr expr)]{
   Establishes an invariant of @racket[expr], determined by @racket[invariant-expr].
-                   
+
   Unlike the specification of a contract, an
   @racket[invariant-assertion] does not establish a boundary
-  between two parties. Instead, it simply attaches a logical assertion 
+  between two parties. Instead, it simply attaches a logical assertion
   to the value. Because the form uses contract machinery to check the
   assertion, the surrounding module is treated as the party to be blamed
-  for any violations of the assertion. 
-  
+  for any violations of the assertion.
+
   This means, for example, that the assertion is checked on
   recursive calls, when an invariant is used on the right-hand
   side of a definition:
-                              
+
   @examples[#:eval
             furlongs->feet-eval
             (define furlongss->feets
@@ -2161,13 +2290,13 @@ The @racket[define-struct/contract] form only allows a subset of the
                         (furlongss->feets (list "wha?"))
                         (cons (furlongs->feet (first l))
                               (furlongss->feets (rest l))))]))))
-            
+
             (furlongss->feets (list 1 2 3))
-            
+
             (eval:error (furlongss->feets (list 1 327 3)))]
-  
+
   @history[#:added "6.0.1.11"]
-  
+
 }
 
 @defidform[current-contract-region]{
@@ -2180,34 +2309,37 @@ The @racket[define-struct/contract] form only allows a subset of the
 @subsection{Low-level Contract Boundaries}
 @declare-exporting-ctc[racket/contract/base]
 
-@defform[(define-module-boundary-contract id 
-           orig-id 
+@defform[(define-module-boundary-contract id
+           orig-id
            contract-expr
-           pos-blame-party
-           source-loc
-           name-for-blame
-           context-limit)
-         #:grammar ([pos-blame-party (code:line)
-                                     (code:line #:pos-source pos-source-expr)]
-                    [source-loc (code:line)
-                                (code:line #:srcloc srcloc-expr)]
-                    [name-for-blame
-                     (code:line)
-                     (code:line #:name-for-blame blame-id)]
-                    [context-limit (code:line)
-                     (code:line #:context-limit limit-expr)])]{
+           d-m-b-c-kwd-arg ...)
+         #:grammar ([d-m-b-c-kwd-arg
+                     (code:line #:name-for-contract name-for-contract-id)
+                     (code:line #:name-for-blame blame-id)
+                     (code:line #:srcloc srcloc-expr)
+                     (code:line #:pos-source pos-source-expr)
+                     (code:line #:context-limit limit-expr)
+                     (code:line #:lift-to-end? boolean)
+                     (code:line #:start-swapped? boolean)])]{
   Defines @racket[id] to be @racket[orig-id], but with the contract
   @racket[contract-expr].
-  
+
   The identifier @racket[id] is defined as a macro transformer that
   consults the context of its use to determine the name for negative
   blame assignment (using the entire module where a reference appears
   as the negative party).
-  
-  The positive party defaults to the module containing the use of
-  @racket[define-module-boundary-contract], but can be specified explicitly
-  via the @racket[#:pos-source] keyword.
-  
+
+  The name used in the error messages will be @racket[orig-id], unless
+  @racket[#:name-for-blame] is supplied, in which case the identifier
+  following it is used as the name in the error messages.
+
+  The contract expression is wrapped in a @racket[let] to
+  give it a name which will be passed on to the name of the
+  wrapped value in certain situations (e.g., if the contract
+  is a function contract). If @racket[name-for-contract-id] is supplied,
+  the identifier that follows it is used to name the contract; otherwise
+  @racket[orig-id] is used.
+
   The source location used in the blame error messages for the location
   of the place where the contract was put on the value defaults to the
   source location of the use of @racket[define-module-boundary-contract],
@@ -2215,12 +2347,24 @@ The @racket[define-struct/contract] form only allows a subset of the
   it can be any of the things that the third argument to @racket[datum->syntax]
   can be.
 
-  The name used in the error messages will be @racket[orig-id], unless
-  @racket[#:name-for-blame] is supplied, in which case the identifier
-  following it is used as the name in the error messages.
+  The positive party defaults to the module containing the use of
+  @racket[define-module-boundary-contract], but can be specified explicitly
+  via the @racket[#:pos-source] keyword.
 
   If @racket[#:context-limit] is supplied, it behaves the same as
   it does when supplied to @racket[contract].
+
+  If @racket[lift-to-end?] is @racket[#t] or is not supplied, then
+  the contract expression is placed at the end of the enclosing module
+  (using @racket[syntax-local-lift-module-end-declaration]). If it is
+  supplied and @racket[#f], the contract expression is placed where
+  @racket[define-module-boundary-contract] is placed.
+
+  If @racket[start-swapped?] is @racket[#t], then the initial blame object
+  is created in the ``swapped?'' state, and the @racket[pos-source] is used
+  as a negative source. This is helpful to get the ``contract from:'' line
+  in contract violations correct in certain situations. If @racket[#:start-swapped?]
+  is not supplied, it is treated as if it was supplied as @racket[#f].
 
   @examples[#:eval (contract-eval) #:once
             (module server racket/base
@@ -2238,7 +2382,8 @@ The @racket[define-struct/contract] form only allows a subset of the
             (eval:error (servers-fault))]
 
   @history[#:changed "6.7.0.4" @elem{Added the @racket[#:name-for-blame] argument.}
-           #:changed "6.90.0.29" @elem{Added the @racket[#:context-limit] argument.}]
+           #:changed "6.90.0.29" @elem{Added the @racket[#:context-limit] argument.}
+           #:changed "8.13.0.1" @elem{Added the @racket[#:name-for-contract] and @racket[#:start-swapped] arguments.}]
 
 }
 
@@ -2271,7 +2416,7 @@ If specified, @racket[value-name-expr] indicates a name for the protected value
 to be used in error messages.  If not supplied, or if @racket[value-name-expr]
 produces @racket[#f], no name is printed.  Otherwise, it is also formatted as by
 @racket[display]. More precisely, the @racket[value-name-expr] ends up in the
-@racket[blame-name] field of the blame record, which is used as the first portion
+@racket[blame-value] field of the blame record, which is used as the first portion
 of the error message.
 @examples[#:eval (contract-eval) #:once
           (eval:error (contract integer? #f 'pos 'neg 'timothy #f))
@@ -2344,7 +2489,7 @@ accepted by the third argument to @racket[datum->syntax].
            collapsible-late-neg-proj
            (or/c #f (-> blame? (values (-> any/c any/c any/c) collapsible-contract?)))
            #f]
-          [#:val-first-projection 
+          [#:val-first-projection
            val-first-proj
            (or/c #f (-> blame? (-> any/c (-> any/c any/c))))
            #f]
@@ -2376,7 +2521,7 @@ accepted by the third argument to @racket[datum->syntax].
            collapsible-late-neg-proj
            (or/c #f (-> blame? (values (-> any/c any/c any/c) collapsible-contract?)))
            #f]
-          [#:val-first-projection 
+          [#:val-first-projection
            val-first-proj
            (or/c #f (-> blame? (-> any/c (-> any/c any/c))))
            #f]
@@ -2429,7 +2574,7 @@ The @racket[late-neg-proj] argument defines the behavior of applying
  wrapped with a @tech{chaperone} or @tech{impersonator} to enforce the
  contract), or signal a contract violation using @racket[raise-blame-error].
  The default is @racket[#f].
- 
+
  The @racket[collapsible-late-neg-proj] argument takes the place of the
  @racket[late-neg-proj] argument for contracts that support collapsing.
  If it is supplied, this argument accepts a @tech{blame object} that is
@@ -2437,7 +2582,7 @@ The @racket[late-neg-proj] argument defines the behavior of applying
  a function that accepts both the value that is getting the contract and
  the name of the missing blame party, in that order. The second value should
  be a @tech[#:key "collapsible contract"]{collapsible} representation of the contract.
- 
+
 The projection @racket[proj] and @racket[val-first-proj] are older mechanisms for
  defining the behavior of applying the contract.  The @racket[proj] argument
 is a curried function of two arguments: the first application accepts a blame
@@ -2574,7 +2719,7 @@ contracts.  The error messages assume that the function named by
 }
 
 @defparam[skip-projection-wrapper? wrap? boolean? #:value #f]{
- The functions @racket[make-chaperone-contract] and 
+ The functions @racket[make-chaperone-contract] and
  @racket[build-chaperone-contract-property] wrap their
  arguments to ensure that the result of the projections
  are chaperones of the input. This layer of wrapping can,
@@ -2912,7 +3057,7 @@ returns @racket[#f] but @racket[value-blame] returns @racket[#f].
 @defproc[(build-flat-contract-property
           [#:name
            get-name
-           (-> contract? any/c)
+           (or/c #f (-> contract? any/c))
            (λ (c) 'anonymous-flat-contract)]
           [#:first-order
            get-first-order
@@ -2926,7 +3071,7 @@ returns @racket[#f] but @racket[value-blame] returns @racket[#f].
            collapsible-late-neg-proj
            (or/c #f (-> contract? (-> blame? (values (-> any/c any/c any/c) collapsible-contract?))))
            #f]
-          [#:val-first-projection 
+          [#:val-first-projection
            val-first-proj
            (or/c #f (-> contract? blame? (-> any/c (-> any/c any/c))))
            #f]
@@ -2939,7 +3084,7 @@ returns @racket[#f] but @racket[value-blame] returns @racket[#f].
                  (if ((get-first-order c) x)
                      x
                      (raise-blame-error
-                      b x '(expected: "~a" given: "~e") 
+                      b x '(expected: "~a" given: "~e")
                       (get-name c) x)))))]
           [#:stronger
            stronger
@@ -2962,7 +3107,7 @@ returns @racket[#f] but @racket[value-blame] returns @racket[#f].
 @defproc[(build-chaperone-contract-property
           [#:name
            get-name
-           (-> contract? any/c)
+           (or/c #f (-> contract? any/c))
            (λ (c) 'anonymous-chaperone-contract)]
           [#:first-order
            get-first-order
@@ -2976,7 +3121,7 @@ returns @racket[#f] but @racket[value-blame] returns @racket[#f].
            collapsible-late-neg-proj
            (or/c #f (-> contract? (-> blame? (values (-> any/c any/c any/c) collapsible-contract?))))
            #f]
-          [#:val-first-projection 
+          [#:val-first-projection
            val-first-proj
            (or/c #f (-> contract? blame? (-> any/c (-> any/c any/c))))
            #f]
@@ -2989,7 +3134,7 @@ returns @racket[#f] but @racket[value-blame] returns @racket[#f].
                  (if ((get-first-order c) x)
                      x
                      (raise-blame-error
-                      b x '(expected: "~a" given: "~e") 
+                      b x '(expected: "~a" given: "~e")
                       (get-name c) x)))))]
           [#:stronger
            stronger
@@ -3022,7 +3167,7 @@ returns @racket[#f] but @racket[value-blame] returns @racket[#f].
 @defproc[(build-contract-property
           [#:name
            get-name
-           (-> contract? any/c)
+           (or/c #f (-> contract? any/c))
            (λ (c) 'anonymous-contract)]
           [#:first-order
            get-first-order
@@ -3036,7 +3181,7 @@ returns @racket[#f] but @racket[value-blame] returns @racket[#f].
            collapsible-late-neg-proj
            (or/c #f (-> contract? (-> blame? (values (-> any/c any/c any/c) collapsible-contract?))))
            #f]
-          [#:val-first-projection 
+          [#:val-first-projection
            val-first-proj
            (or/c #f (-> contract? blame? (-> any/c (-> any/c any/c))))
            #f]
@@ -3049,7 +3194,7 @@ returns @racket[#f] but @racket[value-blame] returns @racket[#f].
                  (if ((get-first-order c) x)
                      x
                      (raise-blame-error
-                      b x '(expected: "~a" given: "~e") 
+                      b x '(expected: "~a" given: "~e")
                       (get-name c) x)))))]
           [#:stronger
            stronger
@@ -3087,7 +3232,9 @@ A @deftech{contract property} specifies the behavior of a structure when used as
 a contract.  It is specified in terms of seven properties:
 @itemlist[
   @item{@racket[get-name] which produces a description to @racket[write] as part
-   of a contract violation;}
+   of a contract violation and defaults to a function that always produces
+   @racket['anonymous-contract], @racket['anonymous-chaperone-contract],
+   or @racket['anonymous-flat-contract];}
   @item{@racket[get-first-order], which produces a first-order predicate to be
    used by @racket[contract-first-order-passes?];}
   @item{@racket[late-neg-proj], which produces a blame-tracking projection
@@ -3273,7 +3420,7 @@ are below):
   @tech{Chaperone contracts} and @tech{flat contracts} that are the same
   (i.e., where @racket[c1] is @racket[equal?] to @racket[c2]) are
   considered to always be stronger than each other.
-  
+
   This function is conservative, so it may return @racket[#f] when
   @racket[c1] does, in fact, accept fewer values.
 
@@ -3370,12 +3517,12 @@ symbols, booleans, numbers, and other ordinary Racket values
 
 @defproc[(list-contract? [v any/c]) boolean?]{
   Recognizes certain @racket[contract?] values that accept @racket[list?]s.
-  
+
   A list contract is one that insists that its argument
   is a @racket[list?], meaning that the value cannot be cyclic
   and must either be the empty list or a pair constructed
   with @racket[cons] and another list.
-  
+
   @history[#:added "6.0.1.13"]
 }
 
@@ -3400,11 +3547,11 @@ Produces the name used to describe the contract in error messages.
 @defproc[(value-blame [v has-blame?]) (or/c blame? #f)]{
   Returns the @|blame-object| for the contract attached
   to @racket[v], if recorded. Otherwise it returns @racket[#f].
-  
+
   To support @racket[value-contract] and @racket[value-blame]
   in your own contract combinators, use @racket[prop:blame] or
   @racket[impersonator-prop:blame].
-  
+
   @history[#:added "6.0.1.12"]
 }
 
@@ -3566,7 +3713,7 @@ currently being checked.
 @history[#:added "6.4.0.4"]
 }
 
-@defproc[(contract-custom-write-property-proc [c contract?] 
+@defproc[(contract-custom-write-property-proc [c contract?]
                                               [p output-port?]
                                               [mode (or/c #f #t 0 1)])
          void?]{
@@ -3599,7 +3746,7 @@ currently being checked.
  This will only return @racket[#t] in the dynamic
  extent of @racket[or/c] or @racket[first-or/c]'s
  checking to determine which branch to use.
- 
+
  @history[#:added "6.3.0.9"]
 }
 @defform[(contract-first-order-try-less-hard e)]{
@@ -3827,7 +3974,7 @@ A predicate recognizing structures with the @racket[prop:collapsible-contract] p
                                   [ref (or/c #f impersonator?)])]{
  The parent struct of properties that should be attached to chaperones or impersonators
  of values protected with a collapsible contract. The @racket[c-c] field stores the collapsible
- contract that is or will in the future be attached to the the value. The @racket[neg-party] field
+ contract that is or will in the future be attached to the value. The @racket[neg-party] field
  stores the latest missing blame party passed to the contract on the value. The @racket[ref] field
  is mutable and stores a reference to the chaperone or impersonator to which this property is
  attached. This is necessary to determine whether an unknown chaperone has been attached to a value
@@ -3945,7 +4092,7 @@ ended up returning @racket[contract-random-generate-fail].
                             [#:shuffle? shuffle? any/c #f]
                             [val any/c] ...+) void?]{
   Attempts to get the @racket[val]s to break their contracts (if any).
-                  
+
   Uses @racket[value-contract] to determine if any of the @racket[val]s have a
   contract and, for those that do, uses information about the contract's shape
   to poke and prod at the value. For example, if the value is function, it will
@@ -3994,7 +4141,7 @@ ended up returning @racket[contract-random-generate-fail].
   @racket[contract-random-generate/choose] will never fail,
   but it might escape back to an enclosing
   call or to the original call to @racket[contract-random-generate].
- 
+
   It chooses one of several possible generation strategies, and thus it may not
   actually use the generator associated with @racket[c], but might instead
   use a stashed value that matches @racket[c] that it knows about via
@@ -4037,7 +4184,7 @@ ended up returning @racket[contract-random-generate-fail].
 }
 
 @defproc[(contract-random-generate-get-current-environment) contract-random-generate-env?]{
-  Returns the environment currently being for generation. This function
+  Returns the environment currently being used for generation. This function
   can be called only during the dynamic extent of contract generation.
   It is intended to be grabbed during the construction of a contract
   generator and then used with @racket[contract-random-generate-stash]

@@ -1,1 +1,1 @@
-("8.3" ta6nt ("8eba8840f814a33e800924c75f9e1ee1a1e8fb72" "f81b1f99bfd71670aea98f9fb0a1f6f429d37eaf" . "31c805881e0d06b2e8f883b0738d6ba42bc2f3d7") (collects #"2htdp" #"batch-io.rkt") (collects #"scheme" #"main.rkt") (collects #"scheme" #"runtime-config.rkt"))
+("9.0" ta6nt ("8eba8840f814a33e800924c75f9e1ee1a1e8fb72" "8e7ef85ab2b2617e6b06feb7923c7a976eedab78" . "0f1b0ee796f69948ac6db7671e28e5af5648dbdb") (collects #"2htdp" #"batch-io.rkt") (collects #"scheme" #"main.rkt") (collects #"scheme" #"runtime-config.rkt"))

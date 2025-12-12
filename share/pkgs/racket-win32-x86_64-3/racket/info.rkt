@@ -1,1 +1,1 @@
-(module info setup/infotab (#%module-begin (define assume-virtual-sources #t) (define package-content-state (quote (binary "8.3"))) (define install-platform "win32\\x86_64") (define move-foreign-libs (quote ("longdouble.dll" "ssleay32.dll" "libeay32.dll" "libiconv-2.dll")))))
+(module info setup/infotab (#%module-begin (define assume-virtual-sources #t) (define package-content-state (quote (binary "9.0"))) (define install-platform "win32\\x86_64") (define move-foreign-libs (quote ("longdouble.dll" "ssleay32.dll" "libeay32.dll" "libiconv-2.dll")))))

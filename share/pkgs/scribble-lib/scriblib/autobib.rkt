@@ -30,16 +30,26 @@
           [dissertation-location
            (->* [#:institution any/c] [#:degree any/c] element?)]
           [book-chapter-location
-           (->* [any/c] [#:pages (or/c (list/c any/c any/c) #f) #:series any/c #:volume any/c #:publisher any/c] element?)])
+           (->* [any/c] [#:pages (or/c (list/c any/c any/c) #f) #:series any/c #:volume any/c #:publisher any/c] element?)]
+          [webpage-location
+           (->* (string?) (#:accessed string?) element?)])
          other-authors
          editor
          abbreviate-given-names
          
          #; (String[url] -> Element)
-         url-rendering)
+         url-rendering
+
+         doi-rendering)
 
 (define abbreviate-given-names (make-parameter #f))
 (define url-rendering (make-parameter (λ (url) (link url (make-element 'url (list url))))))
+(define doi-rendering
+  (make-parameter (λ (doi) (make-element "pseudodoi"
+                                         (list "doi:"
+                                               (link (string-append
+                                                      "https://doi.org/"
+                                                      doi) doi))))))
 
 (define autobib-style-extras
   (let ([abs (lambda (s)
@@ -53,10 +63,11 @@
 (define bib-columns-style (make-style #f autobib-style-extras))
 
 (define bibentry-style (make-style "Autobibentry" autobib-style-extras))
+(define bibentrytarget-style (make-style "Autobibtarget" autobib-style-extras))
 (define colbibnumber-style (make-style "Autocolbibnumber" autobib-style-extras))
 (define colbibentry-style (make-style "Autocolbibentry" autobib-style-extras))
 
-(define-struct auto-bib (author date title location url note is-book? key specific))
+(define-struct auto-bib (author date title location url note is-book? doi key specific))
 (define-struct bib-group (ht))
 
 (define-struct (author-element element) (names cite))
@@ -310,7 +321,7 @@
               bibliography-line
               i
               (make-paragraph plain
-                              (list (make-collect-element #f collect-target collect)))))
+                              (list (make-collect-element bibentrytarget-style collect-target collect)))))
       ;; create the bibliography with disambiguations added.
       (define-values (last num-ambiguous rev-disambiguated*)
         (for/fold ([last #f] [num-ambiguous 0] [rev-disambiguated '()]) ([bib (in-list bibs)]
@@ -351,14 +362,15 @@
              null))
 
 (define (bib->entry bib style disambiguation render-date-bib i)
-  (define-values (author date title location url note is-book?)
+  (define-values (author date title location url note is-book? doi)
     (values (auto-bib-author bib)
             (auto-bib-date bib)
             (auto-bib-title bib)
             (auto-bib-location bib)
             (auto-bib-url bib)
             (auto-bib-note bib)
-            (auto-bib-is-book? bib)))
+            (auto-bib-is-book? bib)
+            (auto-bib-doi bib)))
   (make-element (send style entry-style)
                 (append
                  (if author
@@ -384,7 +396,8 @@
                                   (decode-content (list (render-date-bib date))))
                             ".")
                      null)
-                 (if url `(" " ,[(url-rendering) url]) null)
+                 (if (and (not doi) url) `(" " ,[(url-rendering) url]) null)
+                 (if doi `(" " ,[(doi-rendering) doi]) null)
                  (if note `(" " ,note) null))))
 
 (define-syntax (define-cite stx)
@@ -444,13 +457,14 @@
                   #:location [location #f]
                   #:date [date #f]
                   #:url [url #f]
+                  #:doi [doi #f]
                   #:note [note #f])
   (define author*
     (cond [(not author) #f]
           [(author-element? author) author]
           [else (parse-author author)]))
   (define parsed-date (understand-date date))
-  (make-auto-bib author* parsed-date title location url note is-book?
+  (make-auto-bib author* parsed-date title location url note is-book? doi
                  (content->string
                   (make-element #f
                                 (append
@@ -458,7 +472,8 @@
                                  (list title)
                                  (if location (decode-content (list location)) null)
                                  (if date (decode-content (list (default-render-date-bib parsed-date))) null)
-                                 (if url (list [(url-rendering) url]) null)
+                                 (if (and (not doi) url) (list [(url-rendering) url]) null)
+                                 (if doi (list [(doi-rendering) doi]) null)
                                  (if note (list note) null))))
                  ""))
 
@@ -471,6 +486,7 @@
    (auto-bib-url bib)
    (auto-bib-note bib)
    (auto-bib-is-book? bib)
+   (auto-bib-doi bib)
    (auto-bib-key bib)
    ;; "where" is the only specific part of auto-bib elements currently.
    (string-append (auto-bib-specific bib) where)))
@@ -535,6 +551,13 @@
                 s)]
          [s (if pages
                 @elem{@|s|, pp. @(to-string (car pages))--@(to-string (cadr pages))}
+                s)])
+    s))
+
+(define (webpage-location url #:accessed [accessed #f])
+  (let* ([s ((url-rendering) url)]
+         [s (if accessed
+                @elem{@|s| (accessed @accessed)}
                 s)])
     s))
 

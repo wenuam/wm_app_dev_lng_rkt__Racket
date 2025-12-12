@@ -360,8 +360,8 @@ Like @racket[gracket-launcher-add-suffix], but for Racket launchers.}
 
 
 @defproc[(gracket-launcher-put-file-extension+style+filters)
-         (values (or/c string? false/c)
-                 (listof (one-of/c 'packages 'enter-packages))
+         (values (or/c string? #f)
+                 (listof (or/c 'packages 'enter-packages))
                  (listof (list/c string? string?)))]{
 
 Returns three values suitable for use as the @racket[extension],
@@ -375,8 +375,8 @@ string indicating a required extension for the directory name. }
 
 
 @defproc[(racket-launcher-put-file-extension+style+filters)
-         (values (or/c string? false/c)
-                 (listof (one-of/c 'packages 'enter-packages))
+         (values (or/c string? #f)
+                 (listof (or/c 'packages 'enter-packages))
                  (listof (list/c string? string?)))]{
 
 Like @racket[gracket-launcher-get-file-extension+style+filters], but for
@@ -388,8 +388,8 @@ Racket launchers.}
 @defproc[(mred-launcher-is-actually-directory?) boolean?]
 @defproc[(mred-launcher-add-suffix [path-string? path]) path?]
 @defproc[(mred-launcher-put-file-extension+style+filters)
-         (values (or/c string? false/c)
-                 (listof (one-of/c 'packages 'enter-packages))
+         (values (or/c string? #f)
+                 (listof (or/c 'packages 'enter-packages))
                  (listof (list/c string? string?)))]
 )]{
 
@@ -404,8 +404,8 @@ Backward-compatible aliases for
 @defproc[(mzscheme-launcher-is-actually-directory?) boolean?]
 @defproc[(mzscheme-launcher-add-suffix [path-string? path]) path?]
 @defproc[(mzscheme-launcher-put-file-extension+style+filters)
-         (values (or/c string? false/c)
-                 (listof (one-of/c 'packages 'enter-packages))
+         (values (or/c string? #f)
+                 (listof (or/c 'packages 'enter-packages))
                  (listof (list/c string? string?)))]
 )]{
 
@@ -415,14 +415,21 @@ Backward-compatible aliases for
 @history[#:changed "6.5.0.2" @elem{Added the @racket[#:tethered?] argument.}]}
 
 
-@defproc[(installed-executable-path->desktop-path [exec-path path-string?] [user? any/c])
-         (and/c path? complete-path?)]{
+@defproc[(installed-executable-path->desktop-path [exec-path path-string?] [user? any/c] [tethered? any/c])
+         (or/c (and/c path? complete-path?) #f)]{
 
 Returns a path for a @filepath{.desktop} file to describe the
 installed executable at @racket[exec-path]. Only the filename part of
 @racket[exec-path] is used. The @racket[user?] argument should be true
 if @racket[exec-path] is installed in a user-specific location (in
-which case the result path will also be user-specific).}
+which case the result path will also be user-specific). The
+@racket[tethered?] argument should be true for a @tech{tethered}
+install. The result can be @racket[#f] only when @racket[tethered?] is
+true and @racket[find-addon-tethered-apps-dir] (when @racket[user?] is
+true) or @racket[find-config-tethered-apps-dir] (when @racket[user?] is
+@racket[#f]) returns @racket[#f].
+
+@history[#:changed "8.3.0.11" @elem{Added the @racket[tethered?] argument.}]}
 
 
 @defproc[(installed-desktop-path->icon-path [desktop-path path-string?]

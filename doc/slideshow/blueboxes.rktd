@@ -1,5 +1,5 @@
-5472
-((3) 0 () 6 ((q lib "slideshow/fullscreen/base.rkt") (q lib "slideshow/base.rkt") (q lib "slideshow/widescreen/base.rkt") (q lib "slideshow/text.rkt") (q lib "slideshow/step.rkt") (q lib "slideshow/play.rkt")) () (h ! (equal) ((c def c (c (? . 0) q size-in-pixels)) q (9557 . 2)) ((c def c (c (? . 1) q get-titleless-page)) q (6384 . 3)) ((c form c (c (? . 3) q with-style)) q (8827 . 2)) ((c def c (c (? . 0) q subitem)) q (9494 . 2)) ((c def c (c (? . 1) q make-slide-inset)) q (8016 . 9)) ((c def c (c (? . 1) q set-use-background-frame!)) q (4866 . 3)) ((c def c (c (? . 1) q get-client-h)) q (6151 . 3)) ((c def c (c (? . 2) q make-outline)) q (9772 . 2)) ((c form c (c (? . 0) q full-page)) q (9625 . 2)) ((c def c (c (? . 1) q current-line-sep)) q (6809 . 4)) ((c def c (c (? . 1) q tt)) q (1226 . 3)) ((c form c (c (? . 2) q client-w)) q (9842 . 2)) ((c def c (c (? . 1) q subitem)) q (2716 . 18)) ((c def c (c (? . 2) q subitem)) q (9743 . 2)) ((c form c (c (? . 3) q italic)) q (8880 . 2)) ((c form c (c (? . 2) q full-page)) q (9874 . 2)) ((c def c (c (? . 1) q current-titlet)) q (7770 . 4)) ((c def c (c (? . 5) q play)) q (9913 . 21)) ((c def c (c (? . 1) q re-slide)) q (4591 . 4)) ((c def c (c (? . 1) q get-full-page)) q (6275 . 3)) ((c def c (c (? . 1) q set-margin!)) q (7899 . 3)) ((c def c (c (? . 1) q slide->pict)) q (4690 . 3)) ((c form c (c (? . 4) q with-steps)) q (8607 . 2)) ((q def ((lib "slideshow/slides-to-picts.rkt") get-slides-as-picts)) q (9008 . 11)) ((c def c (c (? . 1) q commentary-on-slide-font-size)) q (8450 . 4)) ((c def c (c (? . 1) q aspect?)) q (5778 . 3)) ((c def c (c (? . 1) q interactive)) q (3614 . 4)) ((c def c (c (? . 1) q current-slide-assembler)) q (7369 . 12)) ((c form c (c (? . 0) q client-h)) q (9609 . 2)) ((c def c (c (? . 1) q titlet)) q (1328 . 3)) ((c def c (c (? . 1) q printing?)) q (6505 . 2)) ((c form c (c (? . 4) q with-steps~)) q (8649 . 2)) ((c def c (c (? . 1) q set-allow-new-slides-after-close!)) q (5698 . 3)) ((c def c (c (? . 1) q comment)) q (4312 . 3)) ((c form c (c (? . 0) q client-w)) q (9593 . 2)) ((c def c (c (? . 1) q set-spotlight-style!)) q (5483 . 5)) ((c def c (c (? . 1) q slide?)) q (4447 . 3)) ((c def c (c (? . 1) q set-title-h!)) q (7957 . 3)) ((c def c (c (? . 1) q rt)) q (1277 . 3)) ((c def c (c (? . 1) q para)) q (1383 . 14)) ((c def c (c (? . 1) q bt)) q (1123 . 3)) ((c def c (c (? . 1) q clickback)) q (3525 . 4)) ((c def c (c (? . 1) q set-page-numbers-visible!)) q (4938 . 3)) ((c form c (c (? . 0) q titleless-page)) q (9642 . 2)) ((c def c (c (? . 1) q pict->pre-render-pict)) q (3834 . 3)) ((c def c (c (? . 1) q current-para-width)) q (6940 . 4)) ((c def c (c (? . 5) q current-play-steps)) q (12262 . 4)) ((c form c (c (? . 3) q subscript)) q (8902 . 2)) ((c def c (c (? . 1) q current-page-number-font)) q (5010 . 4)) ((c form c (c (? . 1) q margin)) q (6476 . 2)) ((c form c (c (? . 3) q with-font)) q (8796 . 2)) ((c def c (c (? . 1) q make-outline)) q (3904 . 10)) ((c form c (c (? . 3) q small)) q (8775 . 2)) ((c def c (c (? . 1) q size-in-pixels)) q (3721 . 4)) ((c def c (c (? . 1) q o-bullet)) q (5987 . 2)) ((c def c (c (? . 1) q get-client-w)) q (6028 . 3)) ((c form c (c (? . 1) q full-page)) q (6258 . 2)) ((c def c (c (? . 5) q play-n)) q (10829 . 26)) ((c form c (c (? . 1) q title-h)) q (6490 . 2)) ((c def c (c (? . 0) q item)) q (9468 . 2)) ((c def c (c (? . 1) q t)) q (1022 . 3)) ((c def c (c (? . 1) q current-main-font)) q (6696 . 4)) ((c def c (c (? . 1) q condense?)) q (6534 . 2)) ((c def c (c (? . 1) q current-font-size)) q (6563 . 4)) ((c form c (c (? . 3) q big)) q (8756 . 2)) ((c form c (c (? . 1) q titleless-page)) q (6362 . 2)) ((c def c (c (? . 1) q bit)) q (1174 . 3)) ((c def c (c (? . 0) q make-outline)) q (9523 . 2)) ((c def c (c (? . 1) q most-recent-slide)) q (4499 . 2)) ((c def c (c (? . 1) q gap-size)) q (5831 . 2)) ((c def c (c (? . 2) q item)) q (9717 . 2)) ((c form c (c (? . 2) q titleless-page)) q (9891 . 2)) ((c def c (c (? . 1) q current-page-number-color)) q (5143 . 4)) ((c def c (c (? . 1) q it)) q (1072 . 3)) ((c form c (c (? . 3) q caps)) q (8954 . 2)) ((c form c (c (? . 3) q superscript)) q (8927 . 2)) ((c def c (c (? . 0) q slide)) q (9415 . 2)) ((c def c (c (? . 1) q retract-most-recent-slide)) q (4541 . 2)) ((c def c (c (? . 1) q slide)) q (0 . 23)) ((c def c (c (? . 2) q para)) q (9691 . 2)) ((c def c (c (? . 1) q item)) q (1933 . 18)) ((c def c (c (? . 0) q para)) q (9442 . 2)) ((c def c (c (? . 2) q size-in-pixels)) q (9806 . 2)) ((c form c (c (? . 3) q bold)) q (8860 . 2)) ((c def c (c (? . 1) q current-page-number-adjust)) q (5316 . 4)) ((c def c (c (? . 1) q bullet)) q (5964 . 2)) ((c form c (c (? . 3) q with-size)) q (8692 . 2)) ((c def c (c (? . 1) q start-at-recent-slide)) q (4753 . 2)) ((c form c (c (? . 1) q client-w)) q (6012 . 2)) ((c def c (c (? . 2) q slide)) q (9664 . 2)) ((c def c (c (? . 3) q blank-line)) q (8974 . 2)) ((c form c (c (? . 1) q client-h)) q (6135 . 2)) ((c def c (c (? . 1) q slide-inset?)) q (8392 . 3)) ((c def c (c (? . 1) q get-current-para-width)) q (7075 . 4)) ((c form c (c (? . 2) q client-h)) q (9858 . 2)) ((c def c (c (? . 1) q enable-click-advance!)) q (4798 . 3)) ((c def c (c (? . 5) q animate-slide)) q (12023 . 6)) ((c def c (c (? . 1) q comment?)) q (4393 . 3)) ((c def c (c (? . 1) q current-gap-size)) q (5853 . 4)) ((c form c (c (? . 3) q with-scale)) q (8723 . 2)) ((c def c (c (? . 1) q current-title-color)) q (7208 . 4))))
+5603
+((3) 0 () 6 ((q lib "slideshow/base.rkt") (q lib "slideshow/widescreen/base.rkt") (q lib "slideshow/fullscreen/base.rkt") (q lib "slideshow/text.rkt") (q lib "slideshow/play.rkt") (q lib "slideshow/step.rkt")) () (h ! (equal) ((c form c (c (? . 1) q titleless-page)) q (10350 . 2)) ((c def c (c (? . 0) q get-current-para-width)) q (7389 . 4)) ((c def c (c (? . 4) q current-play-steps)) q (12873 . 4)) ((c def c (c (? . 0) q set-spotlight-style!)) q (5519 . 5)) ((c def c (c (? . 0) q retract-most-recent-slide)) q (4577 . 2)) ((c def c (c (? . 0) q current-para-width)) q (7254 . 4)) ((c def c (c (? . 0) q set-allow-new-slides-after-close!)) q (5734 . 3)) ((c def c (c (? . 1) q subitem)) q (10202 . 2)) ((c def c (c (? . 0) q get-full-page)) q (6311 . 3)) ((c def c (c (? . 0) q start-at-recent-slide)) q (4789 . 2)) ((c form c (c (? . 2) q client-w)) q (10052 . 2)) ((c def c (c (? . 0) q set-margin!)) q (8213 . 3)) ((c def c (c (? . 0) q current-line-sep)) q (7123 . 4)) ((c def c (c (? . 0) q slide->pict)) q (4726 . 3)) ((c def c (c (? . 0) q slide-inset?)) q (8706 . 3)) ((c form c (c (? . 0) q client-h)) q (6171 . 2)) ((c def c (c (? . 0) q current-page-number-color)) q (5179 . 4)) ((c def c (c (? . 0) q pict->pre-render-pict)) q (3870 . 3)) ((c def c (c (? . 0) q make-outline)) q (3940 . 10)) ((c def c (c (? . 0) q get-client-h)) q (6187 . 3)) ((c def c (c (? . 1) q make-outline)) q (10231 . 2)) ((c def c (c (? . 0) q rt)) q (1277 . 3)) ((c form c (c (? . 2) q titleless-page)) q (10101 . 2)) ((c def c (c (? . 0) q para)) q (1383 . 14)) ((c def c (c (? . 0) q current-tt-font)) q (6845 . 4)) ((c form c (c (? . 1) q client-w)) q (10301 . 2)) ((c form c (c (? . 2) q full-page)) q (10084 . 2)) ((c form c (c (? . 3) q with-font)) q (9110 . 2)) ((c def c (c (? . 0) q titlet)) q (1328 . 3)) ((c def c (c (? . 0) q subitem)) q (2740 . 18)) ((c def c (c (? . 0) q gap-size)) q (5867 . 2)) ((c def c (c (? . 1) q size-in-pixels)) q (10265 . 2)) ((c form c (c (? . 3) q bold)) q (9174 . 2)) ((c def c (c (? . 0) q current-titlet)) q (8084 . 4)) ((c form c (c (? . 2) q client-h)) q (10068 . 2)) ((c form c (c (? . 1) q full-page)) q (10333 . 2)) ((c form c (c (? . 1) q client-h)) q (10317 . 2)) ((c def c (c (? . 0) q it)) q (1072 . 3)) ((c def c (c (? . 0) q current-page-number-font)) q (5046 . 4)) ((c def c (c (? . 0) q current-tt-font-size)) q (6954 . 4)) ((c form c (c (? . 3) q italic)) q (9194 . 2)) ((c form c (c (? . 3) q subscript)) q (9216 . 2)) ((c def c (c (? . 0) q current-main-font)) q (6732 . 4)) ((c form c (c (? . 3) q caps)) q (9268 . 2)) ((c def c (c (? . 0) q o-bullet)) q (6023 . 2)) ((c def c (c (? . 1) q slide)) q (10123 . 2)) ((c def c (c (? . 0) q comment)) q (4348 . 3)) ((c form c (c (? . 0) q full-page)) q (6294 . 2)) ((c def c (c (? . 0) q clickback)) q (3561 . 4)) ((c def c (c (? . 0) q set-use-background-frame!)) q (4902 . 3)) ((c def c (c (? . 0) q condense?)) q (6570 . 2)) ((c def c (c (? . 4) q play-n)) q (11363 . 28)) ((c def c (c (? . 0) q enable-click-advance!)) q (4834 . 3)) ((c def c (c (? . 0) q item)) q (1945 . 18)) ((c def c (c (? . 4) q animate-slide)) q (12634 . 6)) ((c def c (c (? . 0) q most-recent-slide)) q (4535 . 2)) ((c def c (c (? . 0) q t)) q (1022 . 3)) ((c def c (c (? . 0) q get-client-w)) q (6064 . 3)) ((c def c (c (? . 0) q set-title-h!)) q (8271 . 3)) ((q def ((lib "slideshow/slides-to-picts.rkt") get-slides-as-picts)) q (9322 . 13)) ((c form c (c (? . 3) q small)) q (9089 . 2)) ((c def c (c (? . 0) q make-slide-inset)) q (8330 . 9)) ((c form c (c (? . 0) q client-w)) q (6048 . 2)) ((c def c (c (? . 0) q slide)) q (0 . 23)) ((c def c (c (? . 4) q play)) q (10372 . 23)) ((c def c (c (? . 0) q current-slide-assembler)) q (7683 . 12)) ((c form c (c (? . 3) q with-style)) q (9141 . 2)) ((c def c (c (? . 0) q printing?)) q (6541 . 2)) ((c def c (c (? . 0) q get-titleless-page)) q (6420 . 3)) ((c form c (c (? . 3) q with-size)) q (9006 . 2)) ((c form c (c (? . 0) q margin)) q (6512 . 2)) ((c def c (c (? . 0) q current-title-color)) q (7522 . 4)) ((c def c (c (? . 2) q slide)) q (9874 . 2)) ((c form c (c (? . 3) q with-scale)) q (9037 . 2)) ((c form c (c (? . 0) q titleless-page)) q (6398 . 2)) ((c def c (c (? . 1) q item)) q (10176 . 2)) ((c def c (c (? . 2) q para)) q (9901 . 2)) ((c def c (c (? . 0) q set-page-numbers-visible!)) q (4974 . 3)) ((c def c (c (? . 0) q aspect?)) q (5814 . 3)) ((c def c (c (? . 3) q blank-line)) q (9288 . 2)) ((c def c (c (? . 1) q para)) q (10150 . 2)) ((c def c (c (? . 2) q subitem)) q (9953 . 2)) ((c def c (c (? . 0) q interactive)) q (3650 . 4)) ((c def c (c (? . 0) q current-gap-size)) q (5889 . 4)) ((c form c (c (? . 3) q big)) q (9070 . 2)) ((c def c (c (? . 2) q make-outline)) q (9982 . 2)) ((c def c (c (? . 0) q tt)) q (1226 . 3)) ((c def c (c (? . 0) q bit)) q (1174 . 3)) ((c def c (c (? . 0) q bt)) q (1123 . 3)) ((c form c (c (? . 5) q with-steps~)) q (8963 . 2)) ((c form c (c (? . 5) q with-steps)) q (8921 . 2)) ((c def c (c (? . 0) q bullet)) q (6000 . 2)) ((c def c (c (? . 0) q current-font-size)) q (6599 . 4)) ((c def c (c (? . 0) q commentary-on-slide-font-size)) q (8764 . 4)) ((c def c (c (? . 2) q item)) q (9927 . 2)) ((c def c (c (? . 0) q re-slide)) q (4627 . 4)) ((c def c (c (? . 2) q size-in-pixels)) q (10016 . 2)) ((c def c (c (? . 0) q slide?)) q (4483 . 3)) ((c def c (c (? . 0) q comment?)) q (4429 . 3)) ((c def c (c (? . 0) q size-in-pixels)) q (3757 . 4)) ((c form c (c (? . 3) q superscript)) q (9241 . 2)) ((c form c (c (? . 0) q title-h)) q (6526 . 2)) ((c def c (c (? . 0) q current-page-number-adjust)) q (5352 . 4))))
 procedure
 (slide [#:title title               
         #:name name                 
@@ -57,7 +57,7 @@ procedure
   fill? : any/c = #t
   decode? : any/c = #t
   element : (flat-rec-contract elem/c
-              (or/c string? pict? (listof elem/c)))
+              (or/c string? pict-convertible? (listof elem/c)))
 procedure
 (item [#:aspect aspect             
        #:width width               
@@ -75,7 +75,7 @@ procedure
   fill? : any/c = #t
   decode? : any/c = #t
   element : (flat-rec-contract elem/c
-              (or/c string? pict? (listof elem/c)))
+              (or/c string? pict-convertible? (listof elem/c)))
 procedure
 (subitem [#:aspect aspect             
           #:width width               
@@ -93,7 +93,7 @@ procedure
   fill? : any/c = #t
   decode? : any/c = #t
   element : (flat-rec-contract elem/c
-              (or/c string? pict? (listof elem/c)))
+              (or/c string? pict-convertible? (listof elem/c)))
 procedure
 (clickback pict thunk) -> pict?
   pict : pict?
@@ -220,6 +220,14 @@ parameter
 (current-main-font style) -> void?
   style : text-style/c
 parameter
+(current-tt-font) -> text-style/c
+(current-tt-font style) -> void?
+  style : text-style/c
+parameter
+(current-tt-font-size) -> (or/c #f exact-nonnegative-integer?)
+(current-tt-font-size size) -> void?
+  size : (or/c #f exact-nonnegative-integer?)
+parameter
 (current-line-sep) -> exact-nonnegative-integer?
 (current-line-sep n) -> void?
   n : exact-nonnegative-integer?
@@ -302,16 +310,18 @@ syntax
 procedure
 (blank-line) -> pict?
 procedure
-(get-slides-as-picts  path             
-                      width            
-                      height           
-                      condense?        
-                     [stop-after]) -> (listof pict?)
+(get-slides-as-picts  path                  
+                      width                 
+                      height                
+                      condense?             
+                     [stop-after            
+                      #:aspect aspect]) -> (listof pict?)
   path : path-string?
   width : real?
   height : real?
   condense? : any/c
   stop-after : (or/c #f exact-nonnegative-integer?) = #f
+  aspect : (or/c 'fullscreen 'widescreen) = inferred-aspect
 value
 slide : procedure?
 value
@@ -359,6 +369,7 @@ procedure
        #:skip-first? skip-first?     
        #:title title                 
        #:name name                   
+       #:aspect aspect               
        #:comment comment             
        #:layout layout])         -> void?
   gen : ((real-in 0.0 1.0) . -> . pict?)
@@ -371,6 +382,7 @@ procedure
   name : (or/c string? #f
                ((real-in 0.0 1.0) . -> . (or/c string? #f)))
        = title
+  aspect : aspect? = #f
   comment : (or/c comment? #f) = #f
   layout : (or/c 'auto 'center 'top 'tall) = 'auto
 procedure
@@ -381,6 +393,7 @@ procedure
          #:skip-last? skip-last?       
          #:title title                 
          #:name name                   
+         #:aspect aspect               
          #:comments comment            
          #:layout layout])         -> void?
   gen* : (and/c (unconstrained-domain-> pict?)
@@ -397,6 +410,7 @@ procedure
   name : (or/c string? #f
                ((real-in 0.0 1.0) . -> . (or/c string? #f)))
        = title
+  aspect : aspect? = #f
   comment : (list*of comment? (or/c comment? #f '())) = #f
   layout : (or/c 'auto 'center 'top 'tall) = 'auto
 procedure

@@ -1,1 +1,1 @@
-("8.3" ta6nt ("ea6a26df75e7596e5ae73f71750666d69ccc7696" "a7cb3073de2178204fd73fb4a4c585835447777c" . "7627f2a7fff0c41084d2a6aaa65a2747cfcda8fc") (collects #"setup" #"infotab.rkt"))
+("9.0" ta6nt ("0a9091c84914a3f2ef8888792f65d3976f57a577" "0ad33226a0c45a547a9b2d279d70f707058ea40e" . "77a71fa4f50bdfe6d82ccc10ecf6de5f08d24b61") (collects #"setup" #"infotab.rkt"))

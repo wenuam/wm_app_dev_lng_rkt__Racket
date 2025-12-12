@@ -16,18 +16,24 @@
          "widget.rkt"
          "cursor.rkt"
          "pixbuf.rkt"
-	 "resolution.rkt"
-	 "queue.rkt"
+         "resolution.rkt"
+         "queue.rkt"
          "../common/queue.rkt")
 
 (provide 
  (protect-out frame%
               display-origin
               display-size
-	      display-count
+              display-count
               display-bitmap-resolution
               location->window
-              get-current-mouse-state))
+              get-current-mouse-state
+              gtk_window_set_transient_for
+
+              gtk_fixed_new
+              gtk_fixed_move
+
+              tell-all-frames-request-refresh-all-canvas-children))
 
 ;; ----------------------------------------
 
@@ -95,8 +101,14 @@
 (define-gtk gtk_widget_get_allocated_height (_fun _GtkWidget -> _int)
   #:make-fail make-not-available)
 
+(define-gtk gtk_get_major_version (_fun -> _uint) #:fail (lambda () (lambda () 2)))
+(define-gtk gtk_get_minor_version (_fun -> _uint) #:fail (lambda () (lambda () 2)))
+(define-gtk gtk_get_micro_version (_fun -> _uint) #:fail (lambda () (lambda () 2)))
+
 (define-gtk gtk_layout_new (_fun (_pointer = #f) (_pointer = #f) -> _GtkWidget))
 (define-gtk gtk_layout_put (_fun _GtkWidget _GtkWidget _int _int -> _void))
+
+(define-gtk gtk_window_set_transient_for (_fun _GtkWidget _GtkWidget -> _void))
 
 (define-signal-handler connect-delete "delete-event"
   (_fun _GtkWidget -> _gboolean)
@@ -123,6 +135,13 @@
               (->normal w)
               (->normal h))))
     #f))
+
+(define-signal-handler connect-map "map"
+  (_fun _GtkWidget _pointer -> _void)
+  (lambda (gtk event)
+    (let ([wx (gtk->wx gtk)])
+      (when wx
+        (send wx notify-children-top-realize)))))
 
 (define-cstruct _GdkEventWindowState ([type _int]
                                       [window _GtkWindow]
@@ -184,6 +203,9 @@
                  (gtk_window_new (if floating?
 				     GTK_WINDOW_POPUP
 				     GTK_WINDOW_TOPLEVEL))))
+    (when (and parent wayland?)
+      (gtk_window_set_transient_for gtk (send parent get-gtk)))
+
     (when (memq 'no-caption style)
       (gtk_window_set_decorated gtk #f))
     (when floating?
@@ -210,6 +232,9 @@
     (gtk_widget_add_events panel-gtk (bitwise-ior GDK_KEY_PRESS_MASK
 						  GDK_KEY_RELEASE_MASK))
     (connect-key panel-gtk)
+
+    (when wayland?
+      (connect-map gtk))
 
     (unless is-dialog?
       (gtk_window_set_icon_list gtk (cdr (force icon-pixbufs+glist))))
@@ -378,6 +403,10 @@
     (define/override (refresh-all-children)
       (when saved-child
         (send saved-child refresh)))
+
+    (define/override (notify-children-top-realize)
+      (when saved-child
+	(send saved-child notify-children-top-realize)))
 
     (define/override (direct-show on?)
       ;; atomic mode
@@ -589,7 +618,24 @@
     (unless (num . < . (gdk_screen_get_n_monitors s))
       (fail))
     (gdk_screen_get_monitor_geometry s num r)
-    r))
+    (cond
+      ;; work around the upstream issue https://gitlab.gnome.org/GNOME/gtk/-/issues/2599
+      [(and wayland?
+            ;; for gtk3 >= 3.24.9 and < 3.24.42
+            gtk3?
+            (or
+             (> (gtk_get_minor_version) 24)
+             (and (= (gtk_get_minor_version) 24)
+                  (>= (gtk_get_micro_version) 9)
+                  (< (gtk_get_micro_version) 42))))
+       (define scale (gdk_screen_get_monitor_scale_factor
+                      (gdk_screen_get_default)
+                      num))
+       (make-GdkRectangle (floor (inexact->exact (/ (GdkRectangle-x r) scale)))
+                          (floor (inexact->exact (/ (GdkRectangle-y r) scale)))
+                          (floor (inexact->exact (/ (GdkRectangle-width r) scale)))
+                          (floor (inexact->exact (/ (GdkRectangle-height r) scale))))]
+      [else r])))
 
 (define (display-origin x y all? num fail)
   (let ([r (monitor-rect num fail)])
@@ -605,11 +651,12 @@
   (gdk_screen_get_n_monitors (gdk_screen_get_default)))
 
 (define (display-bitmap-resolution num fail)
-  (define (get) (* (or (get-interface-scale-factor num)
-		       1.0)
-		   (gdk_screen_get_monitor_scale_factor
-		    (gdk_screen_get_default)
-		    num)))
+  (define (get)
+    (* (or (get-interface-scale-factor num)
+           1.0)
+       (gdk_screen_get_monitor_scale_factor
+        (gdk_screen_get_default)
+        num)))
   (if (zero? num)
       (get)
       (if (num . < . (gdk_screen_get_n_monitors (gdk_screen_get_default)))
@@ -647,7 +694,17 @@
            (maybe GDK_MOD1_MASK 'alt)
            (maybe GDK_META_MASK 'meta))))
 
+(define (tell-all-frames-request-refresh-all-canvas-children)
+  (tell-all-frames-something
+   (λ (f)
+     (send f request-refresh-all-canvas-children))))
+
 (define (tell-all-frames-signal-changed n)
+  (tell-all-frames-something
+   (λ (f)
+     (send f display-changed))))
+
+(define (tell-all-frames-something proc)
   (define frames (for/list ([f (in-hash-keys all-frames)]) f))
   (for ([f (in-hash-keys all-frames)])
     (define e (send f get-eventspace))
@@ -655,7 +712,7 @@
       (parameterize ([current-eventspace e])
         (queue-callback
          (λ () 
-           (send f display-changed)))))))
+           (proc f)))))))
 
 (define-signal-handler 
   connect-monitor-changed-signal

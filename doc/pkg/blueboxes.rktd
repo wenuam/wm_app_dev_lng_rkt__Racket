@@ -1,5 +1,5 @@
-7186
-((3) 0 () 11 ((q lib "pkg/lib.rkt") (q lib "pkg/main.rkt") (q lib "pkg/db.rkt") (q lib "pkg/path.rkt") (q lib "pkg/name.rkt") (q 25787 . 10) (q 22187 . 14) (q lib "pkg/strip.rkt") (q 22837 . 3) (q 22796 . 2) (q 22912 . 3)) () (h ! (equal) ((c def c (c (? . 0) q pkg-install)) q (6866 . 38)) ((c form c (c (? . 0) q with-pkg-lock)) q (1443 . 2)) ((c def c (c (? . 0) q get-all-pkg-details-from-catalogs)) q (19275 . 3)) ((c def c (c (? . 0) q pkg-new)) q (12080 . 3)) ((c def c (c (? . 1) q pkg-empty-trash-command)) q (1398 . 2)) ((c def c (c (? . 1) q pkg-show-command)) q (1057 . 2)) ((c def c (c (? . 3) q path->pkg+subpath+collect+scope)) q (23921 . 9)) ((c def c (c (? . 2) q struct:pkg)) c (? . 5)) ((c def c (c (? . 0) q current-pkg-lookup-version)) q (1898 . 4)) ((c def c (c (? . 2) q set-catalogs!)) q (26304 . 3)) ((c def c (c (? . 0) q current-pkg-trash-max-seconds)) q (3035 . 4)) ((c form c (c (? . 0) q with-pkg-lock/read-only)) q (1478 . 2)) ((c def c (c (? . 4) q package-source->name)) q (24788 . 4)) ((c def c (c (? . 7) q strip-binary-compile-info)) q (775 . 4)) ((c def c (c (? . 0) q pkg-directory->additional-installs)) q (21245 . 14)) ((c def c (c (? . 3) q pkg-info)) c (? . 6)) ((c def c (c (? . 3) q path->pkg+subpath+scope)) q (23342 . 8)) ((c def c (c (? . 3) q sc-pkg-info/alt?)) c (? . 10)) ((c def c (c (? . 0) q current-pkg-download-cache-max-bytes)) q (2703 . 4)) ((c def c (c (? . 0) q pkg-create)) q (6069 . 15)) ((c def c (c (? . 4) q package-source->name+type)) q (24940 . 14)) ((c def c (c (? . 2) q get-pkg-ring)) q (27782 . 5)) ((c def c (c (? . 2) q pkg?)) c (? . 5)) ((c def c (c (? . 0) q default-pkg-scope)) q (3519 . 3)) ((c def c (c (? . 0) q current-pkg-catalogs)) q (2116 . 4)) ((c def c (c (? . 1) q pkg-catalog-copy-command)) q (1262 . 2)) ((c def c (c (? . 0) q current-pkg-network-retries)) q (3194 . 4)) ((c def c (c (? . 1) q pkg-remove-command)) q (980 . 2)) ((c def c (c (? . 2) q get-catalogs)) q (26256 . 2)) ((c def c (c (? . 3) q path->pkg)) q (22993 . 4)) ((c def c (c (? . 3) q struct:pkg-info)) c (? . 6)) ((c def c (c (? . 0) q current-pkg-error)) q (2011 . 4)) ((c def c (c (? . 0) q current-pkg-scope)) q (1523 . 6)) ((c def c (c (? . 2) q pkg-author)) c (? . 5)) ((c def c (c (? . 3) q pkg-info/alt?)) c (? . 8)) ((c def c (c (? . 0) q extract-pkg-dependencies)) q (20477 . 10)) ((c def c (c (? . 2) q set-pkgs!)) q (26546 . 8)) ((c def c (c (? . 3) q pkg-info-auto?)) c (? . 6)) ((c def c (c (? . 3) q struct:sc-pkg-info)) c (? . 9)) ((c def c (c (? . 0) q get-all-pkg-scopes)) q (19125 . 3)) ((c def c (c (? . 3) q read-pkgs-db)) q (24480 . 4)) ((c def c (c (? . 0) q pkg-desc)) q (4060 . 14)) ((c def c (c (? . 0) q get-pkg-content)) q (19821 . 17)) ((c def c (c (? . 2) q pkg-checksum)) c (? . 5)) ((c def c (c (? . 2) q get-pkgs-without-modules)) q (29068 . 3)) ((c def c (c (? . 2) q get-pkg-modules)) q (28526 . 5)) ((c def c (c (? . 0) q current-pkg-scope-version)) q (1787 . 4)) ((c def c (c (? . 3) q pkg-info-orig-pkg)) c (? . 6)) ((c def c (c (? . 0) q pkg-catalog-show)) q (14254 . 9)) ((c def c (c (? . 0) q pkg-catalog-archive)) q (15329 . 30)) ((c def c (c (? . 0) q installed-pkg-table)) q (3822 . 5)) ((c def c (c (? . 2) q set-pkg!)) q (26863 . 16)) ((c def c (c (? . 3) q path->pkg+subpath)) q (23150 . 5)) ((c def c (c (? . 1) q pkg-catalog-show-command)) q (1216 . 2)) ((c def c (c (? . 0) q pkg-config-default-scope-scope)) q (22073 . 3)) ((c def c (c (? . 7) q check-strip-compatible)) q (279 . 9)) ((c def c (c (? . 2) q get-pkg-tags)) q (27524 . 4)) ((c def c (c (? . 0) q pkg-empty-trash)) q (17940 . 5)) ((c def c (c (? . 1) q pkg-migrate-command)) q (1095 . 2)) ((c def c (c (? . 2) q pkg)) c (? . 5)) ((c def c (c (? . 1) q pkg-update-command)) q (940 . 2)) ((c def c (c (? . 3) q path->pkg+subpath+collect)) q (23652 . 8)) ((c def c (c (? . 1) q pkg-install-command)) q (899 . 2)) ((c def c (c (? . 2) q set-pkg-modules!)) q (28677 . 9)) ((c def c (c (? . 2) q pkg-desc)) c (? . 5)) ((c def c (c (? . 0) q pkg-directory)) q (3349 . 4)) ((c def c (c (? . 0) q current-pkg-download-cache-dir)) q (2324 . 5)) ((c def c (c (? . 0) q pkg-directory->module-paths)) q (20928 . 8)) ((c def c (c (? . 0) q pkg-migrate)) q (12880 . 28)) ((c def c (c (? . 3) q pkg-info/alt-dir-name)) c (? . 8)) ((c def c (c (? . 7) q generate-stripped-directory)) q (0 . 7)) ((c def c (c (? . 1) q pkg-create-command)) q (1176 . 2)) ((c def c (c (? . 2) q current-pkg-catalog-file)) q (26054 . 4)) ((c def c (c (? . 2) q get-pkgs)) q (26386 . 4)) ((c def c (c (? . 0) q pkg-config)) q (5571 . 10)) ((c def c (c (? . 0) q pkg-remove)) q (11178 . 21)) ((c def c (c (? . 4) q package-source-format?)) q (24720 . 3)) ((c def c (c (? . 0) q pkg-show)) q (12145 . 17)) ((c def c (c (? . 3) q pkg-info?)) c (? . 6)) ((c def c (c (? . 7) q fixup-local-redirect-reference)) q (610 . 5)) ((c def c (c (? . 0) q get-pkg-details-from-catalogs)) q (19371 . 4)) ((c def c (c (? . 0) q pkg-catalog-update-local)) q (18115 . 13)) ((c def c (c (? . 2) q make-pkg)) c (? . 5)) ((c def c (c (? . 0) q current-pkg-download-cache-max-files)) q (2534 . 4)) ((c def c (c (? . 1) q pkg-new-command)) q (1020 . 2)) ((c def c (c (? . 4) q package-source->path)) q (25639 . 4)) ((c def c (c (? . 0) q pkg-config-catalogs)) q (2269 . 2)) ((c def c (c (? . 0) q pkg-catalog-copy)) q (14622 . 16)) ((c def c (c (? . 2) q pkg-catalog)) c (? . 5)) ((c def c (c (? . 2) q set-pkg-ring!)) q (27912 . 5)) ((c def c (c (? . 3) q struct:pkg-info/alt)) c (? . 8)) ((c def c (c (? . 2) q set-pkg-dependencies!)) q (28216 . 9)) ((c def c (c (? . 0) q pkg-update)) q (8813 . 46)) ((c def c (c (? . 2) q call-with-pkgs-transaction)) q (26179 . 3)) ((c def c (c (? . 0) q pkg-single-collection)) q (19483 . 8)) ((c def c (c (? . 2) q get-module-pkgs)) q (28974 . 3)) ((c def c (c (? . 3) q sc-pkg-info)) c (? . 9)) ((c def c (c (? . 3) q get-pkgs-dir)) q (24271 . 5)) ((c def c (c (? . 3) q sc-pkg-info/alt-dir-name)) c (? . 10)) ((c def c (c (? . 3) q pkg-info-checksum)) c (? . 6)) ((c def c (c (? . 1) q pkg-catalog-archive-command)) q (1308 . 2)) ((c def c (c (? . 0) q pkg-catalog-suggestions-for-module)) q (18803 . 7)) ((c def c (c (? . 3) q sc-pkg-info/alt)) c (? . 10)) ((c def c (c (? . 0) q pkg-desc?)) q (4005 . 3)) ((c def c (c (? . 0) q get-all-pkg-names-from-catalogs)) q (19208 . 2)) ((c def c (c (? . 0) q installed-pkg-names)) q (3651 . 4)) ((c def c (c (? . 2) q pkg-source)) c (? . 5)) ((c def c (c (? . 0) q current-pkg-trash-max-packages)) q (2872 . 4)) ((c def c (c (? . 2) q set-pkg-tags!)) q (27632 . 5)) ((c def c (c (? . 2) q pkg-name)) c (? . 5)) ((c def c (c (? . 3) q sc-pkg-info?)) c (? . 9)) ((c def c (c (? . 3) q pkg-info/alt)) c (? . 8)) ((c def c (c (? . 1) q pkg-config-command)) q (1136 . 2)) ((c def c (c (? . 3) q struct:sc-pkg-info/alt)) c (? . 10)) ((c def c (c (? . 0) q pkg-stage)) q (4592 . 21)) ((c def c (c (? . 2) q get-pkg-dependencies)) q (28067 . 5)) ((c def c (c (? . 3) q read-pkg-file-hash)) q (24653 . 3)) ((c def c (c (? . 1) q pkg-archive-command)) q (1357 . 2)) ((c def c (c (? . 0) q pkg-archive-pkgs)) q (17095 . 17)) ((q def ((lib "pkg/dirs-catalog.rkt") create-dirs-catalog)) q (29190 . 15))))
+7318
+((3) 0 () 11 ((q lib "pkg/db.rkt") (q lib "pkg/lib.rkt") (q lib "pkg/path.rkt") (q lib "pkg/main.rkt") (q 22426 . 14) (q 26059 . 10) (q lib "pkg/strip.rkt") (q 23035 . 2) (q lib "pkg/name.rkt") (q 23151 . 3) (q 23076 . 3)) () (h ! (equal) ((c def c (c (? . 2) q struct:pkg-info/alt)) c (? . 10)) ((c def c (c (? . 3) q pkg-new-command)) q (1063 . 2)) ((c form c (c (? . 1) q with-pkg-lock/read-only)) q (1521 . 2)) ((c def c (c (? . 0) q set-pkg-dependencies!)) q (28488 . 9)) ((c def c (c (? . 0) q pkg?)) c (? . 5)) ((c def c (c (? . 1) q pkg-stage)) q (4635 . 21)) ((c def c (c (? . 2) q pkg-info-checksum)) c (? . 4)) ((c def c (c (? . 1) q installed-pkg-names)) q (3694 . 4)) ((c def c (c (? . 1) q get-all-pkg-names-from-catalogs)) q (19435 . 2)) ((c def c (c (? . 1) q pkg-new)) q (12241 . 3)) ((c def c (c (? . 3) q pkg-update-command)) q (940 . 2)) ((c def c (c (? . 1) q current-pkg-catalogs)) q (2159 . 4)) ((c def c (c (? . 2) q path->pkg+subpath+scope)) q (23599 . 8)) ((c def c (c (? . 1) q pkg-migrate)) q (13041 . 28)) ((c def c (c (? . 0) q call-with-pkgs-transaction)) q (26451 . 3)) ((c def c (c (? . 1) q pkg-install)) q (7027 . 38)) ((c def c (c (? . 2) q struct:sc-pkg-info)) c (? . 7)) ((c def c (c (? . 3) q pkg-catalog-archive-command)) q (1351 . 2)) ((c def c (c (? . 2) q pkg-info-orig-pkg)) c (? . 4)) ((c def c (c (? . 0) q get-pkgs-without-modules)) q (29340 . 3)) ((c def c (c (? . 8) q package-source-format?)) q (24992 . 3)) ((c def c (c (? . 2) q path->pkg+subpath+collect)) q (23920 . 8)) ((c def c (c (? . 0) q set-pkg!)) q (27135 . 16)) ((c def c (c (? . 0) q pkg-catalog)) c (? . 5)) ((c def c (c (? . 0) q pkg-name)) c (? . 5)) ((c def c (c (? . 2) q read-pkg-file-hash)) q (24925 . 3)) ((c def c (c (? . 3) q pkg-uninstall-command)) q (980 . 2)) ((c def c (c (? . 1) q pkg-single-collection)) q (19710 . 8)) ((c def c (c (? . 2) q path->pkg+subpath)) q (23398 . 5)) ((c def c (c (? . 2) q path->pkg)) q (23232 . 4)) ((c def c (c (? . 2) q pkg-info?)) c (? . 4)) ((c def c (c (? . 1) q get-pkg-content)) q (20048 . 17)) ((c def c (c (? . 0) q set-pkg-modules!)) q (28949 . 9)) ((c form c (c (? . 1) q with-pkg-lock)) q (1486 . 2)) ((c def c (c (? . 2) q sc-pkg-info/alt?)) c (? . 9)) ((c def c (c (? . 3) q pkg-empty-trash-command)) q (1441 . 2)) ((c def c (c (? . 1) q pkg-catalog-update-local)) q (18342 . 13)) ((c def c (c (? . 6) q generate-stripped-directory)) q (0 . 7)) ((c def c (c (? . 3) q pkg-archive-command)) q (1400 . 2)) ((c def c (c (? . 1) q pkg-desc)) q (4103 . 14)) ((c def c (c (? . 1) q pkg-catalog-suggestions-for-module)) q (19030 . 7)) ((c def c (c (? . 1) q pkg-directory->additional-installs)) q (21484 . 14)) ((c def c (c (? . 0) q get-pkgs)) q (26658 . 4)) ((c def c (c (? . 0) q struct:pkg)) c (? . 5)) ((c def c (c (? . 1) q current-pkg-network-retries)) q (3237 . 4)) ((c def c (c (? . 0) q pkg-author)) c (? . 5)) ((c def c (c (? . 0) q set-pkg-tags!)) q (27904 . 5)) ((c def c (c (? . 2) q pkg-info)) c (? . 4)) ((c def c (c (? . 0) q get-pkg-tags)) q (27796 . 4)) ((c def c (c (? . 0) q pkg)) c (? . 5)) ((c def c (c (? . 2) q get-pkgs-dir)) q (24561 . 5)) ((c def c (c (? . 2) q struct:pkg-info)) c (? . 4)) ((c def c (c (? . 1) q pkg-create)) q (6112 . 17)) ((c def c (c (? . 0) q set-pkg-ring!)) q (28184 . 5)) ((c def c (c (? . 1) q pkg-archive-pkgs)) q (17322 . 17)) ((c def c (c (? . 2) q read-pkgs-db)) q (24761 . 4)) ((c def c (c (? . 1) q pkg-directory)) q (3392 . 4)) ((q def ((lib "pkg/dirs-catalog.rkt") create-dirs-catalog)) q (29462 . 15)) ((c def c (c (? . 1) q extract-pkg-dependencies)) q (20704 . 10)) ((c def c (c (? . 1) q pkg-config-catalogs)) q (2312 . 2)) ((c def c (c (? . 1) q pkg-empty-trash)) q (18167 . 5)) ((c def c (c (? . 2) q pkg-info-auto?)) c (? . 4)) ((c def c (c (? . 1) q pkg-show)) q (12306 . 17)) ((c def c (c (? . 6) q fixup-local-redirect-reference)) q (610 . 5)) ((c def c (c (? . 3) q pkg-catalog-copy-command)) q (1305 . 2)) ((c def c (c (? . 1) q pkg-remove)) q (11339 . 21)) ((c def c (c (? . 0) q get-pkg-modules)) q (28798 . 5)) ((c def c (c (? . 3) q pkg-remove-command)) q (1023 . 2)) ((c def c (c (? . 0) q pkg-desc)) c (? . 5)) ((c def c (c (? . 1) q current-pkg-scope)) q (1566 . 6)) ((c def c (c (? . 0) q pkg-checksum)) c (? . 5)) ((c def c (c (? . 1) q get-pkg-details-from-catalogs)) q (19598 . 4)) ((c def c (c (? . 2) q sc-pkg-info)) c (? . 7)) ((c def c (c (? . 3) q pkg-create-command)) q (1219 . 2)) ((c def c (c (? . 1) q pkg-desc?)) q (4048 . 3)) ((c def c (c (? . 0) q pkg-source)) c (? . 5)) ((c def c (c (? . 2) q sc-pkg-info?)) c (? . 7)) ((c def c (c (? . 0) q get-module-pkgs)) q (29246 . 3)) ((c def c (c (? . 3) q pkg-show-command)) q (1100 . 2)) ((c def c (c (? . 8) q package-source->name+type)) q (25212 . 14)) ((c def c (c (? . 1) q installed-pkg-table)) q (3865 . 5)) ((c def c (c (? . 2) q sc-pkg-info/alt-dir-name)) c (? . 9)) ((c def c (c (? . 1) q current-pkg-scope-version)) q (1830 . 4)) ((c def c (c (? . 1) q current-pkg-trash-max-seconds)) q (3078 . 4)) ((c def c (c (? . 1) q pkg-config-default-scope-scope)) q (22312 . 3)) ((c def c (c (? . 8) q package-source->path)) q (25911 . 4)) ((c def c (c (? . 1) q current-pkg-download-cache-max-files)) q (2577 . 4)) ((c def c (c (? . 3) q pkg-install-command)) q (899 . 2)) ((c def c (c (? . 1) q pkg-config)) q (5614 . 10)) ((c def c (c (? . 1) q current-pkg-trash-max-packages)) q (2915 . 4)) ((c def c (c (? . 1) q get-all-pkg-scopes)) q (19352 . 3)) ((c def c (c (? . 0) q get-pkg-dependencies)) q (28339 . 5)) ((c def c (c (? . 0) q get-pkg-ring)) q (28054 . 5)) ((c def c (c (? . 1) q current-pkg-download-cache-dir)) q (2367 . 5)) ((c def c (c (? . 1) q pkg-catalog-show)) q (14481 . 9)) ((c def c (c (? . 1) q pkg-catalog-copy)) q (14849 . 16)) ((c def c (c (? . 3) q pkg-config-command)) q (1179 . 2)) ((c def c (c (? . 2) q sc-pkg-info/alt)) c (? . 9)) ((c def c (c (? . 0) q make-pkg)) c (? . 5)) ((c def c (c (? . 2) q pkg-info/alt)) c (? . 10)) ((c def c (c (? . 3) q pkg-catalog-show-command)) q (1259 . 2)) ((c def c (c (? . 1) q default-pkg-scope)) q (3562 . 3)) ((c def c (c (? . 1) q pkg-catalog-archive)) q (15556 . 30)) ((c def c (c (? . 0) q set-pkgs!)) q (26818 . 8)) ((c def c (c (? . 0) q current-pkg-catalog-file)) q (26326 . 4)) ((c def c (c (? . 1) q pkg-migrate-available-versions)) q (14415 . 2)) ((c def c (c (? . 1) q pkg-directory->module-paths)) q (21167 . 8)) ((c def c (c (? . 0) q set-catalogs!)) q (26576 . 3)) ((c def c (c (? . 1) q current-pkg-error)) q (2054 . 4)) ((c def c (c (? . 2) q struct:sc-pkg-info/alt)) c (? . 9)) ((c def c (c (? . 2) q pkg-info/alt-dir-name)) c (? . 10)) ((c def c (c (? . 6) q strip-binary-compile-info)) q (775 . 4)) ((c def c (c (? . 0) q get-catalogs)) q (26528 . 2)) ((c def c (c (? . 2) q pkg-info/alt?)) c (? . 10)) ((c def c (c (? . 1) q current-pkg-lookup-version)) q (1941 . 4)) ((c def c (c (? . 3) q pkg-migrate-command)) q (1138 . 2)) ((c def c (c (? . 8) q package-source->name)) q (25060 . 4)) ((c def c (c (? . 2) q path->pkg+subpath+collect+scope)) q (24200 . 9)) ((c def c (c (? . 6) q check-strip-compatible)) q (279 . 9)) ((c def c (c (? . 1) q pkg-update)) q (8974 . 46)) ((c def c (c (? . 1) q get-all-pkg-details-from-catalogs)) q (19502 . 3)) ((c def c (c (? . 1) q current-pkg-download-cache-max-bytes)) q (2746 . 4))))
 procedure
 (generate-stripped-directory mode          
                              src-dir       
@@ -29,6 +29,8 @@ value
 pkg-install-command : procedure?
 value
 pkg-update-command : procedure?
+value
+pkg-uninstall-command : procedure?
 value
 pkg-remove-command : procedure?
 value
@@ -174,13 +176,15 @@ procedure
              #:source source                               
              #:mode mode                                   
              #:dest dest-dir                               
-            [#:quiet? quiet?                               
+            [#:original original-source                    
+             #:quiet? quiet?                               
              #:from-command-line? from-command-line?]) -> void?
   format : (or/c 'zip 'tgz 'plt 'MANIFEST)
   dir : path-string?
   source : (or/c 'dir 'name)
   mode : (or/c 'as-is 'source 'binary 'binary-lib 'built)
   dest-dir : (or/c (and/c path-string? complete-path?) #f)
+  original-source : (or/c string? #f) = #f
   quiet? : boolean? = #f
   from-command-line? : boolean? = #f
 procedure
@@ -337,6 +341,8 @@ procedure
   force-strip? : boolean? = #f
   dry-run? : boolean? = #f
 procedure
+(pkg-migrate-available-versions) -> (listof string?)
+procedure
 (pkg-catalog-show  names                         
                   [#:all? all?                   
                    #:only-names? only-names?     
@@ -476,7 +482,7 @@ procedure
                            #:filter? filter?         
                            #:versions? versions?])   
  -> (listof (or/c string? (cons/c string? list?)))
-  info : (symbol? (-> any/c) . -> . any/c)
+  info : (or/c #f (symbol? (-> any/c) . -> . any/c))
   build-deps? : boolean? = #t
   filter? : boolean? = #f
   versions? : boolean? = #f
@@ -528,47 +534,47 @@ struct
 (struct sc-pkg-info/alt sc-pkg-info (dir-name))
   dir-name : string?
 procedure
-(path->pkg path #:cache cache) -> (or/c string? #f)
+(path->pkg path [#:cache cache]) -> (or/c string? #f)
   path : path-string?
-  cache : (or/c #f (and/c hash? (not/c immutable?)))
+  cache : (or/c #f (and/c hash? (not/c immutable?))) = #f
 procedure
-(path->pkg+subpath path #:cache cache)
+(path->pkg+subpath path [#:cache cache])
  -> (or/c string? #f) (or/c path? 'same #f)
   path : path-string?
-  cache : (or/c #f (and/c hash? (not/c immutable?)))
+  cache : (or/c #f (and/c hash? (not/c immutable?))) = #f
 procedure
-(path->pkg+subpath+scope path           
-                         #:cache cache) 
+(path->pkg+subpath+scope  path            
+                         [#:cache cache]) 
  -> (or/c string? #f)
     (or/c path? 'same #f)
     (or/c 'installation 'user (and/c path? complete-path?) #f)
   path : path-string?
-  cache : (or/c #f (and/c hash? (not/c immutable?)))
+  cache : (or/c #f (and/c hash? (not/c immutable?))) = #f
 procedure
-(path->pkg+subpath+collect path           
-                           #:cache cache) 
+(path->pkg+subpath+collect  path            
+                           [#:cache cache]) 
  -> (or/c string? #f)
     (or/c path? 'same #f)
     (or/c string? #f)
   path : path-string?
-  cache : (or/c #f (and/c hash? (not/c immutable?)))
+  cache : (or/c #f (and/c hash? (not/c immutable?))) = #f
 procedure
-(path->pkg+subpath+collect+scope path           
-                                 #:cache cache) 
+(path->pkg+subpath+collect+scope  path            
+                                 [#:cache cache]) 
  -> (or/c string? #f)
     (or/c path? 'same #f)
     (or/c string? #f)
     (or/c 'installation 'user (and/c path? complete-path?) #f)
   path : path-string?
-  cache : (or/c #f (and/c hash? (not/c immutable?)))
+  cache : (or/c #f (and/c hash? (not/c immutable?))) = #f
 procedure
 (get-pkgs-dir scope [user-version]) -> path?
-  scope : (or/c 'installation 'user 'shared
+  scope : (or/c 'installation 'user
                  (and/c path? complete-path?))
   user-version : string? = (version)
 procedure
 (read-pkgs-db scope) -> (hash/c string? pkg-info?)
-  scope : (or/c 'installation 'user 'shared
+  scope : (or/c 'installation 'user
                  (and/c path? complete-path?))
 procedure
 (read-pkg-file-hash path) -> hash?

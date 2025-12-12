@@ -46,6 +46,18 @@
 (define-ffi-definer define-pangowin32 pangowin32-lib
   #:provide provide)
 
+;; Force a load of AppKit on Mac OS. The `pango_cairo_font_map_new`
+;; function calls `CTFontCollectionCreateFromAvailableFonts`, which
+;; appears to be sensitive to whether AppKit is loaded. If it's not
+;; load, `CTFontCollectionCreateFromAvailableFonts` seems to leave
+;; things in a bad state for later loading AppKit and initializing
+;; `NSApplication` via `sharedApplication` (on Mac OS 12.5.1). We
+;; could delay until a call to `pango_cairo_font_map_new`, but it's
+;; simpler to load eagerly. The extra dependency on AppKit seems ok,
+;; if not ideal.
+(when (eq? 'macosx (system-type))
+  (void (ffi-lib (format "/System/Library/Frameworks/AppKit.framework/AppKit"))))
+
 ;; ALLOCATION NOTE: since Pango calls into Cairo, it has the same
 ;; allocation constraints on arguments as Cairo functions; see
 ;; "cairo.rkt".
@@ -152,6 +164,9 @@
   (_pfun PangoFontMap _string _int (_vector i _pointer) -> _void)
   #:fail (lambda () (lambda (fm nm n decs) (void))))
 
+(define-pango pango_version (_fun -> _int)
+  #:fail (lambda () (lambda () 0)))
+
 (define-pango pango_context_new (_pfun -> PangoContext)
   #:wrap (allocator g_object_unref))
 ;; pango_font_map_create_context() is in 1.22 and later
@@ -253,6 +268,9 @@
   #:wrap (allocator pango_attribute_destroy))
 (define-pango pango_attr_fallback_new (_pfun _bool -> PangoAttribute)
   #:wrap (allocator pango_attribute_destroy))
+(define-pango pango_attr_font_features_new (_pfun _string -> PangoAttribute)
+  #:wrap (allocator pango_attribute_destroy)
+  #:make-fail make-not-available)
 
 (define-pango pango_attr_foreground_new (_pfun _uint16 _uint16 _uint16 -> PangoAttribute)
   #:wrap (allocator pango_attribute_destroy))

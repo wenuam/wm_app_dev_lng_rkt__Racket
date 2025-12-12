@@ -110,7 +110,7 @@
   <path d="M 3 3 L 23 3 L 23 23 L 3 23 Z M 3 3 "/>
 </clipPath>
 </defs>
-<g id="surface32534">
+<g id="surface34205">
 <g clip-path="url(#clip1)" clip-rule="nonzero">
 <path style="fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke:rgb(0%,0%,0%);stroke-opacity:1;stroke-miterlimit:10;" d="M 103 103 C 103 103 123 103 123 103 C 123 103 123 123 123 123 C 123 123 103 123 103 123 C 103 123 103 103 103 103 Z M 103 103 "/>
 </g>

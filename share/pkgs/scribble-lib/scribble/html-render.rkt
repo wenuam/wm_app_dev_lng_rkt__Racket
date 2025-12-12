@@ -4,6 +4,7 @@
          "html-properties.rkt"
          "private/literal-anchor.rkt"
          racket/class
+         racket/match
          racket/path
          racket/file
          racket/port
@@ -301,6 +302,12 @@
                        p
                        (collects-relative->path p))
                    alt-paths))
+
+    (define/private (install-file/as-url fn [content #f])
+      (define p (install-file fn content))
+      (if (relative-path? p)
+          (relative-path->relative-url-string p)
+          (url->string* (path->url (path->complete-path p)))))
 
     ;; ----------------------------------------
 
@@ -721,8 +728,8 @@
           (define ps
             ((if (or (nearly-top? d) (eq? d top)) values (lambda (p) (if (pair? p) (cdr p) null)))
              (let flatten ([d d] [prefixes null] [top? #t])
-               (let ([prefixes (if (and (not top?) (part-tag-prefix d))
-                                   (cons (part-tag-prefix d) prefixes)
+               (let ([prefixes (if (and (not top?) (part-tag-prefix-string d))
+                                   (cons (part-tag-prefix-string d) prefixes)
                                    prefixes)])
                  (append*
                   ;; don't include the section if it's in the TOC
@@ -760,7 +767,7 @@
                                               ,@(format-number
                                                  (collected-info-number
                                                   (part-collected-info p ri))
-                                                 '((tt nbsp)))))
+                                                 '((span ([class "stt"]) nbsp)))))
                                       '(""))
                                 ,@(if (toc-element? p)
                                       (render-content (toc-element-toc-content p)
@@ -852,10 +859,10 @@
               (install-file style-file)))
           (define scribble-css-path
             (or (lookup-path scribble-css alt-paths) 
-                (install-file scribble-css)))
+                (install-file/as-url scribble-css)))
           (define script-file-path
             (or (lookup-path script-file alt-paths) 
-                (install-file script-file)))
+                (install-file/as-url script-file)))
           (if (bytes? prefix-file)
               (display prefix-file)
               (call-with-input-file*
@@ -878,7 +885,7 @@
                             (if (or (bytes? style-file) (url? style-file))
                                 (scribble-css-contents style-file #f dir-depth)
                                 (let ([p (or (lookup-path style-file alt-paths)
-                                             (install-file style-file))])
+                                             (install-file/as-url style-file))])
                                   (scribble-css-contents style-file p dir-depth))))
                           (append (extract css-addition? css-addition-path)
                                   (list style-file)
@@ -891,13 +898,12 @@
                             (if (or (bytes? script-file) (url? script-file))
                                 (scribble-js-contents script-file #f dir-depth)
                                 (let ([p (or (lookup-path script-file alt-paths)
-                                             (install-file script-file))])
+                                             (install-file/as-url script-file))])
                                   (scribble-js-contents script-file p dir-depth))))
                           (append
                            (extract js-addition? js-addition-path)
                            (extract js-style-addition? js-style-addition-path)
                            (reverse extra-script-files)))
-                   ,(xml:comment "[if IE 6]><style type=\"text/css\">.SIEHidden { overflow: hidden; }</style><![endif]")
                    ,@(extract head-addition? head-addition-xexpr)
                    ,@(for/list ([p (style-properties (part-style d))]
                                 #:when (head-extra? p))
@@ -1055,8 +1061,8 @@
                 sep-element
                 (make-element
                  (cond [(not parent) "nonavigation"]
-                       [prev (titled-url "backward" prev)]
-                       [else (titled-url "backward" "index.html"
+                       [prev (titled-url "backward" prev '[rel . "prev"])]
+                       [else (titled-url "backward" "index.html" '[rel . "prev"]
                                          #:title-from
                                          (and (part? parent) parent))])
                  prev-content)
@@ -1077,7 +1083,7 @@
                  up-content)
                 sep-element
                 (make-element
-                 (if next (titled-url "forward" next) "nonavigation")
+                 (if next (titled-url "forward" next '[rel . "next"]) "nonavigation")
                  next-content)))))
       (define navbar
         `(div ([class ,(if top? "navsettop" "navsetbottom")])
@@ -1108,79 +1114,117 @@
       (for/or ([v (in-list (style-properties (part-style d)))])
         (and (render-convertible-as? v)
              (render-convertible-as-types v))))
-    
+
     (define/override (render-part-content d ri)
       (parameterize ([current-render-convertible-requests (or (extract-render-convertible-as d) 
                                                               (current-render-convertible-requests))])
-        (let ([number (collected-info-number (part-collected-info d ri))])
-          `(,@(let ([pres (extract-pretitle d)])
-                (append-map (lambda (pre)
-                              (do-render-paragraph pre d ri #f #t))
-                            pres))
-            ,@(cond
-                [(and (not (part-title-content d)) (null? number)) null]
-                [(part-style? d 'hidden)
-                 (map (lambda (t)
-                        `(a ((name ,(format "~a" (anchor-name 
-                                                  (add-current-tag-prefix
-                                                   (tag-key t ri))))))))
-                      (part-tags d))]
-                [else `((,(case (number-depth number)
-                            [(0) 'h2]
-                            [(1) 'h3]
-                            [(2) 'h4]
-                            [else 'h5])
-                         ,(let ([src (extract-part-source d ri)]
-                                [taglet (for/or ([t (in-list (part-tags d))])
-                                          (and (pair? t)
-                                               (eq? 'part (car t))
-                                               (= 2 (length t))
-                                               (cadr t)))])
-                            (if (and src taglet)
-                                `([x-source-module ,(format "~s" src)]
-                                  ,@(let* ([path (resolved-module-path-name
-                                                  (module-path-index-resolve
-                                                   (module-path-index-join src #f)))]
-                                           [pkg (and (path? path)
-                                                     (path->pkg path #:cache pkg-cache))])
-                                      (if pkg
-                                          `([x-source-pkg ,pkg])
-                                          null))
-                                  ,@(let ([prefixes (current-tag-prefixes)])
-                                      (if (null? prefixes)
-                                          null
-                                          `([x-part-prefixes ,(format "~s" prefixes)])))
-                                  [x-part-tag ,(format "~s" taglet)])
-                                '()))
-                         ,@(format-number number '((tt nbsp)))
-                         ,@(map (lambda (t)
-                                  `(a ([name ,(format "~a" (anchor-name
-                                                            (add-current-tag-prefix
-                                                             (tag-key t ri))))])))
-                                (part-tags d))
-                         ,@(if (part-title-content d)
-                               (render-content (part-title-content d) d ri)
-                               null)))])
-            ,@(let ([auths (extract-authors d)])
-                (if (null? auths)
-                    null
-                    `((div ([class "SAuthorListBox"])
-                           (span ([class "SAuthorList"])
-                                 ,@(apply
-                                    append
-                                    (for/list ([auth (in-list auths)]
-                                               [pos (in-naturals)])
-                                      (let ([v (do-render-paragraph auth d ri #f #t)])
-                                        (if (zero? pos)
-                                            v
-                                            (cons '(span ([class "SAuthorSep"]) (br)) v))))))))))
-            ,@(render-flow* (part-blocks d) d ri #f #f)
-            ,@(let loop ([pos 1]
-                         [secs (part-parts d)])
-                (if (null? secs)
-                    null
-                    (append (render-part (car secs) ri)
-                            (loop (add1 pos) (cdr secs)))))))))
+        (define (add-title-and-content-wrapper l)
+          (define w (ormap (lambda (v) (and (part-title-and-content-wrapper? v) v))
+                           (style-properties (part-style d))))
+          (cond
+            [w `((,(string->symbol (part-title-and-content-wrapper-tag w))
+                  ,(part-title-and-content-wrapper-attribs w)
+                  ,@l))]
+            [else l]))
+        (let* ([number (collected-info-number (part-collected-info d ri))]
+               [depth (add1 (number-depth number))]
+               [formatted-number (format-number number "")]
+               [number-string
+                (if (null? formatted-number)
+                    "0"
+                    (car formatted-number))])
+          (add-title-and-content-wrapper
+           `((section ([class ,(format "SsectionLevel~a" depth)]
+                       [id ,(format "section ~a" number-string)])
+             ,@(let ([pres (extract-pretitle d)])
+                 (append-map (lambda (pre)
+                               (do-render-paragraph pre d ri #f #t))
+                             pres))
+             ,@(cond
+                 [(and (not (part-title-content d)) (null? number)) null]
+                 [(part-style? d 'hidden)
+                  (map (lambda (t)
+                         `(a ((name ,(format "~a" (anchor-name 
+                                                   (add-current-tag-prefix
+                                                    (tag-key t ri))))))))
+                       (part-tags d))]
+                 [else
+                  (define src (extract-part-source d ri))
+                  (define taglet
+                    (for/or ([t (in-list (part-tags d))])
+                      (and (pair? t)
+                           (eq? 'part (car t))
+                           (= 2 (length t))
+                           (cadr t))))
+                  `((,(case (number-depth number)
+                        [(0) 'h1]
+                        [(1) 'h2]
+                        [(2) 'h3]
+                        [(3) 'h4]
+                        [else 'h5])
+                     ,(append
+                       (if (and src taglet)
+                           `([x-source-module ,(format "~s" src)]
+                             ,@(let* ([path (resolved-module-path-name
+                                             (module-path-index-resolve
+                                              (module-path-index-join src #f)))]
+                                      [pkg (and (path? path)
+                                                (path->pkg path #:cache pkg-cache))])
+                                 (if pkg
+                                     `([x-source-pkg ,pkg])
+                                     null))
+                             ,@(let ([prefixes (current-tag-prefixes)])
+                                 (if (null? prefixes)
+                                     null
+                                     `([x-part-prefixes ,(format "~s" prefixes)])))
+                             [x-part-tag ,(format "~s" taglet)])
+                           '())
+                       (list '[class "heading"])
+                       (style->attribs (part-style d)))
+                     ,@(format-number number '((span ([class "stt"]) nbsp)))
+                     ,@(map (lambda (t)
+                              `(a ([name ,(format "~a" (anchor-name (add-current-tag-prefix (tag-key t ri))))])))
+                            (part-tags d))
+                     ,@(if (part-title-content d)
+                           (render-content (part-title-content d) d ri)
+                           null)
+                     (span ([class "button-group"])
+                           ,@(match (part-tags d)
+                               ['() '()]
+                               [(cons t _)
+                                (list `(a ([href ,(format "#~a" (anchor-name
+                                                                 (add-current-tag-prefix
+                                                                  (tag-key t ri))))]
+                                           [class "heading-anchor"]
+                                           [title "Link to here"])
+                                          "🔗"))])
+                           ,@(if (and src taglet)
+                                 (list '(a ([class "heading-source"]
+                                            [title "Internal Scribble link and Scribble source"]) "ℹ"))
+                                 '())
+                           ;; this is a dummy node so that the line height of heading-anchor
+                           ;; and heading-source are correct (even when their font size is not 100%)
+                           (span ([style "visibility: hidden"]) " "))))])
+             ,@(let ([auths (extract-authors d)])
+                 (if (null? auths)
+                     null
+                     `((div ([class "SAuthorListBox"])
+                            (div ([class "SAuthorList"])
+                                  ,@(apply
+                                     append
+                                     (for/list ([auth (in-list auths)]
+                                                [pos (in-naturals)])
+                                       (let ([v (do-render-paragraph auth d ri #f #t)])
+                                         (if (zero? pos)
+                                             v
+                                             (cons '(span ([class "SAuthorSep"]) (br)) v))))))))))
+             ,@(render-flow* (part-blocks d) d ri #f #f)
+             ,@(let loop ([pos 1]
+                          [secs (part-parts d)])
+                 (if (null? secs)
+                     null
+                     (append (render-part (car secs) ri)
+                             (loop (add1 pos) (cdr secs)))))))))))
 
     (define/private (render-flow* p part ri starting-item? special-last?)
       ;; Wrap each table with <p>, except for a trailing table
@@ -1326,10 +1370,7 @@
                              [height ,(to-scaled-num h)])]
                           [else
                            null])))])])
-           (let ([srcref (let ([p (install-file src)])
-                           (if (path? p)
-                               (url->string* (path->url (path->complete-path p)))
-                               p))])
+           (let ([srcref (install-file/as-url src)])
              `((img
                 ([src ,srcref]
                  [alt ,(content->string (element-content e))]
@@ -1484,7 +1525,7 @@
                (list
                 (add-padding
                  cvt
-                 `(img ([src ,(install-file "pict.png" bstr)]
+                 `(img ([src ,(install-file/as-url "pict.png" bstr)]
                         [alt "image"]
                         [width ,(number->decimal-string (scale w))]
                         [height ,(number->decimal-string (scale h))]))))))]
@@ -1499,12 +1540,12 @@
                    (add-padding
                     cvt
                     `(img
-                      ([src ,(install-file "pict.svg" bstr)]
+                      ([src ,(install-file/as-url "pict.svg" bstr)]
                        [type "image/svg+xml"]))))))]
           [(and (equal? request 'gif-bytes) (convert e 'gif-bytes))
            =>
            (lambda (gif-bytes)
-             (define gif-src (install-file "pict.gif" gif-bytes))
+             (define gif-src (install-file/as-url "pict.gif" gif-bytes))
 
              ;; GIFs store their width and height in the first 4 bytes of the logical screen
              ;; descriptor, which comes after the 6-byte long header block. The width and height are
@@ -1622,7 +1663,7 @@
                    [else 'span]) 
                  ,(append
                    (if link-resource
-                       `([href ,(install-file link-resource)])
+                       `([href ,(install-file/as-url link-resource)])
                        null)
                    attribs)
                  ,@content))))))
@@ -1917,7 +1958,7 @@
         (apply
          string-append
          (for/list ([p (in-list parents)])
-           (or (part-tag-prefix p) "")))))
+           (or (part-tag-prefix-string p) "")))))
 
     (define/override (part-nesting-depth d ri)
       (min (part-depth d ri) (sub1 directory-depth)))

@@ -5,7 +5,7 @@
 
 A @defterm{font} is an object which determines the appearance of text,
  primarily when drawing text to a device context. A font is determined
- by seven properties:
+ by eight properties:
 
 @itemize[
 
@@ -93,8 +93,8 @@ A @defterm{font} is an object which determines the appearance of text,
 @item{size-in-pixels? --- @racket[#t] if the size of the font
  is in logical drawing units (i.e., pixels for an unscaled screen or
  bitmap drawing context), @racket[#f] if the size of the font is in
- ``points'', where a ``point'' is equal to 1 pixel on Mac OS and
- @racket[(/ 96 72)] pixels on Windows and Unix}
+ @deftech[#:key "font point"]{points}, where a point is equal to 1
+ pixel on Mac OS and @racket[(/ 96 72)] pixels on Windows and Unix}
 
 @item{hinting --- Whether font metrics should be rounded to integers:
  @itemize[
@@ -103,6 +103,17 @@ A @defterm{font} is an object which determines the appearance of text,
     targets, but at the expense of making metrics unscalable}
    @item{@indexed-racket['unaligned] --- disables rounding}
  ]}
+
+@item{@deftech[#:key "OpenType feature settings"]{feature settings} ---
+        A hash of @hyperlink["https://practicaltypography.com/opentype-features.html"]{
+        OpenType feature} settings to enable or disable optional typographic
+        features of OpenType fonts. Each entry in the hash maps a four-letter
+        OpenType feature tag to its desired value. For boolean OpenType features,
+        a value of @racket[0] means “disabled” and a value of @racket[1] means
+        “enabled”; for other features, the meaning of the value varies (and may
+        even depend on the font itself).
+
+        @history[#:added "1.19"]}
 
 ]
 
@@ -117,7 +128,8 @@ See also
          #:changed "1.14" @elem{Changed ``weight'' to allow integer values and the symbols
                                 @racket['thin], @racket['ultralight], @racket['semilight],
                                 @racket['book], @racket['medium], @racket['semibold],
-                                @racket['ultrabold], @racket['heavy], and @racket['ultraheavy].}]
+                                @racket['ultrabold], @racket['heavy], and @racket['ultraheavy].}
+         #:changed "1.19" @elem{Added the ``feature settings'' property to control OpenType features.}]
 
 
 @defconstructor*/make[(()
@@ -128,7 +140,8 @@ See also
                         [underline? any/c #f]
                         [smoothing font-smoothing/c 'default]
                         [size-in-pixels? any/c #f]
-                        [hinting font-hinting/c 'aligned])
+                        [hinting font-hinting/c 'aligned]
+                        [feature-settings font-feature-settings/c (hash)])
                        ([size (real-in 0.0 1024.0)]
                         [face string?]
                         [family font-family/c]
@@ -137,7 +150,8 @@ See also
                         [underline? any/c #f]
                         [smoothing font-smoothing/c 'default]
                         [size-in-pixels? any/c #f]
-                        [hinting font-hinting/c 'aligned]))]{
+                        [hinting font-hinting/c 'aligned]
+                        [feature-settings font-feature-settings/c (hash)]))]{
 
 When no arguments are provided, creates an instance of the default
  font. If no face name is provided, the font is created without a face
@@ -145,7 +159,7 @@ When no arguments are provided, creates an instance of the default
 
 See @racket[font%] for information about @racket[family],
  @racket[style], @racket[weight], @racket[smoothing],
- @racket[size-in-pixels?], and @racket[hinting].
+ @racket[size-in-pixels?], @racket[hinting], and @racket[feature-settings].
  @racket[font-name-directory<%>].
 
 See also @racket[make-font].
@@ -154,7 +168,8 @@ See also @racket[make-font].
          #:changed "1.14" @elem{Changed @racket[weight] to allow integer values and the symbols
                                 @racket['thin], @racket['ultralight], @racket['semilight],
                                 @racket['book], @racket['medium], @racket['semibold],
-                                @racket['ultrabold], @racket['heavy], and @racket['ultraheavy].}]}
+                                @racket['ultrabold], @racket['heavy], and @racket['ultraheavy].}
+         #:changed "1.19" @elem{Added the optional @racket[feature-settings] argument.}]}
 
 
 @defmethod[(get-face)
@@ -168,6 +183,12 @@ Gets the font's face name, or @racket[#f] if none is specified.
 
 Gets the font's family. See @racket[font%] for information about
 families.
+
+}
+
+@defmethod[(get-feature-settings) font-feature-settings/c]{
+
+Gets the font's @tech{OpenType feature settings}.
 
 }
 
@@ -191,35 +212,34 @@ hinting.
            (integer-in 1 1024)]{
 
 Gets the font's size rounded to the nearest non-zero integer. Despite
- the method's name, the result is in either logical units or points,
- depending on the result of @method[font% get-size-in-pixels].
+ the method's name, the result is in either logical units or
+ @tech[#:key "font point"]{points}, depending on the result of
+ @method[font% get-size-in-pixels].
 
 See @method[font% get-size], instead. The @method[font% get-point-size]
  method is provided for backward compatibility.}
 
 
-@defmethod[(get-size)
+@defmethod[(get-size [in-pixels? any/c (send @#,this-obj[] @#,method[font% get-size-in-pixels])])
            (real-in 0.0 1024.0)]{
 
-Gets the font's size (roughly the height). The size is in either
- logical units or points, depending on the result of @method[font%
- get-size-in-pixels].
+Gets the font's size (roughly the height). If @racket[in-pixels?] is
+ @racket[#f], the size is in @tech[#:key "font point"]{points},
+ otherwise it is in logical units.
 
 Due to space included in a font by a font designer, a font tends to
  generate text that is slightly taller than the nominal size.
 
-@history[#:added "1.4"]}
+@history[#:added "1.4"
+         #:changed "1.19" @elem{Added the @racket[in-pixels?] argument.}]}
 
 
 @defmethod[(get-size-in-pixels)
            boolean?]{
 
-Returns @racket[#t] if the size reported by @method[font%
- get-point-size] is in logical drawing units, @racket[#f] if it is in
- points.
-
-For a size in points and a screen or bitmap drawing context, the
- logical height depends on the resolution of the screen.
+Returns @racket[#t] if @method[font% get-size] defaults to reporting
+ the size in logical drawing units, @racket[#f] if it defaults to
+ reporting @tech[#:key "font point"]{points}.
 
 }
 

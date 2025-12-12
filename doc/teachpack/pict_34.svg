@@ -5,7 +5,7 @@
   <path d="M 3 3 L 23 3 L 23 23 L 3 23 Z M 3 3 "/>
 </clipPath>
 </defs>
-<g id="surface32528">
+<g id="surface34199">
 <g clip-path="url(#clip1)" clip-rule="nonzero">
 <path style="fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke:rgb(0%,0%,0%);stroke-opacity:1;stroke-miterlimit:10;" d="M 3 3 C 3 3 23 3 23 3 C 23 3 23 23 23 23 C 23 23 3 23 3 23 C 3 23 3 3 3 3 Z M 3 3 "/>
 </g>

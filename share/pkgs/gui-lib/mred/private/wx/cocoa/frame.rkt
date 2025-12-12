@@ -48,6 +48,18 @@
 ;;  problems.
 (define all-windows (make-hash))
 
+(set-queue-events-to-refresh-all-canvases!
+ (let ([queue-events-to-refresh-all-canvases
+        (λ ()
+          (atomically
+           (for ([b (in-hash-values all-windows)])
+             (define frame (weak-box-value b))
+             (when frame
+               (queue-event
+                (send frame get-eventspace)
+                (λ () (send frame request-refresh-all-canvas-children)))))))])
+   queue-events-to-refresh-all-canvases))
+
 ;; called in atomic mode
 (define (send-screen-change-notifications flags)
   (reset-menu-bar!)
@@ -401,7 +413,10 @@
                   (tell (tell NSApplication sharedApplication)
                         endSheet: cocoa))))
             (when (is-shown?) ; otherwise, `deminiaturize' can show the window
-              (tellv cocoa deminiaturize: #f)
+	      (unless (version-13.0-or-later?)
+	        ;; In Ventura, `deminiaturize` appears to queue a callback
+		;; that will re-show the frame:
+                (tellv cocoa deminiaturize: #f))
               (define fs? (fullscreened?))
               (set! unshown-fullscreen? fs?)
               (tellv cocoa setReleasedWhenClosed: #:type _BOOL #f)
@@ -847,6 +862,14 @@
      (let ([f (weak-box-value b)])
        (when f
          (send f fixup-locations-children))))))
+
+(set-post-key-callback-hook!
+ (lambda (evt)
+   (key-event-received #f)
+   (and root-fake-frame
+        (lambda (evt)
+          (unless (key-event-received)
+            (tellv (send root-fake-frame get-cocoa) keyDown: evt))))))
 
 ;; ----------------------------------------
 ;; As of Mac OS 10.14, NSWindow-specific flushing control is no longer

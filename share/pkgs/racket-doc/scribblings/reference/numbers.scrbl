@@ -6,8 +6,7 @@
                      racket/unsafe/ops
                      racket/require
                      racket/random
-                     racket/list
-                     math/flonum))
+                     racket/list))
 
 @(define math-eval (make-base-eval))
 @examples[#:hidden #:eval math-eval (require racket/math)]
@@ -68,12 +67,12 @@ other than @racket[+nan.0] or @racketvalfont{+nan.f} by an inexact zero returns 
 @racketvalfont{+inf.f}, @racket[-inf.0]
 or @racketvalfont{-inf.f}, depending on the sign and precision of the dividend. The
 @racket[+nan.0] value is not @racket[=] to itself, but @racket[+nan.0]
-is @racket[eqv?] to itself, and @racketvalfont{+nan.f} is similarly @racket[eqv?] but 
+is @racket[eqv?] to itself, and @racketvalfont{+nan.f} is similarly @racket[eqv?] but
 not @racket[=] to itself. Conversely, @racket[(= 0.0 -0.0)] is
-@racket[#t], but @racket[(eqv? 0.0 -0.0)] is @racket[#f], and the 
+@racket[#t], but @racket[(eqv? 0.0 -0.0)] is @racket[#f], and the
 same for @racketvalfont{0.0f0} and @racketvalfont{-0.0f0} (which are single-precision variants). The datum
-@racketvalfont{-nan.0} refers to the same constant as @racket[+nan.0],
-and @racketvalfont{-nan.f} is the same as @racketvalfont{+nan.f}.
+@as-index{@racketvalfont{-nan.0}} refers to the same constant as @racket[+nan.0],
+and @as-index{@racketvalfont{-nan.f}} is the same as @racketvalfont{+nan.f}.
 
 Calculations with infinities produce results consistent with IEEE
 double- or single-precision floating point where IEEE specifies the result; in
@@ -124,7 +123,7 @@ because all numbers are @tech{complex numbers}.}
 @defproc[(real? [v any/c]) boolean?]{ Returns @racket[#t] if @racket[v] is
  a @techlink{real number}, @racket[#f] otherwise.
 
-@mz-examples[(real? 1) (real? +inf.0) (real? 2+3i) 
+@mz-examples[(real? 1) (real? +inf.0) (real? 2+3i)
              (real? 2+0.0i) (real? "hello")]}
 
 
@@ -137,7 +136,7 @@ because all numbers are @tech{complex numbers}.}
 @defproc[(integer? [v any/c]) boolean?]{ Returns @racket[#t] if @racket[v]
  is a number that is an @techlink{integer}, @racket[#f] otherwise.
 
-@mz-examples[(integer? 1) (integer? 2.3) (integer? 4.0) (integer? +inf.0) 
+@mz-examples[(integer? 1) (integer? 2.3) (integer? 4.0) (integer? +inf.0)
              (integer? 2+3i) (integer? "hello")]}
 
 
@@ -268,7 +267,7 @@ produces @racket[#f] for all arguments.
 @; ----------------------------------------
 @section[#:tag "generic-numbers"]{Generic Numerics}
 
-Most Racket numeric operations work on any kind of number. 
+Most Racket numeric operations work on any kind of number.
 
 @; ----------------------------------------
 @subsection{Arithmetic}
@@ -351,7 +350,7 @@ Returns @racket[(values (quotient n m) (remainder n m))], but the
 ]}
 
 
-@defproc[(modulo [n integer?] [m integer?]) integer?]{ 
+@defproc[(modulo [n integer?] [m integer?]) integer?]{
 
 Returns @racket[_q] with the same sign as @racket[m] where
 
@@ -401,17 +400,17 @@ Returns the smallest of the @racket[x]s, or @racket[+nan.0] if any
 Returns the @as-index{greatest common divisor} (a non-negative
  number) of the @racket[n]s; for non-integer @racket[n]s, the result
  is the @racket[gcd] of the numerators divided
- by the @racket[lcm] of the denominators. 
+ by the @racket[lcm] of the denominators.
  If no arguments are provided, the result
  is @racket[0]. If all arguments are zero, the result is zero.
 
 @mz-examples[(gcd 10) (gcd 12 81.0) (gcd 1/2 1/3)]}
 
 
-@defproc[(lcm [n rational?] ...) rational?]{
+@defproc[(lcm [n rational?] ...) (or/c rational? +inf.0)]{
 
 Returns the @as-index{least common multiple} (a non-negative number)
- of the @racket[n]s; non-integer @racket[n]s, the result is
+ of the @racket[n]s. For two non-integer @racket[n]s, the result is
  the absolute value of the product divided by the
  @racket[gcd]. If no arguments are provided, the result is
  @racket[1]. If any argument is zero, the result is zero; furthermore,
@@ -522,7 +521,7 @@ Among the real numbers within @racket[(abs tolerance)] of @racket[x],
 @history/arity[]}
 
 
-@defproc[(> [x real?] [y real?] ...+) boolean?]{ Returns @racket[#t] if
+@defproc[(> [x real?] [y real?] ...) boolean?]{ Returns @racket[#t] if
  the arguments in the given order are strictly decreasing,
  @racket[#f] otherwise.
 
@@ -680,8 +679,8 @@ Returns the natural logarithm of @racket[z].  The result is normally
  can potentially run faster. If @racket[b] is exact
  @racket[1], @exnraise[exn:fail:contract:divide-by-zero].
 
- Consider using @racket[fllogb] instead when accuracy is
- important.
+ Consider using @racketidfont{fllogb} from @racketmodname[math/flonum #:indirect]
+ instead when accuracy is important.
 
 @mz-examples[(log (exp 1)) (log 2+3i) (log 1) (log 100 10) (log 8 2) (log 5 5)]
 
@@ -811,7 +810,7 @@ Returns the imaginary part of the complex number @racket[z] in
 
 @defproc[(angle [z number?]) real?]{ Returns the angle of
  the complex number @racket[z] in polar coordinates.
- 
+
  The result is guaranteed to be between @racket[(- pi)] and
  @racket[pi], possibly equal to @racket[pi] (but never equal
  to @racket[(- pi)]).
@@ -859,7 +858,7 @@ Returns the imaginary part of the complex number @racket[z] in
 
 Returns @racket[#t] when the @racket[m]th bit of @racket[n] is set in @racket[n]'s
         (semi-infinite) two's complement representation.
-                   
+
 This operation is equivalent to
 @racket[(not (zero? (bitwise-and n (arithmetic-shift 1 m))))],
 but it is faster and runs in constant time when @racket[n] is positive.
@@ -867,8 +866,20 @@ but it is faster and runs in constant time when @racket[n] is positive.
 @mz-examples[(bitwise-bit-set? 5 0) (bitwise-bit-set? 5 2) (bitwise-bit-set? -5 (expt 2 700))]}
 
 
-@defproc[(bitwise-bit-field [n exact-integer?] 
-                            [start exact-nonnegative-integer?] 
+@defproc[(bitwise-first-bit-set [n exact-integer?])
+         exact-integer?]{
+
+Returns @racket[-1] if @racket[n] is @racket[0], otherwise returns the
+smallest @racket[_m] for which @racket[(bitwise-bit-set? n _m)]
+produces @racket[#t].
+
+@mz-examples[(bitwise-first-bit-set 128)]
+
+@history[#:added "8.16.0.4"]}
+
+
+@defproc[(bitwise-bit-field [n exact-integer?]
+                            [start exact-nonnegative-integer?]
                             [end (and/c exact-nonnegative-integer?
                                         (>=/c start))])
          exact-integer?]{
@@ -919,8 +930,6 @@ both in binary and as integers.
 @; ------------------------------------------------------------------------
 @subsection{Random Numbers}
 
-@margin-note{When security is a concern, use @racket[crypto-random-bytes] instead of @racket[random].}
-
 @defproc*[([(random [k (integer-in 1 4294967087)]
                     [rand-gen pseudo-random-generator?
                                (current-pseudo-random-generator)])
@@ -929,10 +938,10 @@ both in binary and as integers.
                     [max (integer-in (+ 1 min) (+ 4294967087 min))]
                     [rand-gen pseudo-random-generator?
                               (current-pseudo-random-generator)])
-            exact-nonnegative-integer?]
+            exact-integer?]
            [(random [rand-gen pseudo-random-generator?
-                              (current-pseudo-random-generator)]) 
-            (and/c real? inexact? (>/c 0) (</c 1))])]{  
+                              (current-pseudo-random-generator)])
+            (and/c real? inexact? (>/c 0) (</c 1))])]{
 
 When called with an integer argument @racket[k], returns a random
 exact integer in the range @racket[0] to @math{@racket[k]-1}.
@@ -949,6 +958,14 @@ generator (which defaults to the current one, as produced by
 internal state for generating numbers. The random number generator
 uses L'Ecuyer's MRG32k3a algorithm @cite["L'Ecuyer02"] that has a
 state space of practically 192 bits.
+
+When security is a concern, use @racket[crypto-random-bytes]
+instead of @racket[random].
+
+The @racketmodname[math/base #:indirect] library provides @seclink[
+ #:indirect? #t #:doc '(lib "math/scribblings/math.scrbl") "Random_Number_Generation"]{
+  additional functions for random number generation}
+without the limit of @racket[4294967087].
 
 @history[#:changed "6.4"]{Added support for ranges.}}
 
@@ -1153,8 +1170,8 @@ padded with trailing zeros if necessary).
 
 If @racket[n] is a real number with no decimal representation (e.g.
 @racket[+nan.0], @racket[+inf.0]), then the @exnraise[exn:fail:contract].
-(Any real number that is convertible to decimal notation is rational, 
-so @racket[n] must be @racket[rational?], despite the name of the 
+(Any real number that is convertible to decimal notation is rational,
+so @racket[n] must be @racket[rational?], despite the name of the
 function.)
 
 @mz-examples[
@@ -1369,7 +1386,7 @@ Hence also:
 @racketblock[(< (inexact->exact r)
                 (expt 10 (add1 m)))]
 
-@mz-examples[#:eval math-eval 
+@mz-examples[#:eval math-eval
                     (order-of-magnitude 999)
                     (order-of-magnitude 1000)
                     (order-of-magnitude 1/100)
@@ -1415,4 +1432,3 @@ Returns @racket[#t] if @racket[x] is @racket[+inf.0], @racket[-inf.0], @racketva
 @include-section["extflonums.scrbl"]
 
 @; ----------------------------------------------------------------------
-

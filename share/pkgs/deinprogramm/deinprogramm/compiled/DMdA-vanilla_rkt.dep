@@ -1,1 +1,0 @@
-("8.3" ta6nt ("76d569b17d33576d0bcb407d9d99aaac108456f7" "c9f1cb0d95834b79a618e635a8af98adb1ec8003" . "cc89ef95bb4706203dbcb3a31829da25099a3519") (collects #"deinprogramm" #"DMdA" #"lang" #"reader.rkt") (collects #"deinprogramm" #"DMdA" #"private" #"primitives.rkt") (collects #"scheme" #"runtime-config.rkt") (collects #"syntax" #"docprovide.rkt"))

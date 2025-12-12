@@ -451,10 +451,37 @@
   @{Adds a font selection preferences panel to the preferences dialog.})
 
  (proc-doc/names
+  preferences:add-boolean-option-with-ask-me
+  (-> (or/c (is-a?/c area-container<%>) #f)
+      string?
+      string?
+      string?
+      symbol?
+      void?)
+  (parent label option1 option2 pref-key)
+
+  @{Adds a checkbox to @racket[parent] with three options; the first two are given by @racket[option1] and @racket[option2], and
+the third is "Ask me". The preference named by@racket[pref-key] is updated based on the selection in the checkbox.
+})
+
+ (proc-doc/names
   preferences:show-dialog
   (-> void?)
   ()
   @{Shows the preferences dialog.})
+
+ (proc-doc/names
+  preferences:show-tab-panel
+  (-> (listof string?) void)
+  (labels)
+  @{Shows the preferences dialog, making a particular panel visible.
+    The strings in the @racket[labels] argument control which one is visible.
+
+    The strings in the @racket[labels] argument correspond to the strings passed to
+    @racket[preferences:add-panel].
+
+    @history[#:added "1.76"]
+    })
 
  (proc-doc/names
   preferences:hide-dialog
@@ -532,13 +559,19 @@
  
  (proc-doc/names
   autosave:restore-autosave-files/gui
-  (-> void?)
-  ()
+  (->* () ((or/c #f (listof (list/c (or/c #f absolute-path?) absolute-path?)))) void?)
+  (() ((table #f)))
   @{Opens a GUI to ask the user about recovering any autosave files left around
-    from crashes and things.
+    from crashes or other catastrophic failures.
+
+If @racket[table] is not supplied, then the file in
+@racket[autosave:current-toc-path] is consulted to find the files to restore.
+If it is supplied, then it is used to find the files to recover. Each inner
+list names the original file and the autosave file. If the original file
+was never saved, then the first element of the list is @racket[#f].
     
     This function doesn't return until the user has finished restoring the
-    autosave files.  (It uses yield to handle events however.)})
+    autosave files. It uses @racket[yield] to handle events, however.)})
 
  (proc-doc/names
   exit:exiting?
@@ -984,31 +1017,41 @@
 
  (proc-doc/names
   handler:edit-file
-  (->* ((or/c path? false/c))
-       ((-> (is-a?/c frame:editor<%>)))
+  (->* ((or/c path? symbol? #f))
+       ((-> (is-a?/c frame:editor<%>))
+        #:start-pos (or/c exact-nonnegative-integer? #f)
+        #:end-pos (or/c exact-nonnegative-integer? #f))
        (or/c false/c (is-a?/c frame:editor<%>)))
   ((filename)
    ((make-default
-     (λ () ((handler:current-create-new-window) filename)))))
+     (λ () ((handler:current-create-new-window) (and (path? filename) filename))))
+    (start-pos #f)
+    (end-pos start-pos)))
   @{This function invokes the appropriate format handler to open the file (see
     @racket[handler:insert-format-handler]).
     
     @itemize[
-      @item{If @racket[filename] is a string, this function checks the result
-            of @racket[group:get-the-frame-group] to see if the
+      @item{If @racket[filename] is a string or a symbol, this function checks the result
+            of @racket[group:get-the-frame-group]'s @method[group:% locate-file] method to see if the
             @racket[filename] is already open by a frame in the group.
             @itemize[
               @item{If so, it returns the frame.}
-                   @item{If not, this function calls
+                   @item{If not and if @racket[filename] is a string, this function calls
                          @racket[handler:find-format-handler] with
                          @racket[filename].
                          @itemize[
                            @item{If a handler is found, it is applied to
                                  @racket[filename] and its result is the final
                                  result.}
-                           @item{If not, @racket[make-default] is used.}]}]}
+                           @item{If not, @racket[make-default] is used.}]}
+                   @item{If the file is not already open by a frame in the group
+                         and if @racket[filename] is a symbol,
+                         @racket[make-default] is used.}]}
       @item{If @racket[filename] is @racket[#f], @racket[make-default] is
-            used.}]})
+            used.}]
+
+@history[#:changed "1.75" @list{generalized the @racket[filename] argument to allow
+          symbols and added the @racket[start-pos] and @racket[end-pos] arguments.}]})
 
  (parameter-doc
   handler:current-create-new-window
@@ -1073,6 +1116,20 @@
   (num)
   @{Sizes the @racket['framework:recently-opened-files/pos] preference list
     length to @racket[num].})
+
+ (proc-doc/names
+  handler:update-currently-open-files
+  (-> void?)
+  ()
+
+  @{
+This is called when new files are opened or when files
+are closed or when the frontmost window changes. As long as the app
+is not currently exiting, it updates the
+preference with the key @racket['framework:last-opened-files] to
+hold a list of list of paths, to record the lists of files that
+are currently open in tabs.
+})
 
  (proc-doc/names
   icon:get-paren-highlight-bitmap
@@ -1594,7 +1651,70 @@
   racket:get-keymap
   (-> (is-a?/c keymap%))
   ()
-  @{Returns a keymap with binding suitable for Racket.})
+  @{Returns a keymap with binding suitable for Racket; the keymap
+ is created with @racket[racket:setup-keymap] where the @racket[_paren-keymap]
+ is not @racket[#f] but a keymap, and that keymap is added to the result of
+ this function via @method[keymap% chain-to-keymap]. The @racket[_paren-keymap]
+ argument is also the result of @racket[racket:get-paren-keymap].})
+
+ (proc-doc/names
+  racket:get-paren-keymap
+  (-> (is-a?/c keymap%))
+  ()
+  @{Returns a keymap with binding suitable for the parentheses keystrokes in Racket; the keymap
+ is created and passed to @racket[racket:setup-keymap] as the @racket[_paren-keymap]
+  argument. See also @racket[racket:get-keymap]
+
+ @history[#:added "1.64"]})
+
+ (proc-doc/names
+  racket:get-non-paren-keymap
+  (-> (is-a?/c keymap%))
+  ()
+  @{Returns a keymap with all of the bindings in the keymap returned by
+ @racket[racket:get-keymap] except those in the keymap returned by
+ @racket[racket:get-paren-keymap]
+
+ @history[#:added "1.64"]})
+
+ (proc-doc/names
+  racket:add-pairs-keybinding-functions
+  (-> (is-a?/c keymap%) void?)
+  (keymap)
+  @{Adds keybindings that are intended to be bound to parenthesis characters
+    to @racket[keymap]. See @racket[racket:setup-keymap] for more information.
+
+ @history[#:added "1.64"]})
+
+ (proc-doc/names
+  racket:map-pairs-keybinding-functions
+  (->* ((is-a?/c keymap%) char? char?)
+       (#:alt-as-meta-keymap (or/c #f (is-a?/c keymap%)))
+       void?)
+  ((keymap open close) ([alt-as-meta-keymap #f]))
+  @{Binds a number of parenthesis-related keystrokes:
+
+ @itemlist[
+ @item{binds the keystroke of the character @racket[open] to
+    a function named @racket[(format "maybe-insert-~a~a-pair" open close)], unless @racket[open] is
+    @racket[#\[], in which case it is mapped to @racket["maybe-insert-[]-pair-maybe-fixup-[]"],}
+  @item{binds @racket[close] to @racket["balance-parens"]
+    unless @racket[open] and @racket[close] are the same character,}
+  @item{binds @racket[open] with the meta key modifier to @racket[(format "insert-~a~a-pair" open close)],}
+  @item{binds @racket[close] with the meta key modifier to
+   to @racket["balance-parens-forward"] unless the opening and closing characters are the same,}
+  @item{binds @racket[close], but with the prefix
+    @racket["~g:c:"] (e.g., @racket["~g:c:)"]) to the keystroke with the name
+    @racket[(format "non-clever-~a" close)], and}
+ @item{if @racket[open] is @racket[#\[], binds @racket["~g:c:["] to
+    @racket["non-clever-open-square-bracket"].}]
+
+ If any of these functions are no present in @racket[keymap], they are also added to it.
+
+ The @racket[alt-as-meta-keymap] argument is treated as
+  @racket[keymap:setup-global] treats it.
+
+ @history[#:added "1.64"]})
 
  (proc-doc/names
   racket:add-coloring-preferences-panel
@@ -1658,14 +1778,31 @@
  (proc-doc/names
   racket:setup-keymap
   (((is-a?/c keymap%))
-   (#:alt-as-meta-keymap (or/c #f (is-a?/c keymap%)))
+   (#:alt-as-meta-keymap (or/c #f (is-a?/c keymap%))
+    #:paren-keymap (or/c #f (is-a?/c keymap%))
+    #:paren-alt-as-meta-keymap (or/c #f (is-a?/c keymap%)))
    . ->* . void?)
-  ((keymap) ([alt-as-meta-keymap #f]))
-  @{Initializes @racket[keymap] with Racket-mode keybindings. The
-    @racket[alt-as-meta-keymap] argument is treated the same as
-    for @racket[keymap:setup-global].
+  ((keymap) ([alt-as-meta-keymap #f] [paren-keymap #f] [paren-alt-as-meta-keymap #f]))
+  @{Initializes @racket[keymap] with Racket-mode keybindings.
 
-    @history[#:changed "1.40" @elem{Added the @racket[#:alt-as-meta-keymap] argument.}]})
+    The @racket[alt-as-meta-keymap] argument is treated the same as
+    for @racket[keymap:setup-global]. The
+    @racket[paren-alt-as-meta-keymap] argument is similar, but matched
+    up with @racket[paren-keymap] and used only when @racket[paren-keymap]
+    is not @racket[#f].
+
+    The @racket[paren-keymap] is
+    filled with the keybindings that are bound to parentheses in
+    the default racket keymap, which is done by calling
+    @racket[racket:map-pairs-keybinding-functions] with the keymap
+    and the characters @racket[#\[] and @racket[#\]],
+     @racket[#\(] and @racket[#\)],
+     @racket[#\{] and @racket[#\}],
+     @racket[#\|] and @racket[#\|], and
+     @racket[#\"] and @racket[#\"].
+
+    @history[#:changed "1.40" @elem{Added the @racket[#:alt-as-meta-keymap] argument.}
+             #:changed "1.64" @elem{Added the @racket[#:paren-keymap] and @racket[paren-alt-as-meta-keymap] arguments.}]})
 
  (parameter-doc
   editor:doing-autosave?
@@ -2019,6 +2156,18 @@
     in the panel so users can see the results of their configuration.})
 
  (proc-doc/names
+  color-prefs:normalize-color-selection-button-widths
+  (-> (is-a?/c area-container<%>)
+      void?)
+  (parent)
+  @{Given a panel that was passed to @racket[color-prefs:build-color-selection-panel]
+(perhaps multiple times), @racket[color-prefs:normalize-color-selection-button-widths]
+will ensure that the panel contents line up with each other, by making sure that
+the color selection buttons all have the same size.
+
+@history[#:added "1.72"]})
+
+ (proc-doc/names
   color-prefs:marshall-style-delta
   (-> (is-a?/c style-delta%) printable/c)
   (style-delta)
@@ -2104,6 +2253,16 @@
                @item{@racket['white-on-black-base?]: must be a boolean indicating if this
                       color-scheme is based on an inverted color scheme. If absent, it
                       is @racket[#f].}
+              @item{@racket['inverted-base-name]: must be a
+               symbol or @racket[#f]. If it is a symbol, the symbol
+               indicates the name of a color scheme that corresponds to the
+               present scheme, but in the inverted color mode. If absent,
+               it defaults to @racket[#f]. When a color scheme has an
+               inverted color scheme named, that color scheme must have the
+               opposite boolean in its @racket['white-on-black-base?] field
+               and, under Mac OS, switching to and from dark mode will
+               switch between the two color schemes. Note that both schemes
+               must name the opposite mode color scheme.}
                @item{@racket['example]: must be a string and is used in the preferences dialog
                       to show an example of the color scheme. If absent, the string used in
                       the ``Classic'' color scheme is used.}
@@ -2154,7 +2313,10 @@
     is called, it logs the active set of color names and style names to the @tt{color-scheme}
     logger at the info level. So, for example, starting up DrRacket like this:
     @tt{racket -W info@"@"color-scheme -l drracket} will print out the styles used in your
-    version of DrRacket.})
+    version of DrRacket.
+
+@history[#:changed "1.68" @list{Added @racket['inverted-base-name].}]
+})
  
  (proc-doc/names
   color-prefs:set-current-color-scheme
@@ -2179,6 +2341,17 @@
             
  In order to return @racket[#t], @racket[name] must have been
  passed as the first argument to @racket[color-prefs:add-color-scheme-entry].})
+
+ (proc-doc/names
+  color-prefs:get-inverted-base-color-scheme
+  (-> symbol? (or/c #f symbol?))
+  (name)
+  @{
+Returns the inverted-base color scheme name
+of color scheme named @racket[name], if it has one.
+
+@history[#:added "1.68"]
+})
  
  (proc-doc/names
   color-prefs:color-scheme-style-name?
@@ -2234,16 +2407,26 @@
                         (is-a?/c style-delta%)
                         (is-a?/c color%))
                     any))])
-       ([weak? boolean?])
+       ([weak? boolean?]
+        #:style-list [style-list (or/c #f (is-a?/c style-list%))])
        [result void?])
-  (#f)
+  (#f #f)
   @{Registers a callback that is invoked whenever the color mapped by
     @racket[name] changes. Changes may happen due to calls to
     @racket[color-prefs:set-in-color-scheme] or due to calls to 
     @racket[color-prefs:set-current-color-scheme].
     
     If @racket[weak?] is @racket[#t], the @racket[fn] argument is held
-    onto weakly; otherwise it is held onto strongly.})
+    onto weakly; otherwise it is held onto strongly.
+
+    If @racket[style-list] is not @racket[#f] then calls to all of the
+    registered callbacks (including @racket[fn]) are bracketed
+    by calls to @method[style-list% begin-style-change-sequence]
+    and @method[style-list% end-style-change-sequence] for the given
+    @racket[style-list%].
+
+    @history[#:changed "1.68" @list{added the @racket[style-list] argument}]
+})
  
  (proc-doc
   color-prefs:get-color-scheme-names

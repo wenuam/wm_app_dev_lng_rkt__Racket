@@ -1,5 +1,5 @@
-1627
-((3) 0 () 4 ((q lib "future-visualizer/trace.rkt") (q 2180 . 5) (q 2352 . 15) (q lib "future-visualizer/main.rkt")) () (h ! (equal) ((c def c (c (? . 0) q trace-futures-thunk)) q (1926 . 3)) ((c def c (c (? . 0) q future-event-proc-id)) c (? . 2)) ((c def c (c (? . 0) q indexed-future-event)) c (? . 1)) ((c def c (c (? . 0) q timeline-events)) q (2115 . 2)) ((c def c (c (? . 0) q indexed-future-event-index)) c (? . 1)) ((c def c (c (? . 3) q creation-tree-pict)) q (988 . 17)) ((c def c (c (? . 0) q future-event-prim-name)) c (? . 2)) ((c def c (c (? . 0) q future-event)) c (? . 2)) ((c def c (c (? . 0) q indexed-future-event-event)) c (? . 1)) ((c def c (c (? . 0) q struct:future-event)) c (? . 2)) ((c def c (c (? . 0) q make-future-event)) c (? . 2)) ((c def c (c (? . 0) q future-event-user-data)) c (? . 2)) ((c form c (c (? . 3) q visualize-futures)) q (0 . 2)) ((c def c (c (? . 0) q struct:indexed-future-event)) c (? . 1)) ((c def c (c (? . 0) q make-indexed-future-event)) c (? . 1)) ((c def c (c (? . 0) q stop-future-tracing!)) q (2071 . 2)) ((c def c (c (? . 3) q show-visualizer)) q (111 . 3)) ((c def c (c (? . 0) q indexed-future-event?)) c (? . 1)) ((c def c (c (? . 0) q future-event-time-id)) c (? . 2)) ((c def c (c (? . 3) q timeline-pict)) q (221 . 14)) ((c def c (c (? . 3) q visualize-futures-thunk)) q (35 . 3)) ((c def c (c (? . 0) q future-event?)) c (? . 2)) ((c def c (c (? . 0) q future-event-future-id)) c (? . 2)) ((c form c (c (? . 0) q trace-futures)) q (1895 . 2)) ((c def c (c (? . 0) q future-event-action)) c (? . 2)) ((c def c (c (? . 0) q start-future-tracing!)) q (2026 . 2))))
+1628
+((3) 0 () 4 ((q lib "future-visualizer/trace.rkt") (q 2478 . 15) (q lib "future-visualizer/main.rkt") (q 2306 . 5)) () (h ! (equal) ((c def c (c (? . 0) q start-future-tracing!)) q (2152 . 2)) ((c form c (c (? . 0) q trace-futures)) q (2021 . 2)) ((c def c (c (? . 0) q struct:future-event)) c (? . 1)) ((c def c (c (? . 0) q stop-future-tracing!)) q (2197 . 2)) ((c def c (c (? . 2) q creation-tree-pict)) q (1114 . 17)) ((c def c (c (? . 0) q future-event-time-id)) c (? . 1)) ((c def c (c (? . 2) q show-visualizer)) q (111 . 3)) ((c def c (c (? . 0) q struct:indexed-future-event)) c (? . 3)) ((c def c (c (? . 0) q indexed-future-event-index)) c (? . 3)) ((c def c (c (? . 0) q future-event-action)) c (? . 1)) ((c def c (c (? . 0) q make-indexed-future-event)) c (? . 3)) ((c def c (c (? . 0) q future-event)) c (? . 1)) ((c def c (c (? . 0) q indexed-future-event?)) c (? . 3)) ((c def c (c (? . 2) q timeline-pict)) q (221 . 16)) ((c def c (c (? . 0) q indexed-future-event)) c (? . 3)) ((c def c (c (? . 0) q future-event-proc-id)) c (? . 1)) ((c def c (c (? . 0) q future-event-user-data)) c (? . 1)) ((c def c (c (? . 0) q make-future-event)) c (? . 1)) ((c def c (c (? . 0) q future-event-future-id)) c (? . 1)) ((c def c (c (? . 0) q future-event-prim-name)) c (? . 1)) ((c def c (c (? . 0) q indexed-future-event-event)) c (? . 3)) ((c form c (c (? . 2) q visualize-futures)) q (0 . 2)) ((c def c (c (? . 0) q timeline-events)) q (2241 . 2)) ((c def c (c (? . 2) q visualize-futures-thunk)) q (35 . 3)) ((c def c (c (? . 0) q future-event?)) c (? . 1)) ((c def c (c (? . 0) q trace-futures-thunk)) q (2052 . 3))))
 syntax
 (visualize-futures e ...)
 procedure
@@ -10,13 +10,15 @@ procedure
   timeline : (listof indexed-future-event?)
 procedure
 (timeline-pict  events                                        
-               [#:x x                                         
+               [#:timeline-width timeline-width               
+                #:x x                                         
                 #:y y                                         
                 #:width width                                 
                 #:height height                               
                 #:selected-event-index selected-event-index]) 
  -> pict?
   events : (listof indexed-future-event?)
+  timeline-width : exact-nonnegative-integer? = 1000
   x : (or #f exact-nonnegative-integer?) = #f
   y : (or #f exact-nonnegative-integer?) = #f
   width : (or #f exact-nonnegative-integer?) = #f

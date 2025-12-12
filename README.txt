@@ -3,11 +3,11 @@ The Racket Programming Language
 
 This is the
   Racket | Windows | 64-bit x64; for Windows 7 and up
-distribution for version 8.3.
+distribution for version 9.0.
  
 The distribution has been configured so that when you install or
 update packages, the package catalog at
-  https://download.racket-lang.org/releases/8.3/catalog/
+  https://download.racket-lang.org/releases/9.0/catalog/
 is consulted first.
 
 Visit http://racket-lang.org/ for more Racket resources.

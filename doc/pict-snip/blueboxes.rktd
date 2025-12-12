@@ -1,5 +1,5 @@
 480
-((3) 0 () 2 ((q lib "pict/snip.rkt") (c (? . 0) q pict-snip%)) () (h ! (equal) ((c meth c (c (? . 1) q get-pict)) q (141 . 2)) ((c def c (c (? . 0) q reader)) q (2028 . 2)) ((c def c (? . 1)) q (0 . 3)) ((c meth c (c (? . 1) q write)) q (1837 . 3)) ((c meth c (c (? . 1) q copy)) q (1925 . 2)) ((c meth c (c (? . 1) q get-extent)) q (189 . 17)) ((c meth c (c (? . 1) q draw)) q (989 . 23)) ((c constructor c (? . 1)) q (51 . 3)) ((c def c (c (? . 0) q snipclass)) q (1985 . 2))))
+((3) 0 () 2 ((q lib "pict/snip.rkt") (c (? . 0) q pict-snip%)) () (h ! (equal) ((c meth c (c (? . 1) q write)) q (1837 . 3)) ((c def c (c (? . 0) q snipclass)) q (1985 . 2)) ((c meth c (c (? . 1) q copy)) q (1925 . 2)) ((c meth c (c (? . 1) q draw)) q (989 . 23)) ((c def c (c (? . 0) q reader)) q (2028 . 2)) ((c constructor c (? . 1)) q (51 . 3)) ((c def c (? . 1)) q (0 . 3)) ((c meth c (c (? . 1) q get-pict)) q (141 . 2)) ((c meth c (c (? . 1) q get-extent)) q (189 . 17))))
 class
 pict-snip% : class?
   superclass: snip%

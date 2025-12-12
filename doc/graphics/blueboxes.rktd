@@ -1,5 +1,5 @@
-4549
-((3) 0 () 4 ((q lib "graphics/graphics.rkt") (q 1238 . 6) (q 756 . 5) (q lib "graphics/graphics-sig.rkt")) () (h ! (equal) ((c def c (c (? . 0) q draw-pixmap-posn)) q (8611 . 16)) ((c def c (c (? . 0) q draw-polygon)) q (6775 . 8)) ((c def c (c (? . 0) q clear-ellipse)) q (5232 . 6)) ((c def c (c (? . 0) q get-string-size)) q (10190 . 4)) ((c def c (c (? . 0) q flip-viewport)) q (1833 . 3)) ((c def c (c (? . 0) q default-display-is-color?)) q (1507 . 2)) ((q def ((lib "graphics/graphics-unit.rkt") graphics@)) q (11715 . 2)) ((c def c (c (? . 0) q flip-pixel)) q (2314 . 4)) ((c def c (c (? . 0) q viewport?)) q (701 . 3)) ((q def ((lib "graphics/graphics-posn-less-unit.rkt") graphics-posn-less@)) q (11741 . 2)) ((c def c (c (? . 0) q rgb?)) c (? . 1)) ((c def c (c (? . 0) q middle-mouse-click?)) q (11128 . 3)) ((c def c (c (? . 0) q get-key-press)) q (11311 . 3)) ((c def c (c (? . 0) q open-viewport)) q (116 . 8)) ((c def c (c (? . 0) q flip-polygon)) q (7183 . 5)) ((c def c (c (? . 0) q rgb-red)) c (? . 1)) ((c def c (c (? . 0) q stop-tick)) q (9974 . 3)) ((c def c (c (? . 0) q viewport-buffer-dc)) q (10479 . 3)) ((c def c (c (? . 0) q posn?)) c (? . 2)) ((c def c (c (? . 0) q clear-solid-rectangle)) q (4241 . 9)) ((c def c (c (? . 0) q viewport-flush-input)) q (11561 . 3)) ((c def c (c (? . 0) q flip-solid-rectangle)) q (4574 . 9)) ((c def c (c (? . 0) q get-pixel)) q (861 . 4)) ((c def c (c (? . 0) q draw-solid-rectangle)) q (3751 . 13)) ((c def c (c (? . 0) q test-pixel)) q (1059 . 6)) ((c def c (c (? . 0) q draw-rectangle)) q (2870 . 13)) ((c def c (c (? . 0) q clear-string)) q (8374 . 5)) ((c def c (c (? . 0) q draw-viewport)) q (1559 . 6)) ((c def c (c (? . 0) q clear-solid-ellipse)) q (6129 . 9)) ((c def c (c (? . 0) q draw-solid-ellipse)) q (5649 . 13)) ((c def c (c (? . 0) q mouse-click-posn)) q (10952 . 3)) ((c def c (c (? . 0) q clear-rectangle)) q (3330 . 6)) ((c def c (c (? . 0) q save-pixmap)) q (9450 . 5)) ((c def c (c (? . 0) q make-rgb)) c (? . 1)) ((c def c (c (? . 0) q open-graphics)) q (0 . 2)) ((c def c (c (? . 0) q draw-pixel)) q (2008 . 7)) ((c def c (c (? . 0) q clear-polygon)) q (7039 . 5)) ((c def c (c (? . 0) q draw-string)) q (8135 . 8)) ((c def c (c (? . 0) q viewport->snip)) q (10310 . 3)) ((c form c (c (? . 3) q graphics:posn^)) q (11676 . 2)) ((c def c (c (? . 0) q draw-line)) q (2406 . 8)) ((c def c (c (? . 0) q draw-pixmap)) q (9204 . 8)) ((c def c (c (? . 0) q posn-x)) c (? . 2)) ((c def c (c (? . 0) q flip-line)) q (2756 . 5)) ((c def c (c (? . 0) q clear-viewport)) q (1756 . 3)) ((c def c (c (? . 0) q struct:rgb)) c (? . 1)) ((c def c (c (? . 0) q flip-solid-polygon)) q (7919 . 7)) ((c def c (c (? . 0) q graphics-open?)) q (75 . 2)) ((c def c (c (? . 0) q ready-key-press)) q (11390 . 3)) ((c def c (c (? . 0) q query-mouse-posn)) q (10858 . 3)) ((c def c (c (? . 0) q rgb-blue)) c (? . 1)) ((c def c (c (? . 0) q flip-ellipse)) q (5441 . 6)) ((c def c (c (? . 0) q clear-line)) q (2641 . 5)) ((c def c (c (? . 0) q draw-ellipse)) q (4903 . 9)) ((c def c (c (? . 0) q clear-pixel)) q (2221 . 4)) ((c def c (c (? . 0) q make-posn)) c (? . 2)) ((c def c (c (? . 0) q struct:posn)) c (? . 2)) ((c def c (c (? . 0) q open-pixmap)) q (373 . 8)) ((c def c (c (? . 0) q close-graphics)) q (37 . 2)) ((c def c (c (? . 0) q set-on-tick-event)) q (9726 . 7)) ((c def c (c (? . 0) q ready-mouse-release)) q (10754 . 3)) ((c def c (c (? . 0) q viewport-dc)) q (10396 . 3)) ((c def c (c (? . 0) q clear-solid-polygon)) q (7700 . 7)) ((c def c (c (? . 0) q close-viewport)) q (626 . 3)) ((c def c (c (? . 0) q draw-solid-polygon)) q (7326 . 11)) ((c def c (c (? . 0) q right-mouse-click?)) q (11220 . 3)) ((c def c (c (? . 0) q get-mouse-click)) q (10569 . 3)) ((c def c (c (? . 0) q posn-y)) c (? . 2)) ((c def c (c (? . 0) q flip-rectangle)) q (3541 . 6)) ((c def c (c (? . 0) q set-on-key-event)) q (10046 . 4)) ((c def c (c (? . 0) q flip-string)) q (8493 . 5)) ((c def c (c (? . 0) q key-value)) q (11471 . 3)) ((c def c (c (? . 0) q flip-solid-ellipse)) q (6454 . 9)) ((c def c (c (? . 0) q change-color)) q (1407 . 4)) ((c def c (c (? . 0) q get-color-pixel)) q (963 . 4)) ((c def c (c (? . 0) q init-world)) q (9634 . 4)) ((c def c (c (? . 0) q rgb-green)) c (? . 1)) ((c def c (c (? . 0) q left-mouse-click?)) q (11038 . 3)) ((c form c (c (? . 3) q graphics^)) q (11642 . 2)) ((c def c (c (? . 0) q ready-mouse-click)) q (10652 . 3)) ((c def c (c (? . 0) q posn)) c (? . 2)) ((c def c (c (? . 0) q copy-viewport)) q (1909 . 4)) ((c def c (c (? . 0) q rgb)) c (? . 1))))
+4548
+((3) 0 () 4 ((q lib "graphics/graphics.rkt") (q 1238 . 6) (q 756 . 5) (q lib "graphics/graphics-sig.rkt")) () (h ! (equal) ((c def c (c (? . 0) q make-rgb)) c (? . 1)) ((c def c (c (? . 0) q get-mouse-click)) q (10483 . 3)) ((c def c (c (? . 0) q struct:posn)) c (? . 2)) ((c def c (c (? . 0) q mouse-click-posn)) q (10866 . 3)) ((c def c (c (? . 0) q clear-string)) q (8328 . 5)) ((c def c (c (? . 0) q rgb-blue)) c (? . 1)) ((c def c (c (? . 0) q rgb)) c (? . 1)) ((c def c (c (? . 0) q make-posn)) c (? . 2)) ((c def c (c (? . 0) q rgb?)) c (? . 1)) ((c def c (c (? . 0) q draw-pixel)) q (2008 . 7)) ((c def c (c (? . 0) q posn?)) c (? . 2)) ((c def c (c (? . 0) q get-string-size)) q (10104 . 4)) ((c def c (c (? . 0) q get-color-pixel)) q (963 . 4)) ((c def c (c (? . 0) q key-value)) q (11385 . 3)) ((c def c (c (? . 0) q clear-solid-polygon)) q (7658 . 7)) ((c def c (c (? . 0) q stop-tick)) q (9888 . 3)) ((c def c (c (? . 0) q flip-polygon)) q (7147 . 5)) ((c def c (c (? . 0) q open-viewport)) q (116 . 8)) ((c def c (c (? . 0) q right-mouse-click?)) q (11134 . 3)) ((c def c (c (? . 0) q init-world)) q (9571 . 4)) ((c def c (c (? . 0) q viewport-flush-input)) q (11475 . 3)) ((c def c (c (? . 0) q ready-mouse-click)) q (10566 . 3)) ((c def c (c (? . 0) q draw-line)) q (2406 . 8)) ((c def c (c (? . 0) q clear-viewport)) q (1756 . 3)) ((c def c (c (? . 0) q flip-line)) q (2756 . 5)) ((q def ((lib "graphics/graphics-unit.rkt") graphics@)) q (11629 . 2)) ((c def c (c (? . 0) q draw-string)) q (8089 . 8)) ((c def c (c (? . 0) q draw-viewport)) q (1559 . 6)) ((c def c (c (? . 0) q flip-pixel)) q (2314 . 4)) ((c def c (c (? . 0) q copy-viewport)) q (1909 . 4)) ((c def c (c (? . 0) q viewport-buffer-dc)) q (10393 . 3)) ((c def c (c (? . 0) q clear-polygon)) q (7003 . 5)) ((c def c (c (? . 0) q set-on-key-event)) q (9960 . 4)) ((c def c (c (? . 0) q viewport?)) q (701 . 3)) ((c def c (c (? . 0) q flip-rectangle)) q (3533 . 6)) ((c def c (c (? . 0) q flip-solid-ellipse)) q (6421 . 9)) ((c def c (c (? . 0) q middle-mouse-click?)) q (11042 . 3)) ((c def c (c (? . 0) q open-pixmap)) q (373 . 8)) ((c def c (c (? . 0) q clear-rectangle)) q (3322 . 6)) ((c def c (c (? . 0) q flip-solid-polygon)) q (7875 . 7)) ((c def c (c (? . 0) q draw-solid-rectangle)) q (3743 . 13)) ((c def c (c (? . 0) q change-color)) q (1407 . 4)) ((c def c (c (? . 0) q posn)) c (? . 2)) ((q def ((lib "graphics/graphics-posn-less-unit.rkt") graphics-posn-less@)) q (11655 . 2)) ((c def c (c (? . 0) q viewport->snip)) q (10224 . 3)) ((c def c (c (? . 0) q rgb-green)) c (? . 1)) ((c def c (c (? . 0) q draw-polygon)) q (6739 . 8)) ((c def c (c (? . 0) q get-key-press)) q (11225 . 3)) ((c def c (c (? . 0) q clear-ellipse)) q (5210 . 6)) ((c def c (c (? . 0) q viewport-dc)) q (10310 . 3)) ((c def c (c (? . 0) q draw-solid-polygon)) q (7290 . 11)) ((c def c (c (? . 0) q ready-mouse-release)) q (10668 . 3)) ((c def c (c (? . 0) q get-pixel)) q (861 . 4)) ((c def c (c (? . 0) q clear-solid-rectangle)) q (4225 . 9)) ((c def c (c (? . 0) q flip-string)) q (8447 . 5)) ((c form c (c (? . 3) q graphics^)) q (11556 . 2)) ((c def c (c (? . 0) q flip-ellipse)) q (5419 . 6)) ((c def c (c (? . 0) q posn-y)) c (? . 2)) ((c def c (c (? . 0) q test-pixel)) q (1059 . 6)) ((c def c (c (? . 0) q left-mouse-click?)) q (10952 . 3)) ((c def c (c (? . 0) q draw-pixmap)) q (9141 . 8)) ((c def c (c (? . 0) q default-display-is-color?)) q (1507 . 2)) ((c def c (c (? . 0) q set-on-tick-event)) q (9663 . 7)) ((c def c (c (? . 0) q graphics-open?)) q (75 . 2)) ((c def c (c (? . 0) q flip-solid-rectangle)) q (4555 . 9)) ((c def c (c (? . 0) q ready-key-press)) q (11304 . 3)) ((c def c (c (? . 0) q close-graphics)) q (37 . 2)) ((c def c (c (? . 0) q clear-pixel)) q (2221 . 4)) ((c def c (c (? . 0) q posn-x)) c (? . 2)) ((c def c (c (? . 0) q struct:rgb)) c (? . 1)) ((c def c (c (? . 0) q draw-ellipse)) q (4881 . 9)) ((c def c (c (? . 0) q rgb-red)) c (? . 1)) ((c form c (c (? . 3) q graphics:posn^)) q (11590 . 2)) ((c def c (c (? . 0) q draw-rectangle)) q (2870 . 13)) ((c def c (c (? . 0) q draw-solid-ellipse)) q (5627 . 13)) ((c def c (c (? . 0) q clear-solid-ellipse)) q (6099 . 9)) ((c def c (c (? . 0) q open-graphics)) q (0 . 2)) ((c def c (c (? . 0) q clear-line)) q (2641 . 5)) ((c def c (c (? . 0) q save-pixmap)) q (9387 . 5)) ((c def c (c (? . 0) q query-mouse-posn)) q (10772 . 3)) ((c def c (c (? . 0) q flip-viewport)) q (1833 . 3)) ((c def c (c (? . 0) q close-viewport)) q (626 . 3)) ((c def c (c (? . 0) q draw-pixmap-posn)) q (8565 . 16))))
 procedure
 (open-graphics) -> void?
 procedure
@@ -109,11 +109,11 @@ procedure
   p1 : posn?
   p2 : posn?
 procedure
-((draw-rectangle  viewport)     
-                  p             
-                  width         
-                  height        
-                 [color])   -> void?
+((draw-rectangle viewport)     
+ p                             
+ width                         
+ height                        
+  [color])                 -> void?
   viewport : viewport?
   p : posn?
   width : (and/c real? (not/c negative?))
@@ -134,11 +134,11 @@ procedure
   width : (and/c real? (not/c negative?))
   height : (and/c real? (not/c negative?))
 procedure
-((draw-solid-rectangle  viewport)     
-                        p             
-                        width         
-                        height        
-                       [color])   -> void?
+((draw-solid-rectangle viewport)     
+ p                                   
+ width                               
+ height                              
+  [color])                       -> void?
   viewport : viewport?
   p : posn?
   width : (and/c real? (not/c negative?))
@@ -148,18 +148,18 @@ procedure
                 rgb?)
 procedure
 ((clear-solid-rectangle viewport)     
-                        p             
-                        width         
-                        height)   -> void?
+ p                                    
+ width                                
+ height)                          -> void?
   viewport : viewport?
   p : posn?
   width : (and/c real? (not/c negative?))
   height : (and/c real? (not/c negative?))
 procedure
 ((flip-solid-rectangle viewport)     
-                       p             
-                       width         
-                       height)   -> void?
+ p                                   
+ width                               
+ height)                         -> void?
   viewport : viewport?
   p : posn?
   width : (and/c real? (not/c negative?))
@@ -186,11 +186,11 @@ procedure
   width : (and/c real? (not/c negative?))
   height : (and/c real? (not/c negative?))
 procedure
-((draw-solid-ellipse  viewport)     
-                      p             
-                      width         
-                      height        
-                     [color])   -> void?
+((draw-solid-ellipse viewport)     
+ p                                 
+ width                             
+ height                            
+  [color])                     -> void?
   viewport : viewport?
   p : posn?
   width : (and/c real? (not/c negative?))
@@ -200,18 +200,18 @@ procedure
                 rgb?)
 procedure
 ((clear-solid-ellipse viewport)     
-                      p             
-                      width         
-                      height)   -> void?
+ p                                  
+ width                              
+ height)                        -> void?
   viewport : viewport?
   p : posn?
   width : (and/c real? (not/c negative?))
   height : (and/c real? (not/c negative?))
 procedure
 ((flip-solid-ellipse viewport)     
-                     p             
-                     width         
-                     height)   -> void?
+ p                                 
+ width                             
+ height)                       -> void?
   viewport : viewport?
   p : posn?
   width : (and/c real? (not/c negative?))
@@ -235,10 +235,10 @@ procedure
   points : (listof posn?)
   offset : posn?
 procedure
-((draw-solid-polygon  viewport)     
-                      points        
-                      offset        
-                     [color])   -> void?
+((draw-solid-polygon viewport)     
+ points                            
+ offset                            
+  [color])                     -> void?
   viewport : viewport?
   points : (listof posn?)
   offset : posn?
@@ -247,15 +247,15 @@ procedure
                 rgb?)
 procedure
 ((clear-solid-polygon viewport)     
-                      points        
-                      offset)   -> void?
+ points                             
+ offset)                        -> void?
   viewport : viewport?
   points : (listof posn?)
   offset : posn?
 procedure
 ((flip-solid-polygon viewport)     
-                     points        
-                     offset)   -> void?
+ points                            
+ offset)                       -> void?
   viewport : viewport?
   points : (listof posn?)
   offset : posn?
@@ -278,11 +278,11 @@ procedure
   p : posn?
   str : string?
 procedure
-(((draw-pixmap-posn  file          
-                    [type])        
-                     viewport)     
-                     p             
-                    [color])   -> void?
+(((draw-pixmap-posn  file       
+                    [type])     
+ viewport)                      
+ p                              
+  [color])                  -> void?
   file : path-string?
   type : (one-of/c 'unknown 'unknown/mask
                    'gif 'gif/mask 'jpeg 'png 'png/mask
@@ -311,9 +311,9 @@ procedure
   viewport : viewport?
   v : any/c
 procedure
-((set-on-tick-event viewport)            
-                    secs                 
-                    update-callback) -> void?
+((set-on-tick-event viewport)     
+ secs                             
+ update-callback)             -> void?
   viewport : viewport?
   secs : real?
   update-callback : (any/c . -> . any/c)

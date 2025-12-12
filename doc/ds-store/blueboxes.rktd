@@ -1,5 +1,5 @@
-1193
-((3) 0 () 4 ((q lib "ds-store/main.rkt") (q 233 . 8) (q 526 . 5) (q 627 . 9)) () (h ! (equal) ((c def c (c (? . 0) q iloc?)) c (? . 2)) ((c def c (c (? . 0) q struct:ds)) c (? . 1)) ((c def c (c (? . 0) q fwind-b)) c (? . 3)) ((c def c (c (? . 0) q ds-type)) c (? . 1)) ((c def c (c (? . 0) q iloc)) c (? . 2)) ((c def c (c (? . 0) q fwind-t)) c (? . 3)) ((c def c (c (? . 0) q struct:iloc)) c (? . 2)) ((c def c (c (? . 0) q struct:fwind)) c (? . 3)) ((c def c (c (? . 0) q ds)) c (? . 1)) ((c def c (c (? . 0) q iloc-x)) c (? . 2)) ((c def c (c (? . 0) q fwind)) c (? . 3)) ((c def c (c (? . 0) q fwind?)) c (? . 3)) ((c def c (c (? . 0) q ds-path)) c (? . 1)) ((q def ((lib "ds-store/alias.rkt") path->alias-bytes)) q (843 . 4)) ((c def c (c (? . 0) q ds?)) c (? . 1)) ((c def c (c (? . 0) q read-ds-store)) q (0 . 4)) ((c def c (c (? . 0) q fwind-sideview?)) c (? . 3)) ((c def c (c (? . 0) q fwind-l)) c (? . 3)) ((c def c (c (? . 0) q fwind-r)) c (? . 3)) ((c def c (c (? . 0) q ds-data)) c (? . 1)) ((c def c (c (? . 0) q ds-id)) c (? . 1)) ((c def c (c (? . 0) q iloc-y)) c (? . 2)) ((c def c (c (? . 0) q fwind-mode)) c (? . 3)) ((c def c (c (? . 0) q write-ds-store)) q (130 . 4))))
+1281
+((3) 0 () 4 ((q lib "ds-store/main.rkt") (q 526 . 5) (q 233 . 8) (q 627 . 9)) () (h ! (equal) ((c def c (c (? . 0) q ds-path)) c (? . 2)) ((c def c (c (? . 0) q iloc-y)) c (? . 1)) ((c def c (c (? . 0) q iloc-x)) c (? . 1)) ((c def c (c (? . 0) q fwind?)) c (? . 3)) ((c def c (c (? . 0) q struct:ds)) c (? . 2)) ((c def c (c (? . 0) q write-ds-store)) q (130 . 4)) ((c def c (c (? . 0) q struct:iloc)) c (? . 1)) ((c def c (c (? . 0) q iloc?)) c (? . 1)) ((c def c (c (? . 0) q fwind-r)) c (? . 3)) ((c def c (c (? . 0) q fwind-t)) c (? . 3)) ((c def c (c (? . 0) q ds-type)) c (? . 2)) ((q def ((lib "ds-store/cross-alias.rkt") path->synthesized-alias-bytes)) q (995 . 19)) ((c def c (c (? . 0) q ds)) c (? . 2)) ((c def c (c (? . 0) q iloc)) c (? . 1)) ((c def c (c (? . 0) q fwind-sideview?)) c (? . 3)) ((c def c (c (? . 0) q read-ds-store)) q (0 . 4)) ((c def c (c (? . 0) q ds-data)) c (? . 2)) ((c def c (c (? . 0) q fwind-mode)) c (? . 3)) ((c def c (c (? . 0) q ds?)) c (? . 2)) ((c def c (c (? . 0) q struct:fwind)) c (? . 3)) ((c def c (c (? . 0) q fwind-l)) c (? . 3)) ((c def c (c (? . 0) q ds-id)) c (? . 2)) ((c def c (c (? . 0) q fwind)) c (? . 3)) ((c def c (c (? . 0) q fwind-b)) c (? . 3)) ((q def ((lib "ds-store/alias.rkt") path->alias-bytes)) q (843 . 4))))
 procedure
 (read-ds-store path [#:verbose verbose?]) -> (listof ds?)
   path : path-string?
@@ -34,3 +34,22 @@ procedure
 (path->alias-bytes path [#:wrt wrt-dir]) -> (or/c bytes? #f)
   path : path-string?
   wrt-dir : (or/c #f path-string?) = #f
+procedure
+(path->synthesized-alias-bytes                                                                     
+                               #:volume-name volume-name                                           
+                               #:file-name file-name                                               
+                               #:file-inode file-inode                                             
+                               #:parent-name parent-name                                           
+                               #:parent-inode parent-inode                                         
+                               #:file-absolute-name file-absolute-name                             
+                               #:file-absolute-path-within-volume file-absolute-path-within-volume 
+                               #:volume-maybe-absolute-path volume-maybe-absolute-path)            
+ -> bytes?
+  volume-name : string?
+  file-name : string?
+  file-inode : exact-integer?
+  parent-name : string?
+  parent-inode : exact-integer?
+  file-absolute-name : string?
+  file-absolute-path-within-volume : string?
+  volume-maybe-absolute-path : string?

@@ -16,9 +16,10 @@ parenthesis) triggers a different parsing.
 A named @racket[let] form is equivalent to
 
 @racketblock[
-(letrec ([_proc-id (lambda (_arg-id ...)
-                     _body ...+)])
-  (_proc-id _init-expr ...))
+((letrec ([_proc-id (lambda (_arg-id ...)
+                      _body ...+)])
+   _proc-id)
+ _init-expr ...)
 ]
 
 That is, a named @racket[let] binds a function identifier that is
@@ -30,8 +31,8 @@ function with the values of some initial expressions.
   (let dup ([i 0]
             [lst lst])
    (cond
-    [(= i pos) (cons (car lst) lst)]
-    [else (cons (car lst) (dup (+ i 1) (cdr lst)))])))
+     [(= i pos) (cons (car lst) lst)]
+     [else (cons (car lst) (dup (+ i 1) (cdr lst)))])))
 (duplicate 1 (list "apple" "cheese burger!" "banana"))
 ]
 

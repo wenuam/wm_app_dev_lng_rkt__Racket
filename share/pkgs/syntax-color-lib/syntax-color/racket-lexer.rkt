@@ -3,13 +3,18 @@
   (require parser-tools/lex
            racket/contract
            "lexer-contract.rkt"
-           (prefix-in : parser-tools/lex-sre))
+           (prefix-in : parser-tools/lex-sre)
+           "private/racket-tabify.rkt")
   
   (provide 
    (contract-out
-    [racket-lexer lexer/c])
+    [racket-lexer lexer/c]
+    [racket-lexer* lexer*/c]
+    [current-lexeme->semantic-type-guess (parameter/c (string? . -> . (or/c #f symbol?)))])
    racket-lexer/status
-   racket-nobar-lexer/status)
+   racket-nobar-lexer/status
+   racket-lexer*/status
+   racket-nobar-lexer*/status)
    
   (define-lex-abbrevs
          
@@ -164,7 +169,7 @@
    [sharing (:or (:: "#" (make-uinteger digit10) "=")
                  (:: "#" (make-uinteger digit10) "#"))]
 
-   [list-prefix (:or "" "#hash" "#hasheq" "#hasheqv" "#s" (:: "#" (:* digit10)))])
+   [list-prefix (:or "" "#hash" "#hasheq" "#hasheqv" "#hashalw" "#s" (:: "#" (:* digit10)))])
   
   (define-lex-trans make-num
     (syntax-rules ()
@@ -411,7 +416,60 @@
 
   (define racket-lexer/status (lexer/status identifier keyword bad-id))
   (define racket-nobar-lexer/status (lexer/status nobar-identifier nobar-keyword nobar-bad-id))
-  
+
+  (define current-lexeme->semantic-type-guess
+    (make-parameter (let ([lexeme->head-sexp-type (racket-tabify-table->head-sexp-type racket-tabify-default-table)])
+                      (lambda (lexeme)
+                        (and (lexeme->head-sexp-type lexeme) 'keyword)))))
+
+  (struct comment-mode (prev balance) #:prefab)
+  (define ((make-comment-tracking racket-lexer/status) in offset mode)
+    (define-values (lexeme type paren start end status)
+      (racket-lexer/status in))
+    (define attribs (if (and (comment-mode? mode)
+                             (not (eq? type 'eof)))
+                        (hash 'type type 'comment? #t)
+                        type))
+    (define attribs/keyword (cond
+                              [(and (eq? type 'symbol)
+                                    ((current-lexeme->semantic-type-guess) lexeme))
+                               => (lambda (guess)
+                                    (let ([attribs (if (hash? attribs)
+                                                       attribs
+                                                       (hash 'type type))])
+                                      (hash-set attribs 'semantic-type-guess guess)))]
+                              [else attribs]))
+    (values lexeme attribs/keyword paren start end 0
+            (cond
+              [(eq? type 'sexp-comment)
+               (comment-mode mode 0)]
+              [(comment-mode? mode)
+               (case paren
+                 [(|(| |[| |{|)
+                  (struct-copy comment-mode mode
+                               [balance (add1 (comment-mode-balance mode))])]
+                 [(|)| |]| |}|)
+                  (define balance (sub1 (comment-mode-balance mode)))
+                  (if (zero? balance)
+                      (comment-mode-prev mode)
+                      (struct-copy comment-mode mode
+                                   [balance balance]))]
+                 [else
+                  (case status
+                    [(continue) mode]
+                    [else
+                     (if (zero? (comment-mode-balance mode))
+                         (comment-mode-prev mode)
+                         mode)])])])
+            status))
+
+  (define racket-lexer*/status (make-comment-tracking racket-lexer/status))
+  (define racket-nobar-lexer*/status (make-comment-tracking racket-nobar-lexer/status))
+
+  (define (racket-lexer* in offset mode)
+    (let-values ([(lexeme type paren start end backup mode adj) (racket-lexer*/status in offset mode)])
+      (values lexeme type paren start end backup mode)))
+
   (define (extend-error lexeme start end in)
     (define next (peek-char-or-special in))
     (if (or (char-whitespace? next)

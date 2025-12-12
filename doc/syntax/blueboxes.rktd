@@ -1,5 +1,5 @@
-23925
-((3) 0 () 34 ((q lib "syntax/id-table.rkt") (q lib "syntax/parse.rkt") (q lib "syntax/boundmap.rkt") (q lib "syntax/id-set.rkt") (q "(lib syntax/scribblings/syntax.scrbl)") (q lib "syntax/parse/debug.rkt") (q lib "syntax/location.rkt") (q lib "syntax/modcode.rkt") (q lib "syntax/toplevel.rkt") (q lib "syntax/parse/lib/function-header.rkt") (q lib "syntax/keyword.rkt") (q lib "syntax/transformer.rkt") (q lib "syntax/parse/experimental/provide.rkt") (q lib "syntax/stx.rkt") (q 45474 . 4) (q lib "syntax/srcloc.rkt") (q lib "syntax/parse/experimental/template.rkt") (q lib "syntax/struct.rkt") (q lib "syntax/define.rkt") (q lib "syntax/kerncase.rkt") (q lib "syntax/modread.rkt") (q lib "syntax/module-reader.rkt") (q lib "syntax/parse/experimental/reflect.rkt") (q lib "syntax/datum.rkt") (q lib "syntax/readerr.rkt") (q lib "syntax/macro-testing.rkt") (q lib "syntax/strip-context.rkt") (q lib "syntax/context.rkt") (q lib "syntax/modcollapse.rkt") (q lib "syntax/parse/define.rkt") (q lib "syntax/flatten-begin.rkt") (q lib "syntax/parse/experimental/eh.rkt") (q lib "syntax/modresolve.rkt") (q lib "syntax/docprovide.rkt")) () (h ! (equal) ((c def c (c (? . 21) q lang-reader-module-paths)) q (59901 . 4)) ((c def c (c (? . 0) q free-id-table-update)) q (19040 . 9)) ((c form c (c (? . 5) q syntax-class-parse)) q (12956 . 4)) ((c form c (c (? . 9) q formal)) q (11711 . 2)) ((c def c (c (? . 3) q free-id-set-count)) q (25872 . 3)) ((c form c (c (? . 1) q exact-positive-integer)) q (10353 . 2)) ((c idx c (c gentag c 2 ? . 4)) q (4619 . 2)) ((c form c (c (? . 19) q kernel-syntax-case*)) q (16526 . 2)) ((c def c (c (? . 0) q free-id-table-for-each)) q (19809 . 4)) ((c form c (c (? . 6) q quote-srcloc-prefix)) q (63545 . 3)) ((c def c (c (? . 0) q free-id-table-iterate-first)) q (20040 . 3)) ((c form c (c (? . 1) q this-syntax)) q (4247 . 2)) ((c def c (c (? . 0) q free-id-table-ref)) q (17509 . 5)) ((c def c (c (? . 0) q bound-id-table-ref!)) q (21823 . 5)) ((c def c (c (? . 1) q pattern-expander?)) q (8726 . 3)) ((c def c (c (? . 27) q build-expand-context)) q (47880 . 3)) ((c def c (c (? . 10) q options-select-row)) q (40326 . 7)) ((c def c (c (? . 15) q update-source-location)) q (62163 . 13)) ((c form c (c (? . 1) q kernel-literals)) q (11603 . 2)) ((c form c (c (? . 1) q ~and)) q (5034 . 2)) ((c def c (c (? . 18) q normalize-definition/mk-rhs)) q (48429 . 12)) ((c def c (c (? . 2) q module-identifier-mapping-for-each)) q (36139 . 5)) ((c def c (c (? . 1) q syntax-parse-state-set!)) q (12101 . 4)) ((c def c (c (? . 28) q collapse-module-path-index)) q (46520 . 10)) ((c def c (c (? . 0) q bound-id-table-set)) q (22101 . 5)) ((c def c (c (? . 13) q stx-cdr)) q (16200 . 3)) ((c def c (c (? . 2) q bound-identifier-mapping-map)) q (34159 . 5)) ((c form c (c (? . 1) q identifier)) q (10162 . 2)) ((c def c (c (? . 0) q bound-id-table-update)) q (23192 . 9)) ((c def c (c (? . 3) q bound-id-set-map)) q (32742 . 4)) ((c form c (c (? . 1) q define-conventions)) q (9839 . 10)) ((c def c (c (? . 11) q make-variable-like-transformer)) q (55202 . 6)) ((c def c (c (? . 8) q expand-syntax-top-level-with-compile-time-evals/flatten)) q (63995 . 4)) ((c form c (c (? . 1) q ~post)) q (5121 . 2)) ((c def c (c (? . 32) q resolve-module-path)) q (45607 . 7)) ((c def c (c (? . 3) q bound-id-set-subtract!)) q (32094 . 4)) ((c def c (c (? . 3) q free-id-set-map)) q (28477 . 4)) ((c idx c (c gentag c 1 ? . 4)) q (4429 . 8)) ((c form c (c (? . 16) q template)) q (15583 . 2)) ((c def c (c (? . 2) q module-identifier-mapping-put!)) q (35881 . 7)) ((c def c (c (? . 7) q moddep-current-open-input-file)) q (45290 . 5)) ((c form c (c (? . 5) q syntax-class-attributes)) q (12813 . 2)) ((c def c (c (? . 6) q syntax-source-directory)) q (62944 . 3)) ((c form c (c (? . 1) q ~undo)) q (8477 . 2)) ((c form c (c (? . 1) q ~fail)) q (8076 . 11)) ((c idx c (c gentag c 3 ? . 4)) q (4643 . 2)) ((c def c (c (? . 3) q in-bound-id-set)) q (30921 . 3)) ((c def c (c (? . 0) q id-table-iter?)) q (20585 . 3)) ((c def c (c (? . 2) q free-identifier-mapping-put!)) q (34857 . 5)) ((c def c (c (? . 0) q free-id-table-count)) q (19940 . 3)) ((c def c (c (? . 7) q exn:get-module-code?)) c (? . 14)) ((c form c (c (? . 12) q provide-syntax-class/contract)) q (13168 . 12)) ((c form c (c (? . 1) q exact-nonnegative-integer)) q (10314 . 2)) ((c def c (c (? . 3) q bound-id-set-for-each)) q (32847 . 4)) ((c form c (c (? . 1) q number)) q (10246 . 2)) ((c def c (c (? . 0) q immutable-free-id-table?)) q (17439 . 3)) ((c def c (c (? . 3) q immutable-free-id-set)) q (25367 . 5)) ((c def c (c (? . 8) q eval-compile-time-part-of-top-level/compile)) q (64196 . 4)) ((c def c (c (? . 0) q make-free-id-table)) q (16833 . 5)) ((c form c (c (? . 9) q formals)) q (11846 . 2)) ((c form c (c (? . 1) q ~peek)) q (6975 . 2)) ((c def c (c (? . 3) q bound-id-set-union!)) q (31597 . 4)) ((c form c (c (? . 1) q ~datum)) q (5546 . 2)) ((c def c (c (? . 10) q parse-keyword-options/eol)) q (38518 . 30)) ((c form c (c (? . 1) q ~seq)) q (6551 . 2)) ((c def c (c (? . 26) q replace-context)) q (37021 . 4)) ((c form c (c (? . 1) q attribute)) q (4994 . 2)) ((c def c (c (? . 3) q bound-id-set-intersect!)) q (31844 . 4)) ((c def c (c (? . 11) q make-expression-transformer)) q (55506 . 4)) ((c form c (c (? . 6) q quote-character-span)) q (63429 . 3)) ((c def c (c (? . 3) q bound-id-set->stream)) q (30991 . 3)) ((c def c (c (? . 0) q in-free-id-table)) q (19729 . 3)) ((c form c (c (? . 6) q quote-srcloc-string)) q (63488 . 3)) ((c form c (c (? . 1) q ~literal)) q (5438 . 5)) ((c def c (c (? . 3) q free-id-set-first)) q (26591 . 3)) ((q def ((lib "syntax/name.rkt") syntax-local-infer-name)) q (47762 . 4)) ((c form c (c (? . 1) q ...+)) q (5647 . 2)) ((c def c (c (? . 3) q bound-id-set-copy)) q (31133 . 3)) ((c form c (c (? . 1) q ~var)) q (5022 . 2)) ((c form c (c (? . 12) q syntax-class/c)) q (13623 . 2)) ((c def c (c (? . 13) q stx-map)) q (16252 . 4)) ((c def c (c (? . 0) q bound-id-table-iterate-value)) q (24641 . 5)) ((q def ((lib "syntax/intdef.rkt") internal-definition-context-track)) q (66169 . 5)) ((c def c (c (? . 7) q default-compiled-sub-path)) q (44916 . 2)) ((c def c (c (? . 3) q bound-id-set-remove)) q (30523 . 4)) ((c form c (c (? . 1) q define-splicing-syntax-class)) q (3989 . 5)) ((c def c (c (? . 7) q make-exn:get-module-code)) c (? . 14)) ((c def c (c (? . 3) q mutable-bound-id-set?)) q (29805 . 3)) ((c def c (c (? . 8) q expand-top-level-with-compile-time-evals)) q (63904 . 3)) ((c def c (c (? . 15) q source-location-line)) q (61605 . 3)) ((c def c (c (? . 10) q options-select)) q (40211 . 4)) ((c def c (c (? . 24) q raise-read-eof-error)) q (56921 . 13)) ((c def c (c (? . 5) q debug-syntax-parse!)) q (13125 . 2)) ((c def c (c (? . 3) q free-id-set-subtract)) q (27765 . 4)) ((c form c (c (? . 1) q exact-integer)) q (10287 . 2)) ((c def c (c (? . 13) q stx-list?)) q (16011 . 3)) ((c form c (c (? . 29) q define-syntax-parser)) q (8977 . 2)) ((c form c (c (? . 6) q quote-column-number)) q (63305 . 3)) ((c form c (c (? . 1) q ~alt)) q (7030 . 2)) ((c def c (c (? . 0) q make-immutable-free-id-table)) q (17063 . 6)) ((c def c (c (? . 3) q in-free-id-set)) q (26757 . 3)) ((c def c (c (? . 3) q free-id-set?)) q (25609 . 3)) ((c def c (c (? . 2) q bound-identifier-mapping-get)) q (33347 . 8)) ((c form c (c (? . 16) q define-template-metafunction)) q (15767 . 3)) ((c def c (c (? . 17) q generate-struct-declaration)) q (52755 . 17)) ((c def c (c (? . 17) q build-struct-expand-info)) q (51596 . 21)) ((c def c (c (? . 20) q check-module-form)) q (41770 . 8)) ((c def c (c (? . 1) q prop:syntax-class)) q (4266 . 4)) ((c def c (c (? . 3) q bound-id-set-remove!)) q (30646 . 4)) ((c def c (c (? . 3) q bound-id-set-first)) q (30750 . 3)) ((c def c (c (? . 0) q bound-id-table-update!)) q (22825 . 9)) ((c def c (c (? . 2) q free-identifier-mapping-map)) q (35215 . 4)) ((c def c (c (? . 17) q build-struct-names)) q (49311 . 14)) ((c def c (c (? . 15) q source-location-known?)) q (61442 . 3)) ((c form c (c (? . 25) q phase1-eval)) q (65902 . 8)) ((c form c (c (? . 1) q expr)) q (10144 . 2)) ((c def c (c (? . 0) q bound-id-table-set!)) q (21967 . 5)) ((c def c (c (? . 1) q syntax-parse-state-cons!)) q (12469 . 5)) ((c def c (c (? . 2) q make-free-identifier-mapping)) q (34372 . 2)) ((c form c (c (? . 6) q quote-character-position)) q (63362 . 3)) ((c form c (c (? . 6) q quote-srcloc)) q (63112 . 4)) ((c def c (c (? . 17) q struct-declaration-info?)) q (52685 . 3)) ((c form c (c (? . 1) q byte-regexp)) q (10409 . 2)) ((c def c (c (? . 0) q bound-id-table-map)) q (23577 . 4)) ((c def c (c (? . 3) q free-id-set-symmetric-difference!)) q (28150 . 4)) ((c def c (c (? . 3) q free-id-set-add)) q (26153 . 4)) ((c def c (c (? . 18) q normalize-definition)) q (48076 . 9)) ((c def c (c (? . 3) q free-id-set->stream)) q (26825 . 3)) ((c def c (c (? . 7) q get-metadata-path)) q (44972 . 8)) ((c form c (c (? . 16) q quasitemplate)) q (15645 . 2)) ((c def c (c (? . 7) q exn:get-module-code-path)) c (? . 14)) ((c def c (c (? . 1) q syntax-parse-state-ref)) q (11963 . 4)) ((c def c (c (? . 10) q check-stx-boolean)) q (41281 . 4)) ((c form c (c (? . 19) q kernel-syntax-case)) q (16462 . 2)) ((c def c (c (? . 2) q make-module-identifier-mapping)) q (35380 . 2)) ((c def c (c (? . 0) q free-id-table-set*!)) q (18120 . 5)) ((c def c (c (? . 15) q source-location-column)) q (61713 . 4)) ((c def c (c (? . 2) q free-identifier-mapping?)) q (34443 . 3)) ((c def c (c (? . 1) q syntax-parse-state-update!)) q (12198 . 7)) ((c form c (c (? . 1) q ~describe)) q (5069 . 2)) ((c def c (c (? . 3) q free-id-set-intersect)) q (27521 . 4)) ((c def c (c (? . 13) q stx->list)) q (16066 . 3)) ((c def c (c (? . 3) q free-id-subset?)) q (28274 . 4)) ((c def c (c (? . 0) q free-id-table-remove)) q (18542 . 4)) ((c def c (c (? . 2) q make-bound-identifier-mapping)) q (33203 . 2)) ((c form c (c (? . 1) q ~peek-not)) q (6995 . 2)) ((c def c (c (? . 3) q free-id-set-empty?)) q (25801 . 3)) ((c def c (c (? . 3) q bound-id-set-clear!)) q (31388 . 3)) ((c def c (c (? . 15) q source-location?)) q (60759 . 3)) ((c def c (c (? . 0) q free-id-table-remove!)) q (18426 . 4)) ((c def c (c (? . 20) q with-module-reading-parameterization)) q (41681 . 3)) ((c def c (c (? . 10) q check-identifier)) q (40794 . 4)) ((c def c (c (? . 0) q bound-id-table-for-each)) q (23975 . 4)) ((c def c (c (? . 15) q source-location-span)) q (61940 . 4)) ((c form c (c (? . 16) q quasitemplate/loc)) q (15674 . 2)) ((c def c (c (? . 0) q bound-id-table-set*!)) q (22256 . 5)) ((c form c (c (? . 23) q quasidatum)) q (41596 . 2)) ((c def c (c (? . 0) q free-id-table-iterate-key)) q (20273 . 4)) ((c def c (c (? . 0) q immutable-bound-id-table?)) q (21565 . 3)) ((c def c (c (? . 0) q bound-id-table-values)) q (23801 . 3)) ((c def c (c (? . 3) q free-id-set/c)) q (29038 . 6)) ((q def ((lib "syntax/moddep.rkt") show-import-tree)) q (46931 . 11)) ((c form c (c (? . 5) q syntax-class-keywords)) q (12908 . 2)) ((c def c (c (? . 15) q source-location-position)) q (61827 . 4)) ((c def c (c (? . 3) q free-id-set-clear!)) q (27209 . 3)) ((c def c (c (? . 7) q get-module-code)) q (42058 . 35)) ((q form ((lib "syntax/quote.rkt") quote-syntax/keep-srcloc)) q (63708 . 3)) ((c form c (c (? . 1) q ~delimit-cut)) q (5101 . 2)) ((c def c (c (? . 3) q free-id-set-intersect!)) q (27652 . 4)) ((q def ((lib "syntax/wrap-modbeg.rkt") make-wrapping-module-begin)) q (47527 . 6)) ((c form c (c (? . 1) q ~!)) q (7954 . 2)) ((c def c (c (? . 21) q wrap-read-all)) q (60007 . 17)) ((c def c (c (? . 0) q bound-id-table/c)) q (24826 . 7)) ((c def c (c (? . 8) q eval-compile-time-part-of-top-level)) q (64112 . 3)) ((c def c (c (? . 15) q source-location-end)) q (62052 . 4)) ((c def c (c (? . 33) q lookup-documentation)) q (64665 . 5)) ((c def c (c (? . 3) q free-id-set-remove)) q (26369 . 4)) ((c def c (c (? . 3) q bound-id-set-add)) q (30302 . 4)) ((c form c (c (? . 1) q pattern)) q (4190 . 2)) ((c def c (c (? . 3) q free-id-set-copy)) q (26963 . 3)) ((c form c (c (? . 1) q char)) q (10207 . 2)) ((q def ((lib "syntax/contract.rkt") wrap-expr/c)) q (64829 . 23)) ((c form c (c (? . 1) q ~do)) q (8451 . 2)) ((c def c (c (? . 1) q static)) q (10546 . 4)) ((c form c (c (? . 1) q regexp)) q (10389 . 2)) ((c def c (c (? . 15) q build-source-location-vector)) q (61240 . 3)) ((c def c (c (? . 17) q build-struct-generation*)) q (50688 . 20)) ((c def c (c (? . 13) q stx-pair?)) q (15956 . 3)) ((c def c (c (? . 15) q build-source-location)) q (61049 . 3)) ((c def c (c (? . 3) q bound-id-set-copy-clear)) q (31209 . 3)) ((c def c (c (? . 0) q free-id-table-set)) q (17968 . 5)) ((c def c (c (? . 15) q check-source-location!)) q (60957 . 4)) ((c def c (c (? . 19) q kernel-form-identifier-list)) q (16766 . 2)) ((c def c (c (? . 2) q bound-identifier-mapping-put!)) q (33696 . 7)) ((c form c (c (? . 6) q quote-line-number)) q (63252 . 3)) ((c def c (c (? . 0) q free-id-table?)) q (17311 . 3)) ((c def c (c (? . 1) q syntax-parse-track-literals)) q (12613 . 5)) ((c form c (c (? . 22) q ~reflect)) q (14656 . 5)) ((c def c (c (? . 22) q reified-syntax-class-attributes)) q (13833 . 4)) ((c def c (c (? . 10) q options-select-value)) q (40557 . 7)) ((c def c (c (? . 0) q make-bound-id-table)) q (20951 . 5)) ((c form c (c (? . 19) q kernel-syntax-case/phase)) q (16608 . 2)) ((c def c (c (? . 3) q bound-id-set-empty?)) q (29941 . 3)) ((c def c (c (? . 2) q free-identifier-mapping-get)) q (34513 . 8)) ((c form c (c (? . 1) q ~rest)) q (5825 . 2)) ((c form c (c (? . 6) q quote-module-path)) q (63655 . 2)) ((c def c (c (? . 13) q stx-car)) q (16148 . 3)) ((c form c (c (? . 1) q str)) q (10506 . 2)) ((c form c (c (? . 9) q formals-no-rest)) q (11896 . 2)) ((c def c (c (? . 3) q mutable-free-id-set?)) q (25667 . 3)) ((q form ((lib "syntax/parse/experimental/specialize.rkt") define-syntax-class/specialize)) q (15330 . 8)) ((q def ((lib "syntax/apply-transformer.rkt") local-apply-transformer)) q (55631 . 11)) ((q def ((lib "syntax/to-string.rkt") syntax->string)) q (36578 . 3)) ((c def c (c (? . 3) q free-id-set-copy-clear)) q (27036 . 3)) ((c form c (c (? . 23) q with-datum)) q (41483 . 3)) ((c def c (c (? . 0) q bound-id-table-set*)) q (22401 . 6)) ((c def c (c (? . 0) q free-id-table-ref!)) q (17694 . 5)) ((c def c (c (? . 2) q bound-identifier-mapping-for-each)) q (33946 . 5)) ((c form c (c (? . 16) q ?@)) q (15757 . 2)) ((c form c (c (? . 6) q quote-module-name)) q (63602 . 2)) ((c def c (c (? . 3) q free-id-set=?)) q (26057 . 4)) ((c def c (c (? . 0) q mutable-free-id-table?)) q (17371 . 3)) ((c form c (c (? . 1) q character)) q (10523 . 2)) ((c def c (c (? . 24) q raise-read-error)) q (56161 . 15)) ((c form c (c (? . 1) q ~once)) q (7055 . 10)) ((c form c (c (? . 6) q quote-source-file)) q (63199 . 3)) ((c def c (c (? . 3) q bound-id-set-rest)) q (30825 . 3)) ((c def c (c (? . 3) q bound-id-set=?)) q (30203 . 4)) ((c def c (c (? . 22) q reified-syntax-class?)) q (13690 . 3)) ((c form c (c (? . 25) q convert-syntax-error)) q (66133 . 2)) ((c def c (c (? . 0) q bound-id-table-iterate-first)) q (24210 . 3)) ((c form c (c (? . 5) q syntax-class-arity)) q (12863 . 2)) ((c def c (c (? . 15) q source-location-source)) q (61525 . 3)) ((c def c (c (? . 3) q free-id-set-union!)) q (27412 . 4)) ((c form c (c (? . 1) q ~optional)) q (5134 . 2)) ((c def c (c (? . 3) q bound-id-set-member?)) q (30104 . 4)) ((c form c (c (? . 1) q id)) q (10473 . 2)) ((c def c (c (? . 10) q parse-keyword-options)) q (37132 . 25)) ((q def ((lib "syntax/free-vars.rkt") free-vars)) q (36673 . 8)) ((c form c (c (? . 16) q ??)) q (15747 . 2)) ((c idx c (c gentag c 9 ? . 4)) q (4931 . 2)) ((c def c (c (? . 3) q bound-id-set?)) q (29746 . 3)) ((c def c (c (? . 7) q get-module-path)) q (43935 . 22)) ((c def c (c (? . 15) q source-location->string)) q (62778 . 3)) ((c form c (c (? . 23) q datum-case)) q (41391 . 3)) ((c form c (c (? . 31) q define-eh-alternative-set)) q (15187 . 4)) ((c def c (c (? . 3) q free-id-set-symmetric-difference)) q (28007 . 5)) ((c form c (c (? . 1) q boolean)) q (10186 . 2)) ((c def c (c (? . 15) q build-source-location-list)) q (61135 . 3)) ((c def c (c (? . 26) q strip-context)) q (36957 . 3)) ((c def c (c (? . 0) q bound-id-table-count)) q (24108 . 3)) ((c def c (c (? . 3) q bound-id-proper-subset?)) q (32634 . 4)) ((c form c (c (? . 1) q ~bind)) q (7958 . 5)) ((c form c (c (? . 1) q integer)) q (10266 . 2)) ((c def c (c (? . 1) q expr/c)) q (10687 . 19)) ((c def c (c (? . 3) q free-id-set-union)) q (27285 . 4)) ((c def c (c (? . 2) q bound-identifier-mapping?)) q (33276 . 3)) ((c def c (c (? . 0) q free-id-table-iterate-next)) q (20136 . 4)) ((c form c (c (? . 5) q debug-parse)) q (13049 . 4)) ((c def c (c (? . 30) q flatten-begin)) q (48876 . 3)) ((c def c (c (? . 2) q module-identifier-mapping-get)) q (35527 . 8)) ((c def c (c (? . 3) q bound-id-set-add!)) q (30422 . 4)) ((c def c (c (? . 27) q generate-expand-context)) q (47960 . 3)) ((c form c (c (? . 22) q reify-syntax-class)) q (13645 . 2)) ((c def c (c (? . 3) q free-id-set-for-each)) q (28580 . 4)) ((c def c (c (? . 10) q check-stx-string)) q (41172 . 4)) ((c form c (c (? . 16) q datum-template)) q (15717 . 2)) ((c form c (c (? . 1) q ~commit)) q (5086 . 2)) ((c form c (c (? . 1) q syntax-parser)) q (2305 . 2)) ((c def c (c (? . 22) q reified-syntax-class-arity)) q (14014 . 3)) ((q form ((lib "syntax/parse/experimental/splicing.rkt") define-primitive-splicing-syntax-class)) q (14867 . 9)) ((c def c (c (? . 2) q module-identifier-mapping-map)) q (36359 . 5)) ((c def c (c (? . 3) q bound-id-set-union)) q (31466 . 4)) ((c def c (c (? . 6) q syntax-source-file-name)) q (63028 . 3)) ((c form c (c (? . 1) q ~or)) q (5058 . 2)) ((c def c (c (? . 0) q free-id-table/c)) q (20645 . 7)) ((c def c (c (? . 28) q collapse-module-path)) q (46251 . 6)) ((c form c (c (? . 16) q template/loc)) q (15607 . 2)) ((c form c (c (? . 29) q define-simple-macro)) q (9050 . 3)) ((c def c (c (? . 3) q bound-id-set-subtract)) q (31960 . 4)) ((c def c (c (? . 2) q free-identifier-mapping-for-each)) q (35007 . 5)) ((c form c (c (? . 1) q literal-set->predicate)) q (9796 . 2)) ((c def c (c (? . 10) q check-stx-listof)) q (41016 . 5)) ((c form c (c (? . 1) q define/syntax-parse)) q (2361 . 4)) ((c def c (c (? . 0) q free-id-table-values)) q (19639 . 3)) ((c form c (c (? . 1) q define-literal-set)) q (9139 . 18)) ((c def c (c (? . 0) q make-immutable-bound-id-table)) q (21184 . 6)) ((c def c (c (? . 8) q expand-syntax-top-level-with-compile-time-evals)) q (63806 . 3)) ((c def c (c (? . 10) q check-expression)) q (40907 . 4)) ((c form c (c (? . 1) q define-syntax-class)) q (2468 . 25)) ((c def c (c (? . 0) q mutable-bound-id-table?)) q (21496 . 3)) ((c def c (c (? . 17) q parse-define-struct)) q (49029 . 7)) ((c def c (c (? . 30) q flatten-all-begins)) q (48950 . 3)) ((c def c (c (? . 0) q free-id-table-update!)) q (18678 . 9)) ((c def c (c (? . 3) q bound-id-subset?)) q (32533 . 4)) ((c def c (c (? . 7) q exn:get-module-code)) c (? . 14)) ((c def c (c (? . 0) q free-id-table-iterate-value)) q (20406 . 5)) ((c def c (c (? . 3) q id-set/c)) q (28688 . 8)) ((c def c (c (? . 1) q prop:pattern-expander)) q (8619 . 3)) ((c def c (c (? . 21) q make-meta-reader)) q (59071 . 17)) ((c idx c (c gentag c 7 ? . 4)) q (4818 . 4)) ((c def c (c (? . 3) q bound-id-set-intersect)) q (31709 . 4)) ((c form c (c (? . 29) q define-syntax-parse-rule)) q (8883 . 3)) ((c def c (c (? . 3) q immutable-free-id-set?)) q (25733 . 3)) ((c def c (c (? . 3) q free-id-proper-subset?)) q (28372 . 4)) ((c def c (c (? . 3) q bound-id-set-clear)) q (31291 . 3)) ((c def c (c (? . 15) q source-location-list?)) q (60821 . 3)) ((c idx c (c gentag c 4 ? . 4)) q (4666 . 2)) ((c form c (c (? . 31) q ~eh-var)) q (15290 . 2)) ((c def c (c (? . 3) q free-id-set-add!)) q (26270 . 4)) ((c def c (c (? . 0) q bound-id-table-remove)) q (22686 . 4)) ((c def c (c (? . 3) q free-id-set->list)) q (26896 . 3)) ((c form c (c (? . 25) q convert-compile-time-error)) q (66091 . 2)) ((q def ((lib "syntax/for-body.rkt") split-for-body)) q (60546 . 4)) ((c form c (c (? . 1) q ~or*)) q (5046 . 2)) ((c def c (c (? . 17) q build-struct-generation)) q (49891 . 18)) ((c form c (c (? . 23) q define/with-datum)) q (41548 . 2)) ((c def c (c (? . 3) q free-id-set-member?)) q (25960 . 4)) ((c def c (c (? . 3) q immutable-bound-id-set)) q (29513 . 6)) ((c form c (c (? . 23) q datum)) q (41458 . 2)) ((c form c (c (? . 1) q ~between)) q (7659 . 9)) ((c def c (c (? . 1) q pattern-expander)) q (8525 . 3)) ((c def c (c (? . 22) q reified-syntax-class-keywords)) q (14150 . 4)) ((c def c (c (? . 3) q free-id-set-subtract!)) q (27895 . 4)) ((q def ((lib "syntax/unsafe/for-transform.rkt") expand-for-clause)) q (60650 . 4)) ((c def c (c (? . 15) q build-source-location-syntax)) q (61349 . 3)) ((c def c (c (? . 3) q free-id-set-remove!)) q (26489 . 4)) ((c idx c (c gentag c 6 ? . 4)) q (4731 . 4)) ((c def c (c (? . 13) q stx-null?)) q (15901 . 3)) ((c def c (c (? . 0) q bound-id-table-keys)) q (23705 . 3)) ((c def c (c (? . 32) q resolve-module-path-index)) q (45916 . 7)) ((c form c (c (? . 33) q provide-and-document)) q (64314 . 9)) ((c def c (c (? . 13) q module-or-top-identifier=?)) q (16347 . 4)) ((q def ((lib "syntax/path-spec.rkt") resolve-path-spec)) q (53563 . 9)) ((c def c (c (? . 0) q bound-id-table?)) q (21435 . 3)) ((c def c (c (? . 3) q immutable-bound-id-set?)) q (29872 . 3)) ((c def c (c (? . 22) q reified-splicing-syntax-class?)) q (13757 . 3)) ((c def c (c (? . 1) q syntax-local-syntax-parse-pattern-introduce)) q (8789 . 3)) ((c def c (c (? . 3) q bound-id-set/c)) q (32957 . 6)) ((c def c (c (? . 3) q bound-id-set-symmetric-difference)) q (32209 . 5)) ((c form c (c (? . 1) q ~parse)) q (8395 . 2)) ((c def c (c (? . 3) q bound-id-set-symmetric-difference!)) q (32356 . 5)) ((c form c (c (? . 9) q function-header)) q (11626 . 2)) ((c def c (c (? . 0) q free-id-table-set!)) q (17836 . 5)) ((c idx c (c gentag c 11 ? . 4)) q (4987 . 2)) ((c form c (c (? . 23) q undatum)) q (41626 . 2)) ((c form c (c (? . 19) q kernel-syntax-case*/phase)) q (16677 . 3)) ((c def c (c (? . 0) q bound-id-table-ref)) q (21636 . 5)) ((c form c (c (? . 1) q ~not)) q (5729 . 2)) ((c form c (c (? . 1) q nat)) q (10489 . 2)) ((c form c (c (? . 1) q syntax-parse)) q (104 . 31)) ((c def c (c (? . 0) q bound-id-table-remove!)) q (22568 . 4)) ((c def c (c (? . 2) q module-identifier-mapping?)) q (35455 . 3)) ((c form c (c (? . 22) q ~splicing-reflect)) q (14794 . 2)) ((c form c (c (? . 23) q undatum-splicing)) q (41649 . 2)) ((c form c (c (? . 21) q #%module-begin)) q (57462 . 31)) ((c idx c (c gentag c 5 ? . 4)) q (4700 . 2)) ((c def c (c (? . 0) q in-bound-id-table)) q (23893 . 3)) ((c def c (c (? . 0) q bound-id-table-iterate-key)) q (24502 . 4)) ((c def c (c (? . 3) q free-id-set-clear)) q (27115 . 3)) ((c def c (c (? . 7) q struct:exn:get-module-code)) c (? . 14)) ((c def c (c (? . 3) q mutable-bound-id-set)) q (29282 . 5)) ((c idx c (c gentag c 10 ? . 4)) q (4958 . 2)) ((c def c (c (? . 3) q mutable-free-id-set)) q (25131 . 5)) ((c def c (c (? . 15) q source-location->prefix)) q (62861 . 3)) ((c def c (c (? . 15) q source-location-vector?)) q (60888 . 3)) ((c def c (c (? . 0) q bound-id-table-iterate-next)) q (24312 . 5)) ((c def c (c (? . 3) q bound-id-set->list)) q (31064 . 3)) ((c def c (c (? . 0) q free-id-table-keys)) q (19545 . 3)) ((c idx c (c gentag c 8 ? . 4)) q (4907 . 2)) ((c def c (c (? . 0) q free-id-table-set*)) q (18263 . 5)) ((c def c (c (? . 0) q free-id-table-map)) q (19419 . 4)) ((c form c (c (? . 1) q keyword)) q (10225 . 2)) ((q def ((lib "syntax/template.rkt") transform-template)) q (53880 . 24)) ((c def c (c (? . 22) q reified-syntax-class-curry)) q (14312 . 8)) ((c def c (c (? . 3) q free-id-set-rest)) q (26664 . 3)) ((c def c (c (? . 3) q bound-id-set-count)) q (30014 . 3))))
+24161
+((3) 0 () 36 ((q lib "syntax/id-set.rkt") (q lib "syntax/parse.rkt") (q lib "syntax/id-table.rkt") (q lib "syntax/parse/debug.rkt") (q lib "syntax/boundmap.rkt") (q "(lib syntax/scribblings/syntax.scrbl)") (q lib "syntax/struct.rkt") (q lib "syntax/srcloc.rkt") (q lib "syntax/modcode.rkt") (q lib "syntax/location.rkt") (q lib "syntax/keyword.rkt") (q 45898 . 4) (q lib "syntax/parse/experimental/reflect.rkt") (q lib "syntax/readerr.rkt") (q lib "syntax/parse/experimental/template.rkt") (q lib "syntax/flatten-begin.rkt") (q lib "syntax/kerncase.rkt") (q lib "syntax/context.rkt") (q lib "syntax/parse/lib/function-header.rkt") (q lib "syntax/modcollapse.rkt") (q lib "syntax/stx.rkt") (q lib "syntax/macro-testing.rkt") (q lib "syntax/datum.rkt") (q lib "syntax/parse/define.rkt") (q lib "syntax/parse/report-config.rkt") (q lib "syntax/toplevel.rkt") (q lib "syntax/module-reader.rkt") (q lib "syntax/modread.rkt") (q lib "syntax/parse/experimental/provide.rkt") (q lib "syntax/define.rkt") (q lib "syntax/modresolve.rkt") (q lib "syntax/unsafe/for-transform.rkt") (q lib "syntax/docprovide.rkt") (q lib "syntax/transformer.rkt") (q lib "syntax/strip-context.rkt") (q lib "syntax/parse/experimental/eh.rkt")) () (h ! (equal) ((c def c (c (? . 0) q immutable-free-id-set?)) q (26025 . 3)) ((q def ((lib "syntax/template.rkt") transform-template)) q (54196 . 24)) ((c form c (c (? . 1) q ~literal)) q (5438 . 5)) ((q def ((lib "syntax/to-string.rkt") syntax->string)) q (36871 . 3)) ((c def c (c (? . 0) q free-id-set-add)) q (26445 . 4)) ((c def c (c (? . 2) q free-id-table-set*!)) q (18412 . 5)) ((c def c (c (? . 6) q build-struct-expand-info)) q (52010 . 21)) ((c def c (c (? . 8) q make-exn:get-module-code)) c (? . 11)) ((c form c (c (? . 1) q define/syntax-parse)) q (2361 . 4)) ((c form c (c (? . 1) q ~peek-not)) q (6995 . 2)) ((c def c (c (? . 0) q bound-id-set=?)) q (30495 . 4)) ((c def c (c (? . 2) q immutable-free-id-table?)) q (17731 . 3)) ((c def c (c (? . 19) q collapse-module-path-index)) q (46944 . 10)) ((c form c (c (? . 22) q datum)) q (41712 . 2)) ((c def c (c (? . 0) q bound-id-set->list)) q (31356 . 3)) ((q def ((lib "syntax/intdef.rkt") internal-definition-context-track)) q (66690 . 5)) ((c def c (c (? . 7) q source-location->string)) q (63299 . 3)) ((c def c (c (? . 4) q free-identifier-mapping-get)) q (34806 . 8)) ((c form c (c (? . 3) q syntax-class-parse)) q (13237 . 4)) ((c def c (c (? . 2) q free-id-table-remove)) q (18834 . 4)) ((c form c (c (? . 9) q quote-character-span)) q (63950 . 3)) ((q def ((lib "syntax/name.rkt") syntax-local-infer-name)) q (48186 . 4)) ((c def c (c (? . 0) q free-id-set-symmetric-difference!)) q (28442 . 4)) ((c def c (c (? . 2) q bound-id-table-iterate-value)) q (24933 . 5)) ((c def c (c (? . 0) q free-id-set-for-each)) q (28872 . 4)) ((c def c (c (? . 34) q replace-context)) q (37312 . 4)) ((c form c (c (? . 3) q syntax-class-arity)) q (13144 . 2)) ((c idx c (c gentag c 1 ? . 5)) q (4429 . 8)) ((c def c (c (? . 4) q bound-identifier-mapping-for-each)) q (34238 . 5)) ((c def c (c (? . 25) q expand-top-level-with-compile-time-evals)) q (64425 . 3)) ((c idx c (c gentag c 4 ? . 5)) q (4666 . 2)) ((c def c (c (? . 0) q mutable-bound-id-set)) q (29574 . 5)) ((c def c (c (? . 15) q flatten-begin)) q (49300 . 3)) ((c form c (c (? . 21) q convert-syntax-error)) q (66654 . 2)) ((c def c (c (? . 0) q free-id-set-clear)) q (27407 . 3)) ((c def c (c (? . 4) q module-identifier-mapping-for-each)) q (36432 . 5)) ((c def c (c (? . 0) q bound-id-set-intersect!)) q (32136 . 4)) ((c def c (c (? . 2) q free-id-table-update)) q (19332 . 9)) ((c form c (c (? . 1) q regexp)) q (10448 . 2)) ((c form c (c (? . 28) q provide-syntax-class/contract)) q (13449 . 12)) ((c form c (c (? . 1) q define-literal-set)) q (9198 . 18)) ((c form c (c (? . 1) q expr)) q (10203 . 2)) ((c def c (c (? . 6) q build-struct-names)) q (49730 . 14)) ((c form c (c (? . 18) q formal)) q (11770 . 2)) ((c def c (c (? . 4) q free-identifier-mapping-for-each)) q (35300 . 5)) ((c form c (c (? . 1) q ~bind)) q (8017 . 5)) ((c def c (c (? . 7) q source-location-line)) q (62126 . 3)) ((c form c (c (? . 1) q ~peek)) q (6975 . 2)) ((c form c (c (? . 12) q ~splicing-reflect)) q (15075 . 2)) ((c def c (c (? . 2) q free-id-table-keys)) q (19837 . 3)) ((c def c (c (? . 29) q normalize-definition)) q (48500 . 9)) ((c def c (c (? . 20) q stx-car)) q (16440 . 3)) ((c def c (c (? . 2) q free-id-table-ref!)) q (17986 . 5)) ((c def c (c (? . 10) q options-select-value)) q (40836 . 7)) ((c def c (c (? . 8) q get-metadata-path)) q (45396 . 8)) ((c form c (c (? . 1) q ~between)) q (7659 . 10)) ((c def c (c (? . 1) q prop:pattern-expander)) q (8678 . 3)) ((c form c (c (? . 1) q attribute)) q (4994 . 2)) ((c def c (c (? . 13) q raise-read-error)) q (56477 . 15)) ((c def c (c (? . 2) q bound-id-table-keys)) q (23997 . 3)) ((c def c (c (? . 4) q make-bound-identifier-mapping)) q (33495 . 2)) ((c def c (c (? . 17) q build-expand-context)) q (48304 . 3)) ((c form c (c (? . 1) q ~undo)) q (8536 . 2)) ((c def c (c (? . 0) q free-id-subset?)) q (28566 . 4)) ((c def c (c (? . 2) q free-id-table/c)) q (20937 . 7)) ((c def c (c (? . 2) q immutable-bound-id-table?)) q (21857 . 3)) ((c def c (c (? . 9) q syntax-source-file-name)) q (63549 . 3)) ((c def c (c (? . 2) q bound-id-table-ref)) q (21928 . 5)) ((c def c (c (? . 0) q bound-id-set-for-each)) q (33139 . 4)) ((c form c (c (? . 3) q debug-parse)) q (13330 . 4)) ((c def c (c (? . 0) q mutable-free-id-set?)) q (25959 . 3)) ((c def c (c (? . 27) q check-module-form)) q (42024 . 7)) ((c def c (c (? . 2) q free-id-table-for-each)) q (20101 . 4)) ((c def c (c (? . 7) q source-location-list?)) q (61342 . 3)) ((c def c (c (? . 7) q source-location-known?)) q (61963 . 3)) ((c form c (c (? . 1) q exact-positive-integer)) q (10412 . 2)) ((c def c (c (? . 0) q bound-id-subset?)) q (32825 . 4)) ((c def c (c (? . 10) q check-stx-string)) q (41436 . 4)) ((c def c (c (? . 2) q bound-id-table-count)) q (24400 . 3)) ((c def c (c (? . 1) q syntax-parse-track-literals)) q (12672 . 5)) ((c def c (c (? . 0) q immutable-bound-id-set)) q (29805 . 6)) ((c form c (c (? . 14) q define-template-metafunction)) q (16059 . 3)) ((q def ((lib "syntax/apply-transformer.rkt") local-apply-transformer)) q (55947 . 11)) ((c def c (c (? . 4) q free-identifier-mapping-put!)) q (35150 . 5)) ((c form c (c (? . 1) q exact-integer)) q (10346 . 2)) ((c def c (c (? . 0) q bound-id-set-remove!)) q (30938 . 4)) ((c form c (c (? . 1) q boolean)) q (10245 . 2)) ((c def c (c (? . 0) q bound-id-proper-subset?)) q (32926 . 4)) ((c form c (c (? . 1) q literal-set->predicate)) q (9855 . 2)) ((c def c (c (? . 2) q bound-id-table-update)) q (23484 . 9)) ((c def c (c (? . 33) q make-variable-like-transformer)) q (55518 . 6)) ((c def c (c (? . 8) q struct:exn:get-module-code)) c (? . 11)) ((c def c (c (? . 12) q reified-syntax-class-arity)) q (14295 . 3)) ((c form c (c (? . 3) q syntax-class-attributes)) q (13094 . 2)) ((c def c (c (? . 2) q make-immutable-free-id-table)) q (17355 . 6)) ((c def c (c (? . 2) q free-id-table-ref)) q (17801 . 5)) ((c form c (c (? . 1) q ~delimit-cut)) q (5101 . 2)) ((c form c (c (? . 23) q define-syntax-parse-rule)) q (8942 . 3)) ((c def c (c (? . 2) q in-free-id-table)) q (20021 . 3)) ((c def c (c (? . 1) q static)) q (10605 . 4)) ((c def c (c (? . 13) q raise-read-eof-error)) q (57217 . 13)) ((c idx c (c gentag c 10 ? . 5)) q (4958 . 2)) ((c def c (c (? . 0) q id-set/c)) q (28980 . 8)) ((c def c (c (? . 2) q bound-id-table-values)) q (24093 . 3)) ((c def c (c (? . 2) q free-id-table-map)) q (19711 . 4)) ((c form c (c (? . 14) q datum-template)) q (16009 . 2)) ((c form c (c (? . 14) q template)) q (15875 . 2)) ((c def c (c (? . 0) q free-id-set-subtract!)) q (28187 . 4)) ((c form c (c (? . 16) q kernel-syntax-case/phase)) q (16900 . 2)) ((c form c (c (? . 1) q ~var)) q (5022 . 2)) ((c def c (c (? . 4) q bound-identifier-mapping-get)) q (33639 . 8)) ((c form c (c (? . 1) q byte-regexp)) q (10468 . 2)) ((c def c (c (? . 2) q in-bound-id-table)) q (24185 . 3)) ((q def ((lib "syntax/for-body.rkt") split-for-body)) q (60957 . 4)) ((c form c (c (? . 1) q character)) q (10582 . 2)) ((c def c (c (? . 15) q flatten-all-begins)) q (49374 . 3)) ((c def c (c (? . 16) q kernel-form-identifier-list)) q (17058 . 2)) ((c form c (c (? . 1) q ...+)) q (5647 . 2)) ((c def c (c (? . 17) q generate-expand-context)) q (48384 . 3)) ((c form c (c (? . 18) q function-header)) q (11685 . 2)) ((c def c (c (? . 4) q make-free-identifier-mapping)) q (34665 . 2)) ((c def c (c (? . 12) q reified-splicing-syntax-class?)) q (14038 . 3)) ((c def c (c (? . 0) q bound-id-set-union)) q (31758 . 4)) ((c def c (c (? . 0) q free-id-set-add!)) q (26562 . 4)) ((c def c (c (? . 8) q get-module-code)) q (42313 . 35)) ((c def c (c (? . 0) q free-id-set-intersect!)) q (27944 . 4)) ((c def c (c (? . 19) q collapse-module-path)) q (46675 . 6)) ((c def c (c (? . 2) q free-id-table-values)) q (19931 . 3)) ((c def c (c (? . 20) q module-or-top-identifier=?)) q (16639 . 4)) ((c def c (c (? . 8) q exn:get-module-code)) c (? . 11)) ((c def c (c (? . 6) q generate-struct-declaration)) q (53159 . 17)) ((c form c (c (? . 21) q phase1-eval)) q (66423 . 8)) ((c form c (c (? . 1) q identifier)) q (10221 . 2)) ((c form c (c (? . 14) q template/loc)) q (15899 . 2)) ((c def c (c (? . 12) q reified-syntax-class-curry)) q (14593 . 8)) ((c form c (c (? . 1) q exact-nonnegative-integer)) q (10373 . 2)) ((c def c (c (? . 0) q immutable-bound-id-set?)) q (30164 . 3)) ((c def c (c (? . 4) q module-identifier-mapping-put!)) q (36174 . 7)) ((c form c (c (? . 1) q char)) q (10266 . 2)) ((c form c (c (? . 1) q syntax-parser)) q (2305 . 2)) ((c def c (c (? . 2) q bound-id-table-iterate-first)) q (24502 . 3)) ((c form c (c (? . 3) q syntax-class-keywords)) q (13189 . 2)) ((c form c (c (? . 1) q ~alt)) q (7030 . 2)) ((c def c (c (? . 12) q reified-syntax-class-attributes)) q (14114 . 4)) ((c def c (c (? . 24) q report-configuration?)) q (13027 . 3)) ((c def c (c (? . 0) q free-id-set-rest)) q (26956 . 3)) ((c def c (c (? . 2) q id-table-iter?)) q (20877 . 3)) ((c def c (c (? . 4) q bound-identifier-mapping-map)) q (34452 . 5)) ((c form c (c (? . 1) q kernel-literals)) q (11662 . 2)) ((c form c (c (? . 21) q convert-compile-time-error)) q (66612 . 2)) ((q form ((lib "syntax/parse/experimental/splicing.rkt") define-primitive-splicing-syntax-class)) q (15148 . 9)) ((c form c (c (? . 9) q quote-srcloc)) q (63633 . 4)) ((c form c (c (? . 22) q with-datum)) q (41737 . 3)) ((c def c (c (? . 9) q syntax-source-directory)) q (63465 . 3)) ((c form c (c (? . 23) q define-syntax-parser)) q (9036 . 2)) ((c def c (c (? . 8) q get-module-path)) q (44327 . 21)) ((c def c (c (? . 1) q pattern-expander?)) q (8785 . 3)) ((c def c (c (? . 7) q build-source-location-vector)) q (61761 . 3)) ((c def c (c (? . 7) q source-location-column)) q (62234 . 4)) ((c def c (c (? . 2) q bound-id-table-ref!)) q (22115 . 5)) ((c def c (c (? . 0) q free-id-set-union)) q (27577 . 4)) ((c form c (c (? . 9) q quote-character-position)) q (63883 . 3)) ((c form c (c (? . 16) q kernel-syntax-case*/phase)) q (16969 . 3)) ((c def c (c (? . 7) q build-source-location-syntax)) q (61870 . 3)) ((c def c (c (? . 0) q free-id-set-subtract)) q (28057 . 4)) ((c def c (c (? . 2) q bound-id-table-iterate-next)) q (24604 . 5)) ((c form c (c (? . 1) q this-syntax)) q (4247 . 2)) ((c form c (c (? . 1) q ~rest)) q (5825 . 2)) ((c def c (c (? . 2) q make-immutable-bound-id-table)) q (21476 . 6)) ((c def c (c (? . 20) q stx-null?)) q (16193 . 3)) ((c form c (c (? . 1) q keyword)) q (10284 . 2)) ((c def c (c (? . 0) q free-id-set-union!)) q (27704 . 4)) ((c def c (c (? . 0) q free-id-set-copy)) q (27255 . 3)) ((c def c (c (? . 4) q module-identifier-mapping-map)) q (36652 . 5)) ((c def c (c (? . 4) q module-identifier-mapping-get)) q (35820 . 8)) ((c def c (c (? . 7) q source-location-vector?)) q (61409 . 3)) ((c def c (c (? . 26) q lang-reader-module-paths)) q (60312 . 4)) ((c def c (c (? . 0) q bound-id-set-member?)) q (30396 . 4)) ((c form c (c (? . 9) q quote-column-number)) q (63826 . 3)) ((c form c (c (? . 1) q ~and)) q (5034 . 2)) ((c def c (c (? . 0) q free-id-set-remove!)) q (26781 . 4)) ((c def c (c (? . 3) q debug-syntax-parse!)) q (13406 . 2)) ((c def c (c (? . 24) q current-report-configuration)) q (12872 . 4)) ((c form c (c (? . 1) q syntax-parse)) q (104 . 31)) ((c def c (c (? . 2) q bound-id-table-for-each)) q (24267 . 4)) ((c def c (c (? . 7) q build-source-location)) q (61570 . 3)) ((c def c (c (? . 31) q expand-for-clause*)) q (61061 . 4)) ((c def c (c (? . 1) q syntax-parse-state-set!)) q (12160 . 4)) ((c def c (c (? . 2) q bound-id-table-set*)) q (22693 . 6)) ((q form ((lib "syntax/quote.rkt") quote-syntax/keep-srcloc)) q (64229 . 3)) ((c def c (c (? . 0) q bound-id-set-add!)) q (30714 . 4)) ((c def c (c (? . 0) q mutable-free-id-set)) q (25423 . 5)) ((c form c (c (? . 1) q ~do)) q (8510 . 2)) ((c def c (c (? . 0) q bound-id-set/c)) q (33249 . 6)) ((c def c (c (? . 4) q bound-identifier-mapping?)) q (33568 . 3)) ((c def c (c (? . 2) q bound-id-table-iterate-key)) q (24794 . 4)) ((c def c (c (? . 0) q free-id-set-count)) q (26164 . 3)) ((c idx c (c gentag c 7 ? . 5)) q (4818 . 4)) ((c def c (c (? . 0) q free-id-set-first)) q (26883 . 3)) ((c def c (c (? . 20) q stx->list)) q (16358 . 3)) ((c def c (c (? . 10) q check-identifier)) q (41073 . 4)) ((c def c (c (? . 1) q syntax-local-syntax-parse-pattern-introduce)) q (8848 . 3)) ((c idx c (c gentag c 8 ? . 5)) q (4907 . 2)) ((c def c (c (? . 2) q bound-id-table-set!)) q (22259 . 5)) ((c def c (c (? . 0) q bound-id-set-subtract!)) q (32386 . 4)) ((c def c (c (? . 6) q build-struct-generation*)) q (51102 . 20)) ((c def c (c (? . 0) q in-free-id-set)) q (27049 . 3)) ((c form c (c (? . 23) q define-simple-macro)) q (9109 . 3)) ((c def c (c (? . 25) q expand-syntax-top-level-with-compile-time-evals/flatten)) q (64516 . 4)) ((c def c (c (? . 10) q check-stx-listof)) q (41285 . 5)) ((c form c (c (? . 26) q #%module-begin)) q (57738 . 33)) ((c def c (c (? . 10) q options-select)) q (40490 . 4)) ((c def c (c (? . 20) q stx-pair?)) q (16248 . 3)) ((c form c (c (? . 9) q quote-line-number)) q (63773 . 3)) ((c def c (c (? . 8) q default-compiled-sub-path)) q (45340 . 2)) ((c form c (c (? . 22) q define/with-datum)) q (41802 . 2)) ((c def c (c (? . 0) q free-id-proper-subset?)) q (28664 . 4)) ((c def c (c (? . 0) q free-id-set-symmetric-difference)) q (28299 . 5)) ((q def ((lib "syntax/contract.rkt") wrap-expr/c)) q (65350 . 23)) ((c def c (c (? . 0) q bound-id-set-copy)) q (31425 . 3)) ((c form c (c (? . 1) q ~!)) q (8013 . 2)) ((c def c (c (? . 2) q free-id-table-set*)) q (18555 . 5)) ((c def c (c (? . 1) q syntax-parse-state-update!)) q (12257 . 7)) ((c def c (c (? . 0) q free-id-set=?)) q (26349 . 4)) ((c def c (c (? . 7) q check-source-location!)) q (61478 . 4)) ((c def c (c (? . 12) q reified-syntax-class?)) q (13971 . 3)) ((c def c (c (? . 0) q bound-id-set-copy-clear)) q (31501 . 3)) ((c def c (c (? . 6) q build-struct-generation)) q (50305 . 18)) ((c idx c (c gentag c 9 ? . 5)) q (4931 . 2)) ((c def c (c (? . 27) q with-module-reading-parameterization)) q (41935 . 3)) ((c form c (c (? . 1) q ~optional)) q (5134 . 2)) ((c def c (c (? . 0) q bound-id-set->stream)) q (31283 . 3)) ((c form c (c (? . 14) q quasitemplate)) q (15937 . 2)) ((c def c (c (? . 30) q resolve-module-path-index)) q (46340 . 7)) ((c def c (c (? . 1) q syntax-parse-state-cons!)) q (12528 . 5)) ((c def c (c (? . 1) q expr/c)) q (10746 . 19)) ((c def c (c (? . 0) q bound-id-set-first)) q (31042 . 3)) ((c form c (c (? . 1) q ~or)) q (5058 . 2)) ((c form c (c (? . 28) q syntax-class/c)) q (13904 . 2)) ((c def c (c (? . 2) q make-free-id-table)) q (17125 . 5)) ((c def c (c (? . 20) q stx-cdr)) q (16492 . 3)) ((c def c (c (? . 2) q mutable-free-id-table?)) q (17663 . 3)) ((c form c (c (? . 12) q ~reflect)) q (14937 . 5)) ((c def c (c (? . 2) q free-id-table-remove!)) q (18718 . 4)) ((c def c (c (? . 0) q free-id-set->list)) q (27188 . 3)) ((c def c (c (? . 2) q free-id-table-update!)) q (18970 . 9)) ((c def c (c (? . 2) q free-id-table-iterate-first)) q (20332 . 3)) ((c def c (c (? . 0) q bound-id-set-intersect)) q (32001 . 4)) ((c form c (c (? . 22) q undatum)) q (41880 . 2)) ((c form c (c (? . 1) q number)) q (10305 . 2)) ((c def c (c (? . 0) q bound-id-set-subtract)) q (32252 . 4)) ((c def c (c (? . 10) q options-select-row)) q (40605 . 7)) ((c def c (c (? . 29) q normalize-definition/mk-rhs)) q (48853 . 12)) ((c form c (c (? . 1) q nat)) q (10548 . 2)) ((c idx c (c gentag c 11 ? . 5)) q (4987 . 2)) ((c form c (c (? . 1) q ~or*)) q (5046 . 2)) ((c def c (c (? . 25) q expand-syntax-top-level-with-compile-time-evals)) q (64327 . 3)) ((c form c (c (? . 1) q integer)) q (10325 . 2)) ((c def c (c (? . 2) q bound-id-table-set*!)) q (22548 . 5)) ((c def c (c (? . 0) q free-id-set-map)) q (28769 . 4)) ((c form c (c (? . 9) q quote-module-name)) q (64123 . 2)) ((c def c (c (? . 0) q free-id-set-copy-clear)) q (27328 . 3)) ((c def c (c (? . 8) q moddep-current-open-input-file)) q (45714 . 5)) ((c form c (c (? . 14) q ?@)) q (16049 . 2)) ((c def c (c (? . 0) q bound-id-set?)) q (30038 . 3)) ((c def c (c (? . 0) q bound-id-set-symmetric-difference!)) q (32648 . 5)) ((c form c (c (? . 32) q provide-and-document)) q (64835 . 9)) ((c def c (c (? . 0) q bound-id-set-add)) q (30594 . 4)) ((c def c (c (? . 26) q wrap-read-all)) q (60418 . 17)) ((c def c (c (? . 6) q struct-declaration-info?)) q (53089 . 3)) ((c def c (c (? . 0) q free-id-set-empty?)) q (26093 . 3)) ((c def c (c (? . 26) q make-meta-reader)) q (59482 . 17)) ((c def c (c (? . 2) q free-id-table-iterate-key)) q (20565 . 4)) ((c def c (c (? . 1) q pattern-expander)) q (8584 . 3)) ((c form c (c (? . 1) q pattern)) q (4190 . 2)) ((c def c (c (? . 10) q parse-keyword-options)) q (37421 . 25)) ((c def c (c (? . 2) q free-id-table-iterate-value)) q (20698 . 5)) ((q def ((lib "syntax/wrap-modbeg.rkt") make-wrapping-module-begin)) q (47951 . 6)) ((c def c (c (? . 0) q free-id-set?)) q (25901 . 3)) ((c form c (c (? . 14) q ??)) q (16039 . 2)) ((c form c (c (? . 1) q ~describe)) q (5069 . 2)) ((c form c (c (? . 1) q define-syntax-class)) q (2468 . 25)) ((c form c (c (? . 1) q ~commit)) q (5086 . 2)) ((c def c (c (? . 2) q free-id-table-set!)) q (18128 . 5)) ((c form c (c (? . 1) q ~not)) q (5729 . 2)) ((c def c (c (? . 0) q free-id-set/c)) q (29330 . 6)) ((c def c (c (? . 0) q bound-id-set-clear)) q (31583 . 3)) ((c form c (c (? . 22) q datum-case)) q (41645 . 3)) ((c def c (c (? . 2) q free-id-table-iterate-next)) q (20428 . 4)) ((c def c (c (? . 1) q syntax-parse-state-ref)) q (12022 . 4)) ((c def c (c (? . 2) q bound-id-table/c)) q (25118 . 7)) ((c form c (c (? . 22) q quasidatum)) q (41850 . 2)) ((c form c (c (? . 35) q define-eh-alternative-set)) q (15479 . 4)) ((c form c (c (? . 16) q kernel-syntax-case*)) q (16818 . 2)) ((c def c (c (? . 2) q bound-id-table-map)) q (23869 . 4)) ((c form c (c (? . 1) q ~post)) q (5121 . 2)) ((c def c (c (? . 2) q bound-id-table-remove!)) q (22860 . 4)) ((c form c (c (? . 16) q kernel-syntax-case)) q (16754 . 2)) ((c def c (c (? . 8) q exn:get-module-code-path)) c (? . 11)) ((c form c (c (? . 1) q define-conventions)) q (9898 . 10)) ((c def c (c (? . 2) q free-id-table-set)) q (18260 . 5)) ((c def c (c (? . 6) q parse-define-struct)) q (49453 . 7)) ((c def c (c (? . 30) q resolve-module-path)) q (46031 . 7)) ((c def c (c (? . 10) q check-expression)) q (41181 . 4)) ((c form c (c (? . 14) q quasitemplate/loc)) q (15966 . 2)) ((c def c (c (? . 7) q build-source-location-list)) q (61656 . 3)) ((c def c (c (? . 7) q source-location-span)) q (62461 . 4)) ((c def c (c (? . 0) q free-id-set-member?)) q (26252 . 4)) ((c def c (c (? . 0) q bound-id-set-empty?)) q (30233 . 3)) ((q form ((lib "syntax/parse/experimental/specialize.rkt") define-syntax-class/specialize)) q (15622 . 8)) ((c def c (c (? . 0) q bound-id-set-symmetric-difference)) q (32501 . 5)) ((c form c (c (? . 9) q quote-module-path)) q (64176 . 2)) ((c def c (c (? . 8) q exn:get-module-code?)) c (? . 11)) ((c idx c (c gentag c 2 ? . 5)) q (4619 . 2)) ((c def c (c (? . 0) q mutable-bound-id-set?)) q (30097 . 3)) ((c def c (c (? . 4) q make-module-identifier-mapping)) q (35673 . 2)) ((c def c (c (? . 20) q stx-map)) q (16544 . 4)) ((c def c (c (? . 2) q bound-id-table?)) q (21727 . 3)) ((c def c (c (? . 2) q bound-id-table-set)) q (22393 . 5)) ((c def c (c (? . 0) q immutable-free-id-set)) q (25659 . 5)) ((c def c (c (? . 31) q expand-for-clause)) q (61171 . 4)) ((c def c (c (? . 4) q free-identifier-mapping?)) q (34736 . 3)) ((c def c (c (? . 4) q free-identifier-mapping-map)) q (35508 . 4)) ((c def c (c (? . 0) q bound-id-set-count)) q (30306 . 3)) ((c form c (c (? . 1) q ~parse)) q (8454 . 2)) ((q def ((lib "syntax/moddep.rkt") show-import-tree)) q (47355 . 11)) ((c def c (c (? . 1) q prop:syntax-class)) q (4266 . 4)) ((c def c (c (? . 32) q lookup-documentation)) q (65186 . 5)) ((c form c (c (? . 1) q define-splicing-syntax-class)) q (3989 . 5)) ((c form c (c (? . 1) q ~fail)) q (8135 . 11)) ((c def c (c (? . 0) q bound-id-set-rest)) q (31117 . 3)) ((c form c (c (? . 1) q str)) q (10565 . 2)) ((c def c (c (? . 0) q bound-id-set-map)) q (33034 . 4)) ((c def c (c (? . 2) q free-id-table?)) q (17603 . 3)) ((c form c (c (? . 9) q quote-srcloc-prefix)) q (64066 . 3)) ((c def c (c (? . 7) q source-location-end)) q (62573 . 4)) ((c def c (c (? . 20) q stx-list?)) q (16303 . 3)) ((c form c (c (? . 18) q formals)) q (11905 . 2)) ((c form c (c (? . 1) q ~seq)) q (6551 . 2)) ((c idx c (c gentag c 5 ? . 5)) q (4700 . 2)) ((c form c (c (? . 9) q quote-source-file)) q (63720 . 3)) ((c def c (c (? . 0) q free-id-set-intersect)) q (27813 . 4)) ((c def c (c (? . 0) q bound-id-set-union!)) q (31889 . 4)) ((c def c (c (? . 4) q bound-identifier-mapping-put!)) q (33988 . 7)) ((c def c (c (? . 7) q update-source-location)) q (62684 . 13)) ((c def c (c (? . 2) q bound-id-table-update!)) q (23117 . 9)) ((c form c (c (? . 1) q ~once)) q (7055 . 10)) ((c form c (c (? . 22) q undatum-splicing)) q (41903 . 2)) ((c idx c (c gentag c 3 ? . 5)) q (4643 . 2)) ((c def c (c (? . 0) q free-id-set->stream)) q (27117 . 3)) ((c def c (c (? . 10) q parse-keyword-options/eol)) q (38802 . 30)) ((c def c (c (? . 0) q free-id-set-clear!)) q (27501 . 3)) ((c form c (c (? . 1) q ~datum)) q (5546 . 2)) ((c def c (c (? . 25) q eval-compile-time-part-of-top-level)) q (64633 . 3)) ((c def c (c (? . 12) q reified-syntax-class-keywords)) q (14431 . 4)) ((c form c (c (? . 1) q id)) q (10532 . 2)) ((c def c (c (? . 2) q mutable-bound-id-table?)) q (21788 . 3)) ((c def c (c (? . 2) q make-bound-id-table)) q (21243 . 5)) ((c def c (c (? . 0) q free-id-set-remove)) q (26661 . 4)) ((c def c (c (? . 4) q module-identifier-mapping?)) q (35748 . 3)) ((c def c (c (? . 25) q eval-compile-time-part-of-top-level/compile)) q (64717 . 4)) ((c def c (c (? . 33) q make-expression-transformer)) q (55822 . 4)) ((c def c (c (? . 7) q source-location?)) q (61280 . 3)) ((c def c (c (? . 7) q source-location-position)) q (62348 . 4)) ((c form c (c (? . 18) q formals-no-rest)) q (11955 . 2)) ((c def c (c (? . 0) q in-bound-id-set)) q (31213 . 3)) ((q def ((lib "syntax/free-vars.rkt") free-vars)) q (36966 . 8)) ((c form c (c (? . 9) q quote-srcloc-string)) q (64009 . 3)) ((c def c (c (? . 7) q source-location-source)) q (62046 . 3)) ((c def c (c (? . 34) q strip-context)) q (37250 . 3)) ((c def c (c (? . 2) q free-id-table-count)) q (20232 . 3)) ((c def c (c (? . 10) q check-stx-boolean)) q (41540 . 4)) ((c idx c (c gentag c 6 ? . 5)) q (4731 . 4)) ((c form c (c (? . 35) q ~eh-var)) q (15582 . 2)) ((c def c (c (? . 2) q bound-id-table-remove)) q (22978 . 4)) ((q def ((lib "syntax/path-spec.rkt") resolve-path-spec)) q (53962 . 7)) ((c def c (c (? . 0) q bound-id-set-clear!)) q (31680 . 3)) ((c def c (c (? . 7) q source-location->prefix)) q (63382 . 3)) ((c form c (c (? . 12) q reify-syntax-class)) q (13926 . 2)) ((c def c (c (? . 0) q bound-id-set-remove)) q (30815 . 4))))
 
 (mylet ([var-id rhs-expr] ...) body ...+)
 (mylet loop-id ([var-id rhs-expr] ...) body ...+)
@@ -323,12 +323,13 @@ optional-option = #:name name-expr
 
 (~between H-pattern min-number max-number between-option ...)
  
-reps-option = #:name name-expr
-            | #:too-few too-few-message-expr
-            | #:too-many too-many-message-expr
+between-option = #:name name-expr
+               | #:too-few too-few-message-expr
+               | #:too-many too-many-message-expr
  
-  name-expr : (or/c syntax? #f)
-  too-few-message-expr : (or/c syntax? #f)
+  name-expr : (or/c string? #f)
+  too-few-message-expr : (or/c string? #f)
+  too-many-message-expr : (or/c string? #f)
 
 ~!
 
@@ -515,6 +516,13 @@ procedure
                              [#:introduce? introduce?]) -> syntax?
   stx : syntax?
   introduce? : any/c = #t
+parameter
+(current-report-configuration) -> report-configuration?
+(current-report-configuration config) -> void?
+  config : report-configuration?
+procedure
+(report-configuration? v) -> boolean?
+  v : any/c
 syntax
 (syntax-class-attributes syntax-class-id)
 syntax
@@ -585,9 +593,9 @@ syntax
   #:attributes (attr-arity-decl ...)
   parser-expr)
  
-  parser : (-> syntax?
-               (->* () ((or/c string? #f) -> any))
-               (cons/c exact-positive-integer? list?))
+  parser-expr : (-> syntax?
+                    (->* () ((or/c string? #f)) any)
+                    (cons/c exact-positive-integer? list?))
 syntax
 (define-eh-alternative-set name eh-alternative ...)
  
@@ -1194,7 +1202,7 @@ procedure
 procedure
 (bound-identifier-mapping-for-each bound-map     
                                    proc)     -> void?
-  bound-map : boud-identifier-mapping?
+  bound-map : bound-identifier-mapping?
   proc : (identifier? any/c . -> . any)
 procedure
 (bound-identifier-mapping-map bound-map     
@@ -1270,12 +1278,12 @@ procedure
   insp : inspector? = mod-decl-insp
   module-bound? : any/c = #f
 procedure
-(strip-context stx) -> syntax?
-  stx : syntax?
+(strip-context form) -> any/c
+  form : any/c
 procedure
-(replace-context ctx-stx stx) -> syntax?
+(replace-context ctx-stx form) -> any/c
   ctx-stx : (or/c syntax? #f)
-  stx : syntax?
+  form : any/c
 procedure
 (parse-keyword-options  stx                                      
                         table                                    
@@ -1288,7 +1296,7 @@ procedure
  -> options any/c
   stx : syntax?
   table : keyword-table
-  ctx : (or/c false/c syntax?) = #f
+  ctx : (or/c #f syntax?) = #f
   no-duplicates? : boolean? = #f
   incompatible : (listof (listof keyword?)) = '()
   incompatible-handler : (-> keyword? keyword?
@@ -1315,7 +1323,7 @@ procedure
  -> options
   stx : syntax?
   table : keyword-table
-  ctx : (or/c false/c syntax?) = #f
+  ctx : (or/c #f syntax?) = #f
   no-duplicates? : boolean? = #f
   incompatible : (listof (list keyword? keyword?)) = '()
   incompatible-handler : (-> keyword? keyword?
@@ -1352,24 +1360,24 @@ procedure
 procedure
 (check-identifier stx ctx) -> identifier?
   stx : syntax?
-  ctx : (or/c false/c syntax?)
+  ctx : (or/c #f syntax?)
 procedure
 (check-expression stx ctx) -> syntax?
   stx : syntax?
-  ctx : (or/c false/c syntax?)
+  ctx : (or/c #f syntax?)
 procedure
 ((check-stx-listof check) stx ctx) -> (listof any/c)
   check : check-procedure
   stx : syntax?
-  ctx : (or/c false/c syntax?)
+  ctx : (or/c #f syntax?)
 procedure
 (check-stx-string stx ctx) -> syntax?
   stx : syntax?
-  ctx : (or/c false/c syntax?)
+  ctx : (or/c #f syntax?)
 procedure
 (check-stx-boolean stx ctx) -> syntax?
   stx : syntax?
-  ctx : (or/c false/c syntax?)
+  ctx : (or/c #f syntax?)
 syntax
 (datum-case datum-expr (literal-id ...)
   clause ...)
@@ -1390,13 +1398,12 @@ procedure
 (with-module-reading-parameterization thunk) -> any
   thunk : (-> any)
 procedure
-(check-module-form stx                 
-                   expected-module-sym 
-                   source-v)           
- -> (or/c syntax? false/c)
+(check-module-form stx                     
+                   expected-module-sym     
+                   source-v)           -> (or/c syntax? #f)
   stx : (or/c syntax? eof-object?)
   expected-module-sym : symbol?
-  source-v : (or/c string? false/c)
+  source-v : (or/c string? #f)
 procedure
 (get-module-code  path                                 
                  [#:submodule-path submodule-path      
@@ -1407,53 +1414,52 @@ procedure
                   compile-proc                         
                   #:extension-handler ext-proc0        
                   ext-proc                             
-                  #:choose choose-proc                 
                   #:notify notify-proc                 
                   #:source-reader read-syntax-proc     
-                  #:rkt-try-ss? rkt-try-ss?])      -> any
+                  #:rkt-try-ss? rkt-try-ss?            
+                  #:choose choose-proc])           -> any
   path : path-string?
   submodule-path : (listof symbol?) = '()
-  compiled-subdir0 : (and/c path-string? relative-path?)
-                   = (default-compiled-sub-path)
-  compiled-subdir : (and/c path-string? relative-path?)
+  compiled-subdir0 : (or/c (and/c path-string? relative-path?)
+                           (listof (and/c path-string? relative-path?)))
+                   = (use-compiled-file-paths)
+  compiled-subdir : (or/c (and/c path-string? relative-path?)
+                          (listof (and/c path-string? relative-path?)))
                   = compiled-subdir0
   roots : (listof (or/c path-string? 'same))
         = (current-compiled-file-roots)
   compile-proc0 : (any/c . -> . any) = compile
   compile-proc : (any/c . -> . any) = compile-proc0
-  ext-proc0 : (or/c false/c (path? boolean? . -> . any)) = #f
-  ext-proc : (or/c false/c (path? boolean? . -> . any))
-           = ext-proc0
-  choose-proc : (path? path? path?
-                 . -> .
-                 (or/c (symbols 'src 'zo 'so) false/c))
-              = (lambda (src zo so) #f)
+  ext-proc0 : (or/c #f (path? boolean? . -> . any)) = #f
+  ext-proc : (or/c #f (path? boolean? . -> . any)) = ext-proc0
   notify-proc : (any/c . -> . any) = void
   read-syntax-proc : (any/c input-port? . -> . (or/c syntax? eof-object?))
                    = read-syntax
   rkt-try-ss? : boolean? = #t
+  choose-proc : (or/c (-> path? path? path?       = #f
+                          (or/c 'src 'zo 'so #f))
+                      #f)
 procedure
 (get-module-path  path                        
                   #:submodule? submodule?     
                  [#:sub-path compiled-subdir0 
                   compiled-subdir             
                   #:roots roots               
-                  #:choose choose-proc        
-                  #:rkt-try-ss? rkt-try-ss?]) 
+                  #:rkt-try-ss? rkt-try-ss?   
+                  #:choose choose-proc])      
  -> path? (or/c 'src 'zo 'so)
   path : path-string?
   submodule? : boolean?
-  compiled-subdir0 : (and/c path-string? relative-path?)
-                   = (default-compiled-sub-path)
-  compiled-subdir : (and/c path-string? relative-path?)
+  compiled-subdir0 : (or/c (and/c path-string? relative-path?)
+                           (listof (and/c path-string? relative-path?)))
+                   = (use-compiled-file-paths)
+  compiled-subdir : (or/c (and/c path-string? relative-path?)
+                          (listof (and/c path-string? relative-path?)))
                   = compiled-subdir0
   roots : (listof (or/c path-string? 'same))
         = (current-compiled-file-roots)
-  choose-proc : (path? path? path?
-                 . -> .
-                 (or/c (symbols 'src 'zo 'so) false/c))
-              = (lambda (src zo so) #f)
   rkt-try-ss? : boolean? = #t
+  choose-proc : any/c = #f
 procedure
 (default-compiled-sub-path) -> path-string?
 procedure
@@ -1559,7 +1565,7 @@ procedure
   stx : syntax?
 procedure
 (parse-define-struct stx orig-stx) -> identifier?
-                                      (or/c identifier? false/c)
+                                      (or/c identifier? #f)
                                       (listof identifier?)
                                       syntax?
   stx : syntax?
@@ -1577,7 +1583,7 @@ procedure
   ctr-name : (or/c identifier? #f) = #f
   omit-sel? : boolean?
   omit-set? : boolean?
-  src-stx : (or/c syntax? false/c) = #f
+  src-stx : (or/c syntax? #f) = #f
 procedure
 (build-struct-generation  name-id                      
                           field-ids                    
@@ -1635,8 +1641,8 @@ procedure
   omit-sel? : boolean?
   omit-set? : boolean?
   base-name : (or/c identifier? boolean?)
-  base-getters : (listof (or/c identifier? false/c))
-  base-setters : (listof (or/c identifier? false/c))
+  base-getters : (listof (or/c identifier? #f))
+  base-setters : (listof (or/c identifier? #f))
 procedure
 (struct-declaration-info? v) -> boolean?
   v : any/c
@@ -1651,21 +1657,19 @@ procedure
                               omit-set?])           -> syntax?
   orig-stx : syntax?
   name-id : identifier?
-  super-id-or-false : (or/c identifier? false/c)
+  super-id-or-false : (or/c identifier? #f)
   field-id-list : (listof identifier?)
   current-context : any/c
   make-make-struct-type : procedure?
   omit-sel? : boolean? = #f
   omit-set? : boolean? = #f
 procedure
-(resolve-path-spec path-spec-stx       
-                   source-stx          
-                   expr-stx            
-                   build-path-stx) -> complete-path?
+(resolve-path-spec path-spec-stx     
+                   source-stx        
+                   expr-stx)     -> complete-path?
   path-spec-stx : syntax?
   source-stx : syntax?
   expr-stx : syntax?
-  build-path-stx : syntax?
 procedure
 (transform-template  template-stx                             
                      #:save save-proc                         
@@ -1721,10 +1725,10 @@ procedure
                   [#:extra-srclocs extra-srclocs]) -> any
   msg-string : string?
   source : any/c
-  line : (or/c exact-positive-integer? false/c)
-  col : (or/c exact-nonnegative-integer? false/c)
-  pos : (or/c exact-positive-integer? false/c)
-  span : (or/c exact-nonnegative-integer? false/c)
+  line : (or/c exact-positive-integer? #f)
+  col : (or/c exact-nonnegative-integer? #f)
+  pos : (or/c exact-positive-integer? #f)
+  span : (or/c exact-nonnegative-integer? #f)
   extra-srclocs : (listof srcloc?) = '()
 procedure
 (raise-read-eof-error msg-string     
@@ -1735,10 +1739,10 @@ procedure
                       span)      -> any
   msg-string : string?
   source : any/c
-  line : (or/c exact-positive-integer? false/c)
-  col : (or/c exact-nonnegative-integer? false/c)
-  pos : (or/c exact-positive-integer? false/c)
-  span : (or/c exact-nonnegative-integer? false/c)
+  line : (or/c exact-positive-integer? #f)
+  col : (or/c exact-nonnegative-integer? #f)
+  pos : (or/c exact-positive-integer? #f)
+  span : (or/c exact-nonnegative-integer? #f)
 syntax
 (#%module-begin module-path)
 (#%module-begin module-path reader-option ... form ....)
@@ -1752,6 +1756,7 @@ reader-option = #:read        read-expr
               | #:module-wrapper module-wrapper-expr
               | #:language    lang-expr
               | #:info        info-expr
+              | #:interaction-info interaction-info-expr
               | #:language-info language-info-expr
  
   read-expr : (input-port? . -> . any/c)
@@ -1766,6 +1771,7 @@ reader-option = #:read        read-expr
   module-wrapper-expr : (or/c ((-> any/c) . -> . any/c)
                          ((-> any/c) boolean? . -> . any/c))
   info-expr : (symbol? any/c (symbol? any/c . -> . any/c) . -> . any/c)
+  interaction-info-expr : (or/c (symbol? any/c . -> . any/c) #f)
   language-info-expr : (or/c (vector/c module-path? symbol? any/c) #f)
   lang-expr : (or/c module-path?
                     (and/c syntax? (compose module-path? syntax->datum))
@@ -1812,6 +1818,10 @@ procedure
 (split-for-body stx body-stxes) -> syntax?
   stx : syntax?
   body-stxes : syntax?
+procedure
+(expand-for-clause* orig-stx clause) -> syntax?
+  orig-stx : syntax?
+  clause : syntax?
 procedure
 (expand-for-clause orig-stx clause) -> syntax?
   orig-stx : syntax?

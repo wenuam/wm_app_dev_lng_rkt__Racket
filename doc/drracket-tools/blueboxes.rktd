@@ -1,5 +1,5 @@
-3338
-((3) 0 () 3 ((q lib "drracket/check-syntax.rkt") (c (? . 0) q syncheck-annotations<%>) (q lib "drracket/find-module-path-completions.rkt")) () (h ! (equal) ((c def c (c (? . 0) q make-traversal)) q (456 . 7)) ((c meth c (c (? . 1) q syncheck:add-rename-menu)) q (12777 . 11)) ((c meth c (c (? . 1) q syncheck:add-id-set)) q (3848 . 9)) ((c def c (c (? . 2) q find-module-path-completions)) q (14696 . 4)) ((c form c (c (? . 0) q syncheck:add-unused-require)) q (13989 . 2)) ((c def c (c (? . 2) q find-module-path-completions/explicit-cache)) q (14823 . 17)) ((c def c (c (? . 2) q pkg-dirs-info/c)) q (16207 . 2)) ((c form c (c (? . 0) q syncheck:add-arrow)) q (13678 . 2)) ((c meth c (c (? . 1) q syncheck:add-docs-menu)) q (2964 . 19)) ((c def c (? . 1)) q (1135 . 2)) ((c def c (c (? . 0) q annotations-mixin)) q (13377 . 3)) ((c form c (c (? . 0) q syncheck:add-id-set)) q (13887 . 2)) ((c def c (c (? . 0) q show-content)) q (0 . 10)) ((c def c (c (? . 0) q current-annotations)) q (753 . 5)) ((c meth c (c (? . 1) q syncheck:add-background-color)) q (1911 . 11)) ((c meth c (c (? . 1) q syncheck:add-require-open-menu)) q (2433 . 11)) ((c def c (c (? . 2) q alternate-racket-clcl/clcp)) q (15772 . 8)) ((q def ((lib "drracket/get-module-path.rkt") get-module-path-from-user)) q (14094 . 13)) ((c form c (c (? . 0) q syncheck:add-rename-menu)) q (13646 . 2)) ((c meth c (c (? . 1) q syncheck:add-prefixed-require-reference)) q (9491 . 17)) ((c form c (c (? . 0) q syncheck:add-prefixed-require-reference)) q (13942 . 2)) ((c meth c (c (? . 1) q syncheck:add-tail-arrow)) q (8426 . 11)) ((c meth c (c (? . 1) q syncheck:add-mouse-over-status)) q (8966 . 11)) ((c meth c (c (? . 1) q syncheck:find-source-object)) q (1184 . 4)) ((q def ((lib "drracket/module-browser.rkt") module-browser)) q (14024 . 3)) ((c form c (c (? . 0) q syncheck:add-jump-to-definition)) q (13848 . 2)) ((c meth c (c (? . 1) q syncheck:add-unused-require)) q (10498 . 9)) ((c form c (c (? . 0) q syncheck:find-source-object)) q (13476 . 2)) ((c def c (c (? . 2) q current-library-collection-paths-info/c)) q (16147 . 2)) ((c form c (c (? . 0) q syncheck:add-tail-arrow)) q (13779 . 2)) ((c form c (c (? . 0) q syncheck:add-arrow/name-dup/pxpy)) q (13739 . 2)) ((c form c (c (? . 0) q syncheck:add-arrow/name-dup)) q (13704 . 2)) ((c form c (c (? . 0) q syncheck:add-background-color)) q (13541 . 2)) ((c form c (c (? . 0) q syncheck:add-text-type)) q (13511 . 2)) ((c meth c (c (? . 1) q syncheck:add-arrow/name-dup)) q (5312 . 23)) ((c meth c (c (? . 1) q syncheck:add-definition-target)) q (11644 . 13)) ((c form c (c (? . 0) q syncheck:add-mouse-over-status)) q (13810 . 2)) ((c meth c (c (? . 1) q syncheck:add-arrow)) q (4334 . 19)) ((c meth c (c (? . 1) q syncheck:add-text-type)) q (1306 . 13)) ((c form c (c (? . 0) q syncheck:add-docs-menu)) q (13616 . 2)) ((c meth c (c (? . 1) q syncheck:add-jump-to-definition)) q (10901 . 15)) ((c form c (c (? . 0) q syncheck:add-require-open-menu)) q (13578 . 2)) ((c def c (c (? . 2) q current-library-collection-links-info/c)) q (16087 . 2)) ((c meth c (c (? . 1) q syncheck:color-range)) q (12277 . 12)) ((c form c (c (? . 0) q syncheck:color-range)) q (13914 . 2)) ((c meth c (c (? . 1) q syncheck:add-arrow/name-dup/pxpy)) q (6601 . 31)) ((c def c (c (? . 0) q current-max-to-send-at-once)) q (933 . 5))))
+3902
+((3) 0 () 3 ((q lib "drracket/check-syntax.rkt") (c (? . 0) q syncheck-annotations<%>) (q lib "drracket/find-module-path-completions.rkt")) () (h ! (equal) ((c form c (c (? . 0) q syncheck:unused-binder)) q (16316 . 2)) ((c meth c (c (? . 1) q syncheck:color-range)) q (14635 . 10)) ((c meth c (c (? . 1) q syncheck:add-jump-to-definition)) q (10901 . 15)) ((c form c (c (? . 0) q syncheck:add-require-open-menu)) q (15856 . 2)) ((c form c (c (? . 0) q syncheck:add-rename-menu)) q (15924 . 2)) ((c def c (? . 1)) q (1135 . 2)) ((q def ((lib "drracket/module-browser.rkt") module-browser)) q (16483 . 3)) ((c form c (c (? . 0) q syncheck:add-jump-to-definition)) q (16126 . 2)) ((c meth c (c (? . 1) q syncheck:add-mouse-over-status)) q (8966 . 11)) ((c meth c (c (? . 1) q syncheck:unused-binder)) q (14236 . 9)) ((c meth c (c (? . 1) q syncheck:add-tail-arrow)) q (8426 . 11)) ((c def c (c (? . 2) q find-module-path-completions)) q (17155 . 4)) ((c meth c (c (? . 1) q syncheck:add-rename-menu)) q (15055 . 11)) ((c meth c (c (? . 1) q syncheck:add-text-type)) q (1306 . 13)) ((c meth c (c (? . 1) q syncheck:add-jump-to-definition/phase-level+space)) q (11644 . 17)) ((c def c (c (? . 0) q show-content)) q (0 . 10)) ((c form c (c (? . 0) q syncheck:add-text-type)) q (15789 . 2)) ((c def c (c (? . 2) q find-module-path-completions/explicit-cache)) q (17282 . 17)) ((c meth c (c (? . 1) q syncheck:add-arrow)) q (4334 . 19)) ((c meth c (c (? . 1) q syncheck:add-require-open-menu)) q (2433 . 11)) ((c form c (c (? . 0) q syncheck:add-arrow)) q (15956 . 2)) ((c def c (c (? . 2) q current-library-collection-paths-info/c)) q (18606 . 2)) ((c meth c (c (? . 1) q syncheck:add-id-set)) q (3848 . 9)) ((q def ((lib "drracket/get-module-path.rkt") get-module-path-from-user)) q (16553 . 13)) ((c def c (c (? . 0) q annotations-mixin)) q (15655 . 3)) ((c form c (c (? . 0) q syncheck:add-id-set)) q (16346 . 2)) ((c form c (c (? . 0) q syncheck:add-jump-to-definition/phase-level+space)) q (16165 . 2)) ((c form c (c (? . 0) q syncheck:add-arrow/name-dup/pxpy)) q (16017 . 2)) ((c meth c (c (? . 1) q syncheck:add-arrow/name-dup/pxpy)) q (6601 . 31)) ((c form c (c (? . 0) q syncheck:add-arrow/name-dup)) q (15982 . 2)) ((c def c (c (? . 0) q current-annotations)) q (753 . 5)) ((c def c (c (? . 0) q current-max-to-send-at-once)) q (933 . 5)) ((c meth c (c (? . 1) q syncheck:add-arrow/name-dup)) q (5312 . 23)) ((c form c (c (? . 0) q syncheck:add-background-color)) q (15819 . 2)) ((c form c (c (? . 0) q syncheck:add-unused-require)) q (16448 . 2)) ((c meth c (c (? . 1) q syncheck:add-docs-menu)) q (2964 . 19)) ((c meth c (c (? . 1) q syncheck:add-prefixed-require-reference)) q (9491 . 17)) ((c form c (c (? . 0) q syncheck:add-definition-target/phase-level+space)) q (16260 . 2)) ((c form c (c (? . 0) q syncheck:add-definition-target)) q (16222 . 2)) ((c meth c (c (? . 1) q syncheck:add-background-color)) q (1911 . 11)) ((c def c (c (? . 2) q pkg-dirs-info/c)) q (18666 . 2)) ((c def c (c (? . 2) q current-library-collection-links-info/c)) q (18546 . 2)) ((c form c (c (? . 0) q syncheck:color-range)) q (16373 . 2)) ((c meth c (c (? . 1) q syncheck:add-definition-target/phase-level+space)) q (13349 . 15)) ((c form c (c (? . 0) q syncheck:add-prefixed-require-reference)) q (16401 . 2)) ((c def c (c (? . 0) q make-traversal)) q (456 . 7)) ((c form c (c (? . 0) q syncheck:add-docs-menu)) q (15894 . 2)) ((c def c (c (? . 2) q alternate-racket-clcl/clcp)) q (18231 . 8)) ((c form c (c (? . 0) q syncheck:add-tail-arrow)) q (16057 . 2)) ((c form c (c (? . 0) q syncheck:add-mouse-over-status)) q (16088 . 2)) ((c meth c (c (? . 1) q syncheck:add-unused-require)) q (10498 . 9)) ((c form c (c (? . 0) q syncheck:find-source-object)) q (15754 . 2)) ((c meth c (c (? . 1) q syncheck:find-source-object)) q (1184 . 4)) ((c meth c (c (? . 1) q syncheck:add-definition-target)) q (12716 . 13))))
 procedure
 (show-content  file-or-stx                       
               [#:fully-expanded? fully-expanded? 
@@ -233,6 +233,23 @@ method
   filename : path-string?
   submods : (listof symbol?)
 method
+(send a-syncheck-annotations syncheck:add-jump-to-definition/phase-level+space                    
+                                                                               source-obj         
+                                                                               start              
+                                                                               end                
+                                                                               id                 
+                                                                               filename           
+                                                                               submods            
+                                                                               phase-level+space) 
+ -> void?
+  source-obj : (not/c #f)
+  start : exact-nonnegative-integer?
+  end : exact-nonnegative-integer?
+  id : any/c
+  filename : path-string?
+  submods : (listof symbol?)
+  phase-level+space : phase+space-shift?
+method
 (send a-syncheck-annotations syncheck:add-definition-target            
                                                             source-obj 
                                                             start      
@@ -246,17 +263,39 @@ method
   id : symbol?
   mods : (listof symbol?)
 method
-(send a-syncheck-annotations syncheck:color-range source-obj 
-                                                  start      
-                                                  end        
-                                                  style-name 
-                                                  mode)      
+(send a-syncheck-annotations syncheck:add-definition-target/phase-level+space              
+                                                                              source-obj   
+                                                                              start        
+                                                                              finish       
+                                                                              id           
+                                                                              mods         
+                                                                              phase-level) 
+ -> void?
+  source-obj : (not/c #f)
+  start : exact-nonnegative-integer?
+  finish : exact-nonnegative-integer?
+  id : symbol?
+  mods : (listof symbol?)
+  phase-level : phase+space-shift?
+method
+(send a-syncheck-annotations syncheck:unused-binder            
+                                                    source-obj 
+                                                    left       
+                                                    right)     
+ -> void?
+  source-obj : (not/c #f)
+  left : exact-nonnegative-integer?
+  right : exact-nonnegative-integer?
+method
+(send a-syncheck-annotations syncheck:color-range source-obj  
+                                                  start       
+                                                  end         
+                                                  style-name) 
  -> void?
   source-obj : (not/c #f)
   start : exact-nonnegative-integer?
   end : exact-nonnegative-integer?
   style-name : any/c
-  mode : any/c
 method
 (send a-syncheck-annotations syncheck:add-rename-menu                       
                                                       id                    
@@ -295,6 +334,14 @@ syntax
 syncheck:add-mouse-over-status
 syntax
 syncheck:add-jump-to-definition
+syntax
+syncheck:add-jump-to-definition/phase-level+space
+syntax
+syncheck:add-definition-target
+syntax
+syncheck:add-definition-target/phase-level+space
+syntax
+syncheck:unused-binder
 syntax
 syncheck:add-id-set
 syntax

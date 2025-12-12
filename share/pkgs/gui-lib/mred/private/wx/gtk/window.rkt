@@ -236,7 +236,7 @@
   (lambda (gtk a)
     (let ([wx (gtk->wx gtk)])
       (when wx
-        (send wx save-size 
+        (send wx save-size
               (->normal (GtkAllocation-x a))
               (->normal (GtkAllocation-y a))
               (->normal (GtkAllocation-width a))
@@ -867,16 +867,21 @@
     (define/public (get-client-handle) (get-container-gtk))
 
     (define/public (popup-menu m x y)
-      (let ([gx (box x)]
-            [gy (box y)])
-        (client-to-screen gx gy)
-        (send m popup (unbox gx) (unbox gy)
-              (lambda (thunk) (queue-window-event this thunk)))))
+      (if wayland?
+          (send m popup x y (get-gtk)
+                (lambda (thunk) (queue-window-event this thunk)))
+          (let ([gx (box x)]
+                [gy (box y)])
+            (client-to-screen gx gy)
+            (send m popup (unbox gx) (unbox gy) #f
+                  (lambda (thunk) (queue-window-event this thunk))))))
 
     (define/public (center a b) (void))
     (define/public (refresh) (refresh-all-children))
 
     (define/public (refresh-all-children) (void))
+
+    (define/public (notify-children-top-realize) (void))
 
     (define/public (screen-to-client x y)
       (internal-screen-to-client x y))

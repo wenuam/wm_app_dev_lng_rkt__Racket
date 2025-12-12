@@ -1,5 +1,5 @@
-28794
-((3) 0 () 63 ((q lib "net/nntp.rkt") (q lib "net/imap.rkt") (q lib "net/http-client.rkt") (q lib "net/mime.rkt") (q lib "net/pop3.rkt") (q 36548 . 7) (q lib "net/tcp-sig.rkt") (q 32057 . 26) (q lib "net/head.rkt") (q 27966 . 8) (q 33496 . 4) (q lib "net/url.rkt") (q lib "net/cookie.rkt") (q 39106 . 4) (q lib "net/unihead.rkt") (q 38674 . 5) (q lib "net/dns.rkt") (q lib "net/uri-codec.rkt") (q 31183 . 5) (q lib "net/ftp.rkt") (q 38599 . 3) (q 30632 . 4) (q lib "net/url-structs.rkt") (q 5244 . 18) (q 35997 . 7) (q lib "net/qp.rkt") (q 35327 . 3) (q 30985 . 5) (q lib "net/cgi.rkt") (q 30797 . 5) (q 39754 . 3) (q 34137 . 3) (q 30530 . 3) (q 38961 . 4) (q lib "net/base64.rkt") (q 33939 . 3) (q lib "net/sendurl.rkt") (q 33404 . 3) (q 39366 . 4) (q 39512 . 3) (q 31883 . 6) (q 46299 . 3) (q lib "net/git-checkout.rkt") (q 33790 . 4) (q 32820 . 16) (q 39614 . 4) (q 35427 . 3) (q 33637 . 4) (q 31378 . 4) (q 5837 . 5) (q 35249 . 3) (q 48779 . 4) (q 38838 . 4) (q 34043 . 3) (q 30332 . 3) (q 31533 . 4) (q 30428 . 3) (q 39235 . 4) (q lib "net/smtp.rkt") (q 30257 . 3) (q 34237 . 3) (q lib "net/url-sig.rkt") (q lib "net/sendmail.rkt")) () (h ! (equal) ((c def c (c (? . 0) q make-unexpected-response)) c (? . 15)) ((c def c (c (? . 22) q url-scheme)) c (? . 23)) ((c def c (c (? . 1) q imap-connect)) q (22399 . 15)) ((q form ((lib "net/pop3-sig.rkt") pop3^)) q (31720 . 2)) ((c def c (c (? . 0) q struct:communicator)) c (? . 5)) ((c def c (c (? . 3) q entity-params)) c (? . 7)) ((c def c (c (? . 2) q http-sendrecv)) q (3526 . 20)) ((c def c (c (? . 1) q imap-list-child-mailboxes)) q (27328 . 9)) ((c sig-val c (c (? . 6) q tcp^ tcp-connect)) q (40358 . 12)) ((c def c (c (? . 2) q http-conn-recv!)) q (2245 . 10)) ((c def c (c (? . 8) q append-headers)) q (21139 . 4)) ((c def c (c (? . 4) q struct:communicator)) c (? . 9)) ((c def c (c (? . 3) q make-message)) c (? . 40)) ((c def c (c (? . 1) q imap-examine)) q (24143 . 5)) ((c def c (c (? . 0) q bad-newsgroup-line)) c (? . 13)) ((c def c (c (? . 4) q get-message/body)) q (29344 . 6)) ((c def c (c (? . 0) q premature-close)) c (? . 33)) ((c def c (c (? . 0) q communicator-port)) c (? . 5)) ((c def c (c (? . 17) q uri-userinfo-encode)) q (12176 . 3)) ((c def c (c (? . 11) q url-regexp)) q (6010 . 2)) ((q form ((lib "net/imap-sig.rkt") imap^)) q (27936 . 2)) ((q def ((lib "net/sendmail-unit.rkt") sendmail@)) q (20076 . 2)) ((c def c (c (? . 12) q cookie:add-path)) q (45553 . 4)) ((c def c (c (? . 4) q make-cannot-delete-message)) c (? . 18)) ((c sig-val c (c (? . 6) q tcp^ tcp-close)) q (41777 . 3)) ((c sig-val c (c (? . 6) q tcp^ tcp-accept/enable-break)) q (41584 . 3)) ((c def c (c (? . 3) q entity-type)) c (? . 7)) ((c def c (c (? . 0) q open-news-group)) q (37018 . 7)) ((c def c (c (? . 8) q extract-field)) q (20257 . 4)) ((c def c (c (? . 4) q communicator-receiver)) c (? . 9)) ((c def c (c (? . 3) q make-unexpected-termination)) c (? . 10)) ((c def c (c (? . 3) q mime-error)) c (? . 37)) ((c def c (c (? . 4) q make-illegal-message-number)) c (? . 27)) ((c def c (c (? . 3) q empty-subtype)) c (? . 31)) ((c def c (c (? . 4) q not-given-headers?)) c (? . 29)) ((c def c (c (? . 19) q ftp-directory-list)) q (13853 . 7)) ((c def c (c (? . 4) q password-rejected)) c (? . 32)) ((q def ((lib "net/ftp-unit.rkt") ftp@)) q (15943 . 2)) ((c def c (c (? . 4) q communicator?)) c (? . 9)) ((c def c (c (? . 3) q unexpected-termination?)) c (? . 10)) ((c def c (c (? . 3) q unexpected-termination)) c (? . 10)) ((c def c (c (? . 0) q nntp)) c (? . 20)) ((c def c (c (? . 3) q entity-body)) c (? . 7)) ((c def c (c (? . 42) q make-exn:fail:git)) c (? . 51)) ((c def c (c (? . 11) q post-impure-port)) q (8499 . 5)) ((c def c (c (? . 12) q cookie?)) q (44875 . 3)) ((c def c (c (? . 3) q missing-multipart-boundary-parameter?)) c (? . 47)) ((c def c (c (? . 11) q http-sendrecv/url)) q (10906 . 12)) ((c def c (c (? . 3) q disposition-params)) c (? . 44)) ((q def ((lib "net/uri-codec-unit.rkt") uri-codec@)) q (13230 . 2)) ((c def c (c (? . 36) q send-url/contents)) q (16578 . 11)) ((c def c (c (? . 11) q delete-pure-port)) q (7487 . 4)) ((c def c (c (? . 0) q make-bad-newsgroup-line)) c (? . 13)) ((c def c (c (? . 14) q decode-for-header)) q (22179 . 3)) ((c def c (c (? . 1) q imap-disconnect)) q (23785 . 3)) ((c def c (c (? . 12) q set-cookie)) q (45104 . 4)) ((c def c (c (? . 28) q get-cgi-method)) q (44648 . 2)) ((q form ((lib "net/nntp-sig.rkt") nntp^)) q (39890 . 2)) ((c def c (c (? . 0) q no-group-selected)) c (? . 39)) ((c def c (c (? . 16) q srv-rr-port)) c (? . 24)) ((c def c (c (? . 14) q encode-for-header)) q (22115 . 3)) ((c def c (c (? . 4) q make-disconnect-not-quiet)) c (? . 48)) ((c def c (c (? . 0) q unexpected-response-code)) c (? . 15)) ((c def c (c (? . 16) q dns-get-address)) q (35583 . 7)) ((c def c (c (? . 2) q http-conn?)) q (0 . 3)) ((q def ((lib "net/dns-unit.rkt") dns@)) q (36498 . 2)) ((c def c (c (? . 0) q body-of-message)) q (37645 . 5)) ((c def c (c (? . 17) q uri-path-segment-unreserved-decode)) q (12545 . 3)) ((c def c (c (? . 4) q cannot-delete-message)) c (? . 18)) ((q def ((lib "net/url-unit.rkt") url@)) q (11820 . 2)) ((q def ((lib "net/mime-unit.rkt") mime@)) q (34355 . 2)) ((c def c (c (? . 19) q ftp-delete-file)) q (15437 . 4)) ((c sig-val c (c (? . 6) q tcp^ tcp-accept-ready?)) q (41692 . 3)) ((c def c (c (? . 4) q not-ready-for-transaction)) c (? . 21)) ((c def c (c (? . 0) q nntp?)) c (? . 20)) ((c def c (c (? . 25) q struct:qp-wrong-input)) c (? . 26)) ((c def c (c (? . 4) q not-ready-for-transaction?)) c (? . 21)) ((c def c (c (? . 11) q call/input-url)) q (9774 . 10)) ((c sig-val c (c (? . 6) q tcp^ tcp-listener?)) q (41851 . 3)) ((c def c (c (? . 1) q imap-copy)) q (26413 . 5)) ((c def c (c (? . 17) q current-alist-separator-mode)) q (13018 . 5)) ((c def c (c (? . 22) q url?)) c (? . 23)) ((c def c (c (? . 11) q head-impure-port)) q (7847 . 4)) ((c def c (c (? . 16) q struct:srv-rr)) c (? . 24)) ((c def c (c (? . 11) q options-pure-port)) q (7607 . 4)) ((c def c (c (? . 11) q get-impure-port)) q (7728 . 4)) ((c def c (c (? . 0) q make-authentication-rejected)) c (? . 30)) ((c def c (c (? . 25) q make-qp-wrong-input)) c (? . 26)) ((c def c (c (? . 1) q imap-connect*)) q (23169 . 18)) ((q def ((lib "net/cookie-unit.rkt") cookie@)) q (46395 . 2)) ((c def c (c (? . 1) q imap-uidvalidity)) q (24944 . 3)) ((q form ((lib "net/sendmail-sig.rkt") sendmail^)) q (20102 . 2)) ((c def c (c (? . 0) q authenticate-user)) q (37227 . 7)) ((c def c (c (? . 19) q ftp-download-file)) q (14209 . 14)) ((c def c (c (? . 16) q srv-rr-priority)) c (? . 24)) ((c def c (c (? . 0) q unexpected-response)) c (? . 15)) ((c def c (c (? . 4) q illegal-message-number-message)) c (? . 27)) ((q form ((lib "net/mime-sig.rkt") mime^)) q (34377 . 2)) ((c def c (c (? . 17) q uri-path-segment-encode)) q (12028 . 3)) ((c def c (c (? . 2) q base-ssl?/c)) q (5176 . 2)) ((c def c (c (? . 19) q ftp-rename-file)) q (15803 . 5)) ((c def c (c (? . 1) q imap-get-expunges)) q (25200 . 3)) ((q def ((lib "net/pop3-unit.rkt") pop3@)) q (31698 . 2)) ((c def c (c (? . 17) q uri-userinfo-decode)) q (12246 . 3)) ((c def c (c (? . 28) q output-http-headers)) q (43753 . 2)) ((c def c (c (? . 12) q cookie:secure)) q (45757 . 4)) ((c def c (c (? . 16) q srv-rr-target)) c (? . 24)) ((c def c (c (? . 4) q struct:not-given-headers)) c (? . 29)) ((c def c (c (? . 0) q authentication-rejected?)) c (? . 30)) ((c def c (c (? . 0) q bad-newsgroup-line?)) c (? . 13)) ((c def c (c (? . 3) q struct:empty-subtype)) c (? . 31)) ((c def c (c (? . 0) q article-not-in-group?)) c (? . 38)) ((c def c (c (? . 4) q illegal-message-number)) c (? . 27)) ((c def c (c (? . 4) q struct:not-ready-for-transaction)) c (? . 21)) ((c def c (c (? . 34) q base64-decode-stream)) q (34724 . 4)) ((c def c (c (? . 4) q struct:password-rejected)) c (? . 32)) ((c def c (c (? . 0) q premature-close-communicator)) c (? . 33)) ((q form ((lib "net/base64-sig.rkt") base64^)) q (34849 . 2)) ((c def c (c (? . 34) q base64-encode)) q (34407 . 4)) ((c def c (c (? . 4) q get-mailbox-status)) q (28752 . 4)) ((c def c (c (? . 1) q imap-uidnext)) q (24839 . 3)) ((c def c (c (? . 3) q make-empty-mechanism)) c (? . 35)) ((c def c (c (? . 3) q empty-mechanism)) c (? . 35)) ((c def c (c (? . 36) q unix-browser-list)) q (17375 . 2)) ((c def c (c (? . 28) q generate-link-text)) q (44464 . 4)) ((c def c (c (? . 3) q mime-error?)) c (? . 37)) ((c def c (c (? . 0) q make-premature-close)) c (? . 33)) ((c def c (c (? . 3) q empty-subtype?)) c (? . 31)) ((c def c (c (? . 25) q qp-wrong-input?)) c (? . 26)) ((c def c (c (? . 4) q make-communicator)) c (? . 9)) ((c def c (c (? . 22) q url-port)) c (? . 23)) ((c def c (c (? . 4) q cannot-delete-message-message)) c (? . 18)) ((q form ((lib "net/head-sig.rkt") head^)) q (22085 . 2)) ((c def c (c (? . 28) q generate-html-output)) q (43796 . 15)) ((c def c (c (? . 4) q communicator-port)) c (? . 9)) ((c def c (c (? . 8) q remove-field)) q (20601 . 4)) ((c def c (c (? . 3) q entity-parts)) c (? . 7)) ((c def c (c (? . 36) q send-url/mac)) q (17063 . 4)) ((c def c (c (? . 4) q make-pop3)) c (? . 59)) ((c def c (c (? . 16) q dns-get-mail-exchanger)) q (36316 . 4)) ((c def c (c (? . 22) q make-url)) c (? . 23)) ((c def c (c (? . 25) q qp-encode)) q (34881 . 3)) ((c def c (c (? . 17) q uri-unreserved-decode)) q (12388 . 3)) ((c def c (c (? . 4) q struct:cannot-delete-message)) c (? . 18)) ((c def c (c (? . 0) q article-not-in-group)) c (? . 38)) ((c def c (c (? . 0) q bad-newsgroup-line-line)) c (? . 13)) ((q def ((lib "net/smtp-unit.rkt") smtp@)) q (18967 . 2)) ((c def c (c (? . 1) q imap-port-number)) q (23046 . 4)) ((c def c (c (? . 0) q make-no-group-selected)) c (? . 39)) ((c def c (c (? . 11) q current-proxy-servers)) q (10146 . 5)) ((c def c (c (? . 0) q article-not-found-article)) c (? . 45)) ((c def c (c (? . 12) q get-cookie/single)) q (46168 . 4)) ((c def c (c (? . 1) q imap-noop)) q (24343 . 4)) ((c def c (c (? . 28) q extract-binding/single)) q (43580 . 4)) ((c def c (c (? . 3) q struct:malformed-multipart-entity)) c (? . 43)) ((c def c (c (? . 12) q cookie-error?)) c (? . 41)) ((c def c (c (? . 3) q struct:message)) c (? . 40)) ((c def c (c (? . 11) q purify-port)) q (8858 . 3)) ((c def c (c (? . 4) q username-rejected?)) c (? . 56)) ((c def c (c (? . 25) q struct:qp-wrong-line-size)) c (? . 46)) ((c def c (c (? . 4) q make-not-ready-for-transaction)) c (? . 21)) ((c def c (c (? . 3) q empty-disposition-type)) c (? . 60)) ((c def c (c (? . 12) q make-cookie-error)) c (? . 41)) ((c def c (c (? . 42) q current-git-password)) q (48640 . 4)) ((c def c (c (? . 16) q srv-rr?)) c (? . 24)) ((c def c (c (? . 28) q bindings-as-html)) q (44706 . 3)) ((c def c (c (? . 0) q bad-status-line-line)) c (? . 52)) ((c def c (c (? . 3) q make-malformed-multipart-entity)) c (? . 43)) ((q form ((lib "net/smtp-sig.rkt") smtp^)) q (18989 . 2)) ((c def c (c (? . 3) q disposition-creation)) c (? . 44)) ((q form ((lib "net/cgi-sig.rkt") cgi^)) q (44846 . 2)) ((c def c (c (? . 3) q disposition-size)) c (? . 44)) ((c def c (c (? . 0) q generic-message-command)) q (38000 . 9)) ((c def c (c (? . 4) q malformed-server-response)) c (? . 55)) ((c def c (c (? . 0) q head-of-message)) q (37452 . 5)) ((c def c (c (? . 25) q qp-error)) c (? . 50)) ((c def c (c (? . 17) q uri-path-segment-unreserved-encode)) q (12460 . 3)) ((c def c (c (? . 17) q uri-unreserved-encode)) q (12316 . 3)) ((c def c (c (? . 12) q cookie-value?)) q (45045 . 3)) ((c def c (c (? . 11) q path->url)) q (6330 . 3)) ((c def c (c (? . 1) q imap-connection?)) q (22337 . 3)) ((c def c (c (? . 12) q cookie:add-comment)) q (45207 . 4)) ((c def c (c (? . 3) q disposition)) c (? . 44)) ((c def c (c (? . 22) q url-path-absolute?)) c (? . 23)) ((c def c (c (? . 0) q make-communicator)) c (? . 5)) ((c def c (c (? . 1) q imap-poll)) q (24480 . 3)) ((c def c (c (? . 1) q imap-status)) q (26903 . 5)) ((c def c (c (? . 28) q get-bindings/get)) q (43314 . 3)) ((c def c (c (? . 4) q cannot-delete-message?)) c (? . 18)) ((c def c (c (? . 2) q http-conn-open!)) q (220 . 11)) ((c def c (c (? . 8) q standard-message-header)) q (21293 . 11)) ((c def c (c (? . 4) q communicator-sender)) c (? . 9)) ((c def c (c (? . 1) q imap-unseen)) q (24735 . 3)) ((c def c (c (? . 0) q make-desired-header)) q (38370 . 3)) ((c def c (c (? . 0) q make-non-existent-group)) c (? . 57)) ((c def c (c (? . 0) q struct:article-not-found)) c (? . 45)) ((c def c (c (? . 1) q imap-flag->symbol)) q (25982 . 3)) ((c def c (c (? . 22) q url-host)) c (? . 23)) ((c def c (c (? . 1) q imap-append)) q (26605 . 7)) ((c def c (c (? . 25) q qp-decode-stream)) q (35152 . 4)) ((c def c (c (? . 11) q string->url)) q (6039 . 3)) ((c def c (c (? . 25) q qp-wrong-line-size)) c (? . 46)) ((c def c (c (? . 4) q communicator-state)) c (? . 9)) ((c def c (c (? . 25) q qp-encode-stream)) q (35001 . 5)) ((c def c (c (? . 2) q base-ssl?-tnl/c)) q (5208 . 2)) ((c def c (c (? . 0) q communicator-server)) c (? . 5)) ((c def c (c (? . 11) q get-pure-port)) q (7067 . 7)) ((c def c (c (? . 3) q missing-multipart-boundary-parameter)) c (? . 47)) ((c def c (c (? . 4) q disconnect-not-quiet)) c (? . 48)) ((c def c (c (? . 0) q struct:unexpected-response)) c (? . 15)) ((c def c (c (? . 8) q empty-header)) q (20136 . 2)) ((c def c (c (? . 11) q combine-url/relative)) q (6101 . 4)) ((c def c (c (? . 12) q cookie-name?)) q (44987 . 3)) ((c def c (c (? . 0) q no-group-selected?)) c (? . 39)) ((c def c (c (? . 42) q current-git-username)) q (48501 . 4)) ((c def c (c (? . 4) q not-given-headers)) c (? . 29)) ((c def c (c (? . 1) q imap-get-updates)) q (25393 . 5)) ((c def c (c (? . 22) q path/param-path)) c (? . 49)) ((c def c (c (? . 25) q qp-wrong-line-size?)) c (? . 46)) ((c def c (c (? . 8) q extract-all-fields)) q (20413 . 5)) ((c def c (c (? . 1) q imap-mailbox-flags)) q (27775 . 4)) ((c def c (c (? . 3) q entity-id)) c (? . 7)) ((c def c (c (? . 2) q http-conn-close!)) q (1200 . 3)) ((c def c (c (? . 3) q empty-mechanism?)) c (? . 35)) ((c def c (c (? . 2) q http-conn-open)) q (753 . 9)) ((c def c (c (? . 4) q illegal-message-number-communicator)) c (? . 27)) ((c sig-val c (c (? . 6) q tcp^ tcp-listen)) q (39949 . 10)) ((c form c (c (? . 6) q tcp^)) q (39920 . 2)) ((c def c (c (? . 22) q struct:path/param)) c (? . 49)) ((c def c (c (? . 0) q unexpected-response-text)) c (? . 15)) ((c def c (c (? . 17) q form-urlencoded->alist)) q (12899 . 4)) ((c def c (c (? . 58) q smtp-sending-end-of-message)) q (18842 . 4)) ((c def c (c (? . 4) q make-password-rejected)) c (? . 32)) ((c def c (c (? . 0) q article-not-found)) c (? . 45)) ((c def c (c (? . 25) q qp-wrong-input)) c (? . 26)) ((c def c (c (? . 25) q qp-error?)) c (? . 50)) ((c def c (c (? . 22) q url)) c (? . 23)) ((c def c (c (? . 1) q imap-pending-expunges?)) q (25308 . 3)) ((q def ((lib "net/cgi-unit.rkt") cgi@)) q (44825 . 2)) ((c def c (c (? . 0) q struct:no-group-selected)) c (? . 39)) ((c def c (c (? . 16) q dns-find-nameserver)) q (36436 . 2)) ((c def c (c (? . 11) q http-connection?)) q (9564 . 3)) ((c def c (c (? . 34) q base64-decode)) q (34516 . 3)) ((c sig-val c (c (? . 6) q tcp^ tcp-accept)) q (41489 . 3)) ((c def c (c (? . 11) q post-pure-port)) q (8212 . 5)) ((c def c (c (? . 22) q make-path/param)) c (? . 49)) ((c def c (c (? . 3) q message-version)) c (? . 40)) ((c def c (c (? . 28) q get-bindings)) q (43139 . 3)) ((c def c (c (? . 8) q assemble-address-field)) q (21976 . 3)) ((c def c (c (? . 11) q put-pure-port)) q (8356 . 5)) ((c def c (c (? . 0) q struct:nntp)) c (? . 20)) ((c def c (c (? . 3) q make-entity)) c (? . 7)) ((c def c (c (? . 1) q imap-reset-new!)) q (25125 . 3)) ((c def c (c (? . 42) q exn:fail:git)) c (? . 51)) ((c def c (c (? . 3) q make-mime-error)) c (? . 37)) ((c def c (c (? . 4) q disconnect-not-quiet?)) c (? . 48)) ((c def c (c (? . 22) q path/param)) c (? . 49)) ((c def c (c (? . 19) q ftp-delete-directory)) q (15681 . 4)) ((c def c (c (? . 4) q authenticate/plain-text)) q (28512 . 7)) ((c def c (c (? . 11) q make-http-connection)) q (9626 . 2)) ((c def c (c (? . 1) q imap-force-disconnect)) q (23860 . 3)) ((c def c (c (? . 4) q get-message/complete)) q (28928 . 6)) ((q form ((lib "net/uri-codec-sig.rkt") uri-codec^)) q (13257 . 2)) ((c def c (c (? . 17) q uri-path-segment-decode)) q (12102 . 3)) ((c def c (c (? . 22) q path/param?)) c (? . 49)) ((c def c (c (? . 0) q make-bad-status-line)) c (? . 52)) ((c def c (c (? . 3) q struct:unexpected-termination)) c (? . 10)) ((c def c (c (? . 17) q alist->form-urlencoded)) q (12776 . 3)) ((c def c (c (? . 0) q make-article-not-found)) c (? . 45)) ((c def c (c (? . 3) q entity)) c (? . 7)) ((c def c (c (? . 3) q make-empty-subtype)) c (? . 31)) ((c def c (c (? . 4) q communicator-server)) c (? . 9)) ((c def c (c (? . 25) q make-qp-error)) c (? . 50)) ((c def c (c (? . 3) q mime-analyze)) q (31750 . 4)) ((c sig-val c (c (? . 6) q tcp^ tcp-connect/enable-break)) q (40910 . 13)) ((c def c (c (? . 0) q struct:authentication-rejected)) c (? . 30)) ((c def c (c (? . 25) q qp-decode)) q (34941 . 3)) ((c def c (c (? . 4) q make-cannot-connect)) c (? . 54)) ((c def c (c (? . 3) q disposition-modification)) c (? . 44)) ((c def c (c (? . 4) q delete-message)) q (29545 . 5)) ((c def c (c (? . 1) q imap-recent)) q (24643 . 3)) ((c def c (c (? . 42) q exn:fail:git?)) c (? . 51)) ((c def c (c (? . 12) q cookie:add-max-age)) q (45426 . 4)) ((c def c (c (? . 36) q send-url/file)) q (16218 . 9)) ((c def c (c (? . 3) q empty-type)) c (? . 53)) ((c def c (c (? . 28) q string->html)) q (44401 . 3)) ((c sig-val c (c (? . 6) q tcp^ tcp-abandon-port)) q (41910 . 3)) ((c def c (c (? . 1) q imap-store)) q (26120 . 6)) ((c def c (c (? . 42) q struct:exn:fail:git)) c (? . 51)) ((c def c (c (? . 0) q newnews-since)) q (37838 . 4)) ((c def c (c (? . 3) q empty-type?)) c (? . 53)) ((c def c (c (? . 1) q imap-new?)) q (25053 . 3)) ((c def c (c (? . 1) q imap-messages)) q (24549 . 3)) ((c def c (c (? . 4) q get-unique-id/all)) q (29899 . 4)) ((c def c (c (? . 3) q disposition-read)) c (? . 44)) ((c def c (c (? . 12) q cookie:add-expires)) q (45656 . 4)) ((c def c (c (? . 4) q cannot-connect?)) c (? . 54)) ((c def c (c (? . 0) q bad-status-line?)) c (? . 52)) ((c def c (c (? . 22) q url-query)) c (? . 23)) ((c def c (c (? . 4) q make-malformed-server-response)) c (? . 55)) ((c def c (c (? . 0) q make-article-not-in-group)) c (? . 38)) ((c def c (c (? . 4) q struct:username-rejected)) c (? . 56)) ((c def c (c (? . 0) q non-existent-group)) c (? . 57)) ((c def c (c (? . 58) q smtp-send-message)) q (17421 . 29)) ((c def c (c (? . 0) q non-existent-group?)) c (? . 57)) ((c def c (c (? . 0) q connect-to-server)) q (36777 . 4)) ((c def c (c (? . 0) q premature-close?)) c (? . 33)) ((c def c (c (? . 4) q pop3?)) c (? . 59)) ((c def c (c (? . 11) q url->path)) q (6425 . 4)) ((c def c (c (? . 4) q get-message/headers)) q (29137 . 6)) ((c def c (c (? . 8) q extract-addresses)) q (21737 . 7)) ((c def c (c (? . 3) q struct:disposition)) c (? . 44)) ((c def c (c (? . 12) q valid-domain?)) q (44928 . 3)) ((c def c (c (? . 3) q struct:mime-error)) c (? . 37)) ((q def ((lib "net/nntp-unit.rkt") nntp@)) q (39868 . 2)) ((q def ((lib "net/head-unit.rkt") head@)) q (22063 . 2)) ((c def c (c (? . 8) q replace-field)) q (20938 . 5)) ((c def c (c (? . 11) q current-no-proxy-servers)) q (10449 . 4)) ((c def c (c (? . 1) q imap-reselect)) q (23941 . 5)) ((q def ((lib "net/tcp-unit.rkt") tcp@)) q (42257 . 2)) ((c def c (c (? . 1) q imap-create-mailbox)) q (27200 . 4)) ((c def c (c (? . 19) q ftp-establish-connection)) q (13353 . 9)) ((c def c (c (? . 22) q path/param-param)) c (? . 49)) ((c def c (c (? . 1) q imap-expunge)) q (26341 . 3)) ((c def c (c (? . 25) q struct:qp-error)) c (? . 50)) ((c def c (c (? . 3) q entity-fields)) c (? . 7)) ((c def c (c (? . 4) q cannot-delete-message-communicator)) c (? . 18)) ((c def c (c (? . 1) q symbol->imap-flag)) q (26052 . 3)) ((c def c (c (? . 0) q struct:non-existent-group)) c (? . 57)) ((c def c (c (? . 3) q entity-subtype)) c (? . 7)) ((c def c (c (? . 0) q communicator-receiver)) c (? . 5)) ((c def c (c (? . 1) q imap-pending-updates?)) q (25563 . 3)) ((c def c (c (? . 22) q struct:url)) c (? . 23)) ((c def c (c (? . 16) q dns-get-name)) q (36206 . 4)) ((c def c (c (? . 3) q malformed-multipart-entity-msg)) c (? . 43)) ((c def c (c (? . 11) q file-url-path-convention-type)) q (6745 . 4)) ((c def c (c (? . 12) q struct:cookie-error)) c (? . 41)) ((c def c (c (? . 4) q make-not-given-headers)) c (? . 29)) ((c def c (c (? . 0) q struct:bad-status-line)) c (? . 52)) ((q form ((lib "net/ftp-sig.rkt") ftp^)) q (15964 . 2)) ((c def c (c (? . 11) q get-pure-port/headers)) q (8922 . 14)) ((c def c (c (? . 0) q bad-status-line)) c (? . 52)) ((c def c (c (? . 3) q make-empty-disposition-type)) c (? . 60)) ((c def c (c (? . 11) q current-url-encode-mode)) q (6902 . 4)) ((c def c (c (? . 0) q disconnect-from-server)) q (36923 . 3)) ((c def c (c (? . 1) q imap-get-hierarchy-delimiter)) q (27686 . 3)) ((c def c (c (? . 3) q struct:empty-type)) c (? . 53)) ((c def c (c (? . 11) q options-impure-port)) q (8089 . 4)) ((c def c (c (? . 4) q struct:pop3)) c (? . 59)) ((c def c (c (? . 3) q make-missing-multipart-boundary-parameter)) c (? . 47)) ((c def c (c (? . 62) q send-mail-message)) q (19535 . 15)) ((q def ((lib "net/url-connect.rkt") current-https-protocol)) q (11643 . 4)) ((c def c (c (? . 11) q proxiable-url-schemes)) q (10368 . 3)) ((c def c (c (? . 4) q not-ready-for-transaction-communicator)) c (? . 21)) ((c def c (c (? . 4) q make-username-rejected)) c (? . 56)) ((c def c (c (? . 17) q form-urlencoded-encode)) q (12630 . 3)) ((c def c (c (? . 19) q ftp-cd)) q (13747 . 4)) ((q form ((lib "net/qp-sig.rkt") qp^)) q (35555 . 2)) ((c def c (c (? . 22) q url-user)) c (? . 23)) ((c def c (c (? . 4) q connect-to-server)) q (28271 . 4)) ((c def c (c (? . 4) q extract-desired-headers)) q (30112 . 4)) ((c def c (c (? . 28) q extract-bindings)) q (43403 . 4)) ((c def c (c (? . 12) q cookie-error)) c (? . 41)) ((c def c (c (? . 0) q communicator)) c (? . 5)) ((c def c (c (? . 0) q extract-desired-headers)) q (38454 . 4)) ((c def c (c (? . 19) q ftp-close-connection)) q (13660 . 3)) ((c def c (c (? . 3) q message?)) c (? . 40)) ((c def c (c (? . 3) q message-fields)) c (? . 40)) ((c def c (c (? . 0) q unexpected-response?)) c (? . 15)) ((c form c (c (? . 61) q url+scheme^)) q (11870 . 2)) ((c def c (c (? . 4) q password-rejected?)) c (? . 32)) ((q form ((lib "net/cookie-sig.rkt") cookie^)) q (46419 . 2)) ((c def c (c (? . 19) q ftp-upload-file)) q (14847 . 13)) ((q def ((lib "net/imap-unit.rkt") imap@)) q (27914 . 2)) ((c def c (c (? . 0) q struct:article-not-in-group)) c (? . 38)) ((c def c (c (? . 3) q malformed-multipart-entity)) c (? . 43)) ((c def c (c (? . 1) q imap-get-messages)) q (25647 . 8)) ((c def c (c (? . 0) q authentication-rejected)) c (? . 30)) ((c def c (c (? . 0) q struct:premature-close)) c (? . 33)) ((c def c (c (? . 12) q print-cookie)) q (45982 . 3)) ((c def c (c (? . 4) q username-rejected)) c (? . 56)) ((c def c (c (? . 12) q cookie:version)) q (45859 . 4)) ((c def c (c (? . 36) q external-browser)) q (17189 . 4)) ((c def c (c (? . 2) q http-conn-send!)) q (1402 . 17)) ((q def ((lib "net/ssl-tcp-unit.rkt") make-ssl-tcp@)) q (42382 . 15)) ((c def c (c (? . 3) q empty-disposition-type?)) c (? . 60)) ((c def c (c (? . 11) q netscape/string->url)) q (6203 . 3)) ((c def c (c (? . 42) q git-checkout)) q (46451 . 40)) ((c def c (c (? . 28) q get-bindings/post)) q (43224 . 3)) ((c def c (c (? . 0) q make-nntp)) c (? . 20)) ((c def c (c (? . 3) q struct:missing-multipart-boundary-parameter)) c (? . 47)) ((c def c (c (? . 17) q form-urlencoded-decode)) q (12703 . 3)) ((c def c (c (? . 11) q tcp-or-tunnel-connect)) q (11478 . 6)) ((c def c (c (? . 11) q proxy-server-for)) q (10640 . 5)) ((c def c (c (? . 4) q pop3)) c (? . 59)) ((c def c (c (? . 14) q generalize-encoding)) q (22243 . 3)) ((c def c (c (? . 11) q head-pure-port)) q (7369 . 4)) ((c def c (c (? . 0) q struct:bad-newsgroup-line)) c (? . 13)) ((c def c (c (? . 4) q disconnect-from-server)) q (28417 . 3)) ((c def c (c (? . 12) q cookie:add-domain)) q (45315 . 4)) ((c sig-val c (c (? . 6) q tcp^ tcp-addresses)) q (41983 . 7)) ((c def c (c (? . 3) q struct:entity)) c (? . 7)) ((c def c (c (? . 4) q communicator)) c (? . 9)) ((c def c (c (? . 3) q entity-disposition)) c (? . 7)) ((c def c (c (? . 22) q url-fragment)) c (? . 23)) ((c def c (c (? . 1) q imap-mailbox-exists?)) q (27068 . 4)) ((c def c (c (? . 19) q ftp-make-directory)) q (15561 . 4)) ((c def c (c (? . 11) q url->string)) q (6271 . 3)) ((c def c (c (? . 11) q relative-path->relative-url-string)) q (6575 . 4)) ((c def c (c (? . 4) q make-desired-header)) q (30028 . 3)) ((c def c (c (? . 34) q base64-encode-stream)) q (34580 . 5)) ((c def c (c (? . 4) q not-given-headers-communicator)) c (? . 29)) ((c def c (c (? . 2) q http-conn)) q (182 . 2)) ((c def c (c (? . 11) q http-connection-close)) q (9681 . 3)) ((c def c (c (? . 0) q article-not-found?)) c (? . 45)) ((c def c (c (? . 2) q http-conn-abandon!)) q (1266 . 3)) ((c def c (c (? . 19) q ftp-connection?)) q (13292 . 3)) ((c def c (c (? . 2) q http-conn-enliven!)) q (1334 . 3)) ((c def c (c (? . 4) q get-unique-id/single)) q (29715 . 5)) ((c def c (c (? . 28) q generate-error-output)) q (44568 . 3)) ((c def c (c (? . 3) q entity-other)) c (? . 7)) ((c def c (c (? . 19) q ftp-make-file-seconds)) q (14120 . 3)) ((c def c (c (? . 4) q struct:cannot-connect)) c (? . 54)) ((c def c (c (? . 3) q disposition-type)) c (? . 44)) ((c def c (c (? . 2) q data-procedure/c)) q (5129 . 2)) ((c def c (c (? . 3) q malformed-multipart-entity?)) c (? . 43)) ((c def c (c (? . 8) q data-lines->data)) q (21664 . 3)) ((c def c (c (? . 3) q entity-charset)) c (? . 7)) ((c def c (c (? . 4) q malformed-server-response?)) c (? . 55)) ((c def c (c (? . 36) q browser-preference?)) q (17310 . 3)) ((c def c (c (? . 16) q srv-rr)) c (? . 24)) ((c form c (c (? . 61) q url^)) q (11841 . 2)) ((c def c (c (? . 4) q not-given-headers-message)) c (? . 29)) ((c def c (c (? . 3) q make-disposition)) c (? . 44)) ((c def c (c (? . 8) q validate-header)) q (20167 . 3)) ((c def c (c (? . 11) q display-pure-port)) q (8790 . 3)) ((c def c (c (? . 2) q http-conn-CONNECT-tunnel)) q (4473 . 14)) ((c def c (c (? . 4) q disconnect-not-quiet-communicator)) c (? . 48)) ((c def c (c (? . 3) q entity?)) c (? . 7)) ((c def c (c (? . 36) q send-url)) q (15993 . 7)) ((c def c (c (? . 17) q uri-decode)) q (11967 . 3)) ((c def c (c (? . 12) q get-cookie)) q (46051 . 4)) ((c def c (c (? . 3) q message-entity)) c (? . 40)) ((q form ((lib "net/dns-sig.rkt") dns^)) q (36519 . 2)) ((c def c (c (? . 3) q disposition?)) c (? . 44)) ((c def c (c (? . 8) q insert-field)) q (20747 . 5)) ((c def c (c (? . 0) q non-existent-group-group)) c (? . 57)) ((c def c (c (? . 11) q put-impure-port)) q (8645 . 5)) ((c def c (c (? . 2) q http-conn-liveable?)) q (117 . 3)) ((c def c (c (? . 4) q struct:malformed-server-response)) c (? . 55)) ((c def c (c (? . 11) q delete-impure-port)) q (7967 . 4)) ((c def c (c (? . 4) q illegal-message-number?)) c (? . 27)) ((c def c (c (? . 3) q disposition-filename)) c (? . 44)) ((c def c (c (? . 2) q http-conn-live?)) q (56 . 3)) ((c def c (c (? . 16) q dns-get-srv)) q (35810 . 6)) ((q def ((lib "net/base64-unit.rkt") base64@)) q (34825 . 2)) ((c def c (c (? . 3) q struct:empty-mechanism)) c (? . 35)) ((c def c (c (? . 3) q entity-description)) c (? . 7)) ((c def c (c (? . 2) q http-conn-sendrecv!)) q (2665 . 18)) ((c def c (c (? . 0) q communicator-sender)) c (? . 5)) ((c def c (c (? . 25) q make-qp-wrong-line-size)) c (? . 46)) ((c def c (c (? . 3) q struct:empty-disposition-type)) c (? . 60)) ((c def c (c (? . 4) q malformed-server-response-communicator)) c (? . 55)) ((q def ((lib "net/qp-unit.rkt") qp@)) q (35535 . 2)) ((c def c (c (? . 62) q send-mail-message/port)) q (19019 . 13)) ((c def c (c (? . 4) q struct:illegal-message-number)) c (? . 27)) ((c def c (c (? . 17) q uri-encode)) q (11906 . 3)) ((c def c (c (? . 4) q cannot-connect)) c (? . 54)) ((c def c (c (? . 3) q entity-encoding)) c (? . 7)) ((c def c (c (? . 4) q struct:disconnect-not-quiet)) c (? . 48)) ((c def c (c (? . 0) q communicator?)) c (? . 5)) ((q def ((lib "net/tcp-redirect.rkt") tcp-redirect)) q (42278 . 3)) ((c def c (c (? . 3) q make-empty-type)) c (? . 53)) ((c def c (c (? . 22) q url-path)) c (? . 23)) ((c def c (c (? . 11) q url-exception?)) q (10846 . 3)) ((c def c (c (? . 0) q article-not-in-group-article)) c (? . 38)) ((c def c (c (? . 16) q srv-rr-weight)) c (? . 24)) ((c def c (c (? . 3) q unexpected-termination-msg)) c (? . 10)) ((c def c (c (? . 3) q message)) c (? . 40))))
+28994
+((3) 0 () 63 ((q lib "net/pop3.rkt") (q lib "net/http-client.rkt") (q lib "net/mime.rkt") (q lib "net/uri-codec.rkt") (q 32377 . 5) (q 32565 . 5) (q lib "net/nntp.rkt") (q lib "net/url-structs.rkt") (q lib "net/git-checkout.rkt") (q lib "net/tcp-sig.rkt") (q lib "net/imap.rkt") (q lib "net/url.rkt") (q 41139 . 4) (q 41279 . 3) (q 35052 . 4) (q lib "net/cgi.rkt") (q lib "net/ftp.rkt") (q 40486 . 4) (q 38099 . 7) (q lib "net/cookie.rkt") (q 34401 . 16) (q 5234 . 18) (q 29550 . 8) (q 33464 . 6) (q lib "net/head.rkt") (q 40891 . 4) (q 33638 . 26) (q 35693 . 3) (q 32763 . 5) (q 31912 . 3) (q 32008 . 3) (q lib "net/dns.rkt") (q 37553 . 7) (q 32110 . 3) (q lib "net/base64.rkt") (q 35346 . 4) (q 40760 . 4) (q lib "net/qp.rkt") (q 33113 . 4) (q 31837 . 3) (q 47365 . 3) (q 32212 . 4) (q 40631 . 4) (q lib "net/sendmail.rkt") (q lib "net/sendurl.rkt") (q lib "net/url-sig.rkt") (q 40199 . 5) (q 5797 . 5) (q 35599 . 3) (q 35495 . 3) (q 32958 . 4) (q 35193 . 4) (q 40124 . 3) (q 35793 . 3) (q 36883 . 3) (q 34960 . 3) (q 41037 . 3) (q lib "net/smtp.rkt") (q 40363 . 4) (q 49845 . 4) (q 36983 . 3) (q 36805 . 3) (q lib "net/unihead.rkt")) () (h ! (equal) ((c def c (c (? . 31) q struct:srv-rr)) c (? . 32)) ((c def c (c (? . 0) q username-rejected?)) c (? . 30)) ((c def c (c (? . 0) q not-given-headers-message)) c (? . 4)) ((c def c (c (? . 8) q git-checkout)) q (47517 . 40)) ((c def c (c (? . 2) q message)) c (? . 23)) ((c def c (c (? . 1) q http-conn?)) q (0 . 3)) ((c def c (c (? . 1) q data-procedure/c)) q (5114 . 2)) ((c def c (c (? . 10) q imap-create-mailbox)) q (28784 . 4)) ((c def c (c (? . 0) q password-rejected)) c (? . 33)) ((q form ((lib "net/sendmail-sig.rkt") sendmail^)) q (21144 . 2)) ((c def c (c (? . 2) q struct:unexpected-termination)) c (? . 14)) ((c def c (c (? . 0) q get-mailbox-status)) q (30332 . 4)) ((c def c (c (? . 15) q get-cgi-method)) q (45723 . 2)) ((c def c (c (? . 3) q alist->form-urlencoded)) q (12726 . 3)) ((c def c (c (? . 3) q uri-encode)) q (11856 . 3)) ((c def c (c (? . 0) q not-given-headers-communicator)) c (? . 4)) ((c def c (c (? . 7) q url-path-absolute?)) c (? . 21)) ((c def c (c (? . 11) q delete-pure-port)) q (7447 . 4)) ((c def c (c (? . 0) q struct:illegal-message-number)) c (? . 5)) ((c def c (c (? . 0) q illegal-message-number-message)) c (? . 5)) ((c def c (c (? . 3) q uri-decode)) q (11917 . 3)) ((c sig-val c (c (? . 9) q tcp^ tcp-accept-ready?)) q (42792 . 3)) ((c def c (c (? . 6) q non-existent-group?)) c (? . 36)) ((c def c (c (? . 2) q disposition-size)) c (? . 20)) ((c def c (c (? . 6) q struct:premature-close)) c (? . 17)) ((c def c (c (? . 1) q http-conn-live?)) q (56 . 3)) ((c def c (c (? . 37) q qp-encode)) q (36437 . 3)) ((c def c (c (? . 6) q unexpected-response?)) c (? . 46)) ((c def c (c (? . 7) q path/param)) c (? . 47)) ((c def c (c (? . 0) q struct:communicator)) c (? . 22)) ((c def c (c (? . 8) q current-git-password)) q (49706 . 4)) ((c sig-val c (c (? . 9) q tcp^ tcp-close)) q (42877 . 3)) ((c def c (c (? . 6) q struct:authentication-rejected)) c (? . 13)) ((q def ((lib "net/ssl-tcp-unit.rkt") make-ssl-tcp@)) q (43482 . 15)) ((q form ((lib "net/smtp-sig.rkt") smtp^)) q (20036 . 2)) ((c def c (c (? . 3) q uri-userinfo-encode)) q (12126 . 3)) ((q def ((lib "net/pop3-unit.rkt") pop3@)) q (33278 . 2)) ((c def c (c (? . 6) q head-of-message)) q (39003 . 5)) ((c def c (c (? . 10) q imap-reset-new!)) q (26285 . 3)) ((c def c (c (? . 11) q combine-url/relative)) q (6061 . 4)) ((c def c (c (? . 6) q struct:article-not-found)) c (? . 12)) ((c def c (c (? . 44) q browser-preference?)) q (18291 . 3)) ((c def c (c (? . 6) q make-article-not-found)) c (? . 12)) ((c def c (c (? . 11) q string->url)) q (5999 . 3)) ((c def c (c (? . 24) q assemble-address-field)) q (22984 . 3)) ((c def c (c (? . 6) q authentication-rejected)) c (? . 13)) ((c def c (c (? . 0) q make-not-ready-for-transaction)) c (? . 41)) ((c def c (c (? . 2) q unexpected-termination)) c (? . 14)) ((q def ((lib "net/smtp-unit.rkt") smtp@)) q (20014 . 2)) ((c def c (c (? . 11) q display-pure-port)) q (8750 . 3)) ((c def c (c (? . 16) q ftp-make-file-seconds)) q (15126 . 3)) ((c def c (c (? . 11) q proxiable-url-schemes)) q (10328 . 3)) ((c def c (c (? . 0) q get-unique-id/single)) q (31295 . 5)) ((c def c (c (? . 11) q put-pure-port)) q (8316 . 5)) ((c def c (c (? . 0) q cannot-connect)) c (? . 29)) ((c def c (c (? . 0) q disconnect-not-quiet?)) c (? . 50)) ((c def c (c (? . 43) q send-mail-message/port)) q (20066 . 13)) ((c def c (c (? . 10) q imap-connection?)) q (23345 . 3)) ((c sig-val c (c (? . 9) q tcp^ tcp-connect/enable-break)) q (42189 . 10)) ((q form ((lib "net/base64-sig.rkt") base64^)) q (36405 . 2)) ((c def c (c (? . 15) q generate-html-output)) q (44871 . 15)) ((q form ((lib "net/ftp-sig.rkt") ftp^)) q (16970 . 2)) ((c def c (c (? . 16) q ftp-directory-list)) q (14868 . 7)) ((c def c (c (? . 6) q struct:communicator)) c (? . 18)) ((c def c (c (? . 6) q bad-newsgroup-line-line)) c (? . 42)) ((c def c (c (? . 6) q premature-close)) c (? . 17)) ((c def c (c (? . 19) q cookie-value?)) q (46116 . 3)) ((c def c (c (? . 10) q imap-status)) q (28487 . 5)) ((c def c (c (? . 6) q communicator-receiver)) c (? . 18)) ((c def c (c (? . 6) q premature-close-communicator)) c (? . 17)) ((c def c (c (? . 2) q entity?)) c (? . 26)) ((c def c (c (? . 19) q get-cookie/single)) q (47239 . 4)) ((c def c (c (? . 6) q article-not-in-group?)) c (? . 25)) ((c def c (c (? . 2) q disposition-filename)) c (? . 20)) ((c def c (c (? . 19) q cookie:add-domain)) q (46386 . 4)) ((c def c (c (? . 15) q get-bindings/get)) q (44389 . 3)) ((q form ((lib "net/imap-sig.rkt") imap^)) q (29520 . 2)) ((c def c (c (? . 2) q disposition-creation)) c (? . 20)) ((c def c (c (? . 19) q cookie-error)) c (? . 40)) ((c def c (c (? . 15) q bindings-as-html)) q (45777 . 3)) ((c def c (c (? . 7) q url-path)) c (? . 21)) ((c def c (c (? . 0) q communicator-server)) c (? . 22)) ((c def c (c (? . 0) q communicator)) c (? . 22)) ((c def c (c (? . 10) q imap-move)) q (27810 . 5)) ((c def c (c (? . 2) q make-message)) c (? . 23)) ((c def c (c (? . 7) q make-url)) c (? . 21)) ((c def c (c (? . 10) q imap-flag->symbol)) q (27187 . 3)) ((q form ((lib "net/head-sig.rkt") head^)) q (23093 . 2)) ((c def c (c (? . 11) q url->path)) q (6385 . 4)) ((c def c (c (? . 10) q imap-list-child-mailboxes)) q (28912 . 9)) ((c def c (c (? . 24) q append-headers)) q (22171 . 4)) ((c def c (c (? . 2) q empty-subtype)) c (? . 27)) ((c def c (c (? . 3) q form-urlencoded-encode)) q (12580 . 3)) ((c def c (c (? . 0) q cannot-delete-message?)) c (? . 28)) ((c def c (c (? . 6) q article-not-in-group)) c (? . 25)) ((c def c (c (? . 10) q imap-mailbox-exists?)) q (28652 . 4)) ((c def c (c (? . 24) q extract-field)) q (21299 . 4)) ((c def c (c (? . 10) q imap-poll)) q (25640 . 3)) ((c def c (c (? . 2) q disposition-modification)) c (? . 20)) ((c def c (c (? . 0) q not-given-headers)) c (? . 4)) ((c def c (c (? . 34) q base64-decode)) q (36072 . 3)) ((c form c (c (? . 9) q tcp^)) q (41445 . 2)) ((c def c (c (? . 2) q struct:empty-mechanism)) c (? . 49)) ((c def c (c (? . 2) q struct:disposition)) c (? . 20)) ((c def c (c (? . 2) q make-entity)) c (? . 26)) ((c def c (c (? . 2) q empty-subtype?)) c (? . 27)) ((c def c (c (? . 0) q cannot-delete-message)) c (? . 28)) ((c def c (c (? . 0) q cannot-delete-message-communicator)) c (? . 28)) ((c def c (c (? . 19) q set-cookie)) q (46175 . 4)) ((c def c (c (? . 0) q make-cannot-connect)) c (? . 29)) ((c def c (c (? . 11) q current-url-encode-mode)) q (6862 . 4)) ((c def c (c (? . 19) q cookie:secure)) q (46828 . 4)) ((c def c (c (? . 2) q make-empty-type)) c (? . 48)) ((c def c (c (? . 0) q pop3?)) c (? . 39)) ((c sig-val c (c (? . 9) q tcp^ tcp-connect)) q (41816 . 9)) ((c def c (c (? . 16) q ftp-make-directory)) q (16567 . 4)) ((c def c (c (? . 3) q uri-unreserved-decode)) q (12338 . 3)) ((c def c (c (? . 24) q remove-field)) q (21638 . 4)) ((c def c (c (? . 0) q struct:username-rejected)) c (? . 30)) ((c def c (c (? . 0) q cannot-delete-message-message)) c (? . 28)) ((q form ((lib "net/qp-sig.rkt") qp^)) q (37111 . 2)) ((c def c (c (? . 10) q imap-force-disconnect)) q (25020 . 3)) ((c def c (c (? . 31) q srv-rr-priority)) c (? . 32)) ((c def c (c (? . 2) q disposition?)) c (? . 20)) ((c def c (c (? . 0) q malformed-server-response)) c (? . 38)) ((c def c (c (? . 2) q message-version)) c (? . 23)) ((c def c (c (? . 0) q struct:password-rejected)) c (? . 33)) ((c def c (c (? . 31) q dns-get-srv)) q (37366 . 6)) ((c def c (c (? . 0) q illegal-message-number)) c (? . 5)) ((c def c (c (? . 2) q entity-params)) c (? . 26)) ((c def c (c (? . 11) q relative-path->relative-url-string)) q (6535 . 4)) ((c def c (c (? . 24) q data-lines->data)) q (22696 . 3)) ((c def c (c (? . 6) q premature-close?)) c (? . 17)) ((c def c (c (? . 7) q url-host)) c (? . 21)) ((c def c (c (? . 10) q imap-messages)) q (25709 . 3)) ((q def ((lib "net/cgi-unit.rkt") cgi@)) q (45896 . 2)) ((c def c (c (? . 6) q struct:bad-status-line)) c (? . 58)) ((c def c (c (? . 24) q validate-header)) q (21209 . 3)) ((c def c (c (? . 3) q uri-path-segment-unreserved-encode)) q (12410 . 3)) ((c def c (c (? . 6) q extract-desired-headers)) q (39979 . 4)) ((c def c (c (? . 10) q imap-examine)) q (25303 . 5)) ((c def c (c (? . 10) q imap-store)) q (27325 . 6)) ((c def c (c (? . 2) q message-fields)) c (? . 23)) ((c def c (c (? . 2) q struct:malformed-multipart-entity)) c (? . 35)) ((c def c (c (? . 16) q ftp-delete-directory)) q (16687 . 4)) ((c def c (c (? . 1) q http-conn)) q (182 . 2)) ((c def c (c (? . 0) q communicator?)) c (? . 22)) ((c def c (c (? . 6) q connect-to-server)) q (38328 . 4)) ((c def c (c (? . 34) q base64-decode-stream)) q (36280 . 4)) ((c def c (c (? . 10) q imap-reselect)) q (25101 . 5)) ((c def c (c (? . 8) q struct:exn:fail:git)) c (? . 59)) ((c def c (c (? . 19) q cookie:add-expires)) q (46727 . 4)) ((c def c (c (? . 2) q empty-disposition-type)) c (? . 53)) ((c def c (c (? . 2) q struct:mime-error)) c (? . 55)) ((c def c (c (? . 7) q struct:url)) c (? . 21)) ((c def c (c (? . 10) q symbol->imap-flag)) q (27257 . 3)) ((c def c (c (? . 6) q make-communicator)) c (? . 18)) ((c def c (c (? . 2) q malformed-multipart-entity)) c (? . 35)) ((q form ((lib "net/mime-sig.rkt") mime^)) q (35933 . 2)) ((c def c (c (? . 24) q empty-header)) q (21178 . 2)) ((c def c (c (? . 1) q http-conn-CONNECT-tunnel)) q (4458 . 14)) ((q form ((lib "net/cookie-sig.rkt") cookie^)) q (47485 . 2)) ((c def c (c (? . 2) q make-unexpected-termination)) c (? . 14)) ((c def c (c (? . 31) q dns-get-mail-exchanger)) q (37872 . 4)) ((c def c (c (? . 0) q make-password-rejected)) c (? . 33)) ((c def c (c (? . 1) q http-conn-open)) q (753 . 9)) ((c def c (c (? . 0) q password-rejected?)) c (? . 33)) ((c def c (c (? . 0) q get-message/complete)) q (30508 . 6)) ((c def c (c (? . 6) q non-existent-group)) c (? . 36)) ((c def c (c (? . 37) q qp-wrong-line-size)) c (? . 60)) ((c def c (c (? . 6) q body-of-message)) q (39196 . 5)) ((q def ((lib "net/qp-unit.rkt") qp@)) q (37091 . 2)) ((c def c (c (? . 0) q struct:malformed-server-response)) c (? . 38)) ((c def c (c (? . 10) q imap-mailbox-flags)) q (29359 . 4)) ((c sig-val c (c (? . 9) q tcp^ tcp-accept/enable-break)) q (42684 . 3)) ((c def c (c (? . 7) q url-user)) c (? . 21)) ((c def c (c (? . 2) q entity-subtype)) c (? . 26)) ((c def c (c (? . 2) q disposition)) c (? . 20)) ((c def c (c (? . 1) q http-conn-enliven!)) q (1334 . 3)) ((c def c (c (? . 0) q struct:pop3)) c (? . 39)) ((c def c (c (? . 2) q entity-id)) c (? . 26)) ((c def c (c (? . 10) q imap-disconnect)) q (24945 . 3)) ((q def ((lib "net/uri-codec-unit.rkt") uri-codec@)) q (13162 . 2)) ((c def c (c (? . 0) q get-message/body)) q (30924 . 6)) ((c sig-val c (c (? . 9) q tcp^ tcp-addresses)) q (43083 . 7)) ((c def c (c (? . 6) q nntp)) c (? . 52)) ((c def c (c (? . 6) q no-group-selected)) c (? . 56)) ((c def c (c (? . 37) q struct:qp-wrong-input)) c (? . 54)) ((c def c (c (? . 2) q entity-encoding)) c (? . 26)) ((c def c (c (? . 19) q struct:cookie-error)) c (? . 40)) ((c def c (c (? . 2) q make-empty-subtype)) c (? . 27)) ((c def c (c (? . 0) q not-ready-for-transaction)) c (? . 41)) ((c def c (c (? . 2) q struct:entity)) c (? . 26)) ((c def c (c (? . 0) q communicator-receiver)) c (? . 22)) ((c def c (c (? . 31) q srv-rr-port)) c (? . 32)) ((c def c (c (? . 37) q qp-decode-stream)) q (36708 . 4)) ((c def c (c (? . 15) q extract-binding/single)) q (44655 . 4)) ((c def c (c (? . 10) q imap-copy)) q (27618 . 5)) ((c def c (c (? . 6) q bad-newsgroup-line)) c (? . 42)) ((c def c (c (? . 43) q send-mail-message)) q (20577 . 15)) ((c def c (c (? . 11) q head-pure-port)) q (7329 . 4)) ((c def c (c (? . 2) q struct:message)) c (? . 23)) ((c def c (c (? . 3) q uri-unreserved-encode)) q (12266 . 3)) ((c def c (c (? . 0) q make-cannot-delete-message)) c (? . 28)) ((q def ((lib "net/ftp-unit.rkt") ftp@)) q (16949 . 2)) ((c form c (c (? . 45) q url^)) q (11791 . 2)) ((c def c (c (? . 10) q imap-expunge)) q (27546 . 3)) ((c def c (c (? . 0) q disconnect-from-server)) q (29997 . 3)) ((c def c (c (? . 44) q send-url/contents)) q (17574 . 11)) ((c form c (c (? . 45) q url+scheme^)) q (11820 . 2)) ((c def c (c (? . 7) q url?)) c (? . 21)) ((c def c (c (? . 0) q make-desired-header)) q (31608 . 3)) ((c def c (c (? . 2) q mime-analyze)) q (33330 . 4)) ((c def c (c (? . 6) q make-unexpected-response)) c (? . 46)) ((c def c (c (? . 3) q uri-path-segment-encode)) q (11978 . 3)) ((c def c (c (? . 7) q path/param-param)) c (? . 47)) ((c def c (c (? . 6) q newnews-since)) q (39389 . 4)) ((c def c (c (? . 0) q struct:not-given-headers)) c (? . 4)) ((c def c (c (? . 2) q entity-parts)) c (? . 26)) ((c def c (c (? . 1) q http-conn-close!)) q (1200 . 3)) ((c def c (c (? . 10) q imap-pending-expunges?)) q (26468 . 3)) ((c def c (c (? . 19) q make-cookie-error)) c (? . 40)) ((c def c (c (? . 2) q entity-disposition)) c (? . 26)) ((c def c (c (? . 11) q path->url)) q (6290 . 3)) ((c def c (c (? . 10) q imap-connect)) q (23407 . 17)) ((c def c (c (? . 19) q cookie:version)) q (46930 . 4)) ((c def c (c (? . 34) q base64-encode-stream)) q (36136 . 5)) ((c def c (c (? . 16) q ftp-rename-file)) q (16809 . 5)) ((c def c (c (? . 2) q struct:empty-type)) c (? . 48)) ((c def c (c (? . 16) q ftp-close-connection)) q (14675 . 3)) ((c def c (c (? . 10) q imap-new?)) q (26213 . 3)) ((c def c (c (? . 6) q bad-newsgroup-line?)) c (? . 42)) ((c def c (c (? . 11) q url-exception?)) q (10801 . 3)) ((c def c (c (? . 6) q communicator-server)) c (? . 18)) ((c def c (c (? . 11) q call/input-url)) q (9734 . 10)) ((c def c (c (? . 24) q insert-field)) q (21784 . 5)) ((c def c (c (? . 19) q print-cookie)) q (47053 . 3)) ((c def c (c (? . 6) q communicator-port)) c (? . 18)) ((c def c (c (? . 15) q string->html)) q (45476 . 3)) ((c def c (c (? . 44) q unix-browser-list)) q (18397 . 2)) ((c def c (c (? . 0) q not-ready-for-transaction?)) c (? . 41)) ((c def c (c (? . 16) q ftp-cd)) q (14762 . 4)) ((c def c (c (? . 6) q struct:bad-newsgroup-line)) c (? . 42)) ((c def c (c (? . 2) q struct:missing-multipart-boundary-parameter)) c (? . 51)) ((c def c (c (? . 10) q imap-get-messages)) q (26807 . 9)) ((c def c (c (? . 0) q make-malformed-server-response)) c (? . 38)) ((c def c (c (? . 16) q ftp-download-file)) q (15215 . 14)) ((c def c (c (? . 7) q url-port)) c (? . 21)) ((c def c (c (? . 0) q make-pop3)) c (? . 39)) ((c def c (c (? . 11) q proxy-server-for)) q (10600 . 5)) ((c def c (c (? . 37) q qp-encode-stream)) q (36557 . 5)) ((c def c (c (? . 2) q make-empty-mechanism)) c (? . 49)) ((c def c (c (? . 2) q malformed-multipart-entity?)) c (? . 35)) ((c def c (c (? . 0) q disconnect-not-quiet)) c (? . 50)) ((c def c (c (? . 57) q smtp-send-message)) q (18443 . 33)) ((c def c (c (? . 0) q authenticate/plain-text)) q (30092 . 7)) ((c def c (c (? . 1) q http-conn-liveable?)) q (117 . 3)) ((c def c (c (? . 1) q base-ssl?-tnl/c)) q (5198 . 2)) ((c def c (c (? . 6) q struct:article-not-in-group)) c (? . 25)) ((c def c (c (? . 11) q get-pure-port)) q (7027 . 7)) ((c def c (c (? . 10) q imap-recent)) q (25803 . 3)) ((c def c (c (? . 6) q article-not-found-article)) c (? . 12)) ((c def c (c (? . 16) q ftp-connection?)) q (13224 . 3)) ((c def c (c (? . 34) q base64-encode)) q (35963 . 4)) ((c def c (c (? . 2) q missing-multipart-boundary-parameter)) c (? . 51)) ((c def c (c (? . 3) q current-alist-separator-mode)) q (12958 . 5)) ((q def ((lib "net/url-unit.rkt") url@)) q (11770 . 2)) ((c def c (c (? . 2) q struct:empty-subtype)) c (? . 27)) ((c def c (c (? . 0) q malformed-server-response?)) c (? . 38)) ((c def c (c (? . 2) q entity-type)) c (? . 26)) ((c def c (c (? . 0) q communicator-sender)) c (? . 22)) ((c def c (c (? . 6) q nntp?)) c (? . 52)) ((q form ((lib "net/cgi-sig.rkt") cgi^)) q (45917 . 2)) ((c def c (c (? . 2) q make-empty-disposition-type)) c (? . 53)) ((c def c (c (? . 6) q make-authentication-rejected)) c (? . 13)) ((c def c (c (? . 11) q http-connection-close)) q (9641 . 3)) ((c def c (c (? . 0) q make-username-rejected)) c (? . 30)) ((c def c (c (? . 19) q valid-domain?)) q (45999 . 3)) ((c def c (c (? . 2) q empty-type)) c (? . 48)) ((c def c (c (? . 7) q url-fragment)) c (? . 21)) ((c def c (c (? . 2) q empty-disposition-type?)) c (? . 53)) ((c def c (c (? . 10) q imap-unseen)) q (25895 . 3)) ((q form ((lib "net/uri-codec-sig.rkt") uri-codec^)) q (13189 . 2)) ((c def c (c (? . 11) q options-pure-port)) q (7567 . 4)) ((c def c (c (? . 7) q path/param?)) c (? . 47)) ((c def c (c (? . 2) q disposition-type)) c (? . 20)) ((c def c (c (? . 6) q struct:nntp)) c (? . 52)) ((c def c (c (? . 10) q imap-append)) q (28002 . 12)) ((c def c (c (? . 11) q url-regexp)) q (5970 . 2)) ((c def c (c (? . 44) q send-url)) q (16999 . 7)) ((c def c (c (? . 0) q malformed-server-response-communicator)) c (? . 38)) ((c def c (c (? . 31) q dns-get-address)) q (37139 . 7)) ((c def c (c (? . 1) q http-conn-sendrecv!)) q (2660 . 18)) ((c def c (c (? . 7) q path/param-path)) c (? . 47)) ((c def c (c (? . 10) q imap-pending-updates?)) q (26723 . 3)) ((c def c (c (? . 2) q entity)) c (? . 26)) ((c def c (c (? . 2) q entity-description)) c (? . 26)) ((c def c (c (? . 15) q output-http-headers)) q (44828 . 2)) ((c def c (c (? . 37) q qp-wrong-input)) c (? . 54)) ((c def c (c (? . 7) q struct:path/param)) c (? . 47)) ((c def c (c (? . 2) q disposition-params)) c (? . 20)) ((c def c (c (? . 0) q connect-to-server)) q (29851 . 4)) ((c def c (c (? . 6) q article-not-in-group-article)) c (? . 25)) ((c def c (c (? . 2) q mime-error?)) c (? . 55)) ((c def c (c (? . 6) q no-group-selected?)) c (? . 56)) ((c def c (c (? . 37) q qp-wrong-input?)) c (? . 54)) ((c def c (c (? . 11) q options-impure-port)) q (8049 . 4)) ((q def ((lib "net/dns-unit.rkt") dns@)) q (38049 . 2)) ((c def c (c (? . 1) q http-conn-open!)) q (220 . 11)) ((q form ((lib "net/dns-sig.rkt") dns^)) q (38070 . 2)) ((c def c (c (? . 37) q struct:qp-error)) c (? . 61)) ((c def c (c (? . 0) q struct:disconnect-not-quiet)) c (? . 50)) ((c def c (c (? . 57) q smtp-sending-end-of-message)) q (19889 . 4)) ((c def c (c (? . 3) q uri-path-segment-unreserved-decode)) q (12495 . 3)) ((c def c (c (? . 6) q make-article-not-in-group)) c (? . 25)) ((c def c (c (? . 10) q imap-noop)) q (25503 . 4)) ((c def c (c (? . 15) q get-bindings)) q (44214 . 3)) ((c def c (c (? . 31) q srv-rr?)) c (? . 32)) ((c sig-val c (c (? . 9) q tcp^ tcp-listener?)) q (42951 . 3)) ((c def c (c (? . 6) q authentication-rejected?)) c (? . 13)) ((c def c (c (? . 44) q send-url/mac)) q (18044 . 4)) ((c def c (c (? . 6) q disconnect-from-server)) q (38474 . 3)) ((c def c (c (? . 11) q put-impure-port)) q (8605 . 5)) ((q form ((lib "net/pop3-sig.rkt") pop3^)) q (33300 . 2)) ((c def c (c (? . 0) q pop3)) c (? . 39)) ((c def c (c (? . 6) q make-non-existent-group)) c (? . 36)) ((c def c (c (? . 2) q empty-mechanism?)) c (? . 49)) ((c def c (c (? . 2) q disposition-read)) c (? . 20)) ((c def c (c (? . 2) q make-mime-error)) c (? . 55)) ((c def c (c (? . 1) q http-conn-abandon!)) q (1266 . 3)) ((c def c (c (? . 62) q encode-for-header)) q (23123 . 3)) ((c def c (c (? . 19) q cookie-error?)) c (? . 40)) ((c def c (c (? . 0) q delete-message)) q (31125 . 5)) ((c def c (c (? . 8) q current-git-username)) q (49567 . 4)) ((c def c (c (? . 6) q communicator?)) c (? . 18)) ((c def c (c (? . 16) q ftp-establish-connection)) q (13285 . 14)) ((c def c (c (? . 0) q struct:not-ready-for-transaction)) c (? . 41)) ((c def c (c (? . 0) q illegal-message-number?)) c (? . 5)) ((c def c (c (? . 3) q uri-path-segment-decode)) q (12052 . 3)) ((c def c (c (? . 3) q form-urlencoded-decode)) q (12653 . 3)) ((c def c (c (? . 11) q delete-impure-port)) q (7927 . 4)) ((c def c (c (? . 24) q extract-addresses)) q (22777 . 6)) ((c def c (c (? . 2) q entity-fields)) c (? . 26)) ((c def c (c (? . 44) q browser-list)) q (18356 . 2)) ((c def c (c (? . 16) q ftp-establish-connection*)) q (13950 . 15)) ((c def c (c (? . 0) q struct:cannot-delete-message)) c (? . 28)) ((c def c (c (? . 11) q tcp-or-tunnel-connect)) q (11428 . 6)) ((c def c (c (? . 10) q imap-uidvalidity)) q (26104 . 3)) ((c def c (c (? . 2) q mime-error)) c (? . 55)) ((c def c (c (? . 19) q cookie:add-path)) q (46624 . 4)) ((c def c (c (? . 6) q article-not-found)) c (? . 12)) ((c def c (c (? . 6) q make-desired-header)) q (39895 . 3)) ((c def c (c (? . 24) q extract-all-fields)) q (21450 . 5)) ((c def c (c (? . 0) q not-given-headers?)) c (? . 4)) ((q def ((lib "net/cookie-unit.rkt") cookie@)) q (47461 . 2)) ((c def c (c (? . 37) q make-qp-wrong-input)) c (? . 54)) ((c def c (c (? . 6) q bad-status-line)) c (? . 58)) ((c def c (c (? . 6) q struct:unexpected-response)) c (? . 46)) ((c def c (c (? . 0) q not-ready-for-transaction-communicator)) c (? . 41)) ((c def c (c (? . 1) q http-conn-recv!)) q (2240 . 10)) ((c def c (c (? . 6) q bad-status-line?)) c (? . 58)) ((c def c (c (? . 6) q make-bad-status-line)) c (? . 58)) ((c def c (c (? . 8) q make-exn:fail:git)) c (? . 59)) ((c sig-val c (c (? . 9) q tcp^ tcp-listen)) q (41474 . 9)) ((c def c (c (? . 2) q entity-charset)) c (? . 26)) ((c def c (c (? . 0) q extract-desired-headers)) q (31692 . 4)) ((c def c (c (? . 0) q make-communicator)) c (? . 22)) ((c def c (c (? . 6) q non-existent-group-group)) c (? . 36)) ((c def c (c (? . 37) q qp-wrong-line-size?)) c (? . 60)) ((c def c (c (? . 2) q struct:empty-disposition-type)) c (? . 53)) ((c def c (c (? . 1) q http-sendrecv)) q (3516 . 20)) ((q def ((lib "net/sendmail-unit.rkt") sendmail@)) q (21118 . 2)) ((c def c (c (? . 11) q http-sendrecv/url)) q (10861 . 12)) ((c def c (c (? . 10) q imap-get-updates)) q (26553 . 5)) ((c def c (c (? . 31) q srv-rr-weight)) c (? . 32)) ((c def c (c (? . 10) q imap-port-number)) q (24133 . 4)) ((c def c (c (? . 1) q base-ssl?/c)) q (5161 . 2)) ((c def c (c (? . 44) q external-browser)) q (18170 . 4)) ((c def c (c (? . 19) q get-cookie)) q (47122 . 4)) ((c def c (c (? . 37) q qp-error?)) c (? . 61)) ((c def c (c (? . 2) q make-disposition)) c (? . 20)) ((q def ((lib "net/tcp-unit.rkt") tcp@)) q (43357 . 2)) ((c def c (c (? . 11) q post-pure-port)) q (8172 . 5)) ((c def c (c (? . 2) q empty-mechanism)) c (? . 49)) ((c def c (c (? . 37) q qp-decode)) q (36497 . 3)) ((c def c (c (? . 16) q ftp-delete-file)) q (16443 . 4)) ((c def c (c (? . 11) q netscape/string->url)) q (6163 . 3)) ((c sig-val c (c (? . 9) q tcp^ tcp-accept)) q (42589 . 3)) ((c def c (c (? . 11) q post-impure-port)) q (8459 . 5)) ((c def c (c (? . 2) q entity-body)) c (? . 26)) ((c def c (c (? . 1) q http-conn-send!)) q (1402 . 17)) ((q def ((lib "net/url-connect.rkt") current-https-protocol)) q (11593 . 4)) ((q def ((lib "net/imap-unit.rkt") imap@)) q (29498 . 2)) ((c def c (c (? . 0) q make-illegal-message-number)) c (? . 5)) ((c def c (c (? . 2) q missing-multipart-boundary-parameter?)) c (? . 51)) ((c def c (c (? . 6) q authenticate-user)) q (38778 . 7)) ((c def c (c (? . 10) q imap-uidnext)) q (25999 . 3)) ((c def c (c (? . 0) q communicator-port)) c (? . 22)) ((c def c (c (? . 19) q cookie:add-max-age)) q (46497 . 4)) ((c def c (c (? . 19) q cookie-name?)) q (46058 . 3)) ((c def c (c (? . 10) q imap-connect*)) q (24256 . 20)) ((c def c (c (? . 2) q make-missing-multipart-boundary-parameter)) c (? . 51)) ((c def c (c (? . 11) q head-impure-port)) q (7807 . 4)) ((c def c (c (? . 6) q communicator-sender)) c (? . 18)) ((c def c (c (? . 31) q dns-get-name)) q (37762 . 4)) ((c def c (c (? . 6) q communicator)) c (? . 18)) ((c def c (c (? . 2) q unexpected-termination?)) c (? . 14)) ((c def c (c (? . 7) q make-path/param)) c (? . 47)) ((c def c (c (? . 0) q make-disconnect-not-quiet)) c (? . 50)) ((c def c (c (? . 11) q current-proxy-servers)) q (10106 . 5)) ((q def ((lib "net/head-unit.rkt") head@)) q (23071 . 2)) ((c def c (c (? . 3) q form-urlencoded->alist)) q (12844 . 4)) ((q def ((lib "net/mime-unit.rkt") mime@)) q (35911 . 2)) ((c def c (c (? . 16) q ftp-upload-file)) q (15853 . 13)) ((c def c (c (? . 19) q cookie:add-comment)) q (46278 . 4)) ((c def c (c (? . 37) q make-qp-wrong-line-size)) c (? . 60)) ((c def c (c (? . 37) q qp-error)) c (? . 61)) ((c def c (c (? . 6) q generic-message-command)) q (39551 . 9)) ((q def ((lib "net/base64-unit.rkt") base64@)) q (36381 . 2)) ((c def c (c (? . 44) q send-url/file)) q (17224 . 9)) ((c def c (c (? . 62) q decode-for-header)) q (23187 . 3)) ((c def c (c (? . 6) q make-no-group-selected)) c (? . 56)) ((c def c (c (? . 11) q url->string)) q (6231 . 3)) ((c def c (c (? . 11) q get-impure-port)) q (7688 . 4)) ((c def c (c (? . 2) q empty-type?)) c (? . 48)) ((c def c (c (? . 2) q unexpected-termination-msg)) c (? . 14)) ((c def c (c (? . 7) q url-query)) c (? . 21)) ((c def c (c (? . 0) q communicator-state)) c (? . 22)) ((c def c (c (? . 11) q get-pure-port/headers)) q (8882 . 14)) ((c def c (c (? . 11) q http-connection?)) q (9524 . 3)) ((c def c (c (? . 31) q srv-rr)) c (? . 32)) ((c def c (c (? . 6) q struct:no-group-selected)) c (? . 56)) ((c def c (c (? . 15) q generate-link-text)) q (45539 . 4)) ((c def c (c (? . 15) q generate-error-output)) q (45643 . 3)) ((c def c (c (? . 6) q article-not-found?)) c (? . 12)) ((c def c (c (? . 8) q exn:fail:git)) c (? . 59)) ((c def c (c (? . 6) q unexpected-response-text)) c (? . 46)) ((c def c (c (? . 2) q message?)) c (? . 23)) ((c def c (c (? . 0) q cannot-connect?)) c (? . 29)) ((q form ((lib "net/nntp-sig.rkt") nntp^)) q (41415 . 2)) ((c def c (c (? . 37) q struct:qp-wrong-line-size)) c (? . 60)) ((c def c (c (? . 19) q cookie?)) q (45946 . 3)) ((c def c (c (? . 31) q srv-rr-target)) c (? . 32)) ((c def c (c (? . 15) q get-bindings/post)) q (44299 . 3)) ((c def c (c (? . 7) q url-scheme)) c (? . 21)) ((q def ((lib "net/tcp-redirect.rkt") tcp-redirect)) q (43378 . 3)) ((c def c (c (? . 6) q open-news-group)) q (38569 . 7)) ((c def c (c (? . 62) q generalize-encoding)) q (23251 . 3)) ((c def c (c (? . 6) q make-premature-close)) c (? . 17)) ((c def c (c (? . 0) q get-unique-id/all)) q (31479 . 4)) ((c def c (c (? . 6) q struct:non-existent-group)) c (? . 36)) ((c def c (c (? . 3) q uri-userinfo-decode)) q (12196 . 3)) ((c def c (c (? . 6) q unexpected-response-code)) c (? . 46)) ((c def c (c (? . 37) q make-qp-error)) c (? . 61)) ((c def c (c (? . 10) q imap-get-expunges)) q (26360 . 3)) ((c def c (c (? . 6) q bad-status-line-line)) c (? . 58)) ((c def c (c (? . 6) q unexpected-response)) c (? . 46)) ((c def c (c (? . 0) q struct:cannot-connect)) c (? . 29)) ((c def c (c (? . 2) q message-entity)) c (? . 23)) ((c def c (c (? . 15) q extract-bindings)) q (44478 . 4)) ((c def c (c (? . 10) q imap-get-hierarchy-delimiter)) q (29270 . 3)) ((c def c (c (? . 6) q make-bad-newsgroup-line)) c (? . 42)) ((c def c (c (? . 31) q dns-find-nameserver)) q (37992 . 2)) ((c def c (c (? . 2) q malformed-multipart-entity-msg)) c (? . 35)) ((c def c (c (? . 7) q url)) c (? . 21)) ((c def c (c (? . 11) q purify-port)) q (8818 . 3)) ((c def c (c (? . 0) q get-message/headers)) q (30717 . 6)) ((c def c (c (? . 0) q make-not-given-headers)) c (? . 4)) ((c def c (c (? . 0) q disconnect-not-quiet-communicator)) c (? . 50)) ((c sig-val c (c (? . 9) q tcp^ tcp-abandon-port)) q (43010 . 3)) ((c def c (c (? . 0) q username-rejected)) c (? . 30)) ((c def c (c (? . 6) q make-nntp)) c (? . 52)) ((c def c (c (? . 11) q current-no-proxy-servers)) q (10409 . 4)) ((c def c (c (? . 2) q make-malformed-multipart-entity)) c (? . 35)) ((c def c (c (? . 11) q make-http-connection)) q (9586 . 2)) ((c def c (c (? . 24) q standard-message-header)) q (22325 . 11)) ((q def ((lib "net/nntp-unit.rkt") nntp@)) q (41393 . 2)) ((c def c (c (? . 2) q entity-other)) c (? . 26)) ((c def c (c (? . 24) q replace-field)) q (21975 . 5)) ((c def c (c (? . 8) q exn:fail:git?)) c (? . 59)) ((c def c (c (? . 11) q file-url-path-convention-type)) q (6705 . 4)) ((c def c (c (? . 0) q illegal-message-number-communicator)) c (? . 5))))
 procedure
 (http-conn? x) -> boolean?
   x : any/c
@@ -56,7 +56,7 @@ procedure
   close? : boolean? = #f
   headers : (listof (or/c bytes? string?)) = empty
   decodes : (listof symbol?) = '(gzip deflate)
-  data : (or/c false/c bytes? string? data-procedure/c) = #f
+  data : (or/c #f bytes? string? data-procedure/c) = #f
 procedure
 (http-conn-recv!  hc                       
                  [#:content-decode decodes 
@@ -82,7 +82,7 @@ procedure
   version : (or/c bytes? string?) = #"1.1"
   method : (or/c bytes? string? symbol?) = #"GET"
   headers : (listof (or/c bytes? string?)) = empty
-  data : (or/c false/c bytes? string? data-procedure/c) = #f
+  data : (or/c #f bytes? string? data-procedure/c) = #f
   decodes : (listof symbol?) = '(gzip deflate)
   close? : boolean? = #f
 procedure
@@ -103,7 +103,7 @@ procedure
   version : (or/c bytes? string?) = #"1.1"
   method : (or/c bytes? string? symbol?) = #"GET"
   headers : (listof (or/c bytes? string?)) = empty
-  data : (or/c false/c bytes? string? data-procedure/c) = #f
+  data : (or/c #f bytes? string? data-procedure/c) = #f
   decodes : (listof symbol?) = '(gzip deflate)
 procedure
 (http-conn-CONNECT-tunnel  proxy-host        
@@ -122,7 +122,7 @@ procedure
 value
 data-procedure/c : chaperone-contract?
 value
-base-ssl?/c : contract?
+base-ssl?/c : flat-contract?
 value
 base-ssl?-tnl/c : contract?
 struct
@@ -135,14 +135,14 @@ struct
              query
              fragment)
     #:extra-constructor-name make-url)
-  scheme : (or/c false/c string?)
-  user : (or/c false/c string?)
-  host : (or/c false/c string?)
-  port : (or/c false/c exact-nonnegative-integer?)
+  scheme : (or/c #f string?)
+  user : (or/c #f string?)
+  host : (or/c #f string?)
+  port : (or/c #f exact-nonnegative-integer?)
   path-absolute? : boolean?
   path : (listof path/param?)
-  query : (listof (cons/c symbol? (or/c false/c string?)))
-  fragment : (or/c false/c string?)
+  query : (listof (cons/c symbol? (or/c #f string?)))
+  fragment : (or/c #f string?)
 struct
 (struct path/param (path param)
     #:extra-constructor-name make-path/param)
@@ -291,7 +291,7 @@ procedure
 (proxy-server-for url-schm [dest-host-name])
  -> (or/c (list/c string? string? (integer-in 0 65535)) #f)
   url-schm : string?
-  dest-host-name : (or/c false/c string?) = #f
+  dest-host-name : (or/c #f string?) = #f
 procedure
 (url-exception? x) -> boolean?
   x : any/c
@@ -305,7 +305,7 @@ procedure
   u : url?
   method : (or/c bytes? string? symbol?) = #"GET"
   headers : (listof (or/c bytes? string?)) = empty
-  data : (or/c false/c bytes? string? data-procedure/c) = #f
+  data : (or/c #f bytes? string? data-procedure/c) = #f
   decodes : (listof symbol?) = '(gzip deflate)
 procedure
 (tcp-or-tunnel-connect scheme host port)
@@ -361,16 +361,16 @@ procedure
   str : string?
 procedure
 (alist->form-urlencoded alist) -> string?
-  alist : (listof (cons/c symbol? (or/c false/c string?)))
+  alist : (listof (cons/c symbol? (or/c #f string?)))
 procedure
 (form-urlencoded->alist str)
- -> (listof (cons/c symbol? (or/c false/c string?)))
+ -> (listof (cons/c symbol? (or/c #f string?)))
   str : string
 parameter
 (current-alist-separator-mode)
- -> (one-of/c 'amp 'semi 'amp-or-semi 'semi-or-amp)
+ -> (or/c 'amp 'semi 'amp-or-semi 'semi-or-amp)
 (current-alist-separator-mode mode) -> void?
-  mode : (one-of/c 'amp 'semi 'amp-or-semi 'semi-or-amp)
+  mode : (or/c 'amp 'semi 'amp-or-semi 'semi-or-amp)
 value
 uri-codec@ : unit?
 signature
@@ -379,14 +379,34 @@ procedure
 (ftp-connection? v) -> boolean?
   v : any/c
 procedure
-(ftp-establish-connection server      
-                          port-no     
-                          user        
-                          passwd) -> ftp-connection?
+(ftp-establish-connection  server                                
+                           port-no                               
+                           user                                  
+                           passwd                                
+                          [#:ports->ssl-ports ports->ssl-ports]) 
+ -> ftp-connection?
   server : string?
   port-no : (integer-in 0 65535)
   user : string?
   passwd : string?
+  ports->ssl-ports : (or/c #f (-> (input-port? output-port?)
+                                  (values input-port? output-port?)))
+                   = #f
+procedure
+(ftp-establish-connection*                                        
+                            in                                    
+                            out                                   
+                            user                                  
+                            passwd                                
+                           [#:ports->ssl-ports ports->ssl-ports]) 
+ -> ftp-connection?
+  in : input-port?
+  out : output-port?
+  user : string?
+  passwd : string?
+  ports->ssl-ports : (or/c #f (-> (input-port? output-port?)
+                                  (values input-port? output-port?)))
+                   = #f
 procedure
 (ftp-close-connection ftp-conn) -> void?
   ftp-conn : ftp-connection?
@@ -396,11 +416,11 @@ procedure
   new-dir : string?
 procedure
 (ftp-directory-list ftp-conn [path])
- -> (listof (list/c (one-of/c "-" "d" "l")
+ -> (listof (list/c (or/c "-" "d" "l")
                     string?
                     string?))
   ftp-conn : ftp-connection?
-  path : (or/c false/c string?) = #f
+  path : (or/c #f string?) = #f
 procedure
 (ftp-make-file-seconds ftp-date) -> exact-integer?
   ftp-date : string?
@@ -466,8 +486,8 @@ procedure
                 #:query query])     -> void?
   path : path-string?
   separate-window? : any/c = #t
-  fragment : (or/c string? false/c) = #f
-  query : (or/c string? false/c) = #f
+  fragment : (or/c string? #f) = #f
+  query : (or/c string? #f) = #f
 procedure
 (send-url/contents  contents                  
                    [separate-window?          
@@ -476,9 +496,9 @@ procedure
                     #:delete-at seconds]) -> void?
   contents : string?
   separate-window? : any/c = #t
-  fragment : (or/c string? false/c) = #f
-  query : (or/c string? false/c) = #f
-  seconds : (or/c number? false/c) = #f
+  fragment : (or/c string? #f) = #f
+  query : (or/c string? #f) = #f
+  seconds : (or/c number? #f) = #f
 procedure
 (send-url/mac url [#:browser browser]) -> void?
   url : string?
@@ -491,6 +511,8 @@ procedure
 (browser-preference? a) -> boolean?
   a : any/c
 value
+browser-list : (listof symbol?)
+value
 unix-browser-list : (listof symbol?)
 procedure
 (smtp-send-message  server-address            
@@ -501,6 +523,7 @@ procedure
                    [#:port-no port-no/k       
                     #:auth-user user          
                     #:auth-passwd pw          
+                    #:xoauth2? xoauth2?       
                     #:tcp-connect connect     
                     #:tls-encode encode       
                     port-no])             -> void?
@@ -510,16 +533,19 @@ procedure
   header : string?
   message : (listof (or/c string? bytes?))
   port-no/k : (integer-in 0 65535) = 25
-  user : (or/c string? false/c) = #f
-  pw : (or/c string? false/c) = #f
-  connect : ((string? (integer-in 0 65535))      = tcp-connect
-             . ->* . (input-port? output-port?))
-  encode : (or/c false/c                               = #f
-                 ((input-port? output-port?
-                   #:mode (one-of/c 'connect)
-                   #:encrypt (one-of/c 'tls)
-                   #:close-original? (one-of/c #t))
-                  . ->* . (input-port? output-port?)))
+  user : (or/c string? #f) = #f
+  pw : (or/c string? #f) = #f
+  xoauth2? : any/c = #f
+  connect : (string? (integer-in 0 65535)
+             . -> . (values input-port? output-port?))
+          = tcp-connect
+  encode : (or/c #f
+                 (input-port? output-port?
+                  #:mode 'connect
+                  #:encrypt 'tls
+                  #:close-original? #t
+                  . -> . (values input-port? output-port?)))
+         = #f
   port-no : (integer-in 0 65535) = port-no/k
 parameter
 (smtp-sending-end-of-message) -> (-> any)
@@ -536,7 +562,7 @@ procedure
                         cc                    
                         bcc                   
                         extra-header ...) -> output-port?
-  from : (or/c string? false/c)
+  from : (or/c string? #f)
   subject : string?
   to : (listof string?)
   cc : (listof string?)
@@ -567,7 +593,7 @@ procedure
 (validate-header candidate) -> void?
   candidate : (or string? bytes?)
 procedure
-(extract-field field header) -> (or/c string? bytes? false/c)
+(extract-field field header) -> (or/c string? bytes? #f)
   field : (or/c string? bytes?)
   header : (or/c string? bytes?)
 procedure
@@ -587,7 +613,7 @@ procedure
 procedure
 (replace-field field value header) -> (or/c string? bytes?)
   field : (or/c string? bytes?)
-  value : (or/c string? bytes? false/c)
+  value : (or/c string? bytes? #f)
   header : (or/c string? bytes?)
 procedure
 (append-headers header1 header2) -> (or/c string? bytes?)
@@ -605,15 +631,14 @@ procedure
   bcc : (listof string?)
   subject : string?
 procedure
-(data-lines->data listof) -> string?
-  listof : string?
+(data-lines->data lines) -> string?
+  lines : (listof string?)
 procedure
 (extract-addresses line kind)
  -> (or/c (listof string?)
           (listof (list/c string? string? string?)))
   line : string?
-  kind : (one-of/c 'name 'address
-                   'full 'all)
+  kind : (or/c 'name 'address 'full 'all)
 procedure
 (assemble-address-field addrs) -> string?
   addrs : (listof string?)
@@ -639,7 +664,8 @@ procedure
                password                  
                mailbox                   
               [#:tls? tls?               
-               #:try-tls? try-tls?]) -> imap-connection?
+               #:try-tls? try-tls?       
+               #:xoauth2? xoauth2?]) -> imap-connection?
                                         exact-nonnegative-integer?
                                         exact-nonnegative-integer?
   server : string?
@@ -648,6 +674,7 @@ procedure
   mailbox : (or/c string? bytes?)
   tls? : any/c = #f
   try-tls? : any/c = #t
+  xoauth2? : any/c = #f
 parameter
 (imap-port-number) -> (integer-in 0 65535)
 (imap-port-number k) -> void?
@@ -659,7 +686,8 @@ procedure
                 password              
                 mailbox               
                [#:tls? tls?           
-                #:try-tls? try-tls?]) 
+                #:try-tls? try-tls?   
+                #:xoauth2? xoauth2?]) 
  -> imap-connection?
     exact-nonnegative-integer?
     exact-nonnegative-integer?
@@ -670,6 +698,7 @@ procedure
   mailbox : (or/c string? bytes?)
   tls? : any/c = #f
   try-tls? : any/c = #t
+  xoauth2? : any/c = #f
 procedure
 (imap-disconnect imap) -> void?
   imap : imap-connection?
@@ -735,7 +764,8 @@ procedure
   fields : (listof (or/c 'uid
                          'header
                          'body
-                         'flags))
+                         'flags
+                         'date))
 procedure
 (imap-flag->symbol flag) -> symbol?
   flag : symbol?
@@ -757,12 +787,22 @@ procedure
   msg-nums : (listof exact-nonnegative-integer?)
   dest-mailbox : (or/c string? bytes?)
 procedure
-(imap-append imap mailbox message [flags]) -> void?
+(imap-move imap msg-nums dest-mailbox) -> void?
+  imap : imap-connection?
+  msg-nums : (listof exact-nonnegative-integer?)
+  dest-mailbox : (or/c string? bytes?)
+procedure
+(imap-append  imap              
+              mailbox           
+              message           
+             [flags             
+              #:date date]) -> void?
   imap : imap-connection?
   mailbox : string?
   message : (or/c string? bytes?)
   flags : (listof (or/c 'seen 'answered 'flagged  = '(seen)
                         'deleted 'draft 'recent))
+  date : (or/c string? bytes? #f) = #f
 procedure
 (imap-status imap mailbox statuses) -> list?
   imap : imap-connection?
@@ -803,7 +843,7 @@ struct
   receiver : input-port?
   server : string?
   port : (integer-in 0 65535)
-  state : (one-of/c 'disconnected 'authorization 'transaction)
+  state : (or/c 'disconnected 'authorization 'transaction)
 procedure
 (connect-to-server server [port-number]) -> communicator?
   server : string?
@@ -906,7 +946,7 @@ signature
 pop3^ : signature
 procedure
 (mime-analyze message-in [part?]) -> message?
-  message-in : (or/c bytes? input-port)
+  message-in : (or/c bytes? input-port?)
   part? : any/c = #f
 struct
 (struct message (version entity fields)
@@ -950,11 +990,11 @@ struct
                      params)
     #:extra-constructor-name make-disposition)
   type : symbol?
-  filename : (or/c string? false/c)
-  creation : (or/c string? false/c)
-  modification : (or/c string? false/c)
-  read : (or/c string? false/c)
-  size : (or/c exact-nonnegative-integer? false/c)
+  filename : (or/c string? #f)
+  creation : (or/c string? #f)
+  modification : (or/c string? #f)
+  read : (or/c string? #f)
+  size : (or/c exact-nonnegative-integer? #f)
   params : (listof (cons/c symbol? string?))
 struct
 (struct mime-error exn:fail ()
@@ -1064,7 +1104,7 @@ procedure
   nameserver : string?
   address : string?
 procedure
-(dns-find-nameserver) -> (or/c string? false/c)
+(dns-find-nameserver) -> (or/c string? #f)
 value
 dns@ : unit?
 signature
@@ -1112,10 +1152,10 @@ procedure
   communicator : communicator?
   message-index : exact-nonnegative-integer?
 procedure
-((generic-message-command command            
-                          ok-code)           
-                          communicator       
-                          message-index) -> (listof string?)
+((generic-message-command command      
+                          ok-code)     
+ communicator                          
+ message-index)                    -> (listof string?)
   command : string?
   ok-code : exact-integer?
   communicator : communicator?
@@ -1176,23 +1216,19 @@ procedure
             [max-allow-wait     
              reuse?             
              hostname])     -> tcp-listener?
-  port-no : (and/c exact-nonnegative-integer?
-                   (integer-in 0 65535))
+  port-no : (integer-in 0 65535)
   max-allow-wait : exact-nonnegative-integer? = 4
   reuse? : any/c = #f
-  hostname : (or/c string? false/c) = #f
+  hostname : (or/c string? #f) = #f
 procedure
 (tcp-connect  hostname            
               port-no             
              [local-hostname      
               local-port-no]) -> input-port? output-port?
   hostname : string?
-  port-no : (and/c exact-nonnegative-integer?
-                  (integer-in 1 65535))
-  local-hostname : (or/c string? false/c) = #f
-  local-port-no : (or/c (and/c exact-nonnegative-integer? = #f
-                               (integer-in 1 65535))
-                        false/c)
+  port-no : (integer-in 1 65535)
+  local-hostname : (or/c string? #f) = #f
+  local-port-no : (or/c (integer-in 1 65535) #f) = #f
 procedure
 (tcp-connect/enable-break  hostname        
                            port-no         
@@ -1200,12 +1236,9 @@ procedure
                            local-port-no)  
  -> input-port? output-port?
   hostname : string?
-  port-no : (and/c exact-nonnegative-integer?
-                  (integer-in 1 65535))
-  local-hostname : (or/c string? false/c) = #f
-  local-port-no : (or/c (and/c exact-nonnegative-integer?
-                               (integer-in 1 65535))
-                        false/c)
+  port-no : (integer-in 1 65535)
+  local-hostname : (or/c string? #f) = #f
+  local-port-no : (or/c (integer-in 1 65535) #f)
 procedure
 (tcp-accept listener) -> input-port? output-port?
   listener : tcp-listener?
@@ -1244,12 +1277,12 @@ procedure
                client-cert-file             
                client-key-file              
                client-root-cert-files)  -> unit?
-  server-cert-file : (or/c path-string? false/c)
-  server-key-file : (or/c path-string? false/c)
-  server-root-cert-files : (or/c (listof path-string?) false/c)
+  server-cert-file : (or/c path-string? #f)
+  server-key-file : (or/c path-string? #f)
+  server-root-cert-files : (or/c (listof path-string?) #f)
   server-suggest-auth-file : path-string?
-  client-cert-file : (or/c path-string? false/c)
-  client-key-file : (or/c path-string? false/c)
+  client-cert-file : (or/c path-string? #f)
+  client-key-file : (or/c path-string? #f)
   client-root-cert-files : (listof path-string?)
 procedure
 (get-bindings)
@@ -1296,7 +1329,7 @@ procedure
 (generate-error-output strs) -> any
   strs : (listof string?)
 procedure
-(get-cgi-method) -> (one-of/c "GET" "POST")
+(get-cgi-method) -> (or/c "GET" "POST")
 procedure
 (bindings-as-html listof) -> (listof string?)
   listof : (cons/c (or/c symbol? string?) string?)
@@ -1356,7 +1389,7 @@ procedure
   name : cookie-name?
   cookies : string?
 procedure
-(get-cookie/single name cookies) -> (or/c cookie-value? false/c)
+(get-cookie/single name cookies) -> (or/c cookie-value? #f)
   name : cookie-name?
   cookies : string?
 struct

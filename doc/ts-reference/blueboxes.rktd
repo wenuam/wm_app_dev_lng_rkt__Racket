@@ -1,411 +1,413 @@
-24393
-((3) 0 () 11 ((q lib "typed-racket/base-env/prims.rkt") (q lib "typed-racket/base-env/base-types-extra.rkt") (q lib "typed-racket/base-env/base-types.rkt") (q lib "typed-racket/typed-racket.rkt") (q lib "typed/racket/unit.rkt") (q lib "typed/racket/class.rkt") (q lib "typed/racket/unsafe.rkt") (q lib "typed/racket/base.rkt") (q lib "typed/untyped-utils.rkt") (q lib "typed/scheme/base.rkt") (q lib "typed-racket/base-env/extra-procs.rkt")) () (h ! (equal) ((c form c (c (? . 1) q Refinement)) q (27978 . 2)) ((c form c (c (? . 0) q letrec-values:)) q (25799 . 2)) ((c form c (c (? . 6) q unsafe-provide)) q (24656 . 2)) ((c form c (c (? . 0) q for*/or:)) q (26813 . 2)) ((c form c (c (? . 5) q inherit)) q (18867 . 2)) ((c form c (c (? . 1) q ->)) q (4556 . 53)) ((c form c (c (? . 1) q case->)) q (6712 . 2)) ((c form c (c (? . 2) q Float)) q (87 . 2)) ((c form c (c (? . 2) q Immutable-HashTable)) q (3750 . 2)) ((c form c (c (? . 0) q for/product)) q (9620 . 2)) ((c form c (c (? . 2) q Symbol)) q (2149 . 2)) ((c form c (c (? . 4) q compound-unit)) q (20713 . 9)) ((c form c (c (? . 2) q Char)) q (2163 . 2)) ((c form c (c (? . 2) q Nonnegative-Exact-Rational)) q (1451 . 2)) ((c form c (c (? . 0) q for/lists:)) q (27104 . 2)) ((c form c (c (? . 2) q Exact-Imaginary)) q (320 . 2)) ((c form c (c (? . 2) q Float-Complex)) q (209 . 2)) ((c form c (c (? . 2) q Setof)) q (3921 . 2)) ((c form c (c (? . 2) q Resolved-Module-Path)) q (2569 . 2)) ((c form c (c (? . 2) q ExtFlonum-Negative-Zero)) q (1975 . 2)) ((c form c (c (? . 1) q Sequenceof)) q (4116 . 2)) ((c form c (c (? . 3) q SSL-Verify-Source)) q (15787 . 2)) ((c form c (c (? . 2) q Continuation-Mark-KeyTop)) q (4524 . 2)) ((c form c (c (? . 3) q URL-Exception)) q (15639 . 2)) ((c form c (c (? . 0) q :type)) q (24134 . 5)) ((c form c (c (? . 2) q Custodian)) q (2870 . 2)) ((c form c (c (? . 2) q Async-ChannelTop)) q (4007 . 2)) ((c form c (c (? . 0) q assert-typecheck-fail)) q (23774 . 3)) ((c form c (c (? . 2) q Struct-Type-Property)) q (2748 . 2)) ((c form c (c (? . 1) q Rec)) q (6907 . 2)) ((c form c (c (? . 3) q Char-Set)) q (16094 . 2)) ((c form c (c (? . 8) q define-typed/untyped-identifier)) q (24007 . 2)) ((c form c (c (? . 2) q Nonpositive-Float)) q (701 . 2)) ((c form c (c (? . 1) q Struct-Property)) q (7062 . 2)) ((c form c (c (? . 3) q HTTP-Connection)) q (15572 . 2)) ((c form c (c (? . 0) q ann)) q (14219 . 2)) ((c form c (c (? . 0) q define-typed-struct/exec)) q (28002 . 2)) ((c form c (c (? . 2) q ExtFlonum-Nan)) q (2059 . 2)) ((c form c (c (? . 2) q Internal-Definition-Context)) q (2658 . 2)) ((c form c (c (? . 4) q invoke-unit)) q (20393 . 3)) ((c form c (c (? . 2) q Subprocess)) q (3049 . 2)) ((c form c (c (? . 2) q Channelof)) q (3939 . 2)) ((c form c (c (? . 0) q for*/product:)) q (26829 . 2)) ((c form c (c (? . 0) q define-struct/exec:)) q (26523 . 2)) ((c form c (c (? . 1) q Row)) q (19712 . 2)) ((c form c (c (? . 0) q for*/first)) q (10682 . 2)) ((c form c (c (? . 0) q for*/vector)) q (10086 . 2)) ((c form c (c (? . 0) q for/lists)) q (10749 . 4)) ((c form c (c (? . 2) q Fixnum)) q (1736 . 2)) ((c form c (c (? . 2) q Procedure)) q (6655 . 2)) ((c form c (c (? . 0) q letrec)) q (7594 . 2)) ((c form c (c (? . 0) q for/hasheq:)) q (27031 . 2)) ((c form c (c (? . 0) q for*/or)) q (10154 . 2)) ((c form c (c (? . 5) q define/private)) q (18422 . 3)) ((c form c (c (? . 2) q Undefined)) q (2508 . 2)) ((c form c (c (? . 2) q Immutable-Vectorof)) q (3482 . 2)) ((c form c (c (? . 0) q for/hasheqv)) q (9354 . 2)) ((c form c (c (? . 3) q GIF-Colormap)) q (15498 . 2)) ((c form c (c (? . 2) q Nonnegative-Integer)) q (422 . 2)) ((c form c (c (? . 2) q Inexact-Real)) q (135 . 2)) ((c form c (c (? . 0) q let*-values)) q (7789 . 2)) ((c form c (c (? . 0) q with-handlers)) q (15230 . 2)) ((c form c (c (? . 0) q define-struct/exec)) q (26238 . 8)) ((c form c (c (? . 2) q Read-Table)) q (2805 . 2)) ((c form c (c (? . 0) q for/foldr:)) q (26996 . 2)) ((c form c (c (? . 2) q Semaphore)) q (3101 . 2)) ((c form c (c (? . 2) q Negative-Integer)) q (497 . 2)) ((c form c (c (? . 2) q Inexact-Complex)) q (259 . 2)) ((c form c (c (? . 2) q Path)) q (2268 . 2)) ((c form c (c (? . 2) q Complex)) q (57 . 2)) ((c form c (c (? . 2) q MPairof)) q (3390 . 2)) ((c form c (c (? . 2) q UnitTop)) q (22665 . 2)) ((c form c (c (? . 2) q Variable-Reference)) q (2430 . 2)) ((c form c (c (? . 2) q Index)) q (1701 . 2)) ((c form c (c (? . 0) q for/hash:)) q (27014 . 2)) ((c form c (c (? . 2) q EOF)) q (2468 . 2)) ((c form c (c (? . 1) q Self)) q (7091 . 2)) ((c form c (c (? . 1) q Parameter)) q (27428 . 2)) ((c form c (c (? . 2) q Module-Path)) q (2525 . 2)) ((c form c (c (? . 0) q for*/foldr:)) q (26663 . 2)) ((c form c (c (? . 2) q MPairTop)) q (3413 . 2)) ((c form c (c (? . 2) q Struct-TypeTop)) q (6971 . 2)) ((c form c (c (? . 2) q Inexact-Real-Positive-Zero)) q (1337 . 2)) ((c form c (c (? . 0) q letrec-values)) q (7729 . 2)) ((c form c (c (? . 2) q Zero)) q (548 . 2)) ((c form c (c (? . 2) q Nonnegative-Fixnum)) q (1773 . 2)) ((c form c (c (? . 2) q Integer)) q (72 . 2)) ((c form c (c (? . 0) q make-predicate)) q (14078 . 2)) ((c form c (c (? . 9) q require-typed-struct)) q (27918 . 2)) ((c form c (c (? . 0) q struct)) q (12996 . 16)) ((c form c (c (? . 2) q Nonnegative-ExtFlonum)) q (1891 . 2)) ((c form c (c (? . 2) q Place-Channel)) q (3080 . 2)) ((c form c (c (? . 0) q let/cc)) q (7847 . 2)) ((c form c (c (? . 6) q unsafe-require/typed/provide)) q (24699 . 2)) ((c form c (c (? . 2) q Negative-Real)) q (1595 . 2)) ((c form c (c (? . 2) q Weak-HashTableTop)) q (3896 . 2)) ((c form c (c (? . 0) q define-typed-struct)) q (27244 . 2)) ((c form c (c (? . 2) q Listof)) q (3258 . 2)) ((c form c (c (? . 2) q Inexact-Real-Negative-Zero)) q (1303 . 2)) ((c form c (c (? . 7) q values)) q (27457 . 2)) ((c form c (c (? . 2) q FxVector)) q (3667 . 2)) ((c form c (c (? . 2) q Will-Executor)) q (3136 . 2)) ((c form c (c (? . 0) q let)) q (7257 . 13)) ((c form c (c (? . 0) q λ:)) q (24915 . 2)) ((c form c (c (? . 2) q Vectorof)) q (3461 . 2)) ((c form c (c (? . 2) q FlVector)) q (3632 . 2)) ((c form c (c (? . 0) q cast)) q (14257 . 2)) ((c form c (c (? . 0) q plet:)) q (25596 . 2)) ((c form c (c (? . 2) q Pseudo-Random-Generator)) q (3157 . 2)) ((c form c (c (? . 0) q for*/hash:)) q (26682 . 2)) ((c form c (c (? . 1) q Unit)) q (22280 . 13)) ((c form c (c (? . 2) q Evtof)) q (4308 . 2)) ((c form c (c (? . 0) q :query-type/args)) q (24242 . 2)) ((c form c (c (? . 2) q Nothing)) q (28 . 2)) ((c form c (c (? . 2) q Pairof)) q (3236 . 2)) ((c form c (c (? . 1) q Mutable-Vector)) q (3600 . 2)) ((c form c (c (? . 0) q for*/sum)) q (10222 . 2)) ((c form c (c (? . 2) q Log-Level)) q (2998 . 2)) ((c form c (c (? . 1) q Parameterof)) q (4031 . 3)) ((c form c (c (? . 0) q for/first)) q (10551 . 2)) ((c form c (c (? . 5) q init)) q (18502 . 2)) ((c form c (c (? . 2) q Inexact-Real-Nan)) q (1396 . 2)) ((c form c (c (? . 2) q Parameterization)) q (2846 . 2)) ((c form c (c (? . 7) q define-type)) q (13917 . 6)) ((c form c (c (? . 2) q Security-Guard)) q (2904 . 2)) ((c form c (c (? . 5) q override)) q (18751 . 2)) ((c form c (c (? . 1) q Refine)) q (28100 . 32)) ((c form c (c (? . 0) q for/and)) q (10487 . 2)) ((c form c (c (? . 2) q Float-Zero)) q (862 . 2)) ((c form c (c (? . 4) q invoke-unit/infer)) q (21865 . 5)) ((c form c (c (? . 2) q Nonpositive-Integer)) q (521 . 2)) ((c form c (c (? . 2) q Single-Flonum-Positive-Zero)) q (1095 . 2)) ((c form c (c (? . 2) q Logger)) q (2964 . 2)) ((c form c (c (? . 0) q opt-lambda:)) q (25036 . 6)) ((c form c (c (? . 2) q Flonum-Positive-Zero)) q (834 . 2)) ((c form c (c (? . 0) q for/fold:)) q (26979 . 2)) ((c form c (c (? . 3) q IMAP-Connection)) q (15593 . 2)) ((c form c (c (? . 2) q Exact-Number)) q (189 . 2)) ((c form c (c (? . 1) q Union)) q (7149 . 2)) ((c form c (c (? . 3) q PortT)) q (15658 . 2)) ((c form c (c (? . 3) q #%module-begin)) q (15365 . 2)) ((c form c (c (? . 0) q for/list:)) q (27087 . 2)) ((c form c (c (? . 3) q for*/extflvector)) q (15882 . 2)) ((c form c (c (? . 2) q Positive-Flonum)) q (582 . 2)) ((c def c (c (? . 10) q defined?)) q (23503 . 3)) ((c form c (c (? . 2) q Weak-HashTable)) q (3818 . 2)) ((c def c (c (? . 8) q syntax-local-typed-context?)) q (24080 . 2)) ((c form c (c (? . 2) q Special-Comment)) q (2725 . 2)) ((c form c (c (? . 5) q init-field)) q (18532 . 2)) ((c form c (c (? . 2) q Single-Flonum-Zero)) q (1130 . 2)) ((c form c (c (? . 0) q pdefine:)) q (27362 . 2)) ((c form c (c (? . 0) q for*:)) q (26887 . 2)) ((c form c (c (? . 5) q init-rest)) q (18640 . 2)) ((c form c (c (? . 0) q for*/set)) q (10422 . 2)) ((c form c (c (? . 2) q Unquoted-Printing-String)) q (2224 . 2)) ((c form c (c (? . 2) q Single-Flonum-Nan)) q (1156 . 2)) ((c form c (c (? . 2) q Keyword)) q (2134 . 2)) ((c form c (c (? . 2) q TCP-Listener)) q (2944 . 2)) ((c form c (c (? . 5) q define/pubment)) q (18262 . 3)) ((c form c (c (? . 5) q pubment)) q (18709 . 2)) ((c form c (c (? . 2) q Byte)) q (1668 . 2)) ((c form c (c (? . 1) q AnyValues)) q (11 . 2)) ((c form c (c (? . 2) q Inspector)) q (2887 . 2)) ((c form c (c (? . 2) q ExtFlonum-Zero)) q (2037 . 2)) ((c form c (c (? . 2) q Any)) q (0 . 2)) ((c form c (c (? . 1) q Tuple)) q (27415 . 2)) ((c form c (c (? . 2) q Async-Channelof)) q (3979 . 2)) ((c form c (c (? . 9) q require/typed)) q (27471 . 12)) ((c form c (c (? . 2) q Namespace)) q (2389 . 2)) ((c form c (c (? . 5) q define/augment)) q (18342 . 3)) ((c form c (c (? . 0) q for*/hasheq:)) q (26700 . 2)) ((c form c (c (? . 0) q plambda:)) q (24945 . 3)) ((c form c (c (? . 2) q Ephemeronof)) q (4284 . 2)) ((c form c (c (? . 0) q for/foldr)) q (11030 . 7)) ((c form c (c (? . 3) q SSL-Protocol)) q (15686 . 2)) ((c form c (c (? . 1) q Instance)) q (19677 . 2)) ((c form c (c (? . 3) q for*/flvector)) q (16024 . 2)) ((c form c (c (? . 3) q SSL-Client-Context)) q (15728 . 2)) ((c form c (c (? . 2) q Thread)) q (3015 . 2)) ((c form c (c (? . 1) q Vector)) q (3542 . 2)) ((c form c (c (? . 0) q for*/vector:)) q (26867 . 2)) ((c form c (c (? . 2) q Port)) q (2256 . 2)) ((c form c (c (? . 2) q Mutable-VectorTop)) q (3700 . 2)) ((c form c (c (? . 2) q Nonpositive-ExtFlonum)) q (1946 . 2)) ((c form c (c (? . 0) q for*/hasheqv)) q (10017 . 2)) ((c form c (c (? . 0) q let*)) q (7634 . 2)) ((c form c (c (? . 1) q Struct-Type)) q (6946 . 2)) ((c form c (c (? . 0) q for*/list)) q (9817 . 2)) ((c form c (c (? . 5) q define/public)) q (18102 . 3)) ((c form c (c (? . 0) q :)) q (14140 . 3)) ((c form c (c (? . 2) q Syntaxof)) q (4326 . 2)) ((c form c (c (? . 2) q Nonpositive-Fixnum)) q (1822 . 2)) ((c form c (c (? . 3) q SSL-Server-Context)) q (15704 . 2)) ((c form c (c (? . 0) q define-predicate)) q (14105 . 2)) ((c form c (c (? . 2) q Thread-CellTop)) q (4220 . 2)) ((c form c (c (? . 0) q let/ec)) q (7880 . 2)) ((c form c (c (? . 0) q define-type-alias)) q (27219 . 2)) ((c form c (c (? . 0) q inst)) q (14277 . 3)) ((c form c (c (? . 2) q Impersonator-Property)) q (2776 . 2)) ((c form c (c (? . 0) q popt-lambda:)) q (25274 . 3)) ((c form c (c (? . 3) q PortT/Bytes)) q (15669 . 2)) ((c form c (c (? . 2) q Mutable-Vectorof)) q (3513 . 2)) ((c form c (c (? . 4) q unit)) q (19931 . 16)) ((c form c (c (? . 0) q for/set)) q (9753 . 2)) ((c form c (c (? . 0) q for/extflvector:)) q (26955 . 2)) ((c form c (c (? . 0) q struct:)) q (26486 . 2)) ((c form c (c (? . 2) q FSemaphore)) q (3118 . 2)) ((c form c (c (? . 3) q Date)) q (16130 . 2)) ((c form c (c (? . 2) q Positive-Single-Flonum)) q (934 . 2)) ((c form c (c (? . 2) q HashTableTop)) q (3848 . 2)) ((c form c (c (? . 2) q Imaginary)) q (282 . 2)) ((c form c (c (? . 0) q for/last)) q (9688 . 2)) ((c form c (c (? . 2) q Path-For-Some-System)) q (2280 . 2)) ((c form c (c (? . 0) q for*/foldr)) q (11630 . 10)) ((c form c (c (? . 0) q do:)) q (27208 . 2)) ((c form c (c (? . 0) q for/vector:)) q (27189 . 2)) ((c form c (c (? . 2) q Path-String)) q (3217 . 2)) ((c form c (c (? . 0) q let*-values:)) q (25861 . 2)) ((c form c (c (? . 8) q require/untyped-contract)) q (23874 . 5)) ((c form c (c (? . 2) q PRegexp)) q (2322 . 2)) ((c form c (c (? . 5) q augment)) q (18794 . 2)) ((c form c (c (? . 2) q ExtFlonum-Positive-Zero)) q (2006 . 2)) ((c form c (c (? . 2) q Inexact-Imaginary)) q (343 . 2)) ((c form c (c (? . 1) q Has-Struct-Property)) q (7114 . 2)) ((c form c (c (? . 0) q lambda:)) q (24756 . 6)) ((c form c (c (? . 0) q for/or:)) q (27138 . 2)) ((c form c (c (? . 2) q BoxTop)) q (3447 . 2)) ((c form c (c (? . 2) q Datum)) q (4426 . 2)) ((c def c (c (? . 0) q default-continuation-prompt-tag)) q (15273 . 3)) ((c form c (c (? . 3) q Cursor)) q (16108 . 2)) ((c form c (c (? . 0) q define-new-subtype)) q (28048 . 2)) ((c form c (c (? . 0) q for/sum:)) q (27173 . 2)) ((c form c (c (? . 0) q for/product:)) q (27153 . 2)) ((c form c (c (? . 0) q :query-type/result)) q (24279 . 2)) ((c form c (c (? . 0) q do)) q (11884 . 7)) ((c form c (c (? . 2) q Nonnegative-Single-Flonum)) q (964 . 2)) ((c form c (c (? . 0) q row-inst)) q (14335 . 2)) ((c form c (c (? . 1) q All)) q (6765 . 3)) ((c form c (c (? . 2) q SequenceTop)) q (4147 . 2)) ((c form c (c (? . 0) q for/first:)) q (26916 . 2)) ((c form c (c (? . 0) q typecheck-fail)) q (23609 . 8)) ((c form c (c (? . 0) q for*/sum:)) q (26850 . 2)) ((c form c (c (? . 0) q for*/first:)) q (26579 . 2)) ((c form c (c (? . 2) q Environment-Variables)) q (3188 . 2)) ((c form c (c (? . 0) q for*/fold:)) q (26645 . 2)) ((c form c (c (? . 0) q :print-type)) q (24218 . 2)) ((c form c (c (? . 2) q Void)) q (2175 . 2)) ((c form c (c (? . 3) q SSL-Listener)) q (15769 . 2)) ((c form c (c (? . 2) q Nonpositive-Real)) q (1616 . 2)) ((c form c (c (? . 2) q Boxof)) q (3429 . 2)) ((c form c (c (? . 1) q Un)) q (27395 . 2)) ((c form c (c (? . 0) q for*/lists:)) q (26777 . 2)) ((c form c (c (? . 0) q require/opaque-type)) q (27271 . 2)) ((c form c (c (? . 2) q Nonpositive-Single-Flonum)) q (1027 . 2)) ((c form c (c (? . 2) q Flonum-Negative-Zero)) q (779 . 2)) ((c form c (c (? . 2) q Option)) q (7219 . 2)) ((c form c (c (? . 2) q HashTable)) q (3725 . 2)) ((c form c (c (? . 0) q for/last:)) q (27070 . 2)) ((c form c (c (? . 3) q FTP-Connection)) q (15552 . 2)) ((c form c (c (? . 2) q Sexpof)) q (4395 . 2)) ((c form c (c (? . 2) q Negative-Single-Flonum)) q (997 . 2)) ((c form c (c (? . 0) q define-struct)) q (13556 . 12)) ((c form c (c (? . 0) q for*/hasheqv:)) q (26720 . 2)) ((c form c (c (? . 2) q Regexp)) q (2308 . 2)) ((c form c (c (? . 0) q for/fold)) q (10854 . 7)) ((c form c (c (? . 0) q for/sum)) q (9556 . 2)) ((c form c (c (? . 5) q private)) q (18836 . 2)) ((c form c (c (? . 2) q Compiled-Expression)) q (2631 . 2)) ((c form c (c (? . 2) q Nonnegative-Flonum)) q (630 . 2)) ((c form c (c (? . 0) q for*/lists)) q (11271 . 4)) ((c form c (c (? . 0) q require-typed-struct)) q (27298 . 2)) ((c form c (c (? . 2) q Float-Positive-Zero)) q (807 . 2)) ((c form c (c (? . 0) q for/or)) q (9489 . 2)) ((c form c (c (? . 0) q define:)) q (25989 . 7)) ((c form c (c (? . 2) q Exact-Complex)) q (299 . 2)) ((c form c (c (? . 1) q List)) q (3277 . 2)) ((c form c (c (? . 1) q List*)) q (3340 . 2)) ((c form c (c (? . 1) q pred)) q (27378 . 2)) ((c form c (c (? . 0) q require/typed)) q (14422 . 20)) ((c form c (c (? . 5) q public)) q (18668 . 2)) ((c form c (c (? . 1) q PrefabTop)) q (7025 . 2)) ((c form c (c (? . 2) q Single-Flonum-Negative-Zero)) q (1060 . 2)) ((c form c (c (? . 0) q letrec:)) q (25650 . 2)) ((c form c (c (? . 2) q False)) q (2107 . 2)) ((c form c (c (? . 2) q Single-Flonum-Complex)) q (230 . 2)) ((c form c (c (? . 2) q Float-Negative-Zero)) q (752 . 2)) ((c form c (c (? . 0) q declare-refinement)) q (27946 . 2)) ((c form c (c (? . 5) q class)) q (16140 . 45)) ((c form c (c (? . 0) q let*:)) q (25696 . 2)) ((c form c (c (? . 2) q Positive-Float)) q (560 . 2)) ((c form c (c (? . 1) q Struct)) q (6926 . 2)) ((c form c (c (? . 5) q define/override)) q (18180 . 3)) ((c form c (c (? . 2) q Continuation-Mark-Set)) q (2479 . 2)) ((c form c (c (? . 1) q U)) q (6672 . 2)) ((c form c (c (? . 5) q inherit-field)) q (18600 . 2)) ((c form c (c (? . 0) q for/flvector:)) q (26934 . 2)) ((c form c (c (? . 0) q for*/hasheq)) q (9949 . 2)) ((c form c (c (? . 3) q for/flvector)) q (15955 . 2)) ((c form c (c (? . 2) q Prompt-Tagof)) q (4439 . 2)) ((c form c (c (? . 2) q Single-Flonum)) q (114 . 2)) ((c form c (c (? . 0) q for*/and:)) q (26562 . 2)) ((c form c (c (? . 2) q Exact-Rational)) q (155 . 2)) ((c form c (c (? . 2) q Byte-PRegexp)) q (2356 . 2)) ((c form c (c (? . 0) q let-values:)) q (25740 . 2)) ((c form c (c (? . 4) q define-signature)) q (19749 . 8)) ((c form c (c (? . 2) q Pretty-Print-Style-Table)) q (2693 . 2)) ((c form c (c (? . 1) q Class)) q (18909 . 17)) ((c form c (c (? . 3) q GIF-Stream)) q (15482 . 2)) ((c form c (c (? . 1) q →)) q (7182 . 2)) ((c form c (c (? . 2) q Real)) q (177 . 2)) ((c form c (c (? . 4) q define-unit)) q (20952 . 7)) ((c form c (c (? . 3) q URL)) q (15630 . 2)) ((c form c (c (? . 0) q for/vector)) q (9422 . 2)) ((c form c (c (? . 0) q for/set:)) q (27122 . 2)) ((c form c (c (? . 2) q Flonum)) q (100 . 2)) ((c form c (c (? . 0) q define)) q (12066 . 30)) ((c form c (c (? . 2) q Positive-Fixnum)) q (1750 . 2)) ((c form c (c (? . 1) q Top)) q (6633 . 2)) ((c form c (c (? . 0) q for/hasheq)) q (9287 . 2)) ((c form c (c (? . 0) q with-asserts)) q (23399 . 5)) ((c form c (c (? . 1) q Prefab)) q (6993 . 2)) ((c form c (c (? . 2) q Inexact-Real-Zero)) q (1371 . 2)) ((c form c (c (? . 0) q for/hasheqv:)) q (27050 . 2)) ((c form c (c (? . 2) q Negative-Exact-Rational)) q (1485 . 2)) ((c form c (c (? . 4) q unit-from-context)) q (22195 . 2)) ((c form c (c (? . 2) q VectorTop)) q (3683 . 2)) ((c form c (c (? . 2) q ClassTop)) q (19536 . 2)) ((c form c (c (? . 2) q Positive-ExtFlonum)) q (1865 . 2)) ((c form c (c (? . 3) q Imp)) q (7103 . 2)) ((c form c (c (? . 2) q Negative-Float)) q (656 . 2)) ((c form c (c (? . 2) q Futureof)) q (4095 . 2)) ((c form c (c (? . 3) q Time)) q (16120 . 2)) ((c form c (c (? . 0) q for*)) q (11207 . 3)) ((c form c (c (? . 2) q Thread-Cellof)) q (4194 . 2)) ((c form c (c (? . 2) q Nonpositive-Flonum)) q (726 . 2)) ((c form c (c (? . 0) q for*/flvector:)) q (26598 . 2)) ((c form c (c (? . 2) q Natural)) q (482 . 2)) ((c form c (c (? . 0) q for*/last)) q (10356 . 2)) ((c form c (c (? . 2) q UDP-Socket)) q (2926 . 2)) ((c form c (c (? . 2) q String)) q (2120 . 2)) ((c form c (c (? . 2) q Nonpositive-Inexact-Real)) q (1271 . 2)) ((c form c (c (? . 3) q #%top-interaction)) q (15400 . 2)) ((c form c (c (? . 2) q Thread-Group)) q (3029 . 2)) ((c form c (c (? . 4) q define-compound-unit/infer)) q (21720 . 5)) ((c form c (c (? . 1) q Bot)) q (6644 . 2)) ((c form c (c (? . 2) q Null)) q (2456 . 2)) ((c form c (c (? . 2) q Input-Port)) q (2187 . 2)) ((c form c (c (? . 1) q Intersection)) q (7162 . 2)) ((c form c (c (? . 3) q SSL-Context)) q (15752 . 2)) ((c form c (c (? . 2) q Weak-Boxof)) q (4242 . 2)) ((c form c (c (? . 2) q Positive-Real)) q (1550 . 2)) ((c form c (c (? . 2) q ExtFlVector)) q (3648 . 2)) ((c form c (c (? . 1) q Some)) q (6818 . 2)) ((c form c (c (? . 2) q Nonnegative-Inexact-Real)) q (1210 . 2)) ((c form c (c (? . 0) q case-lambda)) q (8733 . 2)) ((c form c (c (? . 2) q Module-Path-Index)) q (2544 . 2)) ((c form c (c (? . 2) q Boolean)) q (2080 . 2)) ((c form c (c (? . 2) q Real-Zero)) q (1640 . 2)) ((c form c (c (? . 2) q Float-Nan)) q (899 . 2)) ((c form c (c (? . 2) q Syntax-E)) q (4379 . 2)) ((c form c (c (? . 0) q provide:)) q (14170 . 2)) ((c form c (c (? . 2) q True)) q (2095 . 2)) ((c form c (c (? . 2) q Mutable-HashTableTop)) q (3868 . 2)) ((c form c (c (? . 0) q require-typed-struct/provide)) q (27326 . 2)) ((c form c (c (? . 0) q for*/set:)) q (26796 . 2)) ((c form c (c (? . 0) q define-struct:)) q (26501 . 2)) ((c form c (c (? . 0) q let/ec:)) q (25955 . 2)) ((c form c (c (? . 2) q MListof)) q (3370 . 2)) ((c form c (c (? . 2) q Weak-BoxTop)) q (4265 . 2)) ((c form c (c (? . 4) q define-values/invoke-unit)) q (20475 . 8)) ((c form c (c (? . 2) q Nonpositive-Exact-Rational)) q (1516 . 2)) ((c form c (c (? . 1) q case→)) q (7193 . 2)) ((c form c (c (? . 2) q Custodian-Boxof)) q (4166 . 2)) ((c form c (c (? . 2) q Compiled-Module-Expression)) q (2597 . 2)) ((c form c (c (? . 2) q Pair)) q (27445 . 2)) ((c form c (c (? . 4) q define-unit-from-context)) q (22232 . 2)) ((c form c (c (? . 2) q Exact-Nonnegative-Integer)) q (449 . 2)) ((c form c (c (? . 4) q compound-unit/infer)) q (21095 . 15)) ((c form c (c (? . 2) q Namespace-Anchor)) q (2406 . 2)) ((c form c (c (? . 0) q for*/hash)) q (9883 . 2)) ((c form c (c (? . 2) q Promise)) q (4075 . 2)) ((c form c (c (? . 2) q Exact-Positive-Integer)) q (392 . 2)) ((c form c (c (? . 2) q Positive-Exact-Rational)) q (1420 . 2)) ((c form c (c (? . 2) q ChannelTop)) q (3961 . 2)) ((c form c (c (? . 0) q for/list)) q (9157 . 2)) ((c form c (c (? . 2) q Continuation-Mark-Keyof)) q (4488 . 2)) ((c form c (c (? . 2) q Negative-Inexact-Real)) q (1242 . 2)) ((c form c (c (? . 3) q for/extflvector)) q (15810 . 2)) ((c form c (c (? . 5) q field)) q (18568 . 2)) ((c form c (c (? . 3) q Cookie)) q (15528 . 2)) ((c form c (c (? . 0) q let:)) q (25504 . 3)) ((c form c (c (? . 2) q Log-Receiver)) q (2978 . 2)) ((c form c (c (? . 1) q !)) q (29216 . 2)) ((c form c (c (? . 1) q mu)) q (27405 . 2)) ((c form c (c (? . 2) q Positive-Byte)) q (1680 . 2)) ((c form c (c (? . 0) q for/and:)) q (26900 . 2)) ((c form c (c (? . 6) q unsafe-require/typed)) q (24607 . 2)) ((c form c (c (? . 0) q λ)) q (8704 . 2)) ((c form c (c (? . 2) q Flonum-Nan)) q (916 . 2)) ((c form c (c (? . 2) q Nonnegative-Real)) q (1571 . 2)) ((c form c (c (? . 3) q JSExpr)) q (15516 . 2)) ((c form c (c (? . 2) q Bytes)) q (2376 . 2)) ((c form c (c (? . 2) q Number)) q (43 . 2)) ((c form c (c (? . 2) q Identifier)) q (4347 . 2)) ((c def c (c (? . 0) q index?)) q (23557 . 3)) ((c form c (c (? . 0) q require/typed/provide)) q (15180 . 2)) ((c form c (c (? . 2) q One)) q (1657 . 2)) ((c form c (c (? . 2) q Nonnegative-Float)) q (605 . 2)) ((c form c (c (? . 0) q for:)) q (26550 . 2)) ((c form c (c (? . 2) q Output-Port)) q (2205 . 2)) ((c form c (c (? . 2) q Positive-Integer)) q (368 . 2)) ((c form c (c (? . 2) q Positive-Index)) q (1714 . 2)) ((c form c (c (? . 4) q define-values/invoke-unit/infer)) q (21969 . 8)) ((c form c (c (? . 2) q Sexp)) q (4414 . 2)) ((c form c (c (? . 0) q for*/list:)) q (26759 . 2)) ((c form c (c (? . 2) q Byte-Regexp)) q (2337 . 2)) ((c form c (c (? . 0) q lambda)) q (7913 . 26)) ((c form c (c (? . 0) q for*/and)) q (10617 . 2)) ((c form c (c (? . 1) q ->*)) q (6235 . 15)) ((c form c (c (? . 0) q for*/last:)) q (26741 . 2)) ((c form c (c (? . 3) q Path/Param)) q (15614 . 2)) ((c form c (c (? . 0) q for*/product)) q (10287 . 2)) ((c form c (c (? . 2) q Negative-Flonum)) q (678 . 2)) ((c form c (c (? . 2) q Flonum-Zero)) q (880 . 2)) ((c form c (c (? . 1) q Opaque)) q (7238 . 2)) ((c form c (c (? . 2) q Negative-ExtFlonum)) q (1920 . 2)) ((c form c (c (? . 2) q Prompt-TagTop)) q (4467 . 2)) ((c form c (c (? . 4) q define-compound-unit)) q (21597 . 5)) ((c form c (c (? . 1) q Object)) q (19552 . 5)) ((c form c (c (? . 1) q ∀)) q (7208 . 2)) ((c form c (c (? . 0) q with-handlers*)) q (15251 . 2)) ((c form c (c (? . 1) q ∩)) q (6691 . 2)) ((c form c (c (? . 3) q with-type)) q (24313 . 10)) ((c form c (c (? . 2) q ExtFlonum)) q (1848 . 2)) ((c form c (c (? . 2) q Syntax)) q (4365 . 2)) ((c form c (c (? . 0) q let/cc:)) q (25921 . 2)) ((c form c (c (? . 0) q case-lambda:)) q (25373 . 2)) ((c form c (c (? . 2) q Negative-Fixnum)) q (1799 . 2)) ((c form c (c (? . 0) q let-values)) q (7672 . 2)) ((c form c (c (? . 0) q for*/fold)) q (11377 . 10)) ((c form c (c (? . 2) q Place)) q (3067 . 2)) ((c form c (c (? . 0) q for*/extflvector:)) q (26620 . 2)) ((c form c (c (? . 2) q Positive-Inexact-Real)) q (1181 . 2)) ((c form c (c (? . 0) q pcase-lambda:)) q (25393 . 3)) ((c form c (c (? . 0) q for)) q (8789 . 14)) ((c def c (c (? . 7) q prop:procedure)) q (15435 . 2)) ((c form c (c (? . 1) q Values)) q (6845 . 2)) ((c def c (c (? . 10) q assert)) q (23284 . 6)) ((c form c (c (? . 2) q Bytes-Converter)) q (2823 . 2)) ((c form c (c (? . 0) q for/hash)) q (9222 . 2)) ((c form c (c (? . 1) q Immutable-Vector)) q (3566 . 2)) ((c form c (c (? . 2) q Mutable-HashTable)) q (3785 . 2))))
-syntax
+25216
+((3) 0 () 11 ((q lib "typed-racket/base-env/prims.rkt") (q lib "typed-racket/base-env/base-types.rkt") (q lib "typed-racket/typed-racket.rkt") (q lib "typed-racket/base-env/base-types-extra.rkt") (q lib "typed/racket/class.rkt") (q lib "typed/racket/unit.rkt") (q lib "typed-racket/base-env/extra-procs.rkt") (q lib "typed/scheme/base.rkt") (q lib "typed/untyped-utils.rkt") (q lib "typed/racket/unsafe.rkt") (q lib "typed/racket/base.rkt")) () (h ! (equal) ((c form c (c (? . 0) q for/fold:)) q (28620 . 2)) ((c form c (c (? . 0) q define-struct/exec:)) q (28143 . 2)) ((c form c (c (? . 1) q Inexact-Real)) q (117 . 2)) ((c form c (c (? . 0) q let/cc:)) q (27541 . 2)) ((c form c (c (? . 1) q Negative-Inexact-Real)) q (1134 . 2)) ((c form c (c (? . 2) q GIF-Stream)) q (16752 . 2)) ((c form c (c (? . 0) q define-predicate)) q (15375 . 2)) ((c form c (c (? . 1) q ExtFlonum-Positive-Zero)) q (1836 . 2)) ((c form c (c (? . 1) q Parameterization)) q (2594 . 2)) ((c form c (c (? . 1) q Flonum-Negative-Zero)) q (705 . 2)) ((c form c (c (? . 1) q Nonpositive-Single-Flonum)) q (933 . 2)) ((c form c (c (? . 1) q Float-Negative-Zero)) q (680 . 2)) ((c form c (c (? . 4) q define/private)) q (19806 . 3)) ((c form c (c (? . 0) q for*/hashalw)) q (10914 . 2)) ((c form c (c (? . 0) q for*/hasheqv)) q (10829 . 2)) ((c form c (c (? . 1) q Boxof)) q (3238 . 2)) ((c form c (c (? . 1) q Custodian-Boxof)) q (4128 . 2)) ((c form c (c (? . 0) q define-typed-struct)) q (28905 . 2)) ((c form c (c (? . 0) q for*/extflvector:)) q (28240 . 2)) ((c form c (c (? . 1) q Inexact-Complex)) q (229 . 2)) ((c def c (c (? . 0) q default-continuation-prompt-tag)) q (16543 . 3)) ((c form c (c (? . 0) q ann)) q (15489 . 2)) ((c form c (c (? . 0) q with-handlers*)) q (16521 . 2)) ((c form c (c (? . 2) q PortT/Bytes)) q (16939 . 2)) ((c form c (c (? . 1) q Syntax-E)) q (4393 . 2)) ((c form c (c (? . 0) q for/lists:)) q (28765 . 2)) ((c form c (c (? . 1) q Evtof)) q (4306 . 2)) ((c form c (c (? . 1) q Nonnegative-Single-Flonum)) q (874 . 2)) ((c form c (c (? . 0) q for/vector)) q (10094 . 2)) ((c form c (c (? . 2) q for*/flvector)) q (17310 . 2)) ((c form c (c (? . 0) q for*/sum)) q (11163 . 2)) ((c form c (c (? . 3) q All)) q (6837 . 3)) ((c form c (c (? . 1) q Compiled-Expression)) q (2395 . 2)) ((c def c (c (? . 6) q defined?)) q (24887 . 3)) ((c form c (c (? . 0) q case-lambda)) q (8902 . 2)) ((c form c (c (? . 0) q row-inst)) q (15605 . 2)) ((c form c (c (? . 1) q Integer)) q (62 . 2)) ((c form c (c (? . 0) q let/ec:)) q (27575 . 2)) ((c form c (c (? . 0) q for/lists)) q (11818 . 6)) ((c form c (c (? . 1) q SequenceTop)) q (4111 . 2)) ((c form c (c (? . 1) q MPairTop)) q (3224 . 2)) ((c form c (c (? . 3) q Opaque)) q (7405 . 2)) ((c form c (c (? . 2) q Draw-Caret)) q (17446 . 2)) ((c form c (c (? . 1) q Real)) q (155 . 2)) ((c form c (c (? . 1) q Struct-Type-Property)) q (2504 . 2)) ((c form c (c (? . 1) q Negative-Float)) q (592 . 2)) ((c form c (c (? . 1) q Place)) q (2791 . 2)) ((c form c (c (? . 1) q Sexpof)) q (4407 . 2)) ((c form c (c (? . 0) q let*-values)) q (7977 . 2)) ((c form c (c (? . 2) q Edit-Op)) q (17378 . 2)) ((c form c (c (? . 1) q ExtFlonum-Negative-Zero)) q (1807 . 2)) ((c form c (c (? . 0) q for*/first)) q (11735 . 2)) ((c form c (c (? . 1) q UnitTop)) q (24049 . 2)) ((c form c (c (? . 1) q Positive-Single-Flonum)) q (846 . 2)) ((c form c (c (? . 0) q require-typed-struct/provide)) q (28987 . 2)) ((c form c (c (? . 1) q ChannelTop)) q (3882 . 2)) ((c form c (c (? . 1) q U)) q (6716 . 2)) ((c form c (c (? . 1) q Nonnegative-Exact-Rational)) q (1329 . 2)) ((c form c (c (? . 1) q Un)) q (29056 . 2)) ((c form c (c (? . 1) q Nonpositive-Fixnum)) q (1666 . 2)) ((c form c (c (? . 1) q Single-Flonum-Complex)) q (202 . 2)) ((c form c (c (? . 5) q define-unit-from-context)) q (23616 . 2)) ((c form c (c (? . 4) q init-rest)) q (20024 . 2)) ((c form c (c (? . 1) q Byte)) q (1528 . 2)) ((c form c (c (? . 3) q ->)) q (4590 . 53)) ((c form c (c (? . 5) q unit)) q (21315 . 16)) ((c form c (c (? . 1) q Nonpositive-Real)) q (1482 . 2)) ((c form c (c (? . 1) q Vectorof)) q (3278 . 2)) ((c form c (c (? . 1) q FlVector)) q (3509 . 2)) ((c form c (c (? . 3) q →)) q (7299 . 2)) ((c form c (c (? . 0) q let/ec)) q (8068 . 2)) ((c form c (c (? . 0) q require/opaque-type)) q (28932 . 2)) ((c form c (c (? . 1) q FSemaphore)) q (2836 . 2)) ((c form c (c (? . 1) q True)) q (1917 . 2)) ((c form c (c (? . 0) q letrec-values:)) q (27419 . 2)) ((c form c (c (? . 1) q Inspector)) q (2631 . 2)) ((c form c (c (? . 0) q for/hasheqv:)) q (28691 . 2)) ((c form c (c (? . 0) q for/first:)) q (28557 . 2)) ((c form c (c (? . 0) q define-struct)) q (14826 . 12)) ((c form c (c (? . 1) q Positive-Integer)) q (328 . 2)) ((c form c (c (? . 1) q Async-Channelof)) q (3898 . 2)) ((c form c (c (? . 1) q Environment-Variables)) q (2900 . 2)) ((c form c (c (? . 1) q Syntaxof)) q (4334 . 2)) ((c form c (c (? . 2) q PortT)) q (16928 . 2)) ((c form c (c (? . 0) q for*/hash:)) q (28302 . 2)) ((c form c (c (? . 0) q define:)) q (27609 . 7)) ((c form c (c (? . 1) q Subprocess)) q (2775 . 2)) ((c form c (c (? . 1) q VectorTop)) q (3554 . 2)) ((c form c (c (? . 3) q Struct-Type)) q (7014 . 2)) ((c form c (c (? . 1) q PRegexp)) q (2116 . 2)) ((c form c (c (? . 0) q for/foldr:)) q (28637 . 2)) ((c form c (c (? . 0) q typecheck-fail)) q (24993 . 8)) ((c form c (c (? . 2) q Char-Set)) q (17478 . 2)) ((c form c (c (? . 0) q for/hasheq:)) q (28672 . 2)) ((c form c (c (? . 0) q for*/product:)) q (28470 . 2)) ((c form c (c (? . 5) q define-compound-unit)) q (22981 . 5)) ((c form c (c (? . 1) q False)) q (1927 . 2)) ((c form c (c (? . 1) q Nonnegative-Flonum)) q (568 . 2)) ((c form c (c (? . 0) q let-values:)) q (27360 . 2)) ((c form c (c (? . 0) q declare-refinement)) q (29657 . 2)) ((c def c (c (? . 6) q assert)) q (24668 . 6)) ((c form c (c (? . 1) q Single-Flonum-Nan)) q (1054 . 2)) ((c form c (c (? . 2) q Threshold)) q (17431 . 2)) ((c form c (c (? . 1) q Log-Level)) q (2730 . 2)) ((c form c (c (? . 0) q lambda:)) q (26259 . 9)) ((c form c (c (? . 4) q public)) q (20052 . 2)) ((c form c (c (? . 4) q augment)) q (20178 . 2)) ((c form c (c (? . 0) q for/hash)) q (9762 . 2)) ((c form c (c (? . 1) q Nonpositive-ExtFlonum)) q (1780 . 2)) ((c form c (c (? . 0) q for/hasheq)) q (9843 . 2)) ((c form c (c (? . 1) q Nonnegative-Real)) q (1441 . 2)) ((c form c (c (? . 0) q for/sum)) q (10256 . 2)) ((c form c (c (? . 0) q for/last:)) q (28731 . 2)) ((c form c (c (? . 0) q for:)) q (28170 . 2)) ((c form c (c (? . 1) q Thread-Cellof)) q (4166 . 2)) ((c form c (c (? . 1) q Security-Guard)) q (2646 . 2)) ((c form c (c (? . 0) q do)) q (13154 . 7)) ((c form c (c (? . 1) q Flonum-Zero)) q (798 . 2)) ((c form c (c (? . 0) q for*/fold:)) q (28265 . 2)) ((c form c (c (? . 3) q Self)) q (7173 . 2)) ((c form c (c (? . 3) q Unit)) q (23664 . 13)) ((c form c (c (? . 1) q MPairof)) q (3158 . 2)) ((c form c (c (? . 0) q for*/vector:)) q (28508 . 2)) ((c form c (c (? . 1) q Continuation-Mark-Keyof)) q (4514 . 2)) ((c form c (c (? . 7) q require/typed)) q (29182 . 12)) ((c form c (c (? . 0) q do:)) q (28869 . 2)) ((c form c (c (? . 1) q Negative-Flonum)) q (612 . 2)) ((c form c (c (? . 0) q for*/sum:)) q (28491 . 2)) ((c form c (c (? . 0) q make-predicate)) q (15348 . 2)) ((c form c (c (? . 1) q Single-Flonum-Zero)) q (1030 . 2)) ((c form c (c (? . 4) q init-field)) q (19916 . 2)) ((c form c (c (? . 5) q invoke-unit/infer)) q (23249 . 5)) ((c form c (c (? . 1) q Float-Complex)) q (183 . 2)) ((c form c (c (? . 1) q Immutable-Vectorof)) q (3309 . 2)) ((c form c (c (? . 3) q Bot)) q (6692 . 2)) ((c form c (c (? . 1) q Real-Zero)) q (1504 . 2)) ((c form c (c (? . 0) q define-struct/exec)) q (27858 . 8)) ((c form c (c (? . 1) q Variable-Reference)) q (2212 . 2)) ((c form c (c (? . 1) q Exact-Positive-Integer)) q (350 . 2)) ((c form c (c (? . 3) q Struct-Property)) q (7134 . 2)) ((c form c (c (? . 1) q Undefined)) q (2282 . 2)) ((c form c (c (? . 1) q Nonpositive-Float)) q (633 . 2)) ((c form c (c (? . 1) q Nothing)) q (24 . 2)) ((c form c (c (? . 3) q Top)) q (6683 . 2)) ((c form c (c (? . 0) q lambda)) q (8101 . 26)) ((c form c (c (? . 2) q for/extflvector)) q (17098 . 2)) ((c form c (c (? . 1) q Pair)) q (29136 . 2)) ((c form c (c (? . 0) q for/hashalw:)) q (28711 . 2)) ((c form c (c (? . 4) q pubment)) q (20093 . 2)) ((c form c (c (? . 1) q Natural)) q (434 . 2)) ((c form c (c (? . 1) q Boolean)) q (1904 . 2)) ((c form c (c (? . 1) q Nonpositive-Exact-Rational)) q (1390 . 2)) ((c form c (c (? . 1) q Place-Channel)) q (2802 . 2)) ((c form c (c (? . 2) q Imp)) q (7183 . 2)) ((c form c (c (? . 0) q for/extflvector:)) q (28596 . 2)) ((c form c (c (? . 1) q Nonnegative-Float)) q (545 . 2)) ((c form c (c (? . 1) q Datum)) q (4446 . 2)) ((c form c (c (? . 0) q for*/lists)) q (12514 . 6)) ((c form c (c (? . 1) q Char)) q (1975 . 2)) ((c form c (c (? . 1) q Negative-ExtFlonum)) q (1756 . 2)) ((c form c (c (? . 1) q Namespace)) q (2175 . 2)) ((c form c (c (? . 1) q Namespace-Anchor)) q (2190 . 2)) ((c form c (c (? . 0) q letrec)) q (7782 . 2)) ((c form c (c (? . 4) q override)) q (20135 . 2)) ((c form c (c (? . 0) q for/fold)) q (11999 . 6)) ((c form c (c (? . 1) q Float-Nan)) q (815 . 2)) ((c form c (c (? . 0) q for/list)) q (9681 . 2)) ((c form c (c (? . 1) q Intersection)) q (7269 . 2)) ((c form c (c (? . 0) q for*/foldr:)) q (28283 . 2)) ((c def c (c (? . 0) q index?)) q (24941 . 3)) ((c form c (c (? . 1) q Compiled-Module-Expression)) q (2363 . 2)) ((c form c (c (? . 1) q Continuation-Mark-Set)) q (2255 . 2)) ((c form c (c (? . 3) q Tuple)) q (29086 . 2)) ((c form c (c (? . 0) q for)) q (8973 . 23)) ((c form c (c (? . 2) q SSL-Verify-Source)) q (17057 . 2)) ((c form c (c (? . 3) q AnyValues)) q (9 . 2)) ((c form c (c (? . 3) q Row)) q (21096 . 2)) ((c form c (c (? . 1) q Null)) q (2236 . 2)) ((c form c (c (? . 3) q →*)) q (7320 . 2)) ((c form c (c (? . 0) q for/hasheqv)) q (9926 . 2)) ((c form c (c (? . 1) q Positive-Real)) q (1422 . 2)) ((c form c (c (? . 1) q Immutable-Vector)) q (3423 . 2)) ((c form c (c (? . 1) q Exact-Imaginary)) q (284 . 2)) ((c form c (c (? . 0) q let)) q (7434 . 13)) ((c form c (c (? . 0) q for*/vector)) q (10999 . 2)) ((c form c (c (? . 1) q Flonum-Nan)) q (830 . 2)) ((c form c (c (? . 1) q Thread-Group)) q (2757 . 2)) ((c form c (c (? . 1) q Index)) q (1557 . 2)) ((c form c (c (? . 1) q Mutable-HashTableTop)) q (3773 . 2)) ((c form c (c (? . 1) q Syntax)) q (4381 . 2)) ((c form c (c (? . 0) q for/hashalw)) q (10010 . 2)) ((c form c (c (? . 2) q with-type)) q (25816 . 10)) ((c form c (c (? . 1) q Impersonator-Property)) q (2530 . 2)) ((c form c (c (? . 1) q Flonum-Positive-Zero)) q (756 . 2)) ((c form c (c (? . 0) q for*/hasheq)) q (10745 . 2)) ((c form c (c (? . 4) q class)) q (17524 . 45)) ((c form c (c (? . 1) q Positive-Float)) q (504 . 2)) ((c form c (c (? . 0) q for/hash:)) q (28655 . 2)) ((c form c (c (? . 5) q define-unit)) q (22336 . 7)) ((c form c (c (? . 3) q ∀)) q (7367 . 2)) ((c form c (c (? . 1) q Thread-CellTop)) q (4202 . 2)) ((c form c (c (? . 2) q IMAP-Connection)) q (16863 . 2)) ((c form c (c (? . 1) q Positive-Flonum)) q (524 . 2)) ((c form c (c (? . 1) q Procedure)) q (6701 . 2)) ((c form c (c (? . 0) q define-struct:)) q (28121 . 2)) ((c form c (c (? . 2) q SSL-Listener)) q (17039 . 2)) ((c form c (c (? . 5) q define-signature)) q (21133 . 8)) ((c form c (c (? . 4) q init)) q (19886 . 2)) ((c form c (c (? . 7) q require-typed-struct)) q (29629 . 2)) ((c form c (c (? . 0) q for*/product)) q (11244 . 2)) ((c form c (c (? . 0) q :kind)) q (25798 . 2)) ((c form c (c (? . 4) q inherit)) q (20251 . 2)) ((c form c (c (? . 3) q mu)) q (29076 . 2)) ((c form c (c (? . 1) q Sexp)) q (4436 . 2)) ((c form c (c (? . 1) q Byte-PRegexp)) q (2146 . 2)) ((c form c (c (? . 0) q :query-type/result)) q (25764 . 2)) ((c form c (c (? . 0) q for*/hasheq:)) q (28320 . 2)) ((c form c (c (? . 0) q require-typed-struct)) q (28959 . 2)) ((c form c (c (? . 2) q for*/extflvector)) q (17170 . 2)) ((c form c (c (? . 1) q Positive-Byte)) q (1538 . 2)) ((c form c (c (? . 0) q for*/hasheqv:)) q (28340 . 2)) ((c form c (c (? . 1) q Float-Positive-Zero)) q (731 . 2)) ((c form c (c (? . 1) q ExtFlonum-Zero)) q (1865 . 2)) ((c form c (c (? . 1) q Listof)) q (2976 . 2)) ((c form c (c (? . 1) q HashTableTop)) q (3755 . 2)) ((c form c (c (? . 5) q define-compound-unit/infer)) q (23104 . 5)) ((c form c (c (? . 0) q let/cc)) q (8035 . 2)) ((c form c (c (? . 2) q Cursor)) q (17492 . 2)) ((c form c (c (? . 5) q define-values/invoke-unit/infer)) q (23353 . 8)) ((c form c (c (? . 1) q Channelof)) q (3850 . 2)) ((c form c (c (? . 0) q let-values)) q (7860 . 2)) ((c form c (c (? . 0) q case-λ)) q (8958 . 2)) ((c form c (c (? . 1) q Logger)) q (2700 . 2)) ((c form c (c (? . 2) q #%module-begin)) q (16635 . 2)) ((c form c (c (? . 3) q Rec)) q (6979 . 2)) ((c form c (c (? . 5) q unit-from-context)) q (23579 . 2)) ((c form c (c (? . 1) q Exact-Number)) q (165 . 2)) ((c form c (c (? . 3) q PrefabTop)) q (7099 . 2)) ((c form c (c (? . 4) q inherit-field)) q (19984 . 2)) ((c form c (c (? . 1) q Single-Flonum)) q (98 . 2)) ((c form c (c (? . 1) q Inexact-Real-Zero)) q (1255 . 2)) ((c form c (c (? . 1) q Float-Zero)) q (782 . 2)) ((c form c (c (? . 0) q for*:)) q (28528 . 2)) ((c form c (c (? . 1) q Nonnegative-Integer)) q (378 . 2)) ((c form c (c (? . 1) q Imaginary)) q (250 . 2)) ((c form c (c (? . 3) q Struct)) q (6996 . 2)) ((c form c (c (? . 0) q λ)) q (8892 . 2)) ((c form c (c (? . 1) q Will-Executor)) q (2852 . 2)) ((c form c (c (? . 2) q SSL-Client-Context)) q (16998 . 2)) ((c form c (c (? . 0) q :print-type)) q (25703 . 2)) ((c form c (c (? . 1) q Identifier)) q (4365 . 2)) ((c form c (c (? . 0) q require/typed)) q (15692 . 20)) ((c form c (c (? . 1) q Mutable-Vectorof)) q (3350 . 2)) ((c form c (c (? . 3) q Has-Struct-Property)) q (7192 . 2)) ((c form c (c (? . 0) q λ:)) q (26492 . 2)) ((c def c (c (? . 8) q syntax-local-typed-context?)) q (25565 . 2)) ((c form c (c (? . 1) q Positive-Index)) q (1568 . 2)) ((c form c (c (? . 0) q for*/and:)) q (28182 . 2)) ((c form c (c (? . 9) q unsafe-provide)) q (26159 . 2)) ((c form c (c (? . 1) q Complex)) q (49 . 2)) ((c form c (c (? . 2) q Path/Param)) q (16884 . 2)) ((c form c (c (? . 0) q for*/flvector:)) q (28218 . 2)) ((c form c (c (? . 0) q struct:)) q (28106 . 2)) ((c form c (c (? . 3) q Refinement)) q (29689 . 2)) ((c form c (c (? . 4) q field)) q (19952 . 2)) ((c form c (c (? . 4) q define/pubment)) q (19646 . 3)) ((c form c (c (? . 0) q for/and)) q (11492 . 2)) ((c form c (c (? . 1) q One)) q (1519 . 2)) ((c form c (c (? . 2) q LoadFileKind)) q (17080 . 2)) ((c def c (c (? . 10) q prop:procedure)) q (16705 . 2)) ((c form c (c (? . 1) q Resolved-Module-Path)) q (2337 . 2)) ((c form c (c (? . 1) q Nonpositive-Inexact-Real)) q (1161 . 2)) ((c form c (c (? . 1) q Inexact-Real-Positive-Zero)) q (1223 . 2)) ((c form c (c (? . 0) q for/product)) q (10336 . 2)) ((c form c (c (? . 8) q require/untyped-contract)) q (25258 . 5)) ((c form c (c (? . 1) q Negative-Real)) q (1463 . 2)) ((c form c (c (? . 1) q Any)) q (0 . 2)) ((c form c (c (? . 0) q require/typed/provide)) q (16450 . 2)) ((c form c (c (? . 1) q Positive-Fixnum)) q (1600 . 2)) ((c form c (c (? . 0) q for/sum:)) q (28834 . 2)) ((c form c (c (? . 3) q ->*)) q (6275 . 15)) ((c form c (c (? . 0) q inst)) q (15547 . 3)) ((c form c (c (? . 0) q cast)) q (15527 . 2)) ((c form c (c (? . 1) q Pseudo-Random-Generator)) q (2871 . 2)) ((c form c (c (? . 2) q Cookie)) q (16798 . 2)) ((c form c (c (? . 2) q GIF-Colormap)) q (16768 . 2)) ((c form c (c (? . 1) q Negative-Single-Flonum)) q (905 . 2)) ((c form c (c (? . 5) q invoke-unit)) q (21777 . 3)) ((c form c (c (? . 1) q Setof)) q (3822 . 2)) ((c form c (c (? . 0) q let*:)) q (27316 . 2)) ((c form c (c (? . 9) q unsafe-require/typed/provide)) q (26202 . 2)) ((c form c (c (? . 0) q struct)) q (14266 . 16)) ((c form c (c (? . 1) q String)) q (1938 . 2)) ((c form c (c (? . 0) q pcase-lambda:)) q (27006 . 3)) ((c form c (c (? . 0) q for/or)) q (10177 . 2)) ((c form c (c (? . 5) q compound-unit)) q (22097 . 9)) ((c form c (c (? . 5) q compound-unit/infer)) q (22479 . 15)) ((c form c (c (? . 3) q Prefab)) q (7057 . 2)) ((c form c (c (? . 1) q Struct-TypeTop)) q (7037 . 2)) ((c form c (c (? . 10) q values)) q (29158 . 2)) ((c form c (c (? . 0) q for*/fold)) q (12702 . 6)) ((c form c (c (? . 1) q Union)) q (7246 . 2)) ((c form c (c (? . 2) q Time)) q (17504 . 2)) ((c form c (c (? . 1) q Thread)) q (2745 . 2)) ((c form c (c (? . 1) q TreeListof)) q (3191 . 2)) ((c form c (c (? . 3) q Refine)) q (29811 . 32)) ((c form c (c (? . 2) q File-Format)) q (17414 . 2)) ((c form c (c (? . 1) q Void)) q (1985 . 2)) ((c form c (c (? . 1) q MListof)) q (3128 . 2)) ((c form c (c (? . 0) q for/vector:)) q (28850 . 2)) ((c form c (c (? . 1) q Zero)) q (494 . 2)) ((c form c (c (? . 1) q Input-Port)) q (1995 . 2)) ((c form c (c (? . 1) q Continuation-Mark-KeyTop)) q (4560 . 2)) ((c form c (c (? . 0) q popt-lambda:)) q (26865 . 3)) ((c form c (c (? . 1) q ExtFlonum)) q (1690 . 2)) ((c form c (c (? . 1) q Nonnegative-Fixnum)) q (1621 . 2)) ((c form c (c (? . 0) q define-typed-struct/exec)) q (29713 . 2)) ((c form c (c (? . 0) q for*/hash)) q (10663 . 2)) ((c form c (c (? . 1) q Flonum)) q (86 . 2)) ((c form c (c (? . 4) q define/augment)) q (19726 . 3)) ((c form c (c (? . 0) q letrec-values)) q (7917 . 2)) ((c form c (c (? . 1) q Internal-Definition-Context)) q (2420 . 2)) ((c form c (c (? . 0) q define-new-subtype)) q (29759 . 2)) ((c form c (c (? . 0) q for*/set)) q (11411 . 2)) ((c form c (c (? . 0) q for/and:)) q (28541 . 2)) ((c form c (c (? . 1) q FxVector)) q (3540 . 2)) ((c form c (c (? . 0) q for/foldr)) q (12184 . 9)) ((c form c (c (? . 1) q Byte-Regexp)) q (2129 . 2)) ((c form c (c (? . 1) q Positive-ExtFlonum)) q (1705 . 2)) ((c form c (c (? . 1) q Path-String)) q (2927 . 2)) ((c form c (c (? . 0) q for*/last)) q (11329 . 2)) ((c form c (c (? . 1) q Number)) q (37 . 2)) ((c form c (c (? . 0) q for*/and)) q (11654 . 2)) ((c form c (c (? . 1) q Bytes)) q (2164 . 2)) ((c form c (c (? . 1) q Ephemeronof)) q (4272 . 2)) ((c form c (c (? . 0) q plet:)) q (27209 . 2)) ((c form c (c (? . 0) q for/set)) q (10501 . 2)) ((c form c (c (? . 1) q Single-Flonum-Negative-Zero)) q (964 . 2)) ((c form c (c (? . 0) q let*)) q (7822 . 2)) ((c form c (c (? . 3) q Instance)) q (21061 . 2)) ((c form c (c (? . 0) q for/or:)) q (28799 . 2)) ((c form c (c (? . 1) q Pairof)) q (2944 . 2)) ((c form c (c (? . 1) q Module-Path-Index)) q (2314 . 2)) ((c form c (c (? . 1) q Fixnum)) q (1588 . 2)) ((c form c (c (? . 2) q SSL-Context)) q (17022 . 2)) ((c form c (c (? . 1) q Positive-Exact-Rational)) q (1300 . 2)) ((c form c (c (? . 1) q Exact-Nonnegative-Integer)) q (403 . 2)) ((c form c (c (? . 3) q Class)) q (20293 . 17)) ((c form c (c (? . 0) q for*/lists:)) q (28418 . 2)) ((c form c (c (? . 1) q Path)) q (2068 . 2)) ((c form c (c (? . 1) q Option)) q (7376 . 2)) ((c form c (c (? . 0) q opt-lambda:)) q (26616 . 6)) ((c form c (c (? . 1) q Custodian)) q (2616 . 2)) ((c form c (c (? . 1) q Inexact-Real-Negative-Zero)) q (1191 . 2)) ((c form c (c (? . 1) q Read-Table)) q (2557 . 2)) ((c form c (c (? . 1) q Port)) q (2058 . 2)) ((c form c (c (? . 0) q assert-typecheck-fail)) q (25158 . 3)) ((c form c (c (? . 1) q Negative-Fixnum)) q (1645 . 2)) ((c form c (c (? . 1) q Positive-Inexact-Real)) q (1077 . 2)) ((c form c (c (? . 1) q Promise)) q (4012 . 2)) ((c form c (c (? . 0) q let*-values:)) q (27481 . 2)) ((c form c (c (? . 8) q define-typed/untyped-identifier)) q (25391 . 2)) ((c form c (c (? . 1) q Exact-Complex)) q (265 . 2)) ((c form c (c (? . 3) q Some)) q (6888 . 2)) ((c form c (c (? . 1) q Output-Port)) q (2011 . 2)) ((c form c (c (? . 1) q Mutable-VectorTop)) q (3569 . 2)) ((c form c (c (? . 0) q with-asserts)) q (24783 . 5)) ((c form c (c (? . 1) q Bytes-Converter)) q (2573 . 2)) ((c form c (c (? . 1) q Nonpositive-Integer)) q (469 . 2)) ((c form c (c (? . 0) q letrec:)) q (27270 . 2)) ((c form c (c (? . 2) q #%top-interaction)) q (16670 . 2)) ((c form c (c (? . 1) q UDP-Socket)) q (2666 . 2)) ((c form c (c (? . 0) q define)) q (13336 . 30)) ((c form c (c (? . 3) q Parameter)) q (29109 . 2)) ((c form c (c (? . 3) q Values)) q (6913 . 2)) ((c form c (c (? . 0) q for/set:)) q (28783 . 2)) ((c form c (c (? . 5) q define-values/invoke-unit)) q (21859 . 8)) ((c form c (c (? . 1) q Nonnegative-Inexact-Real)) q (1104 . 2)) ((c form c (c (? . 3) q case->)) q (6776 . 2)) ((c form c (c (? . 1) q BoxTop)) q (3266 . 2)) ((c form c (c (? . 1) q TCP-Listener)) q (2682 . 2)) ((c form c (c (? . 3) q pred)) q (29039 . 2)) ((c form c (c (? . 1) q Inexact-Real-Nan)) q (1278 . 2)) ((c form c (c (? . 0) q for/flvector:)) q (28575 . 2)) ((c form c (c (? . 1) q Vector)) q (3389 . 2)) ((c form c (c (? . 1) q Futureof)) q (4042 . 2)) ((c form c (c (? . 0) q for*/set:)) q (28437 . 2)) ((c form c (c (? . 1) q Nonpositive-Flonum)) q (656 . 2)) ((c form c (c (? . 3) q !)) q (30927 . 2)) ((c form c (c (? . 1) q EOF)) q (2246 . 2)) ((c form c (c (? . 1) q Exact-Rational)) q (135 . 2)) ((c form c (c (? . 4) q define/public)) q (19486 . 3)) ((c form c (c (? . 1) q Mutable-Vector)) q (3467 . 2)) ((c form c (c (? . 1) q Mutable-HashTable)) q (3672 . 2)) ((c form c (c (? . 1) q Log-Receiver)) q (2712 . 2)) ((c form c (c (? . 2) q Read/Write-Format)) q (17391 . 2)) ((c form c (c (? . 1) q Nonnegative-ExtFlonum)) q (1729 . 2)) ((c form c (c (? . 1) q Prompt-TagTop)) q (4495 . 2)) ((c form c (c (? . 2) q for/flvector)) q (17243 . 2)) ((c form c (c (? . 2) q SSL-Protocol)) q (16956 . 2)) ((c form c (c (? . 1) q Semaphore)) q (2821 . 2)) ((c form c (c (? . 0) q for*/list:)) q (28400 . 2)) ((c form c (c (? . 0) q for*/hashalw:)) q (28361 . 2)) ((c form c (c (? . 1) q Weak-Boxof)) q (4222 . 2)) ((c form c (c (? . 3) q Sequenceof)) q (4073 . 2)) ((c form c (c (? . 0) q for*/list)) q (10581 . 2)) ((c form c (c (? . 2) q JSExpr)) q (16786 . 2)) ((c form c (c (? . 0) q with-handlers)) q (16500 . 2)) ((c form c (c (? . 0) q for*/or:)) q (28454 . 2)) ((c form c (c (? . 0) q let:)) q (27117 . 3)) ((c form c (c (? . 0) q plambda:)) q (26503 . 3)) ((c form c (c (? . 0) q for*)) q (12437 . 2)) ((c form c (c (? . 1) q Keyword)) q (1950 . 2)) ((c form c (c (? . 3) q Parameterof)) q (3958 . 3)) ((c form c (c (? . 0) q case-lambda:)) q (26986 . 2)) ((c form c (c (? . 1) q Weak-HashTable)) q (3715 . 2)) ((c form c (c (? . 1) q Path-For-Some-System)) q (2078 . 2)) ((c form c (c (? . 0) q for/list:)) q (28748 . 2)) ((c form c (c (? . 1) q Negative-Exact-Rational)) q (1361 . 2)) ((c form c (c (? . 1) q ExtFlVector)) q (3523 . 2)) ((c form c (c (? . 0) q :type)) q (25619 . 5)) ((c form c (c (? . 2) q Image-Kind)) q (17462 . 2)) ((c form c (c (? . 2) q Date)) q (17514 . 2)) ((c form c (c (? . 0) q provide:)) q (15440 . 2)) ((c form c (c (? . 1) q Special-Comment)) q (2483 . 2)) ((c form c (c (? . 1) q Inexact-Imaginary)) q (305 . 2)) ((c form c (c (? . 3) q List)) q (3005 . 2)) ((c form c (c (? . 0) q :)) q (15410 . 3)) ((c form c (c (? . 0) q for/first)) q (11572 . 2)) ((c form c (c (? . 1) q Regexp)) q (2104 . 2)) ((c form c (c (? . 1) q Single-Flonum-Positive-Zero)) q (997 . 2)) ((c form c (c (? . 3) q List*)) q (3088 . 2)) ((c form c (c (? . 0) q :query-type/args)) q (25727 . 2)) ((c form c (c (? . 1) q ClassTop)) q (20920 . 2)) ((c form c (c (? . 2) q URL)) q (16900 . 2)) ((c form c (c (? . 0) q for/last)) q (10420 . 2)) ((c form c (c (? . 0) q for*/or)) q (11083 . 2)) ((c form c (c (? . 1) q Async-ChannelTop)) q (3936 . 2)) ((c form c (c (? . 0) q pdefine:)) q (29023 . 2)) ((c form c (c (? . 2) q FTP-Connection)) q (16822 . 2)) ((c form c (c (? . 1) q Weak-HashTableTop)) q (3799 . 2)) ((c form c (c (? . 0) q for*/first:)) q (28199 . 2)) ((c form c (c (? . 1) q Float)) q (75 . 2)) ((c form c (c (? . 1) q HashTable)) q (3592 . 2)) ((c form c (c (? . 1) q ExtFlonum-Nan)) q (1885 . 2)) ((c form c (c (? . 1) q Negative-Integer)) q (447 . 2)) ((c form c (c (? . 3) q case→)) q (7342 . 2)) ((c form c (c (? . 1) q Pretty-Print-Style-Table)) q (2453 . 2)) ((c form c (c (? . 9) q unsafe-require/typed)) q (26110 . 2)) ((c form c (c (? . 1) q Prompt-Tagof)) q (4457 . 2)) ((c form c (c (? . 0) q for*/last:)) q (28382 . 2)) ((c form c (c (? . 2) q HTTP-Connection)) q (16842 . 2)) ((c form c (c (? . 0) q for*/foldr)) q (12894 . 9)) ((c form c (c (? . 1) q Unquoted-Printing-String)) q (2028 . 2)) ((c form c (c (? . 4) q private)) q (20220 . 2)) ((c form c (c (? . 1) q Symbol)) q (1963 . 2)) ((c form c (c (? . 3) q Object)) q (20936 . 5)) ((c form c (c (? . 1) q ∩)) q (6745 . 2)) ((c form c (c (? . 0) q define-type-alias)) q (28880 . 2)) ((c form c (c (? . 2) q URL-Exception)) q (16909 . 2)) ((c form c (c (? . 1) q Immutable-HashTable)) q (3627 . 2)) ((c form c (c (? . 1) q Module-Path)) q (2297 . 2)) ((c form c (c (? . 2) q SSL-Server-Context)) q (16974 . 2)) ((c form c (c (? . 10) q define-type)) q (15187 . 6)) ((c form c (c (? . 1) q ∪)) q (7225 . 2)) ((c form c (c (? . 0) q for/product:)) q (28814 . 2)) ((c form c (c (? . 4) q define/override)) q (19564 . 3)) ((c form c (c (? . 1) q Weak-BoxTop)) q (4255 . 2))))
+type
 Any
-syntax
+type
 AnyValues
-syntax
+type
 Nothing
-syntax
+type
 Number
-syntax
+type
 Complex
-syntax
+type
 Integer
-syntax
+type
 Float
-syntax
+type
 Flonum
-syntax
+type
 Single-Flonum
-syntax
+type
 Inexact-Real
-syntax
+type
 Exact-Rational
-syntax
+type
 Real
-syntax
+type
 Exact-Number
-syntax
+type
 Float-Complex
-syntax
+type
 Single-Flonum-Complex
-syntax
+type
 Inexact-Complex
-syntax
+type
 Imaginary
-syntax
+type
 Exact-Complex
-syntax
+type
 Exact-Imaginary
-syntax
+type
 Inexact-Imaginary
-syntax
+type
 Positive-Integer
-syntax
+type
 Exact-Positive-Integer
-syntax
+type
 Nonnegative-Integer
-syntax
+type
 Exact-Nonnegative-Integer
-syntax
+type
 Natural
-syntax
+type
 Negative-Integer
-syntax
+type
 Nonpositive-Integer
-syntax
+type
 Zero
-syntax
+type
 Positive-Float
-syntax
+type
 Positive-Flonum
-syntax
+type
 Nonnegative-Float
-syntax
+type
 Nonnegative-Flonum
-syntax
+type
 Negative-Float
-syntax
+type
 Negative-Flonum
-syntax
+type
 Nonpositive-Float
-syntax
+type
 Nonpositive-Flonum
-syntax
+type
 Float-Negative-Zero
-syntax
+type
 Flonum-Negative-Zero
-syntax
+type
 Float-Positive-Zero
-syntax
+type
 Flonum-Positive-Zero
-syntax
+type
 Float-Zero
-syntax
+type
 Flonum-Zero
-syntax
+type
 Float-Nan
-syntax
+type
 Flonum-Nan
-syntax
+type
 Positive-Single-Flonum
-syntax
+type
 Nonnegative-Single-Flonum
-syntax
+type
 Negative-Single-Flonum
-syntax
+type
 Nonpositive-Single-Flonum
-syntax
+type
 Single-Flonum-Negative-Zero
-syntax
+type
 Single-Flonum-Positive-Zero
-syntax
+type
 Single-Flonum-Zero
-syntax
+type
 Single-Flonum-Nan
-syntax
+type
 Positive-Inexact-Real
-syntax
+type
 Nonnegative-Inexact-Real
-syntax
+type
 Negative-Inexact-Real
-syntax
+type
 Nonpositive-Inexact-Real
-syntax
+type
 Inexact-Real-Negative-Zero
-syntax
+type
 Inexact-Real-Positive-Zero
-syntax
+type
 Inexact-Real-Zero
-syntax
+type
 Inexact-Real-Nan
-syntax
+type
 Positive-Exact-Rational
-syntax
+type
 Nonnegative-Exact-Rational
-syntax
+type
 Negative-Exact-Rational
-syntax
+type
 Nonpositive-Exact-Rational
-syntax
+type
 Positive-Real
-syntax
+type
 Nonnegative-Real
-syntax
+type
 Negative-Real
-syntax
+type
 Nonpositive-Real
-syntax
+type
 Real-Zero
-syntax
+type
 One
-syntax
+type
 Byte
-syntax
+type
 Positive-Byte
-syntax
+type
 Index
-syntax
+type
 Positive-Index
-syntax
+type
 Fixnum
-syntax
+type
 Positive-Fixnum
-syntax
+type
 Nonnegative-Fixnum
-syntax
+type
 Negative-Fixnum
-syntax
+type
 Nonpositive-Fixnum
-syntax
+type
 ExtFlonum
-syntax
+type
 Positive-ExtFlonum
-syntax
+type
 Nonnegative-ExtFlonum
-syntax
+type
 Negative-ExtFlonum
-syntax
+type
 Nonpositive-ExtFlonum
-syntax
+type
 ExtFlonum-Negative-Zero
-syntax
+type
 ExtFlonum-Positive-Zero
-syntax
+type
 ExtFlonum-Zero
-syntax
+type
 ExtFlonum-Nan
-syntax
+type
 Boolean
-syntax
+type
 True
-syntax
+type
 False
-syntax
+type
 String
-syntax
+type
 Keyword
-syntax
+type
 Symbol
-syntax
+type
 Char
-syntax
+type
 Void
-syntax
+type
 Input-Port
-syntax
+type
 Output-Port
-syntax
+type
 Unquoted-Printing-String
-syntax
+type
 Port
-syntax
+type
 Path
-syntax
+type
 Path-For-Some-System
-syntax
+type
 Regexp
-syntax
+type
 PRegexp
-syntax
+type
 Byte-Regexp
-syntax
+type
 Byte-PRegexp
-syntax
+type
 Bytes
-syntax
+type
 Namespace
-syntax
+type
 Namespace-Anchor
-syntax
+type
 Variable-Reference
-syntax
+type
 Null
-syntax
+type
 EOF
-syntax
+type
 Continuation-Mark-Set
-syntax
+type
 Undefined
-syntax
+type
 Module-Path
-syntax
+type
 Module-Path-Index
-syntax
+type
 Resolved-Module-Path
-syntax
+type
 Compiled-Module-Expression
-syntax
+type
 Compiled-Expression
-syntax
+type
 Internal-Definition-Context
-syntax
+type
 Pretty-Print-Style-Table
-syntax
+type
 Special-Comment
-syntax
+type
 Struct-Type-Property
-syntax
+type
 Impersonator-Property
-syntax
+type
 Read-Table
-syntax
+type
 Bytes-Converter
-syntax
+type
 Parameterization
-syntax
+type
 Custodian
-syntax
+type
 Inspector
-syntax
+type
 Security-Guard
-syntax
+type
 UDP-Socket
-syntax
+type
 TCP-Listener
-syntax
+type
 Logger
-syntax
+type
 Log-Receiver
-syntax
+type
 Log-Level
-syntax
+type
 Thread
-syntax
+type
 Thread-Group
-syntax
+type
 Subprocess
-syntax
+type
 Place
-syntax
+type
 Place-Channel
-syntax
+type
 Semaphore
-syntax
+type
 FSemaphore
-syntax
+type
 Will-Executor
-syntax
+type
 Pseudo-Random-Generator
-syntax
+type
 Environment-Variables
-syntax
+type
 Path-String
-syntax
+type constructor
 (Pairof s t)
-syntax
+type constructor
 (Listof t)
-syntax
+type constructor
 (List t ...)
-syntax
+type constructor
 (List t ... trest ... bound)
-syntax
+type constructor
 (List* t t1 ... s)
-syntax
+type constructor
 (MListof t)
-syntax
+type constructor
 (MPairof t u)
-syntax
+type constructor
+(TreeListof t)
+type
 MPairTop
-syntax
+type constructor
 (Boxof t)
-syntax
+type
 BoxTop
-syntax
+type constructor
 (Vectorof t)
-syntax
+type constructor
 (Immutable-Vectorof t)
-syntax
+type constructor
 (Mutable-Vectorof t)
-syntax
+type constructor
 (Vector t ...)
-syntax
+type constructor
 (Immutable-Vector t ...)
-syntax
+type constructor
 (Mutable-Vector t ...)
-syntax
+type
 FlVector
-syntax
+type
 ExtFlVector
-syntax
+type
 FxVector
-syntax
+type
 VectorTop
-syntax
+type
 Mutable-VectorTop
-syntax
+type constructor
 (HashTable k v)
-syntax
+type constructor
 (Immutable-HashTable k v)
-syntax
+type constructor
 (Mutable-HashTable k v)
-syntax
+type constructor
 (Weak-HashTable k v)
-syntax
+type
 HashTableTop
-syntax
+type
 Mutable-HashTableTop
-syntax
+type
 Weak-HashTableTop
-syntax
+type constructor
 (Setof t)
-syntax
+type constructor
 (Channelof t)
-syntax
+type
 ChannelTop
-syntax
+type constructor
 (Async-Channelof t)
-syntax
+type
 Async-ChannelTop
-syntax
+type constructor
 (Parameterof t)
 (Parameterof s t)
-syntax
+type constructor
 (Promise t)
-syntax
+type constructor
 (Futureof t)
-syntax
-(Sequenceof t t ...)
-syntax
+type constructor
+(Sequenceof t ...)
+type
 SequenceTop
-syntax
+type constructor
 (Custodian-Boxof t)
-syntax
+type constructor
 (Thread-Cellof t)
-syntax
+type
 Thread-CellTop
-syntax
+type constructor
 (Weak-Boxof t)
-syntax
+type
 Weak-BoxTop
-syntax
+type constructor
 (Ephemeronof t)
-syntax
+type constructor
 (Evtof t)
-syntax
+type constructor
 (Syntaxof t)
-syntax
+type
 Identifier
-syntax
+type
 Syntax
-syntax
+type
 Syntax-E
-syntax
+type constructor
 (Sexpof t)
-syntax
+type
 Sexp
-syntax
+type
 Datum
-syntax
+type constructor
 (Prompt-Tagof s t)
-syntax
+type
 Prompt-TagTop
-syntax
+type constructor
 (Continuation-Mark-Keyof t)
-syntax
+type
 Continuation-Mark-KeyTop
-syntax
+type constructor
 (-> dom ... rng opt-proposition)
 (-> dom ... rest * rng)
 (-> dom ... rest ooo bound rng)
@@ -431,7 +433,7 @@ opt-proposition = 
                 | : type
                 | : pos-proposition
                     neg-proposition
-                    object
+                  object
                    
 pos-proposition = 
                 | #:+ proposition ...
@@ -458,7 +460,7 @@ neg-proposition = 
           index = positive-integer
                 | (positive-integer positive-integer)
                 | identifier
-syntax
+type constructor
 (->* (mandatory-dom ...) optional-doms rest rng)
  
 mandatory-dom = type
@@ -473,69 +475,73 @@ optional-doms = 
          rest = 
               | #:rest type
               | #:rest-star (type ...)
-syntax
+type
 Top
-syntax
+type
 Bot
-syntax
+type
 Procedure
-syntax
+type constructor
 (U t ...)
-syntax
+type constructor
 (∩ t ...)
-syntax
+type constructor
 (case-> fun-ty ...)
-syntax
+type
 (t t1 t2 ...)
-syntax
+type
 (All (a ...) t)
 (All (a ... a ooo) t)
-syntax
+type
 (Some (a ...) t)
-syntax
+type constructor
 (Values t ...)
-syntax
+type
 v
-syntax
+type
 (quote val)
-syntax
+type
 i
-syntax
+type
 (Rec n t)
-syntax
+type
 (Struct st)
-syntax
+type
 (Struct-Type st)
-syntax
+type
 Struct-TypeTop
-syntax
+type constructor
 (Prefab key type ...)
-syntax
+type
 (PrefabTop key field-count)
-syntax
+type constructor
 (Struct-Property ty)
-syntax
+type
 Self
-syntax
+type
 Imp
-syntax
+type
 (Has-Struct-Property prop)
-syntax
+type constructor
+∪
+type constructor
 Union
-syntax
+type constructor
 Intersection
-syntax
+type constructor
 →
-syntax
+type constructor
+→*
+type constructor
 case→
-syntax
+type
 ∀
-syntax
+type constructor
 (Option t)
-syntax
+type constructor
 (Opaque t)
 syntax
-(let maybe-tvars (binding ...) . body)
+(let maybe-tvars (binding ...) maybe-ret . body)
 (let loop maybe-ret (binding ...) . body)
  
     binding = [var e]
@@ -588,13 +594,17 @@ maybe-tvars = 
   maybe-ret = 
             | : type
 syntax
-(λ formals . body)
+λ
 syntax
 (case-lambda maybe-tvars [formals body] ...)
 syntax
-(for type-ann-maybe (for-clause ...)
-  expr ...+)
+case-λ
+syntax
+(for void-ann-maybe (for-clause ...) void-ann-maybe expr ...+)
  
+void-ann-maybe = 
+               | : Void
+                  
 type-ann-maybe = 
                | : u
                   
@@ -602,102 +612,112 @@ type-ann-maybe = 
                | [(binding ...) seq-expr]
                | [id seq-expr]
                | #:when guard
+               | #:unless guard
+               | #:do [do-body ...]
+               | break-clause
+               | #:splice (splicing-id . form)
                   
        binding = id
                | [id : t]
+                  
+  break-clause = #:break guard
+               | #:final guard
 syntax
-(for/list type-ann-maybe (for-clause ...) expr ...+)
+(for/list type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for/hash type-ann-maybe (for-clause ...) expr ...+)
+(for/hash type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for/hasheq type-ann-maybe (for-clause ...) expr ...+)
+(for/hasheq type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for/hasheqv type-ann-maybe (for-clause ...) expr ...+)
+(for/hasheqv type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for/vector type-ann-maybe (for-clause ...) expr ...+)
+(for/hashalw type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for/or   type-ann-maybe (for-clause ...) expr ...+)
+(for/vector type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for/sum type-ann-maybe (for-clause ...) expr ...+)
+(for/or type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for/product type-ann-maybe (for-clause ...) expr ...+)
+(for/sum type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for/last type-ann-maybe (for-clause ...) expr ...+)
+(for/product type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for/set type-ann-maybe (for-clause ...) expr ...+)
+(for/last type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for*/list type-ann-maybe (for-clause ...) expr ...+)
+(for/set type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for*/hash type-ann-maybe (for-clause ...) expr ...+)
+(for*/list type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for*/hasheq type-ann-maybe (for-clause ...) expr ...+)
+(for*/hash type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for*/hasheqv type-ann-maybe (for-clause ...) expr ...+)
+(for*/hasheq type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for*/vector type-ann-maybe (for-clause ...) expr ...+)
+(for*/hasheqv type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for*/or   type-ann-maybe (for-clause ...) expr ...+)
+(for*/hashalw type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for*/sum type-ann-maybe (for-clause ...) expr ...+)
+(for*/vector type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for*/product type-ann-maybe (for-clause ...) expr ...+)
+(for*/or type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for*/last type-ann-maybe (for-clause ...) expr ...+)
+(for*/sum type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for*/set type-ann-maybe (for-clause ...) expr ...+)
+(for*/product type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for/and type-ann-maybe (for-clause ...) expr ...+)
+(for*/last type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for/first type-ann-maybe (for-clause ...) expr ...+)
+(for*/set type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for*/and type-ann-maybe (for-clause ...) expr ...+)
+(for/and type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for*/first type-ann-maybe (for-clause ...) expr ...+)
+(for/first type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
 syntax
-(for/lists type-ann-maybe ([id : t] ... maybe-result)
-  (for-clause ...)
+(for*/and type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
+syntax
+(for*/first type-ann-maybe (for-clause ...) type-ann-maybe expr ...+)
+syntax
+(for/lists type-ann-maybe
+           ([id : t] ... maybe-result)
+           (for-clause ...)
+           type-ann-maybe
   expr ...+)
 syntax
-(for/fold type-ann-maybe ([id : t init-expr] ... maybe-result)
-  (for-clause ...)
+(for/fold type-ann-maybe
+          ([id : t init-expr] ... maybe-result)
+          (for-clause ...)
+          type-ann-maybe
+  expr ...+)
+syntax
+(for/foldr type-ann-maybe
+           ([id : t init-expr] ... maybe-result)
+           (for-clause ...)
+           type-ann-maybe
   expr ...+)
  
 maybe-result = 
              | #:result result-expr
 syntax
-(for/foldr type-ann-maybe ([id : t init-expr] ... maybe-result)
-  (for-clause ...)
+(for* void-ann-maybe (for-clause ...) void-ann-maybe expr ...+)
+syntax
+(for*/lists type-ann-maybe
+            ([id : t] ... maybe-result)
+            (for-clause ...)
+            type-ann-maybe
+  expr ...+)
+syntax
+(for*/fold type-ann-maybe
+           ([id : t init-expr] ... maybe-result)
+           (for-clause ...)
+           type-ann-maybe
+  expr ...+)
+syntax
+(for*/foldr type-ann-maybe
+            ([id : t init-expr] ... maybe-result)
+            (for-clause ...)
+            type-ann-maybe
   expr ...+)
  
 maybe-result = 
              | #:result result-expr
-syntax
-(for* void-ann-maybe (for-clause ...)
-  expr ...+)
-syntax
-(for*/lists type-ann-maybe ([id : t] ... maybe-result)
-  (for-clause ...)
-  expr ...+)
-syntax
-(for*/fold type-ann-maybe ([id : t init-expr] ... maybe-result)
-  (for-clause ...)
-  expr ...+)
- 
-void-ann-maybe = 
-               | : Void
-                  
-  maybe-result = 
-               | #:result result-expr
-syntax
-(for*/foldr type-ann-maybe ([id : t init-expr] ... maybe-result)
-  (for-clause ...)
-  expr ...+)
- 
-void-ann-maybe = 
-               | : Void
-                  
-  maybe-result = 
-               | #:result result-expr
 syntax
 (do : u ([id : t init-expr step-expr-maybe] ...)
         (stop?-expr finish-expr ...)
@@ -868,14 +888,28 @@ type
 SSL-Listener
 type
 SSL-Verify-Source
+type
+LoadFileKind
 syntax
 (for/extflvector type-ann-maybe (for-clause ...) expr ...+)
 syntax
 (for*/extflvector type-ann-maybe (for-clause ...) expr ...+)
 syntax
-(for/flvector type-ann-maybe (for-clause ...) expr ...+)
+(for/flvector maybe-length (for-clause ...) expr ...+)
 syntax
-(for*/flvector type-ann-maybe (for-clause ...) expr ...+)
+(for*/flvector maybe-length (for-clause ...) expr ...+)
+type
+Edit-Op
+type
+Read/Write-Format
+type
+File-Format
+type
+Threshold
+type
+Draw-Caret
+type
+Image-Kind
 type
 Char-Set
 type
@@ -1153,6 +1187,8 @@ maybe-begin = 
             | (begin expr ...)
 syntax
 (define-typed/untyped-identifier name typed-name untyped-name)
+syntax
+(define-typed/untyped-identifier name deep-name untyped-name shallow-name optional-name)
 procedure
 (syntax-local-typed-context?) -> boolean?
 syntax
@@ -1166,6 +1202,8 @@ syntax
 (:query-type/args f t ...)
 syntax
 (:query-type/result f t)
+syntax
+(:kind e)
 syntax
 (with-type result-spec fv-clause body ...+)
 (with-type export-spec fv-clause body ...+)
@@ -1183,25 +1221,28 @@ syntax
 syntax
 (unsafe-require/typed/provide m rt-clause ...)
 syntax
-(lambda: formals . body)
+(lambda: formals maybe-ret . body)
  
-formals = ([v : t] ...)
-        | ([v : t] ... v : t *)
-        | ([v : t] ... v : t ooo bound)
+maybe-ret = 
+          | : type
+             
+  formals = ([v : t] ...)
+          | ([v : t] ... v : t *)
+          | ([v : t] ... v : t ooo bound)
 syntax
-(λ: formals . body)
+λ:
 syntax
-(plambda: (a ...) formals . body)
-(plambda: (a ... b ooo) formals . body)
+(plambda: (a ...) formals maybe-ret . body)
+(plambda: (a ... b ooo) formals maybe-ret . body)
 syntax
-(opt-lambda: formals . body)
+(opt-lambda: formals maybe-ret . body)
  
 formals = ([v : t] ... [v : t default] ...)
         | ([v : t] ... [v : t default] ... v : t *)
         | ([v : t] ... [v : t default] ... v : t ooo bound)
 syntax
-(popt-lambda: (a ...) formals . body)
-(popt-lambda: (a ... a ooo) formals . body)
+(popt-lambda: (a ...) formals maybe-ret . body)
+(popt-lambda: (a ... a ooo) formals maybe-ret . body)
 syntax
 case-lambda:
 syntax
@@ -1211,7 +1252,7 @@ syntax
 (let: ([v : t e] ...) . body)
 (let: loop : t0 ([v : t e] ...) . body)
 syntax
-(plet: (a ...) ([v : t e] ...) . body)
+(plet: (a ...) ([v : t e] ...) : t0 . body)
 syntax
 (letrec: ([v : t e] ...) . body)
 syntax
@@ -1268,6 +1309,8 @@ for*/hasheq:
 syntax
 for*/hasheqv:
 syntax
+for*/hashalw:
+syntax
 for*/last:
 syntax
 for*/list:
@@ -1304,6 +1347,8 @@ for/hasheq:
 syntax
 for/hasheqv:
 syntax
+for/hashalw:
+syntax
 for/last:
 syntax
 for/list:
@@ -1335,17 +1380,17 @@ syntax
 pdefine:
 syntax
 (pred t)
-syntax
+type constructor
 Un
 syntax
 mu
-syntax
+type constructor
 Tuple
-syntax
+type constructor
 Parameter
-syntax
+type constructor
 Pair
-syntax
+type constructor
 values
 syntax
 (require/typed m rt-clause ...)

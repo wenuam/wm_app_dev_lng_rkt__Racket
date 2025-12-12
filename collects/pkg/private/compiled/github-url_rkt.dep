@@ -1,0 +1,1 @@
+("9.0" ta6nt ("db195f73cd479575c34440b6c0bec38b2b0b4598" "29450f83a4ac309a9e05e373f0bc9bc6007c9dec" . "670255584b3fc4a9a3df58d5fc67f69571137728") (collects #"net" #"url-string.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt"))

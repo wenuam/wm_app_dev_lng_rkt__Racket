@@ -17,15 +17,16 @@ operations, and on Windows when @as-index{@filepath{longdouble.dll}}
 is available).
 
 A extflonum is @bold{not} a @tech{number} in the sense of
-@racket[number?]. Only extflonum-specific operations such as 
+@racket[number?]. Only extflonum-specific operations such as
 @racket[extfl+] perform extflonum arithmetic.
 
 A literal extflonum is written like an @tech{inexact number},
 but using an explicit @litchar{t} or @litchar{T} exponent marker (see
 @secref["parse-extflonum"]). For example, @racket[3.5t0] is an
-extflonum. The extflonum values for infinity are 
+extflonum. The extflonum values for infinity are
 @as-index{@racket[+inf.t]} and @as-index{@racket[-inf.t]}. The
-extflonum value for not-a-number is @as-index{@racket[+nan.t]}.
+extflonum value for not-a-number is @as-index{@racket[+nan.t]} or
+@as-index{@racket[-nan.t]}.
 
 If @racket[(extflonum-available?)] produces @racket[#f], then all
 operations exported by @racketmodname[racket/extflonum] raise
@@ -36,10 +37,12 @@ input; when extflonum operations are not supported, printing an
 extflonum from the reader uses its source notation (as opposed to
 normalizing the format).
 
-Two extflonums are @racket[equal?] if @racket[extfl=]
-produces @racket[#t] for the extflonums. If extflonums
-are not supported in a platform, extflonums are @racket[equal?]
-only if they are @racket[eq?].
+Two extflonums are @racket[equal?] along the same lines as
+@tech{flonums}: when they are @racket[extfl=] and have the same sign
+(which matters for @racket[-0.0t0] and @racket[+0.0t0]), or when they
+are both @racket[+nan.t]. If extflonums are not supported on a
+platform, extflonums are @racket[equal?] only if they are
+@racket[eq?].
 
 @defproc[(extflonum? [v any/c]) boolean?]{
 
@@ -156,7 +159,7 @@ and if the values in corresponding slots of the @tech{extflvectors} are
          extflonum?]
 @defproc[(extflvector-copy [vec extflvector?]
                            [start exact-nonnegative-integer? 0]
-                           [end exact-nonnegative-integer? (vector-length v)]) 
+                           [end exact-nonnegative-integer? (vector-length v)])
          extflvector?]
 )]{
 

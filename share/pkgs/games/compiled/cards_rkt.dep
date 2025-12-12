@@ -1,1 +1,1 @@
-("8.3" ta6nt ("f65cb464434db49428b1fb00096e61936c1effbc" "2899c88587f36dc874a4166ca2eb6fb24b9a23fc" . "47b81811f6ba997ac46eb896caea79f58688e9f1") (collects #"games" #"cards" #"cards.rkt") (collects #"racket" #"main.rkt") (collects #"racket" #"runtime-config.rkt"))
+("9.0" ta6nt ("f65cb464434db49428b1fb00096e61936c1effbc" "4bd05f6a29368cc7a921e4eb4aded0a3f5d9b552" . "b3886049917a727ee6d2cca5f44da37edad6e015") (collects #"games" #"cards" #"cards.rkt") (collects #"racket" #"main.rkt") (collects #"racket" #"runtime-config.rkt"))

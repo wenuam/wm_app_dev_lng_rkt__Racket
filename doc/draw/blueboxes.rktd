@@ -1,5 +1,5 @@
-17242
-((3) 0 () 25 ((q lib "racket/draw.rkt") (c (? . 0) q ps-setup%) (c (? . 0) q gl-context<%>) (c (? . 0) q gl-config%) (c (? . 0) q dc<%>) (c (? . 0) q dc-path%) (c (? . 0) q region%) (c (? . 0) q color%) (c (? . 0) q brush%) (c (? . 0) q pen%) (c (? . 0) q bitmap%) (c (? . 0) q bitmap-dc%) (c (? . 0) q record-dc%) (c (? . 0) q font%) (c (? . 0) q radial-gradient%) (c (? . 0) q font-list%) (c (? . 0) q font-name-directory<%>) (c (? . 0) q svg-dc%) (c (? . 0) q color-database<%>) (c (? . 0) q pen-list%) (c (? . 0) q pdf-dc%) (c (? . 0) q linear-gradient%) (c (? . 0) q point%) (c (? . 0) q brush-list%) (c (? . 0) q post-script-dc%)) () (h ! (equal) ((c meth c (c (? . 9) q get-color)) q (40662 . 2)) ((c meth c (c (? . 5) q get-datum)) q (26941 . 3)) ((c meth c (c (? . 1) q set-command)) q (46095 . 3)) ((c meth c (c (? . 15) q find-or-create-font)) q (31511 . 41)) ((c meth c (c (? . 10) q load-file)) q (3581 . 18)) ((q def ((lib "racket/draw/arrow.rkt") draw-arrow)) q (59602 . 21)) ((c meth c (c (? . 8) q get-style)) q (10736 . 2)) ((c def c (? . 3)) q (36170 . 3)) ((c meth c (c (? . 4) q get-char-width)) q (19510 . 2)) ((c meth c (c (? . 2) q get-handle)) q (38172 . 2)) ((c meth c (c (? . 1) q get-scaling)) q (45763 . 4)) ((c meth c (c (? . 21) q get-line)) q (38883 . 2)) ((c def c (? . 2)) q (37834 . 2)) ((c def c (c (? . 0) q recorded-datum->procedure)) q (58122 . 4)) ((c meth c (c (? . 11) q get-bitmap)) q (8189 . 2)) ((c meth c (c (? . 19) q find-or-create-pen)) q (41802 . 28)) ((c meth c (c (? . 3) q get-accum-size)) q (36280 . 2)) ((c meth c (c (? . 4) q end-page)) q (19096 . 2)) ((c constructor c (? . 6)) q (48589 . 3)) ((c meth c (c (? . 3) q get-stencil-size)) q (36755 . 2)) ((c constructor c (? . 5)) q (25770 . 2)) ((c meth c (c (? . 3) q set-depth-size)) q (37027 . 3)) ((c meth c (c (? . 1) q set-margin)) q (46486 . 4)) ((c def c (c (? . 0) q the-pen-list)) q (58447 . 2)) ((c meth c (c (? . 6) q set-path)) q (49732 . 9)) ((c def c (? . 7)) q (12854 . 3)) ((c meth c (c (? . 3) q get-legacy?)) q (36537 . 2)) ((c meth c (c (? . 4) q set-initial-matrix)) q (23381 . 3)) ((c meth c (c (? . 3) q get-hires-mode)) q (36480 . 2)) ((c def c (c (? . 0) q current-ps-setup)) q (52204 . 4)) ((c meth c (c (? . 4) q get-size)) q (20395 . 3)) ((c constructor c (? . 7)) q (12903 . 9)) ((c meth c (c (? . 5) q reset)) q (27774 . 2)) ((c meth c (c (? . 7) q set)) q (13423 . 6)) ((c meth c (c (? . 5) q text-outline)) q (28465 . 11)) ((c def c (c (? . 0) q make-monochrome-bitmap)) q (55650 . 5)) ((c meth c (c (? . 4) q set-pen)) q (23579 . 17)) ((c meth c (c (? . 4) q set-font)) q (23304 . 3)) ((c def c (c (? . 0) q make-pen)) q (55848 . 18)) ((c meth c (c (? . 8) q get-stipple)) q (10664 . 2)) ((c def c (? . 1)) q (44548 . 3)) ((c meth c (c (? . 6) q set-ellipse)) q (49532 . 6)) ((c meth c (c (? . 4) q set-text-foreground)) q (24787 . 5)) ((c meth c (c (? . 4) q transform)) q (25409 . 3)) ((c meth c (c (? . 4) q end-doc)) q (19056 . 2)) ((c meth c (c (? . 4) q set-brush)) q (22102 . 17)) ((c meth c (c (? . 9) q get-join)) q (40717 . 2)) ((c constructor c (? . 10)) q (50 . 32)) ((c meth c (c (? . 6) q in-region?)) q (48830 . 4)) ((c def c (? . 6)) q (48539 . 3)) ((c meth c (c (? . 4) q get-text-mode)) q (21214 . 2)) ((c meth c (c (? . 11) q set-argb-pixels)) q (8435 . 15)) ((c meth c (c (? . 4) q set-clipping-region)) q (23204 . 3)) ((c meth c (c (? . 9) q get-style)) q (40840 . 2)) ((c def c (c (? . 0) q pen-join-style/c)) q (58767 . 2)) ((c constructor c (? . 12)) q (48152 . 6)) ((c meth c (c (? . 12) q get-recorded-procedure)) q (48448 . 3)) ((c meth c (c (? . 1) q set-paper-name)) q (46848 . 3)) ((c meth c (c (? . 4) q get-initial-matrix)) q (19938 . 3)) ((c meth c (c (? . 10) q get-depth)) q (3150 . 2)) ((c meth c (c (? . 11) q draw-bitmap-section-smooth)) q (6153 . 27)) ((c meth c (c (? . 8) q get-transformation)) q (10789 . 4)) ((c meth c (c (? . 4) q draw-arc)) q (14356 . 13)) ((c def c (c (? . 0) q font-style/c)) q (58530 . 2)) ((c meth c (c (? . 2) q ok?)) q (38227 . 2)) ((c meth c (c (? . 4) q draw-ellipse)) q (16338 . 6)) ((c meth c (c (? . 3) q set-hires-mode)) q (37201 . 3)) ((c constructor c (? . 22)) q (43232 . 5)) ((c meth c (c (? . 8) q is-immutable?)) q (10991 . 2)) ((c meth c (c (? . 7) q is-immutable?)) q (13676 . 2)) ((c meth c (c (? . 10) q get-height)) q (3268 . 2)) ((c meth c (c (? . 1) q get-command)) q (44849 . 2)) ((c meth c (c (? . 5) q curve-to)) q (26497 . 8)) ((c meth c (c (? . 13) q get-face)) q (30606 . 2)) ((c constructor c (? . 1)) q (44600 . 2)) ((c meth c (c (? . 4) q set-origin)) q (23498 . 4)) ((c meth c (c (? . 8) q set-color)) q (11043 . 9)) ((c meth c (c (? . 4) q set-clipping-rect)) q (22871 . 9)) ((c meth c (c (? . 4) q get-smoothing)) q (20524 . 3)) ((c meth c (c (? . 5) q rounded-rectangle)) q (27937 . 11)) ((c meth c (c (? . 4) q set-text-background)) q (24612 . 5)) ((c meth c (c (? . 4) q ok?)) q (21520 . 2)) ((c meth c (c (? . 10) q get-handle)) q (3217 . 2)) ((c meth c (c (? . 4) q set-scale)) q (24402 . 4)) ((c meth c (c (? . 4) q draw-polygon)) q (17391 . 10)) ((c meth c (c (? . 6) q set-polygon)) q (50088 . 10)) ((c meth c (c (? . 1) q set-scaling)) q (47019 . 4)) ((c meth c (c (? . 4) q suspend-flush)) q (25363 . 2)) ((c meth c (c (? . 10) q set-loaded-mask)) q (5869 . 3)) ((c meth c (c (? . 13) q get-font-id)) q (30716 . 2)) ((c meth c (c (? . 1) q set-editor-margin)) q (46178 . 4)) ((c def c (c (? . 0) q make-brush)) q (53117 . 22)) ((c meth c (c (? . 14) q get-circles)) q (47881 . 3)) ((c meth c (c (? . 3) q set-stencil-size)) q (37591 . 3)) ((q form ((lib "racket/draw/draw-sig.rkt") draw^)) q (58870 . 2)) ((c meth c (c (? . 16) q get-face-name)) q (34104 . 4)) ((c def c (? . 14)) q (47257 . 3)) ((c meth c (c (? . 4) q get-rotation)) q (20301 . 2)) ((c meth c (c (? . 12) q get-recorded-datum)) q (48390 . 2)) ((c meth c (c (? . 4) q get-scale)) q (20346 . 2)) ((c def c (c (? . 0) q brush-style/c)) q (58809 . 2)) ((c def c (c (? . 0) q get-face-list)) q (52327 . 6)) ((c meth c (c (? . 4) q glyph-exists?)) q (21452 . 3)) ((c constructor c (? . 3)) q (36223 . 2)) ((c meth c (c (? . 4) q erase)) q (19137 . 2)) ((c def c (? . 17)) q (51560 . 4)) ((c meth c (c (? . 4) q cache-font-metrics-key)) q (14023 . 2)) ((c meth c (c (? . 1) q get-editor-margin)) q (44901 . 5)) ((c def c (? . 23)) q (11858 . 3)) ((c def c (? . 15)) q (31401 . 3)) ((c meth c (c (? . 6) q set-arc)) q (49049 . 13)) ((c meth c (c (? . 16) q get-post-script-name)) q (34687 . 8)) ((c meth c (c (? . 9) q set-color)) q (41080 . 9)) ((c def c (c (? . 0) q the-color-database)) q (58275 . 2)) ((c meth c (c (? . 4) q get-backing-scale)) q (19324 . 2)) ((c meth c (c (? . 5) q transform)) q (28847 . 3)) ((c def c (? . 13)) q (29045 . 3)) ((c def c (? . 20)) q (39065 . 4)) ((c meth c (c (? . 7) q blue)) q (13332 . 2)) ((c def c (? . 4)) q (13992 . 2)) ((c meth c (c (? . 10) q save-file)) q (4652 . 9)) ((c meth c (c (? . 18) q get-names)) q (13926 . 2)) ((c meth c (c (? . 4) q copy)) q (14125 . 8)) ((c meth c (c (? . 9) q get-cap)) q (40611 . 2)) ((c def c (? . 5)) q (25719 . 3)) ((c meth c (c (? . 4) q get-device-scale)) q (19663 . 3)) ((c meth c (c (? . 4) q get-transformation)) q (21283 . 4)) ((c meth c (c (? . 8) q get-color)) q (10350 . 2)) ((c meth c (c (? . 10) q set-argb-pixels)) q (5084 . 17)) ((c meth c (c (? . 4) q draw-spline)) q (18467 . 8)) ((c meth c (c (? . 3) q set-stereo)) q (37685 . 3)) ((c meth c (c (? . 2) q swap-buffers)) q (38274 . 2)) ((c def c (c (? . 0) q pen-style/c)) q (58689 . 2)) ((c meth c (c (? . 6) q subtract)) q (51325 . 3)) ((c meth c (c (? . 4) q get-char-height)) q (19433 . 2)) ((c def c (? . 10)) q (0 . 3)) ((c meth c (c (? . 4) q try-color)) q (25601 . 4)) ((c meth c (c (? . 11) q set-pixel)) q (9204 . 5)) ((c meth c (c (? . 13) q get-size)) q (30891 . 2)) ((c meth c (c (? . 3) q set-multisample-size)) q (37374 . 3)) ((c constructor c (? . 8)) q (9379 . 18)) ((c meth c (c (? . 4) q draw-bitmap-section)) q (15362 . 22)) ((c meth c (c (? . 4) q get-origin)) q (20037 . 2)) ((c def c (c (? . 0) q get-family-builtin-face)) q (52542 . 4)) ((c meth c (c (? . 6) q union)) q (51406 . 3)) ((c def c (c (? . 0) q font-hinting/c)) q (58649 . 2)) ((c meth c (c (? . 3) q set-double-buffered)) q (37119 . 3)) ((c meth c (c (? . 11) q set-bitmap)) q (9100 . 3)) ((c meth c (c (? . 1) q get-level-2)) q (45211 . 2)) ((c constructor c (? . 17)) q (51630 . 12)) ((c meth c (c (? . 9) q is-immutable?)) q (40944 . 2)) ((c meth c (c (? . 14) q get-stops)) q (47974 . 3)) ((c meth c (c (? . 10) q get-backing-scale)) q (2404 . 2)) ((c meth c (c (? . 16) q get-family)) q (34222 . 5)) ((c meth c (c (? . 10) q make-dc)) q (4549 . 2)) ((c constructor c (? . 24)) q (43652 . 17)) ((c meth c (c (? . 5) q open?)) q (27529 . 2)) ((c meth c (c (? . 4) q flush)) q (19175 . 2)) ((c def c (? . 8)) q (9330 . 3)) ((c meth c (c (? . 4) q rotate)) q (21604 . 3)) ((c meth c (c (? . 3) q get-stereo)) q (36826 . 2)) ((c def c (? . 16)) q (33547 . 2)) ((c meth c (c (? . 7) q green)) q (13291 . 2)) ((c meth c (c (? . 3) q set-legacy?)) q (37292 . 3)) ((c meth c (c (? . 1) q get-paper-name)) q (45648 . 2)) ((c meth c (c (? . 4) q draw-path)) q (16966 . 9)) ((c meth c (c (? . 1) q set-file)) q (46314 . 3)) ((c meth c (c (? . 3) q get-depth-size)) q (36349 . 2)) ((c meth c (c (? . 5) q translate)) q (28960 . 4)) ((c def c (? . 11)) q (5959 . 4)) ((c def c (c (? . 0) q font-smoothing/c)) q (58607 . 2)) ((c meth c (c (? . 16) q find-family-default-font-id)) q (33595 . 5)) ((c meth c (c (? . 3) q get-sync-swap)) q (36879 . 2)) ((c def c (c (? . 0) q read-bitmap)) q (57093 . 22)) ((c def c (c (? . 0) q make-font)) q (54548 . 21)) ((c meth c (c (? . 4) q start-page)) q (25320 . 2)) ((c meth c (c (? . 10) q get-width)) q (3410 . 2)) ((c meth c (c (? . 5) q append)) q (25823 . 3)) ((c def c (c (? . 0) q the-font-name-directory)) q (58379 . 2)) ((c meth c (c (? . 4) q get-background)) q (19265 . 2)) ((c def c (? . 18)) q (13764 . 2)) ((c meth c (c (? . 5) q arc)) q (25906 . 15)) ((c meth c (c (? . 1) q set-level-2)) q (46413 . 3)) ((c meth c (c (? . 4) q get-path-bounding-box)) q (20137 . 5)) ((c meth c (c (? . 4) q get-alpha)) q (19213 . 2)) ((c meth c (c (? . 8) q set-style)) q (11778 . 3)) ((c meth c (c (? . 4) q get-brush)) q (19379 . 2)) ((c meth c (c (? . 7) q red)) q (13252 . 2)) ((c meth c (c (? . 3) q get-share-context)) q (36666 . 3)) ((c meth c (c (? . 18) q find-color)) q (13807 . 4)) ((c meth c (c (? . 9) q set-width)) q (41613 . 3)) ((c meth c (c (? . 1) q get-mode)) q (45494 . 2)) ((c meth c (c (? . 9) q set-cap)) q (40994 . 3)) ((c def c (c (? . 0) q make-platform-bitmap)) q (56763 . 8)) ((c meth c (c (? . 3) q set-sync-swap)) q (37758 . 3)) ((c meth c (c (? . 9) q set-join)) q (41348 . 3)) ((c meth c (c (? . 13) q get-family)) q (30663 . 2)) ((c constructor c (? . 19)) q (41747 . 2)) ((c meth c (c (? . 13) q screen-glyph-exists?)) q (31222 . 5)) ((c constructor c (? . 20)) q (39135 . 17)) ((c meth c (c (? . 4) q set-transformation)) q (25056 . 4)) ((c meth c (c (? . 4) q clear)) q (14087 . 2)) ((c meth c (c (? . 7) q copy-from)) q (13584 . 3)) ((c meth c (c (? . 4) q get-clipping-region)) q (19586 . 2)) ((c def c (c (? . 0) q make-bitmap)) q (52718 . 9)) ((c meth c (c (? . 1) q set-preview-command)) q (46928 . 3)) ((c meth c (c (? . 11) q get-argb-pixels)) q (7452 . 15)) ((c meth c (c (? . 9) q get-width)) q (40889 . 2)) ((c meth c (c (? . 1) q get-file)) q (45145 . 2)) ((c def c (? . 21)) q (38381 . 3)) ((c def c (? . 19)) q (41695 . 3)) ((c meth c (c (? . 4) q get-font)) q (19808 . 2)) ((c meth c (c (? . 3) q get-double-buffered)) q (36418 . 2)) ((c meth c (c (? . 5) q rotate)) q (27862 . 3)) ((c meth c (c (? . 6) q is-empty?)) q (49000 . 2)) ((c meth c (c (? . 5) q move-to)) q (27446 . 4)) ((c def c (? . 9)) q (39959 . 3)) ((c def c (? . 12)) q (48079 . 4)) ((c meth c (c (? . 5) q get-bounding-box)) q (26866 . 2)) ((q def ((lib "racket/draw/draw-unit.rkt") draw@)) q (58848 . 2)) ((c def c (c (? . 0) q the-brush-list)) q (58227 . 2)) ((c meth c (c (? . 22) q get-x)) q (43372 . 2)) ((c def c (? . 22)) q (43183 . 3)) ((c meth c (c (? . 1) q set-orientation)) q (46731 . 3)) ((c def c (c (? . 0) q font-family/c)) q (58491 . 2)) ((c meth c (c (? . 16) q get-screen-name)) q (35028 . 8)) ((c def c (c (? . 0) q make-color)) q (54380 . 6)) ((c meth c (c (? . 4) q get-gl-context)) q (19860 . 2)) ((c constructor c (? . 9)) q (40006 . 14)) ((c meth c (c (? . 1) q get-orientation)) q (45569 . 3)) ((c meth c (c (? . 11) q get-pixel)) q (8264 . 5)) ((c meth c (c (? . 16) q get-font-id)) q (34414 . 7)) ((c meth c (c (? . 1) q get-translation)) q (45927 . 4)) ((c meth c (c (? . 9) q get-stipple)) q (40770 . 2)) ((c meth c (c (? . 5) q rectangle)) q (27575 . 6)) ((c meth c (c (? . 6) q set-rectangle)) q (50530 . 9)) ((c meth c (c (? . 4) q draw-rectangle)) q (17821 . 6)) ((q def ((lib "racket/draw/unsafe/brush.rkt") make-handle-brush)) q (58900 . 13)) ((c meth c (c (? . 4) q set-background)) q (21937 . 5)) ((c meth c (c (? . 22) q get-y)) q (43413 . 2)) ((c meth c (c (? . 4) q draw-line)) q (16535 . 6)) ((c meth c (c (? . 4) q draw-rounded-rectangle)) q (18020 . 11)) ((q def ((lib "racket/draw/unsafe/cairo-lib.rkt") cairo-lib)) q (59561 . 2)) ((c meth c (c (? . 5) q ellipse)) q (26669 . 6)) ((c meth c (c (? . 4) q scale)) q (21670 . 4)) ((c meth c (c (? . 4) q draw-point)) q (17310 . 4)) ((c meth c (c (? . 4) q set-alpha)) q (21854 . 3)) ((c meth c (c (? . 13) q get-smoothing)) q (31007 . 2)) ((c meth c (c (? . 4) q draw-bitmap)) q (14821 . 14)) ((c meth c (c (? . 3) q set-share-context)) q (37472 . 3)) ((c meth c (c (? . 4) q set-rotation)) q (24330 . 3)) ((c meth c (c (? . 23) q find-or-create-brush)) q (11971 . 19)) ((c meth c (c (? . 4) q set-text-mode)) q (24962 . 3)) ((c meth c (c (? . 7) q alpha)) q (13372 . 2)) ((c meth c (c (? . 4) q draw-lines)) q (16661 . 8)) ((c meth c (c (? . 4) q get-text-extent)) q (20670 . 13)) ((c def c (c (? . 0) q pen-cap-style/c)) q (58726 . 2)) ((c meth c (c (? . 5) q lines)) q (27141 . 8)) ((c meth c (c (? . 1) q copy-from)) q (44655 . 5)) ((c meth c (c (? . 10) q get-loaded-mask)) q (3333 . 2)) ((c meth c (c (? . 4) q get-text-background)) q (20606 . 2)) ((c meth c (c (? . 6) q xor)) q (51484 . 3)) ((c meth c (c (? . 13) q get-underlined)) q (31117 . 2)) ((c meth c (c (? . 6) q set-rounded-rectangle)) q (50863 . 11)) ((c meth c (c (? . 10) q get-argb-pixels)) q (1547 . 17)) ((c meth c (c (? . 4) q start-doc)) q (25245 . 3)) ((c constructor c (? . 14)) q (47316 . 17)) ((c meth c (c (? . 3) q get-multisample-size)) q (36591 . 2)) ((c meth c (c (? . 1) q set-translation)) q (47165 . 4)) ((c meth c (c (? . 5) q scale)) q (28384 . 4)) ((c constructor c (? . 15)) q (31454 . 2)) ((c def c (c (? . 0) q get-current-gl-context)) q (38327 . 2)) ((c meth c (c (? . 4) q get-pen)) q (20087 . 2)) ((c meth c (c (? . 9) q set-stipple)) q (41438 . 3)) ((c meth c (c (? . 10) q ok?)) q (4609 . 2)) ((c constructor c (? . 23)) q (11912 . 2)) ((c meth c (c (? . 4) q set-alignment-scale)) q (21770 . 3)) ((c constructor c (? . 11)) q (6032 . 3)) ((c meth c (c (? . 8) q set-stipple)) q (11317 . 8)) ((c meth c (c (? . 5) q reverse)) q (27817 . 2)) ((c meth c (c (? . 4) q get-text-foreground)) q (21150 . 2)) ((c meth c (c (? . 22) q set-y)) q (43514 . 3)) ((c meth c (c (? . 6) q get-bounding-box)) q (48690 . 2)) ((c meth c (c (? . 5) q close)) q (26454 . 2)) ((c meth c (c (? . 5) q line-to)) q (27058 . 4)) ((c meth c (c (? . 1) q set-mode)) q (46631 . 3)) ((c meth c (c (? . 6) q get-dc)) q (48764 . 2)) ((c constructor c (? . 13)) q (29093 . 36)) ((c meth c (c (? . 6) q intersect)) q (48918 . 3)) ((c meth c (c (? . 13) q get-point-size)) q (30826 . 2)) ((c meth c (c (? . 8) q get-gradient)) q (10407 . 4)) ((c meth c (c (? . 8) q get-handle)) q (10602 . 2)) ((c meth c (c (? . 3) q set-accum-size)) q (36935 . 3)) ((c meth c (c (? . 13) q get-weight)) q (31169 . 2)) ((c meth c (c (? . 4) q translate)) q (25517 . 4)) ((c meth c (c (? . 10) q get-data-from-file)) q (2463 . 12)) ((c meth c (c (? . 2) q call-as-current)) q (37873 . 7)) ((c meth c (c (? . 22) q set-x)) q (43454 . 3)) ((c meth c (c (? . 13) q get-style)) q (31066 . 2)) ((c meth c (c (? . 1) q get-margin)) q (45264 . 5)) ((c meth c (c (? . 10) q is-color?)) q (3532 . 2)) ((c meth c (c (? . 16) q set-post-script-name)) q (35354 . 10)) ((c constructor c (? . 21)) q (38440 . 13)) ((c meth c (c (? . 4) q resume-flush)) q (21559 . 2)) ((c meth c (c (? . 7) q ok?)) q (13728 . 2)) ((c meth c (c (? . 4) q set-smoothing)) q (24506 . 3)) ((c meth c (c (? . 10) q has-alpha-channel?)) q (3474 . 2)) ((c def c (c (? . 0) q font-weight/c)) q (58568 . 2)) ((c meth c (c (? . 16) q set-screen-name)) q (35763 . 9)) ((c meth c (c (? . 13) q get-size-in-pixels)) q (30951 . 2)) ((c meth c (c (? . 13) q get-hinting)) q (30771 . 2)) ((c meth c (c (? . 1) q get-preview-command)) q (45703 . 2)) ((c meth c (c (? . 4) q draw-text)) q (18637 . 13)) ((c meth c (c (? . 21) q get-stops)) q (38958 . 3)) ((c def c (c (? . 0) q the-font-list)) q (58333 . 2)) ((c meth c (c (? . 9) q set-style)) q (41537 . 3)) ((c meth c (c (? . 16) q find-or-create-font-id)) q (33809 . 7)) ((c def c (? . 24)) q (43574 . 4))))
+17546
+((3) 0 () 25 ((q lib "racket/draw.rkt") (c (? . 0) q dc<%>) (c (? . 0) q bitmap%) (c (? . 0) q color-database<%>) (c (? . 0) q font%) (c (? . 0) q pen%) (c (? . 0) q brush%) (c (? . 0) q dc-path%) (c (? . 0) q ps-setup%) (c (? . 0) q svg-dc%) (c (? . 0) q gl-config%) (c (? . 0) q region%) (c (? . 0) q pdf-dc%) (c (? . 0) q color%) (c (? . 0) q radial-gradient%) (c (? . 0) q font-name-directory<%>) (c (? . 0) q linear-gradient%) (c (? . 0) q record-dc%) (c (? . 0) q bitmap-dc%) (c (? . 0) q post-script-dc%) (c (? . 0) q point%) (c (? . 0) q font-list%) (c (? . 0) q brush-list%) (c (? . 0) q gl-context<%>) (c (? . 0) q pen-list%)) () (h ! (equal) ((c constructor c (? . 2)) q (50 . 32)) ((c meth c (c (? . 1) q set-rotation)) q (24420 . 3)) ((c meth c (c (? . 1) q rotate)) q (21694 . 3)) ((c constructor c (? . 9)) q (52522 . 12)) ((c def c (? . 3)) q (13764 . 2)) ((c meth c (c (? . 2) q get-backing-scale)) q (2404 . 2)) ((c meth c (c (? . 5) q get-color)) q (41554 . 2)) ((c meth c (c (? . 1) q draw-bitmap)) q (14821 . 14)) ((c def c (c (? . 0) q pen-style/c)) q (60022 . 2)) ((c meth c (c (? . 2) q save-file)) q (4652 . 9)) ((c meth c (c (? . 1) q get-initial-matrix)) q (20008 . 3)) ((c meth c (c (? . 11) q get-dc)) q (49656 . 2)) ((c meth c (c (? . 4) q get-font-id)) q (31235 . 2)) ((c meth c (c (? . 6) q get-transformation)) q (10789 . 4)) ((c meth c (c (? . 7) q line-to)) q (27233 . 4)) ((c meth c (c (? . 1) q resume-flush)) q (21649 . 2)) ((c meth c (c (? . 14) q get-stops)) q (48866 . 3)) ((c meth c (c (? . 2) q get-handle)) q (3217 . 2)) ((c meth c (c (? . 1) q get-scale)) q (20416 . 2)) ((c meth c (c (? . 1) q start-alpha)) q (25335 . 3)) ((c meth c (c (? . 8) q get-command)) q (45741 . 2)) ((c meth c (c (? . 16) q get-line)) q (39775 . 2)) ((c meth c (c (? . 1) q start-doc)) q (25420 . 3)) ((c meth c (c (? . 2) q ok?)) q (4609 . 2)) ((c def c (? . 12)) q (39957 . 4)) ((c meth c (c (? . 3) q find-color)) q (13807 . 4)) ((c meth c (c (? . 4) q get-face)) q (31052 . 2)) ((c meth c (c (? . 5) q get-width)) q (41781 . 2)) ((c constructor c (? . 21)) q (32051 . 2)) ((c def c (c (? . 0) q font-family/c)) q (59775 . 2)) ((c def c (c (? . 0) q get-face-list)) q (53219 . 6)) ((c meth c (c (? . 6) q set-style)) q (11778 . 3)) ((c meth c (c (? . 7) q move-to)) q (27621 . 4)) ((c meth c (c (? . 1) q set-text-mode)) q (25052 . 3)) ((c meth c (c (? . 1) q draw-polygon)) q (17391 . 10)) ((c meth c (c (? . 1) q start-page)) q (25495 . 2)) ((c meth c (c (? . 18) q get-pixel)) q (8264 . 5)) ((c constructor c (? . 5)) q (40898 . 14)) ((c meth c (c (? . 1) q draw-rectangle)) q (17821 . 6)) ((c meth c (c (? . 1) q end-alpha)) q (19084 . 2)) ((c meth c (c (? . 8) q get-scaling)) q (46655 . 4)) ((q form ((lib "racket/draw/draw-sig.rkt") draw^)) q (60203 . 2)) ((c meth c (c (? . 1) q get-char-height)) q (19503 . 2)) ((c meth c (c (? . 10) q get-accum-size)) q (37172 . 2)) ((c meth c (c (? . 6) q is-immutable?)) q (10991 . 2)) ((c meth c (c (? . 8) q set-margin)) q (47378 . 4)) ((c def c (c (? . 0) q make-font)) q (55440 . 27)) ((c meth c (c (? . 8) q set-mode)) q (47523 . 3)) ((c meth c (c (? . 8) q get-preview-command)) q (46595 . 2)) ((c def c (? . 9)) q (52452 . 4)) ((c meth c (c (? . 10) q set-share-context)) q (38364 . 3)) ((c def c (c (? . 0) q current-font-list)) q (56763 . 5)) ((c def c (c (? . 0) q make-monochrome-bitmap)) q (56934 . 5)) ((c meth c (c (? . 11) q intersect)) q (49810 . 3)) ((c meth c (c (? . 6) q get-stipple)) q (10664 . 2)) ((c meth c (c (? . 8) q set-file)) q (47206 . 3)) ((c meth c (c (? . 5) q set-color)) q (41972 . 9)) ((c def c (? . 13)) q (12854 . 3)) ((c meth c (c (? . 1) q draw-spline)) q (18467 . 8)) ((c def c (c (? . 0) q font-smoothing/c)) q (59891 . 2)) ((c meth c (c (? . 11) q union)) q (52298 . 3)) ((c meth c (c (? . 4) q get-point-size)) q (31345 . 2)) ((c meth c (c (? . 1) q get-clipping-region)) q (19656 . 2)) ((c meth c (c (? . 1) q draw-ellipse)) q (16338 . 6)) ((c meth c (c (? . 4) q get-style)) q (31663 . 2)) ((c constructor c (? . 12)) q (40027 . 17)) ((c meth c (c (? . 20) q get-x)) q (44264 . 2)) ((c def c (c (? . 0) q the-pen-list)) q (59731 . 2)) ((c meth c (c (? . 1) q draw-arc)) q (14356 . 13)) ((c def c (? . 10)) q (37062 . 3)) ((c def c (c (? . 0) q get-family-builtin-face)) q (53434 . 4)) ((c meth c (c (? . 1) q draw-rounded-rectangle)) q (18020 . 11)) ((c meth c (c (? . 1) q draw-bitmap-section)) q (15362 . 22)) ((c def c (? . 8)) q (45440 . 3)) ((c meth c (c (? . 2) q get-argb-pixels)) q (1547 . 17)) ((c meth c (c (? . 7) q rectangle)) q (27750 . 6)) ((c meth c (c (? . 1) q suspend-flush)) q (25538 . 2)) ((c meth c (c (? . 2) q make-dc)) q (4549 . 2)) ((c meth c (c (? . 15) q get-post-script-name)) q (35579 . 8)) ((c meth c (c (? . 1) q set-text-foreground)) q (24877 . 5)) ((c meth c (c (? . 1) q set-alignment-scale)) q (21860 . 3)) ((c meth c (c (? . 8) q get-level-2)) q (46103 . 2)) ((c meth c (c (? . 4) q get-size-in-pixels)) q (31548 . 2)) ((c meth c (c (? . 1) q set-smoothing)) q (24596 . 3)) ((c meth c (c (? . 10) q get-sync-swap)) q (37771 . 2)) ((c meth c (c (? . 17) q get-recorded-procedure)) q (49340 . 3)) ((c meth c (c (? . 13) q alpha)) q (13372 . 2)) ((c meth c (c (? . 8) q set-scaling)) q (47911 . 4)) ((c meth c (c (? . 1) q scale)) q (21760 . 4)) ((c meth c (c (? . 7) q open?)) q (27704 . 2)) ((c meth c (c (? . 11) q get-bounding-box)) q (49582 . 2)) ((c meth c (c (? . 1) q get-transformation)) q (21373 . 4)) ((c def c (? . 5)) q (40851 . 3)) ((c meth c (c (? . 23) q get-handle)) q (39064 . 2)) ((c def c (c (? . 0) q make-brush)) q (54009 . 22)) ((c meth c (c (? . 1) q get-text-foreground)) q (21240 . 2)) ((c meth c (c (? . 8) q get-mode)) q (46386 . 2)) ((c meth c (c (? . 1) q end-page)) q (19166 . 2)) ((c meth c (c (? . 13) q blue)) q (13332 . 2)) ((c meth c (c (? . 1) q end-doc)) q (19126 . 2)) ((c def c (? . 2)) q (0 . 3)) ((c def c (? . 7)) q (25894 . 3)) ((c meth c (c (? . 8) q get-translation)) q (46819 . 4)) ((c meth c (c (? . 10) q get-stencil-size)) q (37647 . 2)) ((c meth c (c (? . 5) q get-stipple)) q (41662 . 2)) ((c meth c (c (? . 8) q set-editor-margin)) q (47070 . 4)) ((c meth c (c (? . 8) q get-margin)) q (46156 . 5)) ((c meth c (c (? . 8) q get-file)) q (46037 . 2)) ((c meth c (c (? . 14) q get-circles)) q (48773 . 3)) ((c meth c (c (? . 1) q get-path-bounding-box)) q (20207 . 5)) ((c meth c (c (? . 2) q set-loaded-mask)) q (5869 . 3)) ((c meth c (c (? . 15) q find-family-default-font-id)) q (34487 . 5)) ((c meth c (c (? . 10) q get-hires-mode)) q (37372 . 2)) ((c meth c (c (? . 8) q get-orientation)) q (46461 . 3)) ((c meth c (c (? . 2) q get-width)) q (3410 . 2)) ((c meth c (c (? . 7) q reset)) q (27949 . 2)) ((c meth c (c (? . 3) q get-names)) q (13926 . 2)) ((c meth c (c (? . 5) q set-style)) q (42429 . 3)) ((c meth c (c (? . 4) q get-underlined)) q (31714 . 2)) ((c meth c (c (? . 1) q get-brush)) q (19449 . 2)) ((c meth c (c (? . 7) q reverse)) q (27992 . 2)) ((c constructor c (? . 19)) q (44544 . 17)) ((c meth c (c (? . 13) q red)) q (13252 . 2)) ((c meth c (c (? . 1) q set-initial-matrix)) q (23471 . 3)) ((c constructor c (? . 6)) q (9379 . 18)) ((c meth c (c (? . 1) q get-origin)) q (20107 . 2)) ((c meth c (c (? . 1) q get-text-extent)) q (20740 . 13)) ((c meth c (c (? . 7) q translate)) q (29135 . 4)) ((c meth c (c (? . 7) q transform)) q (29022 . 3)) ((c constructor c (? . 16)) q (39332 . 13)) ((c meth c (c (? . 2) q is-color?)) q (3532 . 2)) ((c meth c (c (? . 17) q get-recorded-datum)) q (49282 . 2)) ((c constructor c (? . 18)) q (6032 . 3)) ((c meth c (c (? . 15) q get-face-name)) q (34996 . 4)) ((c def c (? . 19)) q (44466 . 4)) ((c meth c (c (? . 1) q get-background)) q (19335 . 2)) ((c meth c (c (? . 20) q set-x)) q (44346 . 3)) ((c meth c (c (? . 10) q get-double-buffered)) q (37310 . 2)) ((c meth c (c (? . 1) q set-origin)) q (23588 . 4)) ((c meth c (c (? . 15) q find-or-create-font-id)) q (34701 . 7)) ((c meth c (c (? . 6) q get-color)) q (10350 . 2)) ((c meth c (c (? . 7) q rotate)) q (28037 . 3)) ((c meth c (c (? . 7) q scale)) q (28559 . 4)) ((c meth c (c (? . 2) q has-alpha-channel?)) q (3474 . 2)) ((c meth c (c (? . 1) q copy)) q (14125 . 8)) ((c meth c (c (? . 7) q get-datum)) q (27116 . 3)) ((c meth c (c (? . 1) q set-brush)) q (22192 . 17)) ((c meth c (c (? . 7) q get-bounding-box)) q (27041 . 2)) ((c def c (c (? . 0) q make-color)) q (55272 . 6)) ((c meth c (c (? . 8) q set-command)) q (46987 . 3)) ((c meth c (c (? . 1) q glyph-exists?)) q (21542 . 3)) ((c meth c (c (? . 1) q draw-line)) q (16535 . 6)) ((c def c (c (? . 0) q make-bitmap)) q (53610 . 9)) ((c meth c (c (? . 1) q cache-font-metrics-key)) q (14023 . 2)) ((c meth c (c (? . 5) q get-cap)) q (41503 . 2)) ((c meth c (c (? . 11) q subtract)) q (52217 . 3)) ((c meth c (c (? . 1) q draw-path)) q (16966 . 9)) ((c meth c (c (? . 21) q find-or-create-font)) q (32108 . 45)) ((c meth c (c (? . 5) q set-width)) q (42505 . 3)) ((c meth c (c (? . 1) q try-color)) q (25776 . 4)) ((c meth c (c (? . 8) q set-preview-command)) q (47820 . 3)) ((c meth c (c (? . 15) q get-screen-name)) q (35920 . 8)) ((q def ((lib "racket/draw/unsafe/cairo-lib.rkt") cairo-lib)) q (60894 . 2)) ((c constructor c (? . 22)) q (11912 . 2)) ((c def c (c (? . 0) q get-current-gl-context)) q (39219 . 2)) ((c constructor c (? . 10)) q (37115 . 2)) ((q def ((lib "racket/draw/unsafe/brush.rkt") make-handle-brush)) q (60233 . 13)) ((c meth c (c (? . 6) q get-style)) q (10736 . 2)) ((c meth c (c (? . 1) q ok?)) q (21610 . 2)) ((c meth c (c (? . 22) q find-or-create-brush)) q (11971 . 19)) ((c meth c (c (? . 7) q curve-to)) q (26672 . 8)) ((c constructor c (? . 4)) q (29268 . 40)) ((c meth c (c (? . 11) q set-polygon)) q (50980 . 10)) ((c meth c (c (? . 1) q get-font)) q (19878 . 2)) ((c meth c (c (? . 10) q set-sync-swap)) q (38650 . 3)) ((c meth c (c (? . 13) q set)) q (13423 . 6)) ((c meth c (c (? . 10) q get-multisample-size)) q (37483 . 2)) ((c meth c (c (? . 10) q set-legacy?)) q (38184 . 3)) ((c def c (c (? . 0) q pen-cap-style/c)) q (60059 . 2)) ((c meth c (c (? . 1) q set-clipping-rect)) q (22961 . 9)) ((c meth c (c (? . 4) q screen-glyph-exists?)) q (31819 . 5)) ((c def c (? . 24)) q (42587 . 3)) ((c meth c (c (? . 8) q get-paper-name)) q (46540 . 2)) ((c meth c (c (? . 8) q copy-from)) q (45547 . 5)) ((c meth c (c (? . 7) q arc)) q (26081 . 15)) ((c def c (c (? . 0) q font-weight/c)) q (59852 . 2)) ((c def c (c (? . 0) q brush-style/c)) q (60142 . 2)) ((c meth c (c (? . 6) q set-stipple)) q (11317 . 8)) ((c meth c (c (? . 1) q set-background)) q (22027 . 5)) ((c meth c (c (? . 5) q is-immutable?)) q (41836 . 2)) ((c meth c (c (? . 1) q set-font)) q (23394 . 3)) ((c meth c (c (? . 4) q get-hinting)) q (31290 . 2)) ((c def c (c (? . 0) q font-feature-settings/c)) q (59973 . 2)) ((c def c (c (? . 0) q the-font-name-directory)) q (59663 . 2)) ((c meth c (c (? . 18) q set-argb-pixels)) q (8435 . 15)) ((c meth c (c (? . 10) q set-stencil-size)) q (38483 . 3)) ((c meth c (c (? . 11) q xor)) q (52376 . 3)) ((c meth c (c (? . 18) q set-bitmap)) q (9100 . 3)) ((c meth c (c (? . 5) q get-join)) q (41609 . 2)) ((c def c (c (? . 0) q make-pen)) q (57132 . 18)) ((c meth c (c (? . 15) q get-font-id)) q (35306 . 7)) ((c def c (c (? . 0) q font-style/c)) q (59814 . 2)) ((c def c (c (? . 0) q pen-join-style/c)) q (60100 . 2)) ((c def c (? . 17)) q (48971 . 4)) ((c meth c (c (? . 2) q get-data-from-file)) q (2463 . 12)) ((c def c (c (? . 0) q the-font-list)) q (59617 . 2)) ((c def c (? . 1)) q (13992 . 2)) ((c meth c (c (? . 11) q in-region?)) q (49722 . 4)) ((c meth c (c (? . 1) q flush)) q (19245 . 2)) ((c meth c (c (? . 23) q call-as-current)) q (38765 . 7)) ((c meth c (c (? . 1) q draw-point)) q (17310 . 4)) ((c meth c (c (? . 8) q set-level-2)) q (47305 . 3)) ((c meth c (c (? . 10) q set-double-buffered)) q (38011 . 3)) ((c meth c (c (? . 23) q swap-buffers)) q (39166 . 2)) ((c def c (? . 6)) q (9330 . 3)) ((c meth c (c (? . 1) q set-scale)) q (24492 . 4)) ((c meth c (c (? . 1) q get-char-width)) q (19580 . 2)) ((c meth c (c (? . 18) q set-pixel)) q (9204 . 5)) ((c meth c (c (? . 10) q get-stereo)) q (37718 . 2)) ((c def c (c (? . 0) q make-platform-bitmap)) q (58047 . 8)) ((c def c (c (? . 0) q current-ps-setup)) q (53096 . 4)) ((c meth c (c (? . 15) q get-family)) q (35114 . 5)) ((c def c (? . 11)) q (49431 . 3)) ((c meth c (c (? . 8) q get-editor-margin)) q (45793 . 5)) ((c meth c (c (? . 1) q translate)) q (25692 . 4)) ((c meth c (c (? . 1) q draw-lines)) q (16661 . 8)) ((q def ((lib "racket/draw/draw-unit.rkt") draw@)) q (60181 . 2)) ((c meth c (c (? . 11) q set-rounded-rectangle)) q (51755 . 11)) ((c meth c (c (? . 1) q get-device-scale)) q (19733 . 3)) ((c meth c (c (? . 5) q set-stipple)) q (42330 . 3)) ((c meth c (c (? . 1) q get-text-background)) q (20676 . 2)) ((c meth c (c (? . 1) q get-alpha)) q (19283 . 2)) ((c meth c (c (? . 13) q is-immutable?)) q (13676 . 2)) ((c meth c (c (? . 4) q get-weight)) q (31766 . 2)) ((c meth c (c (? . 15) q set-post-script-name)) q (36246 . 10)) ((c constructor c (? . 24)) q (42639 . 2)) ((c def c (c (? . 0) q recorded-datum->procedure)) q (59406 . 4)) ((c meth c (c (? . 1) q get-size)) q (20465 . 3)) ((c meth c (c (? . 16) q get-stops)) q (39850 . 3)) ((c meth c (c (? . 2) q set-argb-pixels)) q (5084 . 17)) ((c def c (c (? . 0) q the-color-database)) q (59559 . 2)) ((c meth c (c (? . 10) q get-depth-size)) q (37241 . 2)) ((c meth c (c (? . 13) q copy-from)) q (13584 . 3)) ((c meth c (c (? . 8) q set-translation)) q (48057 . 4)) ((c meth c (c (? . 11) q set-ellipse)) q (50424 . 6)) ((c meth c (c (? . 1) q set-text-background)) q (24702 . 5)) ((c meth c (c (? . 15) q set-screen-name)) q (36655 . 9)) ((c meth c (c (? . 2) q get-loaded-mask)) q (3333 . 2)) ((c meth c (c (? . 10) q set-depth-size)) q (37919 . 3)) ((c meth c (c (? . 4) q get-family)) q (31109 . 2)) ((c meth c (c (? . 1) q set-alpha)) q (21944 . 3)) ((c meth c (c (? . 7) q ellipse)) q (26844 . 6)) ((c def c (? . 16)) q (39273 . 3)) ((c meth c (c (? . 10) q get-legacy?)) q (37429 . 2)) ((c meth c (c (? . 7) q append)) q (25998 . 3)) ((c meth c (c (? . 24) q find-or-create-pen)) q (42694 . 28)) ((c meth c (c (? . 1) q set-clipping-region)) q (23294 . 3)) ((c meth c (c (? . 1) q get-pen)) q (20157 . 2)) ((c meth c (c (? . 7) q close)) q (26629 . 2)) ((c meth c (c (? . 23) q ok?)) q (39119 . 2)) ((c meth c (c (? . 6) q set-color)) q (11043 . 9)) ((c meth c (c (? . 7) q rounded-rectangle)) q (28112 . 11)) ((c meth c (c (? . 18) q draw-bitmap-section-smooth)) q (6153 . 27)) ((c constructor c (? . 8)) q (45492 . 2)) ((c meth c (c (? . 1) q get-smoothing)) q (20594 . 3)) ((c meth c (c (? . 6) q get-handle)) q (10602 . 2)) ((c meth c (c (? . 10) q set-hires-mode)) q (38093 . 3)) ((c meth c (c (? . 8) q set-paper-name)) q (47740 . 3)) ((c meth c (c (? . 13) q green)) q (13291 . 2)) ((c meth c (c (? . 5) q get-style)) q (41732 . 2)) ((c def c (? . 15)) q (34439 . 2)) ((c meth c (c (? . 1) q transform)) q (25584 . 3)) ((c meth c (c (? . 10) q set-multisample-size)) q (38266 . 3)) ((c meth c (c (? . 18) q get-bitmap)) q (8189 . 2)) ((c constructor c (? . 13)) q (12903 . 9)) ((c meth c (c (? . 2) q load-file)) q (3581 . 18)) ((c meth c (c (? . 5) q set-cap)) q (41886 . 3)) ((c meth c (c (? . 10) q set-accum-size)) q (37827 . 3)) ((c meth c (c (? . 11) q set-arc)) q (49941 . 13)) ((c meth c (c (? . 1) q get-gl-context)) q (19930 . 2)) ((c def c (c (? . 0) q read-bitmap)) q (58377 . 22)) ((c meth c (c (? . 1) q get-rotation)) q (20371 . 2)) ((c def c (? . 20)) q (44075 . 3)) ((c meth c (c (? . 11) q is-empty?)) q (49892 . 2)) ((c meth c (c (? . 6) q get-gradient)) q (10407 . 4)) ((c meth c (c (? . 4) q get-feature-settings)) q (31162 . 2)) ((c constructor c (? . 14)) q (48208 . 17)) ((c meth c (c (? . 2) q get-depth)) q (3150 . 2)) ((c def c (c (? . 0) q font-hinting/c)) q (59933 . 2)) ((c meth c (c (? . 2) q get-height)) q (3268 . 2)) ((c def c (? . 21)) q (31998 . 3)) ((c meth c (c (? . 5) q set-join)) q (42240 . 3)) ((q def ((lib "racket/draw/arrow.rkt") draw-arrow)) q (60935 . 21)) ((c constructor c (? . 7)) q (25945 . 2)) ((c constructor c (? . 17)) q (49044 . 6)) ((c meth c (c (? . 20) q set-y)) q (44406 . 3)) ((c def c (? . 18)) q (5959 . 4)) ((c meth c (c (? . 11) q set-rectangle)) q (51422 . 9)) ((c meth c (c (? . 8) q set-orientation)) q (47623 . 3)) ((c meth c (c (? . 1) q get-backing-scale)) q (19394 . 2)) ((c meth c (c (? . 7) q text-outline)) q (28640 . 11)) ((c meth c (c (? . 10) q get-share-context)) q (37558 . 3)) ((c def c (? . 22)) q (11858 . 3)) ((c meth c (c (? . 1) q set-pen)) q (23669 . 17)) ((c constructor c (? . 11)) q (49481 . 3)) ((c meth c (c (? . 4) q get-smoothing)) q (31604 . 2)) ((c meth c (c (? . 10) q set-stereo)) q (38577 . 3)) ((c def c (c (? . 0) q the-brush-list)) q (59511 . 2)) ((c meth c (c (? . 18) q get-argb-pixels)) q (7452 . 15)) ((c meth c (c (? . 1) q clear)) q (14087 . 2)) ((c meth c (c (? . 4) q get-size)) q (31410 . 3)) ((c meth c (c (? . 1) q erase)) q (19207 . 2)) ((c meth c (c (? . 11) q set-path)) q (50624 . 9)) ((c def c (? . 14)) q (48149 . 3)) ((c meth c (c (? . 7) q lines)) q (27316 . 8)) ((c def c (? . 23)) q (38726 . 2)) ((c meth c (c (? . 13) q ok?)) q (13728 . 2)) ((c meth c (c (? . 20) q get-y)) q (44305 . 2)) ((c meth c (c (? . 1) q get-text-mode)) q (21304 . 2)) ((c constructor c (? . 20)) q (44124 . 5)) ((c def c (? . 4)) q (29220 . 3)) ((c meth c (c (? . 1) q set-transformation)) q (25146 . 4)) ((c meth c (c (? . 1) q draw-text)) q (18637 . 13))))
 class
 bitmap% : class?
   superclass: object%
@@ -466,18 +466,20 @@ method
   x3 : real?
   y3 : real?
 method
-(send a-dc draw-text  text         
-                      x            
-                      y            
-                     [combine?     
-                      offset       
-                      angle])  -> void?
+(send a-dc draw-text  text             
+                      x                
+                      y                
+                     [combine-mode     
+                      offset           
+                      angle])      -> void?
   text : string?
   x : real?
   y : real?
-  combine? : any/c = #f
+  combine-mode : any/c = #f
   offset : exact-nonnegative-integer? = 0
   angle : real? = 0
+method
+(send a-dc end-alpha) -> void?
 method
 (send a-dc end-doc) -> void?
 method
@@ -532,17 +534,17 @@ method
 method
 (send a-dc get-text-background) -> (is-a?/c color%)
 method
-(send a-dc get-text-extent  string   
-                           [font     
-                            combine? 
-                            offset]) 
+(send a-dc get-text-extent  string       
+                           [font         
+                            combine-mode 
+                            offset])     
  -> (and/c real? (not/c negative?))
     (and/c real? (not/c negative?))
     (and/c real? (not/c negative?))
     (and/c real? (not/c negative?))
   string : string?
   font : (or/c (is-a?/c font%) #f) = #f
-  combine? : any/c = #f
+  combine-mode : any/c = #f
   offset : exact-nonnegative-integer? = 0
 method
 (send a-dc get-text-foreground) -> (is-a?/c color%)
@@ -660,6 +662,9 @@ method
 (send a-dc set-transformation t) -> void?
   t : (vector/c (vector/c real? real? real? real? real? real?)
                 real? real? real? real? real?)
+method
+(send a-dc start-alpha opacity) -> void?
+  opacity : (real-in 0 1)
 method
 (send a-dc start-doc message) -> void?
   message : string?
@@ -791,14 +796,15 @@ font% : class?
   superclass: object%
 constructor
 (make-object font%) -> (is-a?/c font%)
-(make-object font%  size                
-                    family              
-                   [style               
-                    weight              
-                    underline?          
-                    smoothing           
-                    size-in-pixels?     
-                    hinting])       -> (is-a?/c font%)
+(make-object font%  size                   
+                    family                 
+                   [style                  
+                    weight                 
+                    underline?             
+                    smoothing              
+                    size-in-pixels?        
+                    hinting                
+                    feature-settings]) -> (is-a?/c font%)
   size : (real-in 0.0 1024.0)
   family : font-family/c
   style : font-style/c = 'normal
@@ -807,15 +813,17 @@ constructor
   smoothing : font-smoothing/c = 'default
   size-in-pixels? : any/c = #f
   hinting : font-hinting/c = 'aligned
-(make-object font%  size                
-                    face                
-                    family              
-                   [style               
-                    weight              
-                    underline?          
-                    smoothing           
-                    size-in-pixels?     
-                    hinting])       -> (is-a?/c font%)
+  feature-settings : font-feature-settings/c = (hash)
+(make-object font%  size                   
+                    face                   
+                    family                 
+                   [style                  
+                    weight                 
+                    underline?             
+                    smoothing              
+                    size-in-pixels?        
+                    hinting                
+                    feature-settings]) -> (is-a?/c font%)
   size : (real-in 0.0 1024.0)
   face : string?
   family : font-family/c
@@ -825,10 +833,13 @@ constructor
   smoothing : font-smoothing/c = 'default
   size-in-pixels? : any/c = #f
   hinting : font-hinting/c = 'aligned
+  feature-settings : font-feature-settings/c = (hash)
 method
 (send a-font get-face) -> (or/c string? #f)
 method
 (send a-font get-family) -> font-family/c
+method
+(send a-font get-feature-settings) -> font-feature-settings/c
 method
 (send a-font get-font-id) -> exact-integer?
 method
@@ -836,7 +847,8 @@ method
 method
 (send a-font get-point-size) -> (integer-in 1 1024)
 method
-(send a-font get-size) -> (real-in 0.0 1024.0)
+(send a-font get-size [in-pixels?]) -> (real-in 0.0 1024.0)
+  in-pixels? : any/c = (send a-font get-size-in-pixels)
 method
 (send a-font get-size-in-pixels) -> boolean?
 method
@@ -858,14 +870,15 @@ font-list% : class?
 constructor
 (new font-list%) -> (is-a?/c font-list%)
 method
-(send a-font-list find-or-create-font  size            
-                                       family          
-                                       style           
-                                       weight          
-                                      [underline?      
-                                       smoothing       
-                                       size-in-pixels? 
-                                       hinting])       
+(send a-font-list find-or-create-font  size               
+                                       family             
+                                       style              
+                                       weight             
+                                      [underline?         
+                                       smoothing          
+                                       size-in-pixels?    
+                                       hinting            
+                                       feature-settings]) 
  -> (is-a?/c font%)
   size : (real-in 0.0 1024.0)
   family : (or/c 'default 'decorative 'roman 'script
@@ -877,15 +890,17 @@ method
             = 'default
   size-in-pixels? : any/c = #f
   hinting : (or/c 'aligned 'unaligned) = 'aligned
-(send a-font-list find-or-create-font  size            
-                                       face            
-                                       family          
-                                       style           
-                                       weight          
-                                      [underline       
-                                       smoothing       
-                                       size-in-pixels? 
-                                       hinting])       
+  feature-settings : font-feature-settings/c = (hash)
+(send a-font-list find-or-create-font  size               
+                                       face               
+                                       family             
+                                       style              
+                                       weight             
+                                      [underline          
+                                       smoothing          
+                                       size-in-pixels?    
+                                       hinting            
+                                       feature-settings]) 
  -> (is-a?/c font%)
   size : (real-in 0.0 1024.0)
   face : string?
@@ -898,6 +913,7 @@ method
             = 'default
   size-in-pixels? : any/c = #f
   hinting : (or/c 'aligned 'unaligned) = 'aligned
+  feature-settings : font-feature-settings/c = (hash)
 interface
 font-name-directory<%> : interface?
 method
@@ -1480,15 +1496,18 @@ procedure
   blue : byte?
   alpha : (real-in 0 1) = 1.0
 procedure
-(make-font [#:size size                           
-            #:face face                           
-            #:family family                       
-            #:style style                         
-            #:weight weight                       
-            #:underlined? underlined?             
-            #:smoothing smoothing                 
-            #:size-in-pixels? size-in-pixels?     
-            #:hinting hinting])               -> (is-a?/c font%)
+(make-font [#:size size                         
+            #:face face                         
+            #:family family                     
+            #:style style                       
+            #:weight weight                     
+            #:underlined? underlined?           
+            #:smoothing smoothing               
+            #:size-in-pixels? size-in-pixels?   
+            #:hinting hinting                   
+            #:feature-settings feature-settings 
+            #:font-list font-list])             
+ -> (is-a?/c font%)
   size : (real-in 0.0 1024.0) = 12
   face : (or/c string? #f) = #f
   family : (or/c 'default 'decorative 'roman 'script = 'default
@@ -1500,6 +1519,14 @@ procedure
                     'smoothed 'unsmoothed)
   size-in-pixels? : any/c = #f
   hinting : (or/c 'aligned 'unaligned) = 'aligned
+  feature-settings : font-feature-settings/c = (hash)
+  font-list : (or/c (is-a?/c font-list%) #f)
+            = (current-font-list)
+parameter
+(current-font-list) -> (or/c (is-a?/c font-list%) #f)
+(current-font-list font-list) -> void?
+  font-list : (or/c (is-a?/c font-list%) #f)
+ = #f
 procedure
 (make-monochrome-bitmap width height [bits]) -> (is-a?/c bitmap%)
   width : exact-positive-integer?
@@ -1577,6 +1604,8 @@ value
 font-smoothing/c : flat-contract?
 value
 font-hinting/c : flat-contract?
+value
+font-feature-settings/c : flat-contract?
 value
 pen-style/c : flat-contract?
 value
